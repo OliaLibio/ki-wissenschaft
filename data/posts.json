@@ -1,7 +1,56 @@
 {
- "generated": "2026-11-30T05:09:37Z",
- "count": 121,
+ "generated": "2026-11-30T05:10:26Z",
+ "count": 125,
  "posts": [
+  {
+   "id": "2026-11-30-zooplankton-nordsee-prognose",
+   "date": "2026-11-30",
+   "published": "2026-07-23",
+   "category": "klima",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Universität Strathclyde, Glasgow, mit weiteren britischen Instituten",
+   "maturity": "study",
+   "source": {
+    "name": "Communications Earth & Environment (Nature Portfolio)",
+    "url": "https://www.nature.com/articles/s43247-026-03840-1"
+   },
+   "more": [
+    {
+     "name": "Phys.org: Pressemeldung der Universität Strathclyde",
+     "url": "https://phys.org/news/2026-11-tool-climate-reshape-marine-ecosystems.html"
+    },
+    {
+     "name": "DOI 10.1038/s43247-026-03840-1",
+     "url": "https://doi.org/10.1038/s43247-026-03840-1"
+    }
+   ],
+   "de": {
+    "title": "KI-Modell warnt: Winzige Krebse in Nordsee und Umgebung könnten bei hohen Emissionen bis 2100 fast verschwinden",
+    "summary": "Winzige Ruderfußkrebse treiben zu Milliarden im Meer und sind Futter für Heringe, die wiederum Seevögel, Lachse und Robben ernähren. Seit etwa 60 Jahren gehen diese Tiere im Nordostatlantik zurück, und unklar ist, wie es bei weiter steigenden Temperaturen weitergeht. Forschende aus Großbritannien haben dafür ein Computerprogramm trainiert, das aus Jahrzehnten von Fangdaten lernt. Diese stammen von Messschiffen, die seit Langem Plankton einsammeln. Das Programm lernte, welche Meeresbedingungen zu vielen oder wenigen Krebsen passen. Dann wendeten die Forschenden es auf Berechnungen zum künftigen Klima in den Meeren rund um Großbritannien und Irland an, und zwar für den Fall, dass die Treibhausgas-Emissionen sehr hoch bleiben. Ergebnis: Die Zahl der kleinen Ruderfußkrebse und einer größeren Art würde bis 2050 um 58 bis 72 Prozent sinken und bis 2100 um 84 bis 93 Prozent. Vor allem Erwärmung, weniger Salz und weniger Nährstoffe im Wasser sind schuld. An manchen Orten gehen die Bestände weniger stark zurück.",
+    "why": "Was am Anfang der Nahrungskette fehlt, fehlt irgendwann auch bei Fischen, Vögeln und Meeressäugern. Die Studie zeigt, wie stark das Klima das Meer verändern könnte, wenn die Emissionen hoch bleiben, und sie hilft, besonders geschützte Meeresgebiete zu finden.",
+    "caveat": "Das ist keine Vorhersage, was passieren wird, sondern ein Gedankenspiel für den Fall sehr hoher Emissionen. Die Forschenden warnen selbst: Die Folgen für die Nahrungsnetze wären nur dann so schwer, wenn keine anderen Planktonarten die Lücke füllen. Das Modell kennt nur, was in den Messdaten vorkam, und rechnet für zwei Krebsgruppen, nicht für alle Meerestiere."
+   },
+   "en": {
+    "title": "AI model warns: tiny crustaceans in the North Sea region could almost disappear by 2100 if emissions stay high",
+    "summary": "Tiny crustaceans called copepods drift by the billions in the sea and are food for herring, which in turn feed seabirds, salmon and seals. For about 60 years these animals have been declining in the north-east Atlantic, and it is unclear what will happen as temperatures keep rising. Researchers in Britain trained a computer program that learns from decades of catch data. These come from survey ships that have been collecting plankton for a long time. The program learned which sea conditions go with many or few crustaceans. The researchers then applied it to calculations of the future climate in the seas around Britain and Ireland, for the case that greenhouse gas emissions stay very high. The result: the numbers of small copepods and one larger species would fall by 58 to 72 percent by 2050 and by 84 to 93 percent by 2100. Warming, lower salt content and fewer nutrients in the water are the main reasons. In some places the stocks fall less steeply.",
+    "why": "What is missing at the start of the food chain will eventually be missing in fish, birds and marine mammals too. The study shows how strongly the climate could change the sea if emissions stay high, and it helps to find areas that deserve special protection.",
+    "caveat": "This is not a prediction of what will happen but a thought experiment for the case of very high emissions. The researchers themselves warn that the effects on food webs would only be that severe if no other plankton species fill the gap. The model only knows what appeared in the survey data, and it covers two groups of crustaceans, not all marine animals."
+   },
+   "ru": {
+    "title": "Модель ИИ предупреждает: крошечные рачки в районе Северного моря могут почти исчезнуть к 2100 году, если выбросы останутся высокими",
+    "summary": "Крошечные веслоногие рачки плавают в море миллиардами и служат кормом для сельди, которой, в свою очередь, питаются морские птицы, лососи и тюлени. Примерно 60 лет этих животных в северо-восточной Атлантике становится меньше, и неясно, что будет дальше при росте температуры. Исследователи из Великобритании обучили компьютерную программу, которая учится на данных многих десятилетий. Эти данные дают исследовательские суда, которые давно собирают планктон. Программа выучила, какие условия в море соответствуют большому или малому числу рачков. Затем её применили к расчётам будущего климата в морях вокруг Британии и Ирландии на случай, если выбросы парниковых газов останутся очень высокими. Результат: численность мелких веслоногих рачков и одного более крупного вида упадёт к 2050 году на 58–72 процента, а к 2100 году на 84–93 процента. Главные причины — потепление, меньшая солёность и меньше питательных веществ в воде. В некоторых местах запасы сокращаются слабее.",
+    "why": "То, чего не хватает в начале пищевой цепи, в конце концов будет не хватать и рыбам, птицам и морским млекопитающим. Исследование показывает, насколько сильно климат может изменить море при высоких выбросах, и помогает найти районы, которые заслуживают особой защиты.",
+    "caveat": "Это не прогноз того, что произойдёт, а мысленный эксперимент на случай очень высоких выбросов. Сами исследователи предупреждают: последствия для пищевых цепей были бы столь тяжёлыми, только если другие виды планктона не заполнят пробел. Модель знает лишь то, что было в данных наблюдений, и рассчитана на две группы рачков, а не на всех морских животных."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-026-03840-1/MediaObjects/43247_2026_3840_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Communications Earth & Environment",
+    "link": "https://www.nature.com/articles/s43247-026-03840-1"
+   }
+  },
   {
    "published": "2026-11-19",
    "countries": [
@@ -46,6 +95,51 @@
    "id": "2026-11-30-wal-gesang-rhythmus",
    "date": "2026-11-30",
    "category": "tiere"
+  },
+  {
+   "published": "2026-04-27",
+   "category": "archaeologie",
+   "countries": [
+    "US"
+   ],
+   "institution": "US-Forschende (Kisatchie National Forest, Louisiana)",
+   "maturity": "study",
+   "source": {
+    "name": "Advances in Archaeological Practice",
+    "url": "https://doi.org/10.1017/aap.2025.10130"
+   },
+   "more": [
+    {
+     "name": "Archaeology Magazine (Bericht)",
+     "url": "https://archaeologymag.com/2026/08/ai-trained-on-simulated-sites-finds-unknown-features/"
+    }
+   ],
+   "de": {
+    "title": "KI sucht nach Teeröfen im Wald und findet etwas anderes: Mit künstlichen Übungsbeispielen trainiert, aber mit vielen Fehlalarmen",
+    "summary": "In einem Nationalforst in Louisiana (USA) fielen auf Laserscans des Geländes zwölf runde Strukturen auf, die an alte Teeröfen erinnerten, in denen früher aus Kiefernholz Teer gewonnen wurde. Das Problem: Um ein Computerprogramm zum Erkennen solcher Strukturen zu trainieren, braucht man viele Beispiele, und es gab nur zwölf. Forschende aus den USA setzten deshalb am Computer künstlich erzeugte Ofenformen in echte Geländescans ein und trainierten damit ein Bilderkennungsprogramm. Das beste Modell fand alle zwölf Strukturen wieder und dazu elf weitere Kandidaten. Aber es schlug auch sehr oft falschen Alarm, bei über 680 Treffern. Dann gingen die Forschenden ins Gelände, schauten sich elf Stellen an und bohrten an zwei davon. Es gab keine Spuren von Holzkohle oder verkohltem Kiefernholz, wie man sie bei Teeröfen erwarten würde. Die Strukturen liegen in der Nähe eines früheren Truppenübungsplatzes und stammen wahrscheinlich aus dessen Nutzung, vielleicht von Geschützstellungen.",
+    "why": "Das Beispiel zeigt, wie KI Archäologen die Suche in großen Waldgebieten erleichtern kann, selbst wenn es kaum echte Beispiele gibt. Es zeigt aber auch, dass am Ende jemand vor Ort nachsehen muss: Die KI hat die Formen gefunden, gedeutet haben sie Menschen.",
+    "caveat": "Das Programm fand die gesuchten Formen, aber bei weitem nicht alles, was es markierte, war echt: Das beste Modell hatte hunderte Fehlalarme, etwa durch Wasserbecken, Entwässerungsgräben oder natürliche Hügel. Außerdem erwiesen sich die Strukturen gar nicht als Teeröfen. Die Studie ist schon im April erschienen, also über sieben Monate alt."
+   },
+   "en": {
+    "title": "AI searches a forest for tar kilns and finds something else: trained on artificial practice examples, but with many false alarms",
+    "summary": "In a national forest in Louisiana (USA), laser scans of the terrain showed twelve round structures that looked like old tar kilns, in which tar used to be made from pine wood. The problem: training a computer program to spot such structures takes many examples, and there were only twelve. Researchers from the US therefore placed computer-generated kiln shapes into real terrain scans and used them to train an image-recognition program. The best model found all twelve structures again, plus eleven more candidates. But it also raised a false alarm very often, with over 680 hits that were wrong. The researchers then went into the field, looked at eleven spots and drilled at two of them. There were no traces of charcoal or charred pine wood, as would be expected at tar kilns. The structures lie near a former military training ground and most likely date from its use, perhaps from gun positions.",
+    "why": "The example shows how AI can make it easier for archaeologists to search large forests, even when real examples are scarce. It also shows that in the end someone has to check on the ground: the AI found the shapes, but people interpreted them.",
+    "caveat": "The program found the shapes it was looking for, but far from everything it marked was real: the best model had hundreds of false alarms, for example from water basins, drainage ditches or natural mounds. And the structures turned out not to be tar kilns at all. The study appeared in April, so it is more than seven months old."
+   },
+   "ru": {
+    "title": "ИИ ищет в лесу смоляные печи и находит нечто другое: обучен на искусственных примерах, но даёт много ложных тревог",
+    "summary": "В национальном лесу в Луизиане (США) на лазерных снимках местности заметили двенадцать круглых структур, похожих на старые смолокурные печи, где раньше из сосны получали смолу. Проблема в том, что для обучения компьютерной программы распознавать такие структуры нужно много примеров, а их было только двенадцать. Поэтому американские исследователи вставили созданные на компьютере формы печей в настоящие снимки местности и обучили на них программу распознавания изображений. Лучшая модель снова нашла все двенадцать структур и ещё одиннадцать кандидатов. Но она очень часто давала и ложные тревоги, более 680 неверных срабатываний. Затем исследователи пошли на местность, осмотрели одиннадцать мест и в двух пробурили грунт. Следов древесного угля или обугленной сосны, которые ожидаются у смолокурных печей, не нашлось. Структуры лежат рядом с бывшим военным полигоном и, вероятно, связаны с его использованием, возможно, это огневые позиции орудий.",
+    "why": "Пример показывает, как ИИ может облегчить археологам поиск в больших лесах, даже когда настоящих примеров мало. Но он показывает и то, что в конце кто-то должен проверить на месте: формы нашёл ИИ, а истолковали их люди.",
+    "caveat": "Программа нашла искомые формы, но далеко не всё, что она отметила, было настоящим: у лучшей модели были сотни ложных тревог, например из-за водоёмов, дренажных канав или естественных холмов. К тому же структуры оказались вовсе не смолокурными печами. Исследование вышло в апреле, то есть ему больше семи месяцев."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kisatchie_National_Forest%2C_Evangeline_Camp_01.jpg/960px-Kisatchie_National_Forest%2C_Evangeline_Camp_01.jpg",
+    "kind": "photo",
+    "credit": "Foto: Ktkvtsh, CC BY 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Kisatchie_National_Forest,_Evangeline_Camp_01.jpg"
+   },
+   "id": "2026-11-30-teeroefen-lidar-simulation",
+   "date": "2026-11-30"
   },
   {
    "published": "2026-10-27",
@@ -484,6 +578,45 @@
    "category": "tiere"
   },
   {
+   "published": "2026-07-31",
+   "category": "archaeologie",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Shandong University, Weihai",
+   "maturity": "study",
+   "source": {
+    "name": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-026-63767-7"
+   },
+   "de": {
+    "title": "Wo bauten die Goguryeo ihre Festungen? Ein Rechenmodell findet die Lagemuster von 187 Fundstätten in Nordostchina",
+    "summary": "Das Reich Goguryeo bestand vor rund 1.500 bis 2.000 Jahren im Nordosten des heutigen China und in Korea. Von ihm sind Festungen, Gräber und Siedlungen erhalten. Forschende aus China wollten verstehen, nach welchen Regeln die Menschen damals ihre Plätze gewählt haben. Sie trugen die Lage von 187 bekannten Fundstätten zusammen (73 Festungen, 89 Gräber und 25 Siedlungen) und werteten sie mit Kartenprogrammen und Statistik aus. Dazu kam ein Rechenmodell, das aus den bekannten Fundorten lernt, welche Landschaft typisch für sie ist, etwa wie hoch das Gelände liegt und wie weit ein Fluss entfernt ist. Die Fundstätten lagen nicht gleichmäßig verteilt, sondern gehäuft in Flusstälern und Gebirgspässen. Am meisten halfen dem Modell Höhe, Entfernung zum Fluss und die Eignung des Bodens für Ackerbau. Festungen standen eher hoch, an steilen Hängen und mit weitem Blick, Siedlungen dagegen näher an Flüssen und an gutem Ackerland. Das Modell zeigt außerdem Gegenden, die sich bei künftigen Suchen lohnen könnten.",
+    "why": "Die Studie zeigt, wie sich aus bekannten Funden ein Bild davon ergeben kann, wie Menschen vor Jahrhunderten Landschaft genutzt haben: Verteidigung auf den Höhen, Felder und Wasser in den Tälern. Für den Denkmalschutz kann so ein Modell Hinweise geben, wo noch unentdeckte Stätten liegen könnten.",
+    "caveat": "Das Modell kennt nur Orte, die schon gefunden wurden. Wo Forschende bisher viel gesucht haben, sieht es deshalb mehr Fundstätten, und Festungen sind besser bekannt als Siedlungen. Auch hat sich die Landschaft seit damals verändert. Die Autoren nennen all das selbst als Grenzen. Das Ergebnis sind Wahrscheinlichkeiten für Suchgebiete, keine bewiesenen neuen Funde."
+   },
+   "en": {
+    "title": "Where did the Goguryeo build their fortresses? A computer model finds the location patterns of 187 sites in north-east China",
+    "summary": "The Goguryeo kingdom existed roughly 1,500 to 2,000 years ago in what is now north-east China and Korea. Fortresses, tombs and settlements survive from it. Researchers from China wanted to understand the rules by which people chose their sites back then. They collected the locations of 187 known sites (73 fortresses, 89 tombs and 25 settlements) and analysed them with mapping software and statistics. They added a computer model that learns from the known sites which kind of landscape is typical for them, for example how high the ground is and how far away a river lies. The sites were not spread evenly but clustered in river valleys and mountain passes. The model relied most on height, distance to a river and how suitable the soil was for farming. Fortresses tended to sit high, on steep slopes and with wide views, while settlements were closer to rivers and good farmland. The model also points to areas that might be worth searching in the future.",
+    "why": "The study shows how known finds can give a picture of how people used the landscape centuries ago: defence on the heights, fields and water in the valleys. For heritage protection, such a model can hint at where undiscovered sites might lie.",
+    "caveat": "The model only knows places that have already been found. Where researchers have searched a lot, it therefore sees more sites, and fortresses are better known than settlements. The landscape has also changed since then. The authors list all of this as limits themselves. The result is probabilities for search areas, not proven new finds."
+   },
+   "ru": {
+    "title": "Где гогурёсцы строили крепости? Расчётная модель нашла закономерности размещения 187 памятников на северо-востоке Китая",
+    "summary": "Государство Когурё существовало примерно 1500–2000 лет назад на территории нынешнего северо-востока Китая и Кореи. От него сохранились крепости, могилы и поселения. Исследователи из Китая хотели понять, по каким правилам люди тогда выбирали места. Они собрали положение 187 известных памятников (73 крепости, 89 могил и 25 поселений) и обработали его картографическими программами и статистикой. Кроме того, они использовали расчётную модель, которая по известным памятникам учится определять, какая местность для них типична, например какой высоты рельеф и как далеко река. Памятники лежали не равномерно, а скоплениями в речных долинах и горных проходах. Больше всего модели помогали высота, расстояние до реки и пригодность почвы для земледелия. Крепости чаще стояли высоко, на крутых склонах и с широким обзором, а поселения ближе к рекам и хорошей пашне. Модель также указывает районы, где в будущем может быть стоит искать.",
+    "why": "Исследование показывает, как по уже известным находкам можно представить, как люди столетия назад использовали местность: оборона на высотах, поля и вода в долинах. Для охраны памятников такая модель может подсказать, где могут находиться ещё не открытые места.",
+    "caveat": "Модель знает только места, которые уже найдены. Где исследователи искали много, она видит больше памятников, а крепости известны лучше, чем поселения. Кроме того, местность с тех пор изменилась. Всё это сами авторы называют ограничениями. Результат это вероятности для районов поиска, а не доказанные новые находки."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-63767-7/MediaObjects/41598_2026_63767_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Scientific Reports",
+    "link": "https://doi.org/10.1038/s41598-026-63767-7"
+   },
+   "id": "2026-11-30-goguryeo-fundstaetten-modell",
+   "date": "2026-11-30"
+  },
+  {
    "published": "2026-10-30",
    "countries": [
     "CN"
@@ -522,6 +655,51 @@
    "id": "2026-11-30-gebaermutterhals-abstrich-ki-wuhan",
    "date": "2026-11-30",
    "category": "gesundheit"
+  },
+  {
+   "published": "2026-08-19",
+   "category": "archaeologie",
+   "countries": [
+    "JP"
+   ],
+   "institution": "Institute of Science Tokyo",
+   "maturity": "study",
+   "source": {
+    "name": "Open Archaeology",
+    "url": "https://doi.org/10.1515/opar-2025-0083"
+   },
+   "more": [
+    {
+     "name": "Institute of Science Tokyo (Pressemitteilung)",
+     "url": "https://admissions.isct.ac.jp/en/news/efap5x5vudz7"
+    }
+   ],
+   "de": {
+    "title": "Computer vergleicht die Form von 243 japanischen Riesenkrügen und zeigt: Sie wurden im Lauf der Zeit immer einheitlicher",
+    "summary": "In Japan wurden in der Edo-Zeit, also zwischen 1603 und 1868, große Steinzeugkrüge hergestellt. Man bewahrte darin Wasser, Sojasoße und sogar Dünger auf, manche dienten aber auch als Gefäße für Bestattungen. Bisher vermutete man nur, dass diese Krüge mit der Zeit immer gleichförmiger wurden, etwa weil die Töpfereien größer wurden und mehr Menschen und Händler beliefern mussten. Ein Forscher aus Japan wollte das erstmals nachmessen. Er nahm die Umrisse von 243 Krügen aus Töpferei- und Grabfundstellen im Südwesten des Landes und ließ den Computer die Form jedes Umrisses in Zahlen fassen. Ein lernendes Programm, das aus Beispielen Muster erkennt (ein sogenannter Random Forest), sortierte die Krüge anschließend in Zeitabschnitte, auch solche, deren Alter nicht sicher bekannt war. Das Ergebnis: Krüge aus dem frühen 17. Jahrhundert sahen noch sehr verschieden aus, im 18. Jahrhundert wurden sie deutlich einheitlicher. Außerdem unterschieden sich Krüge aus Töpfereien von denen aus Gräbern: Die aus den Töpfereien hatten breite Schultern und einen ausgestellten Rand, die aus den Gräbern waren höher, schmaler und geschlossener.",
+    "why": "Alltagsgegenstände wie Vorratskrüge erzählen oft mehr über das Leben früherer Menschen als Prunkstücke. Die Studie zeigt, dass sich solche Veränderungen nicht nur erahnen, sondern messen lassen, und dass ein Computer dabei helfen kann, undatierte Scherben und Gefäße grob einzuordnen.",
+    "caveat": "Es sind nur Krüge aus zwei Regionen im Südwesten Japans, und der Autor nennt seine Arbeit selbst eine erste, erkundende Studie. Die Verbindung zu großen historischen Ereignissen, etwa dem damaligen Handelsverbot Chinas für Schiffe, ist eine Deutung, kein Beweis. In der Pressemitteilung steht nicht, wie oft das Programm die Zeitabschnitte richtig getroffen hat."
+   },
+   "en": {
+    "title": "Computer compares the shape of 243 Japanese giant jars and shows they became more and more alike over time",
+    "summary": "In Japan's Edo period, between 1603 and 1868, large stoneware jars were made to hold water, soy sauce and even fertiliser, and some were used as containers for burials. Until now, scholars only suspected that these jars became more uniform over time, perhaps because workshops grew and had to supply more people and traders. A researcher from Japan set out to measure this for the first time. He took the outlines of 243 jars from pottery workshops and burial sites in the south-west of the country and had a computer turn the shape of each outline into numbers. A learning program that picks up patterns from examples (called a random forest) then sorted the jars into time periods, including jars whose age was not securely known. The result: jars from the early 17th century still looked very different from one another, while those from the 18th century were much more alike. Jars from workshops also differed from jars from graves: the workshop jars had broad shoulders and a flared rim, while the grave jars were taller, narrower and more closed.",
+    "why": "Everyday objects like storage jars often say more about how people lived than showpieces do. The study shows that such changes can be measured and not just guessed, and that a computer can help to roughly place undated pots and fragments in time.",
+    "caveat": "These are only jars from two regions in south-west Japan, and the author himself calls the work a first, exploratory study. Linking the trend to big historical events, such as the Chinese ban on sea trade at the time, is an interpretation, not proof. The press release does not say how often the program placed the jars in the right time period."
+   },
+   "ru": {
+    "title": "Компьютер сравнил форму 243 японских больших кувшинов и показал: со временем они становились всё более одинаковыми",
+    "summary": "В Японии в эпоху Эдо, между 1603 и 1868 годами, делали большие керамические кувшины. В них хранили воду, соевый соус и даже удобрения, а некоторые служили сосудами для захоронений. До сих пор учёные лишь предполагали, что со временем такие кувшины становились всё более однотипными, например потому, что мастерские росли и должны были снабжать больше людей и торговцев. Японский исследователь решил впервые это измерить. Он взял контуры 243 кувшинов из гончарных мастерских и мест захоронений на юго-западе страны, и компьютер записал форму каждого контура в виде чисел. Затем обучающаяся программа, которая находит закономерности по примерам (так называемый случайный лес), разложила кувшины по периодам времени, в том числе те, чей возраст точно не известен. Результат: кувшины начала XVII века ещё сильно различались, а в XVIII веке стали заметно более похожими. Кувшины из мастерских отличались и от кувшинов из могил: у мастерских были широкие плечи и отогнутый край, а у могильных кувшины были выше, уже и более закрытыми.",
+    "why": "Бытовые вещи вроде кувшинов для запасов нередко рассказывают о жизни людей больше, чем парадные предметы. Исследование показывает, что такие перемены можно не только угадывать, но и измерять, и что компьютер может помочь грубо определить время недатированных сосудов и черепков.",
+    "caveat": "Это кувшины лишь из двух регионов на юго-западе Японии, и сам автор называет работу первым, поисковым исследованием. Связь с большими историческими событиями, например с тогдашним китайским запретом морской торговли, является толкованием, а не доказательством. В пресс-релизе не сказано, как часто программа правильно определяла период."
+   },
+   "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uncovering-the-evoluti.jpg",
+    "kind": "press",
+    "credit": "Bild: Institute of Science Tokyo (via Phys.org)",
+    "link": "https://phys.org/news/2026-08-uncovering-evolution-edo-period-japanese.html"
+   },
+   "id": "2026-11-30-edo-kruege-formen-ki",
+   "date": "2026-11-30"
   },
   {
    "id": "2026-11-30-bodenkohlenstoff-binn",

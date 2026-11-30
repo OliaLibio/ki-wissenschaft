@@ -1,0 +1,45 @@
+{
+  "id": "2026-11-30-albany-hurrikan-test",
+  "date": "2026-11-30",
+  "published": "2026-11-19",
+  "category": "klima",
+  "countries": [
+    "US"
+  ],
+  "institution": "University at Albany (Staatliche Universität New York)",
+  "maturity": "study",
+  "source": {
+    "name": "Geophysical Research Letters via Phys.org",
+    "url": "https://phys.org/news/2026-11-google-ai-hurricane.html"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1029/2026GL123211",
+      "url": "https://doi.org/10.1029/2026GL123211"
+    }
+  ],
+  "de": {
+    "title": "Unabhängiger Test: Googles KI-Wirbelsturmmodell schlägt das US-Modell, unterschätzt aber die stärksten Stürme",
+    "summary": "Wenn ein Unternehmen sagt, sein Wettermodell sei besonders gut, will man wissen, ob andere das bestätigen. Forschende einer US-Universität haben deshalb Googles KI-Modell für Wirbelstürme selbst überprüft. Sie verglichen seine Vorhersagen mit dem, was in 385 Stürmen weltweit zwischen Juni 2022 und Mai 2026 wirklich passierte, und stellten sie neben die offiziellen Vorhersagen der Wetterdienste und andere gängige Programme. Ergebnis: Bei der Sturmstärke war die KI für jede Vorhersage von einem bis zu fünf Tagen im Voraus genauer als das beste Computermodell der US-Wetterbehörde. Ab dem zweiten Tag war sie so gut wie die menschlichen Vorhersagenden. Auch bei plötzlichen, starken Verstärkungen eines Sturms gab sie weniger Fehlalarme als ein führendes Spezialwerkzeug.",
+    "why": "Stürme werden schon heute auch mit KI vorhergesagt, und es ist wichtig, dass unabhängige Fachleute prüfen, wie gut das wirklich klappt. Für Menschen in Sturmgebieten zählt vor allem, dass Warnungen früh und verlässlich kommen.",
+    "caveat": "Die KI unterschätzt die Höchststärke von Stürmen, und zwar umso mehr, je weiter die Vorhersage in die Zukunft reicht. Gerade die gefährlichsten Stürme erwischt sie also nicht gut. Im östlichen Nordpazifik vor der amerikanischen Westküste war sie am schwächsten, im Nordatlantik am besten. Ihre Spannbreite möglicher Verläufe war oft zu eng, sodass die Wirklichkeit häufig daneben lag. Eine neuere Modellversion wurde nicht getestet. Als Datum ist das der Pressemeldung angegeben; das Online-Datum der Studie ließ sich nicht prüfen."
+  },
+  "en": {
+    "title": "Independent test: Google's AI hurricane model beats the US model, but underestimates the strongest storms",
+    "summary": "When a company says its weather model is especially good, you want to know whether others confirm it. So researchers at a US university checked Google's AI model for tropical cyclones themselves. They compared its forecasts with what really happened in 385 storms worldwide between June 2022 and May 2026, and set them next to the official forecasts of the weather services and other common programs. The result: for storm strength, the AI was more accurate at every forecast time from one to five days ahead than the best computer model of the US weather agency. From the second day on, it was as good as the human forecasters. It also gave fewer false alarms than a leading special tool when a storm suddenly strengthens a lot.",
+    "why": "Storms are already being forecast with AI today, and it matters that independent experts check how well this really works. For people in storm regions, what counts most is that warnings come early and reliably.",
+    "caveat": "The AI underestimates the peak strength of storms, and the further ahead the forecast, the more so. So it does not handle the most dangerous storms well. It was weakest in the eastern North Pacific off the American west coast and best in the North Atlantic. Its range of possible outcomes was often too narrow, so reality frequently fell outside it. A newer model version was not tested. The date given is that of the press report; the online date of the study could not be checked."
+  },
+  "ru": {
+    "title": "Независимая проверка: ИИ-модель Google для ураганов лучше американской модели, но занижает самые сильные штормы",
+    "summary": "Когда компания говорит, что её модель погоды особенно хороша, хочется знать, подтверждают ли это другие. Поэтому исследователи одного американского университета сами проверили ИИ-модель Google для тропических циклонов. Они сравнили её прогнозы с тем, что на самом деле происходило в 385 штормах по всему миру с июня 2022 по май 2026 года, и поставили рядом официальные прогнозы метеослужб и другие распространённые программы. Результат: по силе шторма ИИ на любом сроке от одного до пяти суток был точнее лучшей компьютерной модели американской метеослужбы. Со второго дня она была не хуже прогнозистов-людей. Кроме того, при внезапном сильном усилении шторма она давала меньше ложных тревог, чем один из ведущих специальных инструментов.",
+    "why": "Штормы уже сегодня прогнозируют с помощью ИИ, и важно, чтобы независимые специалисты проверяли, насколько хорошо это работает. Жителям штормовых регионов важнее всего, чтобы предупреждения приходили рано и были надёжными.",
+    "caveat": "ИИ занижает максимальную силу штормов, и чем дальше прогноз, тем сильнее. Значит, с самыми опасными штормами он справляется плохо. Слабее всего он был в восточной части Тихого океана у западного побережья Америки, лучше всего — в северной Атлантике. Диапазон возможных вариантов часто был слишком узким, так что реальность нередко оказывалась за его пределами. Более новую версию модели не проверяли. Указана дата сообщения Phys.org; дату публикации исследования в журнале проверить не удалось."
+  },
+  "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/a-photo-of-screens-wit.jpg",
+    "kind": "press",
+    "credit": "Bild: Phys.org / Patrick Dodson, University at Albany",
+    "link": "https://phys.org/news/2026-11-google-ai-hurricane.html"
+  }
+}

@@ -6,6 +6,20 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>KI-Modell warnt: Winzige Krebse in Nordsee und Umgebung könnten bei hohen Emissionen bis 2100 fast verschwinden</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-zooplankton-nordsee-prognose</link>
+   <guid isPermaLink="false">2026-11-30-zooplankton-nordsee-prognose</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Winzige Ruderfußkrebse treiben zu Milliarden im Meer und sind Futter für Heringe, die wiederum Seevögel, Lachse und Robben ernähren. Seit etwa 60 Jahren gehen diese Tiere im Nordostatlantik zurück, und unklar ist, wie es bei weiter steigenden Temperaturen weitergeht. Forschende aus Großbritannien haben dafür ein Computerprogramm trainiert, das aus Jahrzehnten von Fangdaten lernt. Diese stammen von Messschiffen, die seit Langem Plankton einsammeln. Das Programm lernte, welche Meeresbedingungen zu vielen oder wenigen Krebsen passen. Dann wendeten die Forschenden es auf Berechnungen zum künftigen Klima in den Meeren rund um Großbritannien und Irland an, und zwar für den Fall, dass die Treibhausgas-Emissionen sehr hoch bleiben. Ergebnis: Die Zahl der kleinen Ruderfußkrebse und einer größeren Art würde bis 2050 um 58 bis 72 Prozent sinken und bis 2100 um 84 bis 93 Prozent. Vor allem Erwärmung, weniger Salz und weniger Nährstoffe im Wasser sind schuld. An manchen Orten gehen die Bestände weniger stark zurück.
+
+Warum das wichtig ist: Was am Anfang der Nahrungskette fehlt, fehlt irgendwann auch bei Fischen, Vögeln und Meeressäugern. Die Studie zeigt, wie stark das Klima das Meer verändern könnte, wenn die Emissionen hoch bleiben, und sie hilft, besonders geschützte Meeresgebiete zu finden.
+
+Vorbehalt: Das ist keine Vorhersage, was passieren wird, sondern ein Gedankenspiel für den Fall sehr hoher Emissionen. Die Forschenden warnen selbst: Die Folgen für die Nahrungsnetze wären nur dann so schwer, wenn keine anderen Planktonarten die Lücke füllen. Das Modell kennt nur, was in den Messdaten vorkam, und rechnet für zwei Krebsgruppen, nicht für alle Meerestiere.
+
+Quelle: Communications Earth &amp; Environment (Nature Portfolio) – https://www.nature.com/articles/s43247-026-03840-1</description>
+  </item>
+  <item>
    <title>KI-Verfahren misst den Takt von Walgesängen und findet: Die Pausen zwischen den Rufen der Zwergblauwale im Indischen Ozean verändern sich über die Jahre</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-wal-gesang-rhythmus</link>
    <guid isPermaLink="false">2026-11-30-wal-gesang-rhythmus</guid>
@@ -18,6 +32,20 @@ Warum das wichtig ist: Gesänge sind ein Stück Kultur der Wale. Wer sie über J
 Vorbehalt: Gezeigt wurde das nur an einer einzigen Walgruppe und einem einzigen Aufnahmegebiet. Die Studie erklärt nicht, warum sich der Takt verändert, und das Verfahren baut auf einem bereits vorhandenen Programm auf, das die Rufe erst einmal findet. Ob es bei anderen Walarten genauso gut klappt, ist noch offen.
 
 Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-81020-z</description>
+  </item>
+  <item>
+   <title>KI sucht nach Teeröfen im Wald und findet etwas anderes: Mit künstlichen Übungsbeispielen trainiert, aber mit vielen Fehlalarmen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-teeroefen-lidar-simulation</link>
+   <guid isPermaLink="false">2026-11-30-teeroefen-lidar-simulation</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>In einem Nationalforst in Louisiana (USA) fielen auf Laserscans des Geländes zwölf runde Strukturen auf, die an alte Teeröfen erinnerten, in denen früher aus Kiefernholz Teer gewonnen wurde. Das Problem: Um ein Computerprogramm zum Erkennen solcher Strukturen zu trainieren, braucht man viele Beispiele, und es gab nur zwölf. Forschende aus den USA setzten deshalb am Computer künstlich erzeugte Ofenformen in echte Geländescans ein und trainierten damit ein Bilderkennungsprogramm. Das beste Modell fand alle zwölf Strukturen wieder und dazu elf weitere Kandidaten. Aber es schlug auch sehr oft falschen Alarm, bei über 680 Treffern. Dann gingen die Forschenden ins Gelände, schauten sich elf Stellen an und bohrten an zwei davon. Es gab keine Spuren von Holzkohle oder verkohltem Kiefernholz, wie man sie bei Teeröfen erwarten würde. Die Strukturen liegen in der Nähe eines früheren Truppenübungsplatzes und stammen wahrscheinlich aus dessen Nutzung, vielleicht von Geschützstellungen.
+
+Warum das wichtig ist: Das Beispiel zeigt, wie KI Archäologen die Suche in großen Waldgebieten erleichtern kann, selbst wenn es kaum echte Beispiele gibt. Es zeigt aber auch, dass am Ende jemand vor Ort nachsehen muss: Die KI hat die Formen gefunden, gedeutet haben sie Menschen.
+
+Vorbehalt: Das Programm fand die gesuchten Formen, aber bei weitem nicht alles, was es markierte, war echt: Das beste Modell hatte hunderte Fehlalarme, etwa durch Wasserbecken, Entwässerungsgräben oder natürliche Hügel. Außerdem erwiesen sich die Strukturen gar nicht als Teeröfen. Die Studie ist schon im April erschienen, also über sieben Monate alt.
+
+Quelle: Advances in Archaeological Practice – https://doi.org/10.1017/aap.2025.10130</description>
   </item>
   <item>
    <title>Knochenbrüche auf Röntgenbildern: KI half erfahrenem Fachpersonal in der Notaufnahme nur ein ganz klein wenig</title>
@@ -160,6 +188,20 @@ Vorbehalt: Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute beguta
 Quelle: arXiv – https://arxiv.org/abs/2608.30789</description>
   </item>
   <item>
+   <title>Wo bauten die Goguryeo ihre Festungen? Ein Rechenmodell findet die Lagemuster von 187 Fundstätten in Nordostchina</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-goguryeo-fundstaetten-modell</link>
+   <guid isPermaLink="false">2026-11-30-goguryeo-fundstaetten-modell</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Das Reich Goguryeo bestand vor rund 1.500 bis 2.000 Jahren im Nordosten des heutigen China und in Korea. Von ihm sind Festungen, Gräber und Siedlungen erhalten. Forschende aus China wollten verstehen, nach welchen Regeln die Menschen damals ihre Plätze gewählt haben. Sie trugen die Lage von 187 bekannten Fundstätten zusammen (73 Festungen, 89 Gräber und 25 Siedlungen) und werteten sie mit Kartenprogrammen und Statistik aus. Dazu kam ein Rechenmodell, das aus den bekannten Fundorten lernt, welche Landschaft typisch für sie ist, etwa wie hoch das Gelände liegt und wie weit ein Fluss entfernt ist. Die Fundstätten lagen nicht gleichmäßig verteilt, sondern gehäuft in Flusstälern und Gebirgspässen. Am meisten halfen dem Modell Höhe, Entfernung zum Fluss und die Eignung des Bodens für Ackerbau. Festungen standen eher hoch, an steilen Hängen und mit weitem Blick, Siedlungen dagegen näher an Flüssen und an gutem Ackerland. Das Modell zeigt außerdem Gegenden, die sich bei künftigen Suchen lohnen könnten.
+
+Warum das wichtig ist: Die Studie zeigt, wie sich aus bekannten Funden ein Bild davon ergeben kann, wie Menschen vor Jahrhunderten Landschaft genutzt haben: Verteidigung auf den Höhen, Felder und Wasser in den Tälern. Für den Denkmalschutz kann so ein Modell Hinweise geben, wo noch unentdeckte Stätten liegen könnten.
+
+Vorbehalt: Das Modell kennt nur Orte, die schon gefunden wurden. Wo Forschende bisher viel gesucht haben, sieht es deshalb mehr Fundstätten, und Festungen sind besser bekannt als Siedlungen. Auch hat sich die Landschaft seit damals verändert. Die Autoren nennen all das selbst als Grenzen. Das Ergebnis sind Wahrscheinlichkeiten für Suchgebiete, keine bewiesenen neuen Funde.
+
+Quelle: Scientific Reports – https://doi.org/10.1038/s41598-026-63767-7</description>
+  </item>
+  <item>
    <title>Gebärmutterhalskrebs-Vorsorge: KI-gestützter Abstrich plus HPV-Test findet am meisten, mit wenigen unnötigen Überweisungen</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-gebaermutterhals-abstrich-ki-wuhan</link>
    <guid isPermaLink="false">2026-11-30-gebaermutterhals-abstrich-ki-wuhan</guid>
@@ -172,6 +214,20 @@ Warum das wichtig ist: Wo es zu wenige geschulte Fachleute für Abstriche gibt, 
 Vorbehalt: Die Frauen wurden nicht über Jahre begleitet, und nicht alle bekamen eine Gewebeprobe; die Forschenden mussten das statistisch ausgleichen. Die Daten stammen aus einer einzigen chinesischen Stadt, und ob sich das auf andere Länder übertragen lässt, ist offen.
 
 Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-78739-8</description>
+  </item>
+  <item>
+   <title>Computer vergleicht die Form von 243 japanischen Riesenkrügen und zeigt: Sie wurden im Lauf der Zeit immer einheitlicher</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-edo-kruege-formen-ki</link>
+   <guid isPermaLink="false">2026-11-30-edo-kruege-formen-ki</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>In Japan wurden in der Edo-Zeit, also zwischen 1603 und 1868, große Steinzeugkrüge hergestellt. Man bewahrte darin Wasser, Sojasoße und sogar Dünger auf, manche dienten aber auch als Gefäße für Bestattungen. Bisher vermutete man nur, dass diese Krüge mit der Zeit immer gleichförmiger wurden, etwa weil die Töpfereien größer wurden und mehr Menschen und Händler beliefern mussten. Ein Forscher aus Japan wollte das erstmals nachmessen. Er nahm die Umrisse von 243 Krügen aus Töpferei- und Grabfundstellen im Südwesten des Landes und ließ den Computer die Form jedes Umrisses in Zahlen fassen. Ein lernendes Programm, das aus Beispielen Muster erkennt (ein sogenannter Random Forest), sortierte die Krüge anschließend in Zeitabschnitte, auch solche, deren Alter nicht sicher bekannt war. Das Ergebnis: Krüge aus dem frühen 17. Jahrhundert sahen noch sehr verschieden aus, im 18. Jahrhundert wurden sie deutlich einheitlicher. Außerdem unterschieden sich Krüge aus Töpfereien von denen aus Gräbern: Die aus den Töpfereien hatten breite Schultern und einen ausgestellten Rand, die aus den Gräbern waren höher, schmaler und geschlossener.
+
+Warum das wichtig ist: Alltagsgegenstände wie Vorratskrüge erzählen oft mehr über das Leben früherer Menschen als Prunkstücke. Die Studie zeigt, dass sich solche Veränderungen nicht nur erahnen, sondern messen lassen, und dass ein Computer dabei helfen kann, undatierte Scherben und Gefäße grob einzuordnen.
+
+Vorbehalt: Es sind nur Krüge aus zwei Regionen im Südwesten Japans, und der Autor nennt seine Arbeit selbst eine erste, erkundende Studie. Die Verbindung zu großen historischen Ereignissen, etwa dem damaligen Handelsverbot Chinas für Schiffe, ist eine Deutung, kein Beweis. In der Pressemitteilung steht nicht, wie oft das Programm die Zeitabschnitte richtig getroffen hat.
+
+Quelle: Open Archaeology – https://doi.org/10.1515/opar-2025-0083</description>
   </item>
   <item>
    <title>Neues KI-Verfahren rechnet Kohlenstoff im Boden mehr als 50-mal schneller aus als bisherige Methoden</title>
@@ -788,62 +844,6 @@ Warum das wichtig ist: Ein Foto vom Auge ist schmerzfrei, dauert Sekunden und br
 Vorbehalt: In fremden Kliniken war die Vorhersage nur mittelmäßig. Ob der Test im Alltag wirklich Schwangeren hilft, muss erst eine weitere Studie zeigen.
 
 Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03463-y</description>
-  </item>
-  <item>
-   <title>Fischöl-Kapseln schützen das Gedächtnis nicht</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-mythos-fischoel-gehirn</link>
-   <guid isPermaLink="false">2026-11-23-mythos-fischoel-gehirn</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Fischöl gilt als Nahrung fürs Gehirn, und entsprechend viele Kapseln werden verkauft. Ein Team aus Los Angeles gab 365 älteren Menschen mit erhöhtem Alzheimer-Risiko zwei Jahre lang täglich viel von einem Fischöl-Baustein namens DHA. Eine Vergleichsgruppe bekam Scheinkapseln. Der Stoff kam nachweislich im Gehirn an. Trotzdem blieben Gedächtnis und Denkvermögen gleich, und der Abbau im Gehirn wurde nicht gebremst.
-
-Warum das wichtig ist: Dass ein Stoff im Gehirn ankommt, heißt noch nicht, dass er dort hilft. Wer Fischöl-Kapseln nur fürs Gedächtnis nimmt, hat dafür keinen Beleg.
-
-Vorbehalt: Getestet wurde nur ein Baustein von Fischöl, bei älteren Menschen, die selten Fisch essen. Fisch als Lebensmittel bleibt laut den Forschenden trotzdem gesund.
-
-Quelle: eBioMedicine via ScienceDaily – https://www.sciencedaily.com/releases/2026/10/261020085427.htm</description>
-  </item>
-  <item>
-   <title>Cannabis wirkt bei Frauen nicht stärker, entscheidend ist die Gewohnheit</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-mythos-cannabis-frauen</link>
-   <guid isPermaLink="false">2026-11-23-mythos-cannabis-frauen</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Frühere Studien legten nahe, dass Frauen Cannabis stärker spüren. Ein Team aus Los Angeles hat das mit 44 Erwachsenen überprüft. Sie rauchten an verschiedenen Tagen Cannabis unterschiedlicher Stärke, ohne zu wissen, welche. Am stärksten wirkte es bei Männern, die selten Cannabis nehmen. Bei Menschen, die es oft nehmen, gab es keinen Unterschied zwischen Frauen und Männern.
-
-Warum das wichtig ist: Wie stark Cannabis wirkt, hing hier eher von der Gewohnheit ab als vom Geschlecht.
-
-Vorbehalt: Es waren nur 44 Menschen, und das getestete Cannabis war schwächer als vieles, was heute verkauft wird. Über Langzeitfolgen sagt die Studie nichts.
-
-Quelle: UCLA Health – https://www.uclahealth.org/news/release/study-challenges-belief-women-are-more-sensitive-effects</description>
-  </item>
-  <item>
-   <title>Anti-Aging-Pillen verjüngen nicht, Bewegung und gesundes Essen schon eher</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-mythos-anti-aging-supplements</link>
-   <guid isPermaLink="false">2026-11-23-mythos-anti-aging-supplements</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Viele Nahrungsergänzungsmittel versprechen, den Körper biologisch jünger zu machen. Forschende in den USA haben dazu 51 Studien ausgewertet. Sie haben gemessen, wie alt der Körper an seinen Zellen wirkt, unabhängig vom Geburtstag. Frei verkäufliche Präparate änderten daran nichts. Gesünderes Essen mit mehr Bewegung machte die Zellen dagegen messbar jünger, ebenso einige Medikamente vom Arzt, etwa die Abnehmspritze.
-
-Warum das wichtig ist: Bevor man Geld für Anti-Aging-Pillen ausgibt: Bewegung und gute Ernährung haben hier deutlich mehr gebracht.
-
-Vorbehalt: Ob jüngere Zellwerte wirklich ein längeres Leben bedeuten, ist nicht bewiesen. Die Studie fasst vorhandene Untersuchungen zusammen und misst nicht selbst.
-
-Quelle: Nature Medicine via ScienceDaily – https://www.sciencedaily.com/releases/2026/11/261112230452.htm</description>
-  </item>
-  <item>
-   <title>KI findet aus dem All mehr Methan-Lecks als Fachleute</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-methan-mapl-emit</link>
-   <guid isPermaLink="false">2026-11-23-methan-mapl-emit</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Methan ist ein Gas, das die Erde stark aufheizt. Es entweicht zum Beispiel aus Mülldeponien und aus Öl- und Gasanlagen. Bisher suchen Fachleute solche Quellen von Hand auf Satellitenbildern. Google und die NASA haben dafür eine KI trainiert. Sie fand gut acht von zehn der bekannten Methanwolken und dazu rund anderthalbmal so viele mögliche Quellen wie die Fachleute.
-
-Warum das wichtig ist: Methan-Lecks zu stopfen ist einer der schnellsten Wege, die Erwärmung zu bremsen. Wer weiß, wo sie sind, kann gezielt handeln.
-
-Vorbehalt: Trainiert wurde die KI vor allem mit künstlich erzeugten Bildern. Die zusätzlich gefundenen Quellen sind wahrscheinlich, aber noch nicht vor Ort bestätigt.
-
-Quelle: PNAS – https://www.pnas.org/doi/10.1073/pnas.2612145123</description>
   </item>
  </channel>
 </rss>

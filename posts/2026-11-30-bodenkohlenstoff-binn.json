@@ -1,0 +1,45 @@
+{
+  "id": "2026-11-30-bodenkohlenstoff-binn",
+  "date": "2026-11-30",
+  "published": "2026-07-24",
+  "category": "klima",
+  "countries": [
+    "US"
+  ],
+  "institution": "Cornell University",
+  "maturity": "lab",
+  "source": {
+    "name": "Geoscientific Model Development via Phys.org",
+    "url": "https://phys.org/news/2026-07-soil-carbon-effectively-efficient-ai.html"
+  },
+  "more": [
+    {
+      "name": "DOI 10.5194/gmd-19-6777-2026",
+      "url": "https://doi.org/10.5194/gmd-19-6777-2026"
+    }
+  ],
+  "de": {
+    "title": "Neues KI-Verfahren rechnet Kohlenstoff im Boden mehr als 50-mal schneller aus als bisherige Methoden",
+    "summary": "Im Boden steckt etwa drei Viertel des Kohlenstoffs, der an Land gespeichert ist, und wie schnell Pflanzenreste dort zersetzt werden, entscheidet mit, wie viel davon als Klimagas entweicht. Wie schnell das geht, kann man aber nicht direkt messen, sondern muss es aus Bodenproben und Umweltdaten rückwärts errechnen. Das ist bisher sehr rechenaufwendig. Forschende aus den USA haben ein Programm gebaut, das Wissen über die Abläufe im Boden fest einbaut und zugleich wie eine KI aus Daten lernt. Sie testeten es an fast 26.000 Bodenprofilen aus den gesamten USA. Die Werte, die das Programm für sechs Teilabläufe, etwa den Abbau von Pflanzenresten, herausfand, stimmten gut mit denen einer bewährten, aber viel langsameren Methode überein. Dabei war es mehr als 50-mal schneller.",
+    "why": "Boden ist ein riesiger Kohlenstoffspeicher, und vielerorts wird überlegt, ihn durch andere Landwirtschaft noch zu vergrößern. Dafür muss man verstehen, was im Boden vor sich geht. Ein schnelleres Werkzeug erlaubt, mehr Szenarien durchzuspielen und Landkarten genauer zu machen.",
+    "caveat": "Die Forschenden sprechen selbst von einem ersten Machbarkeitsnachweis. Genauer als die bisherigen Methoden ist das Programm nicht, sondern nur schneller. Getestet wurde es nur mit Daten aus den USA, und ob es wie erhofft auch für andere Abläufe wie Bodenatmung oder Waldwachstum taugt, ist noch nicht gezeigt. Die Zahlen stammen aus der Studie und der Pressemeldung von Phys.org."
+  },
+  "en": {
+    "title": "New AI method calculates soil carbon more than 50 times faster than earlier methods",
+    "summary": "Soil holds about three quarters of the carbon stored on land, and how fast plant remains break down there helps decide how much of it escapes as a climate gas. But that speed cannot be measured directly. It has to be worked out backwards from soil samples and environmental data, which has so far been very demanding on computers. Researchers in the USA built a program that has knowledge of the processes in soil built in, and at the same time learns from data like an AI. They tested it on almost 26,000 soil profiles from across the USA. The values the program found for six sub-processes, such as the breakdown of plant remains, agreed well with those of a proven but much slower method. It was more than 50 times faster.",
+    "why": "Soil is a huge carbon store, and in many places people are considering enlarging it through different farming. For that, you need to understand what goes on in the soil. A faster tool makes it possible to play through more scenarios and to make maps more accurate.",
+    "caveat": "The researchers themselves call it a first proof of principle. The program is not more accurate than earlier methods, only faster. It was tested only with data from the USA, and whether it works as hoped for other processes such as soil respiration or forest growth has not yet been shown. The numbers come from the study and the Phys.org report."
+  },
+  "ru": {
+    "title": "Новый метод ИИ считает углерод в почве более чем в 50 раз быстрее прежних способов",
+    "summary": "В почве хранится около трёх четвертей углерода, накопленного на суше, и от того, как быстро там разлагаются растительные остатки, зависит, сколько его уходит в атмосферу в виде парникового газа. Эту скорость нельзя измерить напрямую: её приходится вычислять в обратную сторону по пробам почвы и данным об окружающей среде, и это требует очень много вычислений. Исследователи из США создали программу, в которую заложены знания о процессах в почве и которая при этом учится на данных, как ИИ. Они проверили её почти на 26 000 профилей почвы со всей территории США. Значения для шести частных процессов, например разложения растительных остатков, хорошо совпали с результатами проверенного, но гораздо более медленного метода. При этом программа работала более чем в 50 раз быстрее.",
+    "why": "Почва — огромное хранилище углерода, и во многих местах думают, как увеличить его за счёт иного земледелия. Для этого нужно понимать, что происходит в почве. Более быстрый инструмент позволяет проигрывать больше сценариев и делать карты точнее.",
+    "caveat": "Сами исследователи называют работу первым доказательством принципа. Программа не точнее прежних методов, а только быстрее. Её проверяли лишь на данных из США, а подойдёт ли она, как надеются, для других процессов, например дыхания почвы или роста леса, пока не показано. Цифры взяты из исследования и сообщения Phys.org."
+  },
+  "image": {
+    "src": "https://gmd.copernicus.org/articles/19/6777/2026/gmd-19-6777-2026-f01-web.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Geoscientific Model Development",
+    "link": "https://gmd.copernicus.org/articles/19/6777/2026/"
+  }
+}

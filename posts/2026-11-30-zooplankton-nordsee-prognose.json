@@ -1,0 +1,49 @@
+{
+  "id": "2026-11-30-zooplankton-nordsee-prognose",
+  "date": "2026-11-30",
+  "published": "2026-07-23",
+  "category": "klima",
+  "countries": [
+    "GB"
+  ],
+  "institution": "Universität Strathclyde, Glasgow, mit weiteren britischen Instituten",
+  "maturity": "study",
+  "source": {
+    "name": "Communications Earth & Environment (Nature Portfolio)",
+    "url": "https://www.nature.com/articles/s43247-026-03840-1"
+  },
+  "more": [
+    {
+      "name": "Phys.org: Pressemeldung der Universität Strathclyde",
+      "url": "https://phys.org/news/2026-11-tool-climate-reshape-marine-ecosystems.html"
+    },
+    {
+      "name": "DOI 10.1038/s43247-026-03840-1",
+      "url": "https://doi.org/10.1038/s43247-026-03840-1"
+    }
+  ],
+  "de": {
+    "title": "KI-Modell warnt: Winzige Krebse in Nordsee und Umgebung könnten bei hohen Emissionen bis 2100 fast verschwinden",
+    "summary": "Winzige Ruderfußkrebse treiben zu Milliarden im Meer und sind Futter für Heringe, die wiederum Seevögel, Lachse und Robben ernähren. Seit etwa 60 Jahren gehen diese Tiere im Nordostatlantik zurück, und unklar ist, wie es bei weiter steigenden Temperaturen weitergeht. Forschende aus Großbritannien haben dafür ein Computerprogramm trainiert, das aus Jahrzehnten von Fangdaten lernt. Diese stammen von Messschiffen, die seit Langem Plankton einsammeln. Das Programm lernte, welche Meeresbedingungen zu vielen oder wenigen Krebsen passen. Dann wendeten die Forschenden es auf Berechnungen zum künftigen Klima in den Meeren rund um Großbritannien und Irland an, und zwar für den Fall, dass die Treibhausgas-Emissionen sehr hoch bleiben. Ergebnis: Die Zahl der kleinen Ruderfußkrebse und einer größeren Art würde bis 2050 um 58 bis 72 Prozent sinken und bis 2100 um 84 bis 93 Prozent. Vor allem Erwärmung, weniger Salz und weniger Nährstoffe im Wasser sind schuld. An manchen Orten gehen die Bestände weniger stark zurück.",
+    "why": "Was am Anfang der Nahrungskette fehlt, fehlt irgendwann auch bei Fischen, Vögeln und Meeressäugern. Die Studie zeigt, wie stark das Klima das Meer verändern könnte, wenn die Emissionen hoch bleiben, und sie hilft, besonders geschützte Meeresgebiete zu finden.",
+    "caveat": "Das ist keine Vorhersage, was passieren wird, sondern ein Gedankenspiel für den Fall sehr hoher Emissionen. Die Forschenden warnen selbst: Die Folgen für die Nahrungsnetze wären nur dann so schwer, wenn keine anderen Planktonarten die Lücke füllen. Das Modell kennt nur, was in den Messdaten vorkam, und rechnet für zwei Krebsgruppen, nicht für alle Meerestiere."
+  },
+  "en": {
+    "title": "AI model warns: tiny crustaceans in the North Sea region could almost disappear by 2100 if emissions stay high",
+    "summary": "Tiny crustaceans called copepods drift by the billions in the sea and are food for herring, which in turn feed seabirds, salmon and seals. For about 60 years these animals have been declining in the north-east Atlantic, and it is unclear what will happen as temperatures keep rising. Researchers in Britain trained a computer program that learns from decades of catch data. These come from survey ships that have been collecting plankton for a long time. The program learned which sea conditions go with many or few crustaceans. The researchers then applied it to calculations of the future climate in the seas around Britain and Ireland, for the case that greenhouse gas emissions stay very high. The result: the numbers of small copepods and one larger species would fall by 58 to 72 percent by 2050 and by 84 to 93 percent by 2100. Warming, lower salt content and fewer nutrients in the water are the main reasons. In some places the stocks fall less steeply.",
+    "why": "What is missing at the start of the food chain will eventually be missing in fish, birds and marine mammals too. The study shows how strongly the climate could change the sea if emissions stay high, and it helps to find areas that deserve special protection.",
+    "caveat": "This is not a prediction of what will happen but a thought experiment for the case of very high emissions. The researchers themselves warn that the effects on food webs would only be that severe if no other plankton species fill the gap. The model only knows what appeared in the survey data, and it covers two groups of crustaceans, not all marine animals."
+  },
+  "ru": {
+    "title": "Модель ИИ предупреждает: крошечные рачки в районе Северного моря могут почти исчезнуть к 2100 году, если выбросы останутся высокими",
+    "summary": "Крошечные веслоногие рачки плавают в море миллиардами и служат кормом для сельди, которой, в свою очередь, питаются морские птицы, лососи и тюлени. Примерно 60 лет этих животных в северо-восточной Атлантике становится меньше, и неясно, что будет дальше при росте температуры. Исследователи из Великобритании обучили компьютерную программу, которая учится на данных многих десятилетий. Эти данные дают исследовательские суда, которые давно собирают планктон. Программа выучила, какие условия в море соответствуют большому или малому числу рачков. Затем её применили к расчётам будущего климата в морях вокруг Британии и Ирландии на случай, если выбросы парниковых газов останутся очень высокими. Результат: численность мелких веслоногих рачков и одного более крупного вида упадёт к 2050 году на 58–72 процента, а к 2100 году на 84–93 процента. Главные причины — потепление, меньшая солёность и меньше питательных веществ в воде. В некоторых местах запасы сокращаются слабее.",
+    "why": "То, чего не хватает в начале пищевой цепи, в конце концов будет не хватать и рыбам, птицам и морским млекопитающим. Исследование показывает, насколько сильно климат может изменить море при высоких выбросах, и помогает найти районы, которые заслуживают особой защиты.",
+    "caveat": "Это не прогноз того, что произойдёт, а мысленный эксперимент на случай очень высоких выбросов. Сами исследователи предупреждают: последствия для пищевых цепей были бы столь тяжёлыми, только если другие виды планктона не заполнят пробел. Модель знает лишь то, что было в данных наблюдений, и рассчитана на две группы рачков, а не на всех морских животных."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-026-03840-1/MediaObjects/43247_2026_3840_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Communications Earth & Environment",
+    "link": "https://www.nature.com/articles/s43247-026-03840-1"
+  }
+}
