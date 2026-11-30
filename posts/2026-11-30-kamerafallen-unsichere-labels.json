@@ -1,0 +1,41 @@
+{
+  "published": "2026-08-31",
+  "countries": [
+    "GB",
+    "US"
+  ],
+  "institution": "University of Glasgow; Collaborative Earth",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2608.30789"
+  },
+  "more": [],
+  "de": {
+    "title": "Wenn Freiwillige sich uneins sind, lernt die Tierfoto-KI sogar besser: Test mit Fotos aus Kamerafallen",
+    "summary": "Naturschützer stellen Kamerafallen auf, die bei Bewegung Fotos von Wildtieren machen. Damit eine KI diese Millionen Bilder sortieren kann, muss sie erst an Beispielen lernen, auf denen ein Mensch vermerkt hat, welches Tier zu sehen ist. Oft stammen diese Angaben von freiwilligen Helfern im Internet. Bei schwierigen Bildern, etwa unscharf, nachts oder halb verdeckt, sind sich die Freiwilligen aber nicht immer einig. Üblich ist, solche Bilder auszusortieren oder nur eine eindeutige Mehrheitsmeinung zu behalten. Ein Team aus Schottland und den USA hat nachgeprüft, was passiert, wenn man die uneinigen Fälle ganz bewusst mit ins Training nimmt. Sie nutzten zwei frei zugängliche Fotosammlungen, zu denen sowohl Angaben von Freiwilligen als auch von Fachleuten vorlagen. Ergebnis: Die KI erkannte die Tiere insgesamt besser, vor allem auf Bildern, die schon für Menschen schwierig waren. Die Forschenden empfehlen deshalb, etwas Uneinigkeit im Training zuzulassen und eine KI zu nehmen, die vorher auf allgemeinen Alltagsfotos vorgeübt wurde.",
+    "why": "Wer Wildtiere zählt, spart viel Handarbeit, wenn KI die Fotos vorsortiert. Die Studie zeigt, dass man dafür nicht unbedingt perfekt geprüfte Daten braucht, sondern auch mit den ehrlichen Zweifeln der Freiwilligen gut lernen kann.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Es wurden nur zwei Fotosammlungen untersucht. Auf Fotos aus einem anderen Gebiet wurde die KI nicht besser, und seltene Tierarten schnitten schlechter ab, wenn es von anderen Arten viel mehr Bilder gab."
+  },
+  "en": {
+    "title": "When volunteers disagree, wildlife photo AI actually learns better: a test with camera trap images",
+    "summary": "Conservationists set up camera traps that take photos of wildlife whenever something moves. For an AI to sort these millions of images, it first has to learn from examples where a person has noted which animal is shown. Often these labels come from online volunteers. For hard images, such as blurry, night-time or half-hidden animals, the volunteers do not always agree. The usual approach is to throw such images out or keep only a clear majority opinion. A team from Scotland and the US checked what happens if the disputed cases are deliberately included in training. They used two openly available photo collections that had labels from both volunteers and experts. Result: the AI recognised animals better overall, especially in images that were already hard for people. The researchers therefore recommend allowing some disagreement in training and using an AI that was first warmed up on general everyday photos.",
+    "why": "Counting wildlife saves a lot of manual work when AI pre-sorts the photos. The study suggests that this does not require perfectly checked data; the honest doubts of volunteers can be a good basis for learning.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. Only two photo collections were examined. On photos from a different region the AI did not get better, and rare species did worse when other species had far more pictures."
+  },
+  "ru": {
+    "title": "Когда волонтёры расходятся во мнениях, ИИ для фото животных учится даже лучше: тест на снимках фотоловушек",
+    "summary": "Защитники природы ставят фотоловушки, которые снимают диких животных при любом движении. Чтобы ИИ мог разобрать эти миллионы снимков, он сначала должен научиться на примерах, где человек отметил, какое животное на фото. Часто такие отметки ставят волонтёры в интернете. Но на трудных снимках, например размытых, ночных или с наполовину скрытым зверем, волонтёры не всегда согласны друг с другом. Обычно такие снимки выбрасывают или оставляют только случаи с чётким большинством. Команда из Шотландии и США проверила, что будет, если спорные случаи намеренно оставить в обучении. Они взяли две открытые коллекции фото, где были отметки и волонтёров, и специалистов. Результат: ИИ в целом узнавал животных лучше, особенно на снимках, которые трудны и для людей. Поэтому исследователи советуют допускать в обучении некоторое несогласие и брать ИИ, заранее потренированный на обычных бытовых фотографиях.",
+    "why": "Подсчёт диких животных экономит много ручной работы, если ИИ заранее сортирует фото. Исследование показывает, что для этого не обязательны идеально проверенные данные: учиться можно и на честных сомнениях волонтёров.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверили. Изучены только две коллекции фото. На снимках из другого региона ИИ лучше не стал, а редкие виды работали хуже, когда снимков других видов было намного больше."
+  },
+  "image": {
+    "src": "https://arxiv.org/html/2608.30789v1/image_examples_outlines.png",
+    "kind": "figure",
+    "credit": "Abbildung aus dem Vorabdruck, arXiv (University of Glasgow)",
+    "link": "https://arxiv.org/abs/2608.30789"
+  },
+  "id": "2026-11-30-kamerafallen-unsichere-labels",
+  "date": "2026-11-30",
+  "category": "tiere"
+}

@@ -1,0 +1,45 @@
+{
+  "published": "2026-11-19",
+  "countries": [
+    "AU"
+  ],
+  "institution": "University of New South Wales, Sydney",
+  "maturity": "study",
+  "source": {
+    "name": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-026-81020-z"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1038/s41598-026-81020-z",
+      "url": "https://doi.org/10.1038/s41598-026-81020-z"
+    }
+  ],
+  "de": {
+    "title": "KI-Verfahren misst den Takt von Walgesängen und findet: Die Pausen zwischen den Rufen der Zwergblauwale im Indischen Ozean verändern sich über die Jahre",
+    "summary": "Blauwale singen unter Wasser Lieder, die immer nach demselben Muster aufgebaut sind. Wie schnell sie sich wiederholen, also wie viel Zeit zwischen einem Ruf und dem nächsten vergeht, verrät etwas über die Tiere und darüber, wie sich ihr Gesang über Jahre verändert. Das nachzumessen ist aber mühsam: Im Meer tragen Töne sehr weit, auf einer Aufnahme singen deshalb oft mehrere Wale durcheinander, und dazu kommen Echos, die wie Doppelgänger desselben Rufs klingen. Bisher haben Fachleute solche Aufnahmen deshalb meist von Hand ausgewertet, was langsam ist und nur für kleine Datenmengen taugt. Ein Team aus Australien hat dafür ein automatisches Verfahren entwickelt. Es sortiert die Rufe nach der Richtung, aus der sie kommen, trennt die Sänger voneinander, blendet die Echos aus und misst dann, wie regelmäßig jeder Wal singt. Als Test nutzten die Forschenden 25 Jahre Unterwasseraufnahmen vom Gesang der Zwergblauwale im Indischen Ozean (bei den Chagos-Inseln). Ergebnis: Die Pausen zwischen den Rufen der Population verändern sich über die Jahre, und einzelne Tiere singen innerhalb eines Gesangsabschnitts sehr gleichmäßig.",
+    "why": "Gesänge sind ein Stück Kultur der Wale. Wer sie über Jahrzehnte automatisch auswerten kann, sieht, wie sich solche Tiergruppen verändern, ohne dass jemand tausende Stunden Aufnahmen von Hand durchhören muss.",
+    "caveat": "Gezeigt wurde das nur an einer einzigen Walgruppe und einem einzigen Aufnahmegebiet. Die Studie erklärt nicht, warum sich der Takt verändert, und das Verfahren baut auf einem bereits vorhandenen Programm auf, das die Rufe erst einmal findet. Ob es bei anderen Walarten genauso gut klappt, ist noch offen."
+  },
+  "en": {
+    "title": "AI method measures the rhythm of whale song and finds that the call timing of pygmy blue whales in the Indian Ocean is changing over the years",
+    "summary": "Blue whales sing underwater songs that follow the same pattern again and again. How fast they repeat, meaning how much time passes between one call and the next, says something about the animals and about how their song changes over the years. Measuring it is laborious, though. Sound travels very far in the sea, so a recording often has several whales singing at once, and echoes add phantom copies of the same call. Until now experts have mostly gone through such recordings by hand, which is slow and only works for small amounts of data. A team from Australia developed an automatic method for this. It sorts the calls by the direction they come from, separates the singers, filters out the echoes, and then measures how regularly each whale sings. To test it, the researchers used 25 years of underwater recordings of pygmy blue whale song in the Indian Ocean (near the Chagos Islands). The result: the pauses between calls in this population change over the years, and individual animals sing very evenly within a single singing bout.",
+    "why": "Songs are part of whale culture. If they can be analysed automatically over decades, we can see how such animal groups change, without anyone having to listen through thousands of hours of recordings by hand.",
+    "caveat": "This was shown on just one group of whales and one recording area. The study does not explain why the timing changes, and the method builds on an existing program that first has to find the calls. Whether it works equally well for other whale species is still open."
+  },
+  "ru": {
+    "title": "ИИ-метод измеряет ритм песен китов и показывает: у карликовых синих китов в Индийском океане интервалы между звуками меняются год от года",
+    "summary": "Синие киты поют под водой песни, которые всегда строятся по одному образцу. Как быстро они повторяются, то есть сколько времени проходит между одним звуком и следующим, многое говорит о самих животных и о том, как их пение меняется с годами. Но измерять это трудно. Звук в море распространяется очень далеко, поэтому на записи часто поют сразу несколько китов, а эхо добавляет «двойников» одного и того же звука. Раньше специалисты в основном разбирали такие записи вручную, это медленно и подходит только для небольших объёмов. Команда из Австралии разработала для этого автоматический метод. Он сортирует звуки по направлению, откуда они пришли, разделяет певцов, убирает эхо и затем измеряет, насколько ровно поёт каждый кит. Для проверки исследователи взяли 25 лет подводных записей песни карликовых синих китов в Индийском океане (у островов Чагос). Результат: паузы между звуками у этой популяции с годами меняются, а отдельные киты в рамках одного периода пения поют очень ровно.",
+    "why": "Песни входят в культуру китов. Если их можно автоматически анализировать десятилетиями, видно, как меняются такие группы животных, и никому не нужно вручную прослушивать тысячи часов записей.",
+    "caveat": "Это показано лишь на одной группе китов и в одном районе записи. Исследование не объясняет, почему меняется ритм, а метод опирается на готовую программу, которая сначала находит сами звуки. Работает ли он так же хорошо у других видов китов, пока неизвестно."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-81020-z/MediaObjects/41598_2026_81020_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Scientific Reports",
+    "link": "https://www.nature.com/articles/s41598-026-81020-z"
+  },
+  "id": "2026-11-30-wal-gesang-rhythmus",
+  "date": "2026-11-30",
+  "category": "tiere"
+}

@@ -1,0 +1,43 @@
+{
+  "published": "2026-10-12",
+  "countries": [
+    "CN",
+    "NL",
+    "US",
+    "SS"
+  ],
+  "institution": "Sun Yat-Sen University; University of Twente; Princeton University; African Parks",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2610.17067"
+  },
+  "more": [],
+  "de": {
+    "title": "KI zählt Antilopen auf Flugzeugfotos und macht rund ein Fünftel weniger Zählfehler als ein gängiges Vergleichsprogramm",
+    "summary": "Große Tierherden in Afrika werden oft aus kleinen Flugzeugen gezählt. Ein Mensch schaut aus dem Fenster, ein weiterer fotografiert, und später muss jemand auf Tausenden Bildern Tiere zählen. Das ist mühsam und fehleranfällig, auch weil sich aufeinanderfolgende Fotos überlappen und dieselben Tiere zweimal auftauchen. Ein internationales Team hat deshalb ein System aus drei Teilen gebaut. Der erste erkennt die Stäbe an den Flugzeugstreben, die den Streifen markieren, in dem gezählt wird. Der zweite findet heraus, welche Bildteile sich überlappen, und zwar ohne GPS-Daten. Der dritte erkennt und zählt die Tiere. Getestet wurde das System mit Flugzeugfotos von vier Antilopenarten aus dem Gebiet der großen Nil-Wanderung im Südsudan. Verglichen mit einem verbreiteten Erkennungsprogramm für Bilder (YOLO11) lag der durchschnittliche Zählfehler um etwa 21 Prozent niedriger.",
+    "why": "Viele Schutzgebiete brauchen verlässliche Tierzahlen, haben aber wenig Personal. Wenn KI die Bildauswertung übernimmt, kann dieselbe Zählung schneller und einheitlicher ausgewertet werden.",
+    "caveat": "Das ist ein Vorabdruck ohne unabhängige Begutachtung. Getestet wurden nur vier Arten in einem einzigen Gebiet und nur gegen ein einziges Vergleichsprogramm. Wie gut das System in Wäldern, bei anderen Tieren oder anderer Kamera-Technik funktioniert, zeigt die Arbeit nicht."
+  },
+  "en": {
+    "title": "AI counts antelope in aircraft photos and makes about a fifth fewer counting errors than a common comparison program",
+    "summary": "Large herds in Africa are often counted from small aircraft. One person looks out of the window, another takes photos, and later someone has to count animals on thousands of images. This is laborious and error-prone, partly because consecutive photos overlap and the same animals appear twice. An international team therefore built a system with three parts. The first recognises the rods on the aircraft struts that mark the strip in which animals are counted. The second works out which parts of the images overlap, without needing GPS data. The third detects and counts the animals. The system was tested on aircraft photos of four antelope species from the Great Nile Migration landscape in South Sudan. Compared with a widely used image detection program (YOLO11), the average counting error was about 21 percent lower.",
+    "why": "Many protected areas need reliable animal numbers but have little staff. If AI takes over the image analysis, the same survey can be evaluated faster and more consistently.",
+    "caveat": "This is a preprint without independent review. Only four species in a single area were tested, and only against one comparison program. How well the system works in forests, with other animals or with different camera technology is not shown."
+  },
+  "ru": {
+    "title": "ИИ считает антилоп на снимках с самолёта и делает примерно на пятую часть меньше ошибок, чем распространённая программа для сравнения",
+    "summary": "Большие стада в Африке часто считают с небольших самолётов. Один человек смотрит в окно, другой фотографирует, а потом кто-то должен пересчитывать животных на тысячах снимков. Это утомительно и чревато ошибками, в том числе потому, что соседние снимки перекрываются и одни и те же животные попадают в кадр дважды. Поэтому международная команда построила систему из трёх частей. Первая находит на стойках самолёта метки-штанги, которые обозначают полосу подсчёта. Вторая определяет, какие части снимков перекрываются, без данных GPS. Третья находит и считает животных. Систему проверили на снимках с самолёта четырёх видов антилоп из района большой нильской миграции в Южном Судане. По сравнению с широко используемой программой распознавания изображений (YOLO11) средняя ошибка подсчёта была примерно на 21 процент ниже.",
+    "why": "Многим заповедникам нужны надёжные данные о численности животных, а людей не хватает. Если анализ снимков берёт на себя ИИ, одну и ту же авиаперепись можно обработать быстрее и единообразнее.",
+    "caveat": "Это препринт без независимой проверки. Испытаны только четыре вида в одном районе и только против одной программы сравнения. Как система работает в лесу, с другими животными или другой камерой, работа не показывает."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tiang_at_Rigueik_in_Zakouma_National_Park_in_Chad.jpg/960px-Tiang_at_Rigueik_in_Zakouma_National_Park_in_Chad.jpg",
+    "kind": "photo",
+    "credit": "Foto: inyathi, CC BY-SA 2.0, Wikimedia Commons (Symbolbild: Tiang-Antilope)",
+    "link": "https://commons.wikimedia.org/wiki/File:Tiang_at_Rigueik_in_Zakouma_National_Park_in_Chad.jpg"
+  },
+  "id": "2026-11-30-antilopen-luftzaehlung",
+  "date": "2026-11-30",
+  "category": "tiere"
+}
