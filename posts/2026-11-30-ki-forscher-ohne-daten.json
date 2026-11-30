@@ -1,0 +1,40 @@
+{
+  "id": "2026-11-30-ki-forscher-ohne-daten",
+  "date": "2026-11-30",
+  "published": "2026-10-04",
+  "category": "grenzen",
+  "countries": [
+    "INT"
+  ],
+  "institution": "arXiv-Vorabdruck (Einrichtungen auf der Seite nicht angegeben)",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv 2610.04915",
+    "url": "https://arxiv.org/abs/2610.04915"
+  },
+  "more": [],
+  "de": {
+    "title": "KI-Forschungsagenten liegen oft richtig, ohne die Daten zu brauchen: Gerade 41 Prozent folgten wirklich den Belegen",
+    "summary": "KI-Programme sollen inzwischen selbst Messdaten auswerten, etwa aus der Zellforschung. Getestet werden sie meist so: Sie bekommen eine Frage und Daten, und man prüft nur, ob die Antwort stimmt. Ein Forschungsteam fragte, ob die richtige Antwort wirklich aus den Daten kommt. Es veränderte dafür die Daten jeder Frage: Der Beleg blieb erhalten, wurde entfernt oder ins Gegenteil verkehrt. Ein Programm gilt dann nur als zuverlässig, wenn es bei fehlendem Beleg zögert und einem umgekehrten Beleg folgt. Bei 18 Fragen aus der Einzelzellforschung erreichten die getesteten Claude-Programme 95 Prozent richtige Antworten. Doch 83 Prozent der Antworten stimmten auch ganz ohne Daten, weil das Programm das Ergebnis schon aus dem Lehrbuchwissen kannte. Rechnet man nur Antworten, die den Daten folgen, blieben 41 Prozent übrig.",
+    "why": "Eine hohe Trefferquote beweist nicht, dass eine KI die Daten wirklich ausgewertet hat. Wenn sie erwartbare Ergebnisse liefert, könnte sie auch nur raten, was im Lehrbuch steht. Bei Neuem wäre das ein Problem.",
+    "caveat": "Es ist ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Getestet wurden wenige Aufgaben, 18 aus der Einzelzellforschung und vier künstliche Aufgaben, und fünf Sprachmodelle. Aussagen über andere Fachgebiete sind nicht möglich."
+  },
+  "en": {
+    "title": "AI research agents are often right without needing the data: only 41 percent really followed the evidence",
+    "summary": "AI programs are now meant to analyze measurement data themselves, for example in cell research. They are usually tested like this: they get a question and some data, and only the final answer is checked. A research team asked whether the right answer really comes from the data. For each question they changed the data: the evidence was left in, removed or turned into its opposite. A program counts as reliable only if it hesitates when the evidence is gone and follows it when it is reversed. On 18 questions from single-cell research, the tested Claude programs reached 95 percent correct answers. But 83 percent of the answers were right even with no data at all, because the program already knew the result from textbook knowledge. Counting only answers that followed the data, 41 percent remained.",
+    "why": "A high hit rate does not prove that an AI really analyzed the data. If it delivers expected results, it may simply be guessing what the textbook says. For something new, that would be a problem.",
+    "caveat": "This is a preprint that nobody has independently reviewed yet. Only a few tasks were tested, 18 from single-cell research and four artificial ones, and five language models. No statement about other fields is possible."
+  },
+  "ru": {
+    "title": "ИИ-агенты в науке часто отвечают верно, не обращаясь к данным: лишь 41 процент действительно следовал доказательствам",
+    "summary": "Сегодня программы ИИ должны сами анализировать данные измерений, например в клеточных исследованиях. Обычно их проверяют так: дают вопрос и данные и смотрят только, верен ли ответ. Исследовательская группа спросила, действительно ли верный ответ получен из данных. Для этого в данных каждого вопроса доказательство оставляли, убирали или обращали в противоположное. Программа считается надёжной, только если она сомневается при отсутствии доказательства и следует ему, когда оно перевёрнуто. На 18 вопросах из исследований отдельных клеток проверенные программы Claude дали 95 процентов верных ответов. Но 83 процента ответов оказывались верными и вовсе без данных, потому что программа знала результат из учебников. Если считать только ответы, которые следуют данным, остаётся 41 процент.",
+    "why": "Высокая доля верных ответов не доказывает, что ИИ действительно проанализировал данные. Если он выдаёт ожидаемые результаты, он мог просто угадать то, что написано в учебнике. Для нового это было бы проблемой.",
+    "caveat": "Это препринт, который ещё никто независимо не рецензировал. Проверили лишь несколько задач: 18 из исследований отдельных клеток и четыре искусственные, а также пять языковых моделей. О других областях судить нельзя."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Scientist_checks_cell_culture_flask_on_microscope.jpg/960px-Scientist_checks_cell_culture_flask_on_microscope.jpg",
+    "kind": "photo",
+    "credit": "Foto: Persaxon, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Scientist_checks_cell_culture_flask_on_microscope.jpg"
+  }
+}

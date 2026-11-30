@@ -1,0 +1,40 @@
+{
+  "id": "2026-11-30-ki-nachrechnen-teams",
+  "date": "2026-11-30",
+  "published": "2026-05-28",
+  "category": "grenzen",
+  "countries": [
+    "INT"
+  ],
+  "institution": "Forschungsteam mehrerer Hochschulen (PNAS-Studie)",
+  "maturity": "study",
+  "source": {
+    "name": "PNAS 123, e2524747123",
+    "url": "https://doi.org/10.1073/pnas.2524747123"
+  },
+  "more": [],
+  "de": {
+    "title": "Beim Nachrechnen von Studien schlagen Menschen die KI: Ohne menschliche Kontrolle gelang nur gut ein Drittel",
+    "summary": "Wissenschaftliche Ergebnisse gelten erst dann als verlässlich, wenn jemand anderes sie mit denselben Daten nachrechnen kann und dasselbe herauskommt. Das ist mühsam, und deshalb hoffen viele, dass KI-Programme diese Kontrolle übernehmen. Ein Forschungsteam hat das ausprobiert: 288 Personen wurden per Los auf 103 Teams verteilt. Die einen arbeiteten ohne KI, die anderen hatten ChatGPT als Helfer an der Seite, und in der dritten Gruppe erledigte ChatGPT den größten Teil der Arbeit. Alle sollten Ergebnisse aus Studien der Sozialwissenschaften nachrechnen und Fehler im zugehörigen Programmcode aufspüren. Die Teams ohne KI und die mit KI als Helfer schafften es fast gleich oft, die Ergebnisse zu bestätigen (94 und 91 Prozent), doch die Teams ohne KI fanden deutlich mehr schwere Fehler im Code. Die Teams, in denen die KI führte, bestätigten nur 37 Prozent der Ergebnisse, fanden weniger Fehler, schlugen schwächere Gegenproben vor und brauchten länger.",
+    "why": "Wenn KI-Programme wissenschaftliche Arbeit prüfen sollen, ersetzt das die erfahrene menschliche Kontrolle bisher nicht. Als Zuarbeit schadet sie kaum, nützt in diesem Test aber auch nicht, und überlassen sollte man ihr die Prüfung nicht.",
+    "caveat": "Getestet wurden Studien aus den Sozialwissenschaften und eine bestimmte Version von ChatGPT; andere Fachgebiete oder neuere Programme können anders abschneiden. Die Autoren halten KI für Fälle denkbar, in denen eine menschliche Prüfung zu teuer wäre, etwa als grobe Vorauswahl."
+  },
+  "en": {
+    "title": "When re-running studies, people beat AI: with AI in charge, only about a third of results were confirmed",
+    "summary": "Scientific results are only considered reliable when someone else can re-run the numbers with the same data and get the same answer. That is tedious work, so many people hope AI programs can take over this check. A research team tried it: 288 people were assigned by lot to 103 teams. Some worked without AI, some had ChatGPT as an assistant, and in a third group ChatGPT did most of the work. All teams had to re-run results from social science studies and hunt for mistakes in the accompanying program code. Teams without AI and teams with AI as a helper confirmed results almost equally often (94 and 91 percent), but the teams without AI found clearly more serious coding errors. Teams where the AI was in the lead confirmed only 37 percent of results, found fewer errors, suggested weaker cross-checks and took longer.",
+    "why": "When AI programs are asked to check scientific work, they do not yet replace experienced human scrutiny. As a helper they do little harm but, in this test, no good either, and the check should not be left to them.",
+    "caveat": "The tests covered social science studies and one version of ChatGPT; other fields or newer programs may do differently. The authors see a possible role for AI where human checking would be too costly, for example as a rough first screening."
+  },
+  "ru": {
+    "title": "При перепроверке исследований люди обошли ИИ: когда вела ИИ, подтвердилась лишь треть результатов",
+    "summary": "Научный результат считается надёжным, когда кто-то другой может пересчитать его на тех же данных и получить тот же ответ. Это кропотливая работа, поэтому многие надеются, что её возьмут на себя программы ИИ. Исследовательская группа проверила это: 288 человек случайным образом распределили по 103 командам. Одни работали без ИИ, другие с ChatGPT в роли помощника, а в третьей группе большую часть работы делал ChatGPT. Все должны были пересчитать результаты исследований по социальным наукам и найти ошибки в программном коде. Команды без ИИ и с ИИ-помощником подтвердили результаты почти одинаково часто (94 и 91 процент), но команды без ИИ нашли заметно больше серьёзных ошибок в коде. Команды, где вёл ИИ, подтвердили только 37 процентов результатов, нашли меньше ошибок, предлагали более слабые контрольные проверки и тратили больше времени.",
+    "why": "Когда ИИ поручают проверять научную работу, он пока не заменяет опытный человеческий контроль. Как помощник он почти не вредит, но и пользы в этом тесте не дал, а саму проверку ему оставлять нельзя.",
+    "caveat": "Проверяли исследования по социальным наукам и одну версию ChatGPT; в других областях и с более новыми программами результат может быть иным. Авторы допускают пользу ИИ там, где проверка людьми слишком дорога, например для грубого предварительного отбора."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Typing_on_a_mac_%28Unsplash%29.jpg/960px-Typing_on_a_mac_%28Unsplash%29.jpg",
+    "kind": "photo",
+    "credit": "Foto: Thomas Lefebvre, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Typing_on_a_mac_(Unsplash).jpg"
+  }
+}

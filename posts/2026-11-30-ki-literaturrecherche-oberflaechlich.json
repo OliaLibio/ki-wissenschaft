@@ -1,0 +1,40 @@
+{
+  "id": "2026-11-30-ki-literaturrecherche-oberflaechlich",
+  "date": "2026-11-30",
+  "published": "2026-11-03",
+  "category": "grenzen",
+  "countries": [
+    "INT"
+  ],
+  "institution": "arXiv-Vorabdruck (Einrichtungen auf der Seite nicht angegeben)",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv 2611.05459",
+    "url": "https://arxiv.org/abs/2611.05459"
+  },
+  "more": [],
+  "de": {
+    "title": "KI-Programme als Literaturrecherche-Helfer: Sie finden viel, bewerten aber oft zu großzügig und zu oberflächlich",
+    "summary": "Bevor Forschende etwas Neues untersuchen, lesen sie, was es schon dazu gibt, und fassen es in einem Überblicksartikel zusammen. Das dauert Monate, deshalb setzen manche dafür KI-Programme ein. Ein Forschungsteam hat sechs solcher Programme an einem Überblicksartikel getestet, den es bereits gab: Er behandelt eine bestimmte Wetterlage und stützt sich auf 102 Fachartikel. Beim Suchen fanden fünf Programme zusammen 57 dieser Artikel, das beste allein 42. Mit Zugang zu einer Universitätsbibliothek stiegen zwei Programme auf 82 und 79 Treffer. Beim Lesen erkannten drei Programme zwar alle 18 Artikel, die sich wirklich mit dem Thema befassen, hielten aber 40 bis 79 Prozent der 84 Artikel für wichtig, in denen es nur nebenbei vorkam. Zwei Fachleute, die nicht wussten, welches Programm geschrieben hatte, fanden die Zusammenfassungen weitgehend richtig, aber flach, mit Behauptungen ohne Beleg, fehlerhaften Zitaten und einer zu großen Einigkeit der Forschung.",
+    "why": "KI kann beim Suchen und Sortieren von Fachliteratur Zeit sparen. Was sie als „gesichert“ oder „wichtig“ darstellt, sollte man aber selbst nachlesen, vor allem, wenn von einer breiten Einigkeit die Rede ist.",
+    "caveat": "Es ist ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Der Test beruht auf einem einzigen Thema aus der Wetterforschung und sechs Programmen, die sich ständig weiterentwickeln."
+  },
+  "en": {
+    "title": "AI literature-review helpers: they find a lot, but often judge too generously and too superficially",
+    "summary": "Before researchers study something new, they read what already exists on it and summarize it in a review article. That takes months, so some now use AI programs for it. A research team tested six such programs against a review article that already existed. It covers one particular weather pattern and rests on 102 scientific papers. In the search step, five programs together found 57 of those papers, the best one alone 42. With access to a university library, two programs rose to 82 and 79 hits. In the reading step, three programs correctly spotted all 18 papers that really deal with the topic, but they also rated 40 to 79 percent of the 84 papers that only mention it in passing as important. Two experts who did not know which program had written what found the summaries mostly accurate but shallow, with unsupported claims, wrong quotations and too much agreement among researchers.",
+    "why": "AI can save time when searching and sorting scientific literature. But what it calls 'established' or 'important' is worth reading yourself, especially when it speaks of broad agreement.",
+    "caveat": "This is a preprint that nobody has independently reviewed yet. The test rests on a single topic from weather research and six programs that keep changing."
+  },
+  "ru": {
+    "title": "ИИ-помощники для обзора литературы: находят много, но часто оценивают слишком щедро и поверхностно",
+    "summary": "Прежде чем изучать что-то новое, исследователи читают, что уже написано по теме, и сводят это в обзорную статью. Это занимает месяцы, поэтому некоторые подключают программы ИИ. Исследовательская группа проверила шесть таких программ на уже существующей обзорной статье. Она посвящена одной конкретной погодной ситуации и опирается на 102 научные работы. При поиске пять программ вместе нашли 57 из этих работ, лучшая в одиночку 42. С доступом к университетской библиотеке две программы дошли до 82 и 79 находок. При чтении три программы верно определили все 18 работ, действительно посвящённых теме, но и 40–79 процентов из 84 работ, где она упомянута лишь вскользь, сочли важными. Два эксперта, не знавшие, какая программа что написала, нашли сводки в целом верными, но поверхностными, с утверждениями без подтверждения, неточными цитатами и преувеличенным согласием исследователей.",
+    "why": "ИИ может сэкономить время при поиске и сортировке научной литературы. Но то, что он называет «установленным» или «важным», стоит прочитать самому, особенно когда речь идёт о широком согласии.",
+    "caveat": "Это препринт, который ещё никто независимо не рецензировал. Тест основан на одной теме из метеорологии и шести программах, которые постоянно меняются."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rammohun_Library_and_Free_Reading_Room_-_Rare_Books_Collection_%281%29.jpg/960px-Rammohun_Library_and_Free_Reading_Room_-_Rare_Books_Collection_%281%29.jpg",
+    "kind": "photo",
+    "credit": "Foto: Sumitsurai, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Rammohun_Library_and_Free_Reading_Room_-_Rare_Books_Collection_(1).jpg"
+  }
+}
