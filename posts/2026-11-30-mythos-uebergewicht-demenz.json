@@ -1,0 +1,50 @@
+{
+  "published": "2026-09-30",
+  "category": "mythen",
+  "countries": [
+    "US"
+  ],
+  "institution": "Columbia University, New York University",
+  "maturity": "study",
+  "evidence": "cohort",
+  "verdict": "open",
+  "source": {
+    "name": "Journal of Alzheimer's Disease",
+    "url": "https://doi.org/10.1177/13872877261491694"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1177/13872877261491694",
+      "url": "https://doi.org/10.1177/13872877261491694"
+    }
+  ],
+  "de": {
+    "myth": "Übergewicht ist immer schlecht für die Lebenserwartung, auch bei einer Demenz.",
+    "title": "Demenz: Wer bei der Diagnose übergewichtig war, lebte danach im Schnitt länger, aber das ist kein Rat zum Zunehmen",
+    "summary": "Bei den meisten Krankheiten gilt: Mehr Gewicht ist schlechter. Forschende aus den USA wollten wissen, ob das auch nach einer Demenz-Diagnose stimmt. Sie nutzten die Daten einer großen US-Langzeitbefragung älterer Menschen und schauten sich gut 4.500 Personen an, die zu Beginn noch keine Demenz hatten, sie aber später bekamen. Dann verglichen sie, wie lange diese Menschen nach der Diagnose lebten, je nach Gewicht zum Zeitpunkt der Diagnose. Wer normalgewichtig war, starb im Schnitt eher als Übergewichtige. Bei leichter Fettleibigkeit war das Sterberisiko etwa 27 Prozent niedriger, bei Übergewicht etwa 16 Prozent. Die Forschenden prüften, ob ein früherer Gewichtsverlust oder andere Verzerrungen das erklären, fanden dafür aber keine ausreichenden Hinweise.",
+    "why": "Das Gewicht bei der Diagnose kann ein Hinweis auf den weiteren Verlauf sein, und Ernährung sollte in der Demenzpflege ernst genommen werden. Ein Grund, mit Demenz zuzunehmen, ist es nicht.",
+    "caveat": "Es war eine Beobachtungsstudie, sie zeigt also nur einen Zusammenhang, keine Ursache. Warum es so ist, wissen die Forschenden nicht, vermuten aber, dass Reserven helfen, die Krankheit besser zu verkraften. Die Studie sagt nichts darüber, ob Zunehmen hilft, und die Autoren raten ausdrücklich nicht dazu. Sie betrifft nur Menschen, die schon an Demenz erkrankt sind."
+  },
+  "en": {
+    "myth": "Excess weight is always bad for life expectancy, including with dementia.",
+    "title": "Dementia: people who were overweight at diagnosis lived longer on average, but that is not advice to gain weight",
+    "summary": "For most illnesses, more weight means worse outcomes. Researchers in the US wanted to know whether this also holds after a dementia diagnosis. They used data from a large US long-term survey of older people and looked at more than 4,500 people who did not have dementia at the start but developed it later. Then they compared how long these people lived after the diagnosis, depending on their weight at the time. People of normal weight died sooner on average than overweight people. With mild obesity the risk of dying was about 27 percent lower, with overweight about 16 percent lower. The researchers checked whether earlier weight loss or other distortions could explain this, but found no sufficient evidence for that.",
+    "why": "Weight at diagnosis may be a hint about the course ahead, and nutrition deserves attention in dementia care. It is not a reason to gain weight with dementia.",
+    "caveat": "This was an observational study, so it shows only a link, not a cause. The researchers do not know why; they suspect that reserves help the body withstand the disease. The study does not test whether gaining weight helps, and the authors explicitly do not recommend it. It applies only to people who already have dementia."
+  },
+  "ru": {
+    "myth": "Лишний вес всегда вреден для продолжительности жизни, в том числе при деменции.",
+    "title": "Деменция: люди с избыточным весом на момент диагноза жили в среднем дольше, но это не совет поправляться",
+    "summary": "При большинстве болезней больший вес означает худший прогноз. Исследователи из США хотели узнать, верно ли это после диагноза деменции. Они использовали данные большого американского долгосрочного опроса пожилых людей и взяли более 4500 человек, у которых в начале деменции не было, а позже она появилась. Затем сравнили, как долго они жили после диагноза в зависимости от веса на тот момент. Люди с нормальным весом умирали в среднем раньше, чем люди с избыточным. При лёгкой степени ожирения риск смерти был примерно на 27 процентов ниже, при избыточном весе примерно на 16 процентов. Исследователи проверили, не объясняют ли это прежняя потеря веса или другие искажения, но достаточных признаков этого не нашли.",
+    "why": "Вес на момент диагноза может быть подсказкой о дальнейшем течении, а питанию при уходе за людьми с деменцией стоит уделять внимание. Но это не повод поправляться при деменции.",
+    "caveat": "Это наблюдательное исследование, оно показывает лишь связь, а не причину. Почему так, исследователи не знают, предполагают, что запасы помогают организму легче переносить болезнь. Исследование не проверяло, помогает ли набор веса, и авторы прямо не рекомендуют его. Оно относится только к людям, у которых деменция уже есть."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Senior-3336451_1920.jpg/960px-Senior-3336451_1920.jpg",
+    "kind": "photo",
+    "credit": "Foto: pasja1000, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Senior-3336451_1920.jpg"
+  },
+  "id": "2026-11-30-mythos-uebergewicht-demenz",
+  "date": "2026-11-30"
+}

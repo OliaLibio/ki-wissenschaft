@@ -1,0 +1,50 @@
+{
+  "published": "2026-05-15",
+  "category": "mythen",
+  "countries": [
+    "GB"
+  ],
+  "institution": "Brunel University of London / City St George's, University of London",
+  "maturity": "study",
+  "evidence": "single",
+  "verdict": "partly",
+  "source": {
+    "name": "Psychological Research",
+    "url": "https://link.springer.com/article/10.1007/s00426-026-02279-5"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1007/s00426-026-02279-5",
+      "url": "https://doi.org/10.1007/s00426-026-02279-5"
+    }
+  ],
+  "de": {
+    "myth": "Frauen können besser mehrere Dinge gleichzeitig erledigen als Männer.",
+    "title": "Multitasking: Frauen sind nicht besser, nur beim Mitreden schneiden Männer schlechter ab",
+    "summary": "Dass Frauen mehrere Dinge gleichzeitig besser im Griff haben, hört man oft. Forschende aus Großbritannien haben das mit einem Alltagstest geprüft: 41 Männer und 37 Frauen sollten gleichzeitig fünf Aufgaben erledigen, zum Beispiel einem Küchenrezept folgen, Telefonnummern heraussuchen, Zahlen und Buchstaben zuordnen, bei einer Diashow auf bestimmte Wörter achten und alle 20 Sekunden eine Frage beantworten, die ihnen im Gespräch gestellt wurde. Bei vier der fünf Aufgaben schnitten beide Geschlechter ähnlich ab. Nur bei den Gesprächsfragen gab es einen Unterschied: Männer ließen sie mehr als doppelt so oft unbeantwortet. In einem zweiten Teil sahen 160 Personen Videos der Testrunden, ohne etwas über das Ergebnis zu wissen. Sie hielten die Frauen für beherrschter und besser, und dieser Eindruck kam vor allem vom Gespräch. Das könnte erklären, warum sich das Klischee so hartnäckig hält.",
+    "why": "Wenn jemand beim Multitasking „besser wirkt“, muss er nicht besser sein. Wer nebenbei auch noch freundlich antwortet, wirkt souveräner, auch wenn die übrige Arbeit gleich gut läuft.",
+    "caveat": "Es war eine einzelne Studie mit gut 70 Teilnehmenden im Labor, das ist nicht der ganze Alltag. Warum Männer die Gesprächsfragen öfter übergingen, haben die Forschenden nicht untersucht. Dass Frauen allgemein besser im Multitasking seien, bestätigt sich aber nicht."
+  },
+  "en": {
+    "myth": "Women are better at doing several things at once than men.",
+    "title": "Multitasking: women are not better overall, men only fall behind when it comes to joining the conversation",
+    "summary": "People often say that women handle several things at once better than men. Researchers in Britain tested this with an everyday-style task: 41 men and 37 women had to do five things at the same time, such as following a kitchen recipe, looking up phone numbers, matching numbers with letters, watching a slideshow for particular words, and answering a question put to them in conversation every 20 seconds. On four of the five tasks both sexes did about equally well. Only the conversation questions differed: men left them unanswered more than twice as often. In a second part, 160 people watched videos of the test sessions without knowing the result. They rated the women as more in control and better, and this impression came mostly from the conversation. That could explain why the stereotype is so persistent.",
+    "why": "Someone who looks better at multitasking is not necessarily better. Answering politely on the side makes a person seem more capable, even if the rest of the work is equally good.",
+    "caveat": "It was a single laboratory study with about 80 participants, which is not the same as everyday life. The researchers did not test why men skipped more conversation questions. The general claim that women are better multitaskers is not supported, though."
+  },
+  "ru": {
+    "myth": "Женщины умеют делать несколько дел одновременно лучше, чем мужчины.",
+    "title": "Многозадачность: женщины не лучше в целом, мужчины отстают лишь в поддержании разговора",
+    "summary": "Часто говорят, что женщины лучше справляются с несколькими делами сразу. Исследователи из Великобритании проверили это на задании, похожем на повседневность: 41 мужчина и 37 женщин должны были одновременно делать пять вещей, например следовать кухонному рецепту, искать телефонные номера, сопоставлять цифры с буквами, следить в слайд-шоу за определёнными словами и каждые 20 секунд отвечать на вопрос в разговоре. В четырёх из пяти заданий результаты были схожими. Различие нашлось только в вопросах разговора: мужчины оставляли их без ответа более чем вдвое чаще. Во второй части 160 человек смотрели видеозаписи, не зная результата. Они сочли женщин более собранными и успешными, и это впечатление в основном складывалось из разговора. Возможно, этим и объясняется живучесть стереотипа.",
+    "why": "Кто кажется лучше в многозадачности, не обязательно лучше. Тот, кто попутно ещё и вежливо отвечает, выглядит увереннее, даже если остальная работа сделана одинаково.",
+    "caveat": "Это одно лабораторное исследование примерно с 80 участниками, а не повседневная жизнь. Почему мужчины чаще пропускали вопросы разговора, исследователи не проверяли. Но утверждение, что женщины в целом лучше в многозадачности, не подтвердилось."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00426-026-02279-5/MediaObjects/426_2026_2279_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Psychological Research",
+    "link": "https://link.springer.com/article/10.1007/s00426-026-02279-5"
+  },
+  "id": "2026-11-30-mythos-multitasking-frauen",
+  "date": "2026-11-30"
+}

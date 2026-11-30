@@ -6,6 +6,174 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>KI-Verfahren misst den Takt von Walgesängen und findet: Die Pausen zwischen den Rufen der Zwergblauwale im Indischen Ozean verändern sich über die Jahre</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-wal-gesang-rhythmus</link>
+   <guid isPermaLink="false">2026-11-30-wal-gesang-rhythmus</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Blauwale singen unter Wasser Lieder, die immer nach demselben Muster aufgebaut sind. Wie schnell sie sich wiederholen, also wie viel Zeit zwischen einem Ruf und dem nächsten vergeht, verrät etwas über die Tiere und darüber, wie sich ihr Gesang über Jahre verändert. Das nachzumessen ist aber mühsam: Im Meer tragen Töne sehr weit, auf einer Aufnahme singen deshalb oft mehrere Wale durcheinander, und dazu kommen Echos, die wie Doppelgänger desselben Rufs klingen. Bisher haben Fachleute solche Aufnahmen deshalb meist von Hand ausgewertet, was langsam ist und nur für kleine Datenmengen taugt. Ein Team aus Australien hat dafür ein automatisches Verfahren entwickelt. Es sortiert die Rufe nach der Richtung, aus der sie kommen, trennt die Sänger voneinander, blendet die Echos aus und misst dann, wie regelmäßig jeder Wal singt. Als Test nutzten die Forschenden 25 Jahre Unterwasseraufnahmen vom Gesang der Zwergblauwale im Indischen Ozean (bei den Chagos-Inseln). Ergebnis: Die Pausen zwischen den Rufen der Population verändern sich über die Jahre, und einzelne Tiere singen innerhalb eines Gesangsabschnitts sehr gleichmäßig.
+
+Warum das wichtig ist: Gesänge sind ein Stück Kultur der Wale. Wer sie über Jahrzehnte automatisch auswerten kann, sieht, wie sich solche Tiergruppen verändern, ohne dass jemand tausende Stunden Aufnahmen von Hand durchhören muss.
+
+Vorbehalt: Gezeigt wurde das nur an einer einzigen Walgruppe und einem einzigen Aufnahmegebiet. Die Studie erklärt nicht, warum sich der Takt verändert, und das Verfahren baut auf einem bereits vorhandenen Programm auf, das die Rufe erst einmal findet. Ob es bei anderen Walarten genauso gut klappt, ist noch offen.
+
+Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-81020-z</description>
+  </item>
+  <item>
+   <title>Knochenbrüche auf Röntgenbildern: KI half erfahrenem Fachpersonal in der Notaufnahme nur ein ganz klein wenig</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-roentgen-frakturen-radiographer</link>
+   <guid isPermaLink="false">2026-11-30-roentgen-frakturen-radiographer</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Viele Programme, die Knochenbrüche auf Röntgenbildern erkennen sollen, glänzen in Labortests. Wie gut sie im echten Klinikalltag helfen, ist viel seltener untersucht. In einer Notaufnahme in Singapur haben dreizehn Röntgenassistenten drei Monate lang knapp 2.500 Aufnahmen von Knochen und Gelenken beurteilt. Erst schauten sie allein, dann sahen sie, was ein handelsübliches KI-Programm meldete, und legten sich endgültig fest. Ein Radiologe, also ein Facharzt für Bilder, diente als Maßstab. Allein fand die KI nur etwa drei von vier Brüchen, bei schwer erkennbaren Brüchen weniger als die Hälfte. Die Assistenten lagen ohne Hilfe schon bei gut neun von zehn Brüchen richtig. Mit der KI wurden sie nur geringfügig besser: Sie korrigierten elf Fehler und machten einen neuen.
+
+Warum das wichtig ist: KI ist kein Ersatz für geübte Augen, kann aber als zweite Meinung ein paar übersehene Fälle auffangen. Für Patienten ist wichtig, dass trotzdem Menschen die Bilder prüfen.
+
+Vorbehalt: Die Studie lief nur in einer einzigen Notaufnahme und drei Monate lang. Bei fast jeder zehnten Aufnahme lieferte das Programm gar kein oder nur ein unvollständiges Ergebnis. Ob Patienten dadurch gesünder wurden, wurde nicht gemessen.
+
+Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03313-x</description>
+  </item>
+  <item>
+   <title>Ein Fragebogen genügt: KI erkennt Parkinson-Hinweise aus den Antworten, aber sie stellt keine Diagnose</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-parkinson-fragebogen-ki</link>
+   <guid isPermaLink="false">2026-11-30-parkinson-fragebogen-ki</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Die Parkinson-Krankheit wird meist erst entdeckt, wenn Zittern oder Steifheit schon deutlich sind. Forschende aus den USA wollten wissen, ob man mit einem einfachen Fragebogen früher Hinweise finden kann, ganz ohne teure Untersuchungen. Sie nutzten Antworten aus zwei großen Studien, in denen Menschen mit und ohne Parkinson Fragen zu Schlaf, Stimmung, Alltag und Umwelt beantwortet hatten. Ein Sprachprogramm verstand dabei die Bedeutung jeder Frage, auch wenn Fragebögen unterschiedlich formuliert oder nur teilweise ausgefüllt waren. In den Daten beider Studien unterschied das Programm Menschen mit Parkinson von Gesunden sehr zuverlässig, deutlich besser als frühere Verfahren. Schon eine Kurzfassung mit den 30 aussagekräftigsten Fragen war fast so gut wie die langen Bögen.
+
+Warum das wichtig ist: Ein solcher Fragebogen könnte in der Hausarztpraxis helfen zu entscheiden, wer zum Spezialisten gehen sollte. Wer Beschwerden hat, sollte aber nicht auf ein solches Programm warten, sondern ärztlichen Rat suchen.
+
+Vorbehalt: Getestet wurde, ob Menschen schon als Parkinson-Patienten bekannt waren, nicht, ob die KI Betroffene Jahre vor der Diagnose findet. Die Teilnehmenden an diesen Studien sind keine Querschnitt der Bevölkerung. Es gibt falschen Alarm und übersehene Fälle, und viele Antworten, etwa zu Schlaf oder Angst, treffen auch auf andere Leiden zu.
+
+Quelle: Nature Aging via Rensselaer Polytechnic Institute – https://news.rpi.edu/2026/11/04/rpi-team-builds-ai-model-more-effective-early-parkinsons-screening</description>
+  </item>
+  <item>
+   <title>KI schätzt aus Befunden von Bauchspeicheldrüsen-Zysten, wer später Krebs bekommt, deutlich besser als die bisherigen Leitlinien</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-pankreaszysten-risiko</link>
+   <guid isPermaLink="false">2026-11-30-pankreaszysten-risiko</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Viele Menschen haben kleine mit Flüssigkeit gefüllte Hohlräume in der Bauchspeicheldrüse, sogenannte Zysten. Meist sind sie harmlos, manche sind aber Vorstufen von Bauchspeicheldrüsenkrebs. Ärzte müssen also abwägen, wen sie engmaschig kontrollieren und wen sie in Ruhe lassen können, und die gängigen Regeln dafür sind kompliziert und nicht besonders treffsicher. Forschende aus den USA haben ein Computerprogramm darauf trainiert, die Texte der Befunde aus CT- und MRT-Untersuchungen (Schichtbildern des Körpers) zusammen mit weiteren Patientendaten zu lesen. Dafür nutzten sie Daten von knapp 8.700 Patientinnen und Patienten aus 13 Jahren, von denen etwa jeder Sechzigste später tatsächlich Krebs bekam. Das Programm sagte das Krebsrisiko für die nächsten ein bis fünf Jahre deutlich besser voraus als die bisherigen Leitlinien. Bei Untersuchungen im letzten Jahr vor der Krebsdiagnose erkannte es in 82 von 100 Fällen ein Risiko, die Radiologen in der Praxis in gut 51 von 100.
+
+Warum das wichtig ist: Wer eine Zyste an der Bauchspeicheldrüse hat, wird oft über Jahre kontrolliert. Solche Programme könnten künftig helfen, die Kontrollen gezielter auf die Menschen zu richten, die sie wirklich brauchen. Für dich ändert sich heute noch nichts.
+
+Vorbehalt: Die Forschenden haben nur rückblickend alte Daten aus einem Krankenhausverbund ausgewertet. Ob das Programm in anderen Kliniken genauso gut funktioniert und ob Patienten dadurch bessere Behandlungen bekommen, wurde nicht geprüft. Weil Krebs in dieser Gruppe selten ist, ist ein Teil der Warnungen zwangsläufig falscher Alarm.
+
+Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03441-4</description>
+  </item>
+  <item>
+   <title>Demenz: Wer bei der Diagnose übergewichtig war, lebte danach im Schnitt länger, aber das ist kein Rat zum Zunehmen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-mythos-uebergewicht-demenz</link>
+   <guid isPermaLink="false">2026-11-30-mythos-uebergewicht-demenz</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Bei den meisten Krankheiten gilt: Mehr Gewicht ist schlechter. Forschende aus den USA wollten wissen, ob das auch nach einer Demenz-Diagnose stimmt. Sie nutzten die Daten einer großen US-Langzeitbefragung älterer Menschen und schauten sich gut 4.500 Personen an, die zu Beginn noch keine Demenz hatten, sie aber später bekamen. Dann verglichen sie, wie lange diese Menschen nach der Diagnose lebten, je nach Gewicht zum Zeitpunkt der Diagnose. Wer normalgewichtig war, starb im Schnitt eher als Übergewichtige. Bei leichter Fettleibigkeit war das Sterberisiko etwa 27 Prozent niedriger, bei Übergewicht etwa 16 Prozent. Die Forschenden prüften, ob ein früherer Gewichtsverlust oder andere Verzerrungen das erklären, fanden dafür aber keine ausreichenden Hinweise.
+
+Warum das wichtig ist: Das Gewicht bei der Diagnose kann ein Hinweis auf den weiteren Verlauf sein, und Ernährung sollte in der Demenzpflege ernst genommen werden. Ein Grund, mit Demenz zuzunehmen, ist es nicht.
+
+Vorbehalt: Es war eine Beobachtungsstudie, sie zeigt also nur einen Zusammenhang, keine Ursache. Warum es so ist, wissen die Forschenden nicht, vermuten aber, dass Reserven helfen, die Krankheit besser zu verkraften. Die Studie sagt nichts darüber, ob Zunehmen hilft, und die Autoren raten ausdrücklich nicht dazu. Sie betrifft nur Menschen, die schon an Demenz erkrankt sind.
+
+Quelle: Journal of Alzheimer&#x27;s Disease – https://doi.org/10.1177/13872877261491694</description>
+  </item>
+  <item>
+   <title>Multitasking: Frauen sind nicht besser, nur beim Mitreden schneiden Männer schlechter ab</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-mythos-multitasking-frauen</link>
+   <guid isPermaLink="false">2026-11-30-mythos-multitasking-frauen</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Dass Frauen mehrere Dinge gleichzeitig besser im Griff haben, hört man oft. Forschende aus Großbritannien haben das mit einem Alltagstest geprüft: 41 Männer und 37 Frauen sollten gleichzeitig fünf Aufgaben erledigen, zum Beispiel einem Küchenrezept folgen, Telefonnummern heraussuchen, Zahlen und Buchstaben zuordnen, bei einer Diashow auf bestimmte Wörter achten und alle 20 Sekunden eine Frage beantworten, die ihnen im Gespräch gestellt wurde. Bei vier der fünf Aufgaben schnitten beide Geschlechter ähnlich ab. Nur bei den Gesprächsfragen gab es einen Unterschied: Männer ließen sie mehr als doppelt so oft unbeantwortet. In einem zweiten Teil sahen 160 Personen Videos der Testrunden, ohne etwas über das Ergebnis zu wissen. Sie hielten die Frauen für beherrschter und besser, und dieser Eindruck kam vor allem vom Gespräch. Das könnte erklären, warum sich das Klischee so hartnäckig hält.
+
+Warum das wichtig ist: Wenn jemand beim Multitasking „besser wirkt“, muss er nicht besser sein. Wer nebenbei auch noch freundlich antwortet, wirkt souveräner, auch wenn die übrige Arbeit gleich gut läuft.
+
+Vorbehalt: Es war eine einzelne Studie mit gut 70 Teilnehmenden im Labor, das ist nicht der ganze Alltag. Warum Männer die Gesprächsfragen öfter übergingen, haben die Forschenden nicht untersucht. Dass Frauen allgemein besser im Multitasking seien, bestätigt sich aber nicht.
+
+Quelle: Psychological Research – https://link.springer.com/article/10.1007/s00426-026-02279-5</description>
+  </item>
+  <item>
+   <title>Knochen und Training: Nur kräftiges, intensives Training erhöhte ein Knochen-Aufbausignal, Gehen und Krafttraining nicht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-mythos-knochen-training</link>
+   <guid isPermaLink="false">2026-11-30-mythos-knochen-training</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Man hört oft, dass Bewegung die Knochen stärkt, und Spazierengehen oder Krafttraining gelten als sichere Tipps. Forschende aus Ungarn haben deshalb alle passenden Versuche zusammengetragen, in denen Teilnehmende per Los zu Trainingsprogrammen eingeteilt wurden. Am Ende standen 24 Studien mit zusammen 1.238 gesunden Erwachsenen. Gemessen wurde nicht die Knochendichte, sondern ein Stoff im Blut, der anzeigt, dass der Körper gerade neuen Knochen aufbaut. Bei Ausdauertraining, also zum Beispiel Gehen oder lockerem Joggen, bei Krafttraining und bei gemischtem Training änderte sich dieser Wert im Mittel nicht erkennbar. Nur bei besonders intensivem Training stieg er deutlich an. Die Knochendichte selbst veränderte sich in keiner der Trainingsarten spürbar.
+
+Warum das wichtig ist: Bewegung bleibt wichtig für Herz, Muskeln und Gleichgewicht. Für die Knochen ist offenbar die Wucht der Belastung entscheidend, etwa Sprünge, schnelle Richtungswechsel oder Ballspiele. Wer Knochenprobleme hat, sollte intensives Training vorher mit der Ärztin besprechen.
+
+Vorbehalt: Gemessen wurde nur ein Blutwert, nicht ob Knochen tatsächlich dichter werden oder seltener brechen. Die Sicherheit der Aussage für das intensive Training wird von den Forschenden als mittel bis gering eingestuft. Untersucht wurden gesunde Erwachsene, nicht Menschen mit Osteoporose. Aufhören mit Gehen oder Krafttraining ist daraus nicht abzuleiten.
+
+Quelle: Sports Medicine - Open – https://doi.org/10.1186/s40798-026-00986-2</description>
+  </item>
+  <item>
+   <title>Wenn Freiwillige sich uneins sind, lernt die Tierfoto-KI sogar besser: Test mit Fotos aus Kamerafallen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-kamerafallen-unsichere-labels</link>
+   <guid isPermaLink="false">2026-11-30-kamerafallen-unsichere-labels</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Naturschützer stellen Kamerafallen auf, die bei Bewegung Fotos von Wildtieren machen. Damit eine KI diese Millionen Bilder sortieren kann, muss sie erst an Beispielen lernen, auf denen ein Mensch vermerkt hat, welches Tier zu sehen ist. Oft stammen diese Angaben von freiwilligen Helfern im Internet. Bei schwierigen Bildern, etwa unscharf, nachts oder halb verdeckt, sind sich die Freiwilligen aber nicht immer einig. Üblich ist, solche Bilder auszusortieren oder nur eine eindeutige Mehrheitsmeinung zu behalten. Ein Team aus Schottland und den USA hat nachgeprüft, was passiert, wenn man die uneinigen Fälle ganz bewusst mit ins Training nimmt. Sie nutzten zwei frei zugängliche Fotosammlungen, zu denen sowohl Angaben von Freiwilligen als auch von Fachleuten vorlagen. Ergebnis: Die KI erkannte die Tiere insgesamt besser, vor allem auf Bildern, die schon für Menschen schwierig waren. Die Forschenden empfehlen deshalb, etwas Uneinigkeit im Training zuzulassen und eine KI zu nehmen, die vorher auf allgemeinen Alltagsfotos vorgeübt wurde.
+
+Warum das wichtig ist: Wer Wildtiere zählt, spart viel Handarbeit, wenn KI die Fotos vorsortiert. Die Studie zeigt, dass man dafür nicht unbedingt perfekt geprüfte Daten braucht, sondern auch mit den ehrlichen Zweifeln der Freiwilligen gut lernen kann.
+
+Vorbehalt: Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Es wurden nur zwei Fotosammlungen untersucht. Auf Fotos aus einem anderen Gebiet wurde die KI nicht besser, und seltene Tierarten schnitten schlechter ab, wenn es von anderen Arten viel mehr Bilder gab.
+
+Quelle: arXiv – https://arxiv.org/abs/2608.30789</description>
+  </item>
+  <item>
+   <title>Gebärmutterhalskrebs-Vorsorge: KI-gestützter Abstrich plus HPV-Test findet am meisten, mit wenigen unnötigen Überweisungen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-gebaermutterhals-abstrich-ki-wuhan</link>
+   <guid isPermaLink="false">2026-11-30-gebaermutterhals-abstrich-ki-wuhan</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Zur Vorsorge gegen Gebärmutterhalskrebs gibt es zwei Wege. Beim Abstrich wird untersucht, ob Zellen des Gebärmutterhalses auffällig aussehen, und neuerdings übernimmt eine KI einen Teil dieser Arbeit. Beim HPV-Test sucht man nach Viren, die den Krebs auslösen können. In der chinesischen Stadt Wuhan wurden gut 284.000 Frauen mit beiden Verfahren untersucht. Die Forschenden verglichen dann neun Kombinationen und fragten, wie viele echte Krebsvorstufen jede findet und wie viele Frauen sie zur Spiegelung des Gebärmutterhalses überweist. Der KI-Abstrich allein fand etwa 84 von 100 Vorstufen, der HPV-Test allein etwa 95. Beide zusammen erreichten gut 96 von 100, bei einer Überweisungsquote von knapp vier von 100 Frauen. Das ist deutlich weniger als beim HPV-Test allein, der gut neun von 100 Frauen weiterschickte.
+
+Warum das wichtig ist: Wo es zu wenige geschulte Fachleute für Abstriche gibt, könnte KI helfen, ohne dass dafür mehr Frauen unnötig zur Nachuntersuchung müssen. Wer zur Vorsorge geht, sollte sich davon nicht abhalten lassen, denn der Test selbst bleibt wichtig.
+
+Vorbehalt: Die Frauen wurden nicht über Jahre begleitet, und nicht alle bekamen eine Gewebeprobe; die Forschenden mussten das statistisch ausgleichen. Die Daten stammen aus einer einzigen chinesischen Stadt, und ob sich das auf andere Länder übertragen lässt, ist offen.
+
+Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-78739-8</description>
+  </item>
+  <item>
+   <title>Neues KI-Verfahren rechnet Kohlenstoff im Boden mehr als 50-mal schneller aus als bisherige Methoden</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-bodenkohlenstoff-binn</link>
+   <guid isPermaLink="false">2026-11-30-bodenkohlenstoff-binn</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Im Boden steckt etwa drei Viertel des Kohlenstoffs, der an Land gespeichert ist, und wie schnell Pflanzenreste dort zersetzt werden, entscheidet mit, wie viel davon als Klimagas entweicht. Wie schnell das geht, kann man aber nicht direkt messen, sondern muss es aus Bodenproben und Umweltdaten rückwärts errechnen. Das ist bisher sehr rechenaufwendig. Forschende aus den USA haben ein Programm gebaut, das Wissen über die Abläufe im Boden fest einbaut und zugleich wie eine KI aus Daten lernt. Sie testeten es an fast 26.000 Bodenprofilen aus den gesamten USA. Die Werte, die das Programm für sechs Teilabläufe, etwa den Abbau von Pflanzenresten, herausfand, stimmten gut mit denen einer bewährten, aber viel langsameren Methode überein. Dabei war es mehr als 50-mal schneller.
+
+Warum das wichtig ist: Boden ist ein riesiger Kohlenstoffspeicher, und vielerorts wird überlegt, ihn durch andere Landwirtschaft noch zu vergrößern. Dafür muss man verstehen, was im Boden vor sich geht. Ein schnelleres Werkzeug erlaubt, mehr Szenarien durchzuspielen und Landkarten genauer zu machen.
+
+Vorbehalt: Die Forschenden sprechen selbst von einem ersten Machbarkeitsnachweis. Genauer als die bisherigen Methoden ist das Programm nicht, sondern nur schneller. Getestet wurde es nur mit Daten aus den USA, und ob es wie erhofft auch für andere Abläufe wie Bodenatmung oder Waldwachstum taugt, ist noch nicht gezeigt. Die Zahlen stammen aus der Studie und der Pressemeldung von Phys.org.
+
+Quelle: Geoscientific Model Development via Phys.org – https://phys.org/news/2026-07-soil-carbon-effectively-efficient-ai.html</description>
+  </item>
+  <item>
+   <title>KI zählt Antilopen auf Flugzeugfotos und macht rund ein Fünftel weniger Zählfehler als ein gängiges Vergleichsprogramm</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-antilopen-luftzaehlung</link>
+   <guid isPermaLink="false">2026-11-30-antilopen-luftzaehlung</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Große Tierherden in Afrika werden oft aus kleinen Flugzeugen gezählt. Ein Mensch schaut aus dem Fenster, ein weiterer fotografiert, und später muss jemand auf Tausenden Bildern Tiere zählen. Das ist mühsam und fehleranfällig, auch weil sich aufeinanderfolgende Fotos überlappen und dieselben Tiere zweimal auftauchen. Ein internationales Team hat deshalb ein System aus drei Teilen gebaut. Der erste erkennt die Stäbe an den Flugzeugstreben, die den Streifen markieren, in dem gezählt wird. Der zweite findet heraus, welche Bildteile sich überlappen, und zwar ohne GPS-Daten. Der dritte erkennt und zählt die Tiere. Getestet wurde das System mit Flugzeugfotos von vier Antilopenarten aus dem Gebiet der großen Nil-Wanderung im Südsudan. Verglichen mit einem verbreiteten Erkennungsprogramm für Bilder (YOLO11) lag der durchschnittliche Zählfehler um etwa 21 Prozent niedriger.
+
+Warum das wichtig ist: Viele Schutzgebiete brauchen verlässliche Tierzahlen, haben aber wenig Personal. Wenn KI die Bildauswertung übernimmt, kann dieselbe Zählung schneller und einheitlicher ausgewertet werden.
+
+Vorbehalt: Das ist ein Vorabdruck ohne unabhängige Begutachtung. Getestet wurden nur vier Arten in einem einzigen Gebiet und nur gegen ein einziges Vergleichsprogramm. Wie gut das System in Wäldern, bei anderen Tieren oder anderer Kamera-Technik funktioniert, zeigt die Arbeit nicht.
+
+Quelle: arXiv – https://arxiv.org/abs/2610.17067</description>
+  </item>
+  <item>
+   <title>Unabhängiger Test: Googles KI-Wirbelsturmmodell schlägt das US-Modell, unterschätzt aber die stärksten Stürme</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-albany-hurrikan-test</link>
+   <guid isPermaLink="false">2026-11-30-albany-hurrikan-test</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wenn ein Unternehmen sagt, sein Wettermodell sei besonders gut, will man wissen, ob andere das bestätigen. Forschende einer US-Universität haben deshalb Googles KI-Modell für Wirbelstürme selbst überprüft. Sie verglichen seine Vorhersagen mit dem, was in 385 Stürmen weltweit zwischen Juni 2022 und Mai 2026 wirklich passierte, und stellten sie neben die offiziellen Vorhersagen der Wetterdienste und andere gängige Programme. Ergebnis: Bei der Sturmstärke war die KI für jede Vorhersage von einem bis zu fünf Tagen im Voraus genauer als das beste Computermodell der US-Wetterbehörde. Ab dem zweiten Tag war sie so gut wie die menschlichen Vorhersagenden. Auch bei plötzlichen, starken Verstärkungen eines Sturms gab sie weniger Fehlalarme als ein führendes Spezialwerkzeug.
+
+Warum das wichtig ist: Stürme werden schon heute auch mit KI vorhergesagt, und es ist wichtig, dass unabhängige Fachleute prüfen, wie gut das wirklich klappt. Für Menschen in Sturmgebieten zählt vor allem, dass Warnungen früh und verlässlich kommen.
+
+Vorbehalt: Die KI unterschätzt die Höchststärke von Stürmen, und zwar umso mehr, je weiter die Vorhersage in die Zukunft reicht. Gerade die gefährlichsten Stürme erwischt sie also nicht gut. Im östlichen Nordpazifik vor der amerikanischen Westküste war sie am schwächsten, im Nordatlantik am besten. Ihre Spannbreite möglicher Verläufe war oft zu eng, sodass die Wirklichkeit häufig daneben lag. Eine neuere Modellversion wurde nicht getestet. Als Datum ist das der Pressemeldung angegeben; das Online-Datum der Studie ließ sich nicht prüfen.
+
+Quelle: Geophysical Research Letters via Phys.org – https://phys.org/news/2026-11-google-ai-hurricane.html</description>
+  </item>
+  <item>
    <title>KI findet auf Fotos Produkte von Elefanten, Schuppentieren und Tigern, liegt aber nicht immer richtig</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-wildtierhandel-app-bilder</link>
    <guid isPermaLink="false">2026-11-27-wildtierhandel-app-bilder</guid>
@@ -676,174 +844,6 @@ Warum das wichtig ist: Oft heißt es, KI werde bald selbst forschen. Die Arbeite
 Vorbehalt: Die Studie ist noch nicht von unabhängigen Fachleuten geprüft. Getestet wurden nur fünf Fachgebiete und die Programme von heute.
 
 Quelle: arXiv: Into the Unknown – https://arxiv.org/abs/2610.19159</description>
-  </item>
-  <item>
-   <title>Strandfund per Foto bestimmen: KI erkennt Fossilien aus der Nordsee</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-fossilien-niederlande-ki</link>
-   <guid isPermaLink="false">2026-11-23-fossilien-niederlande-ki</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>In den Niederlanden finden viele Menschen Fossilien am Strand, zum Beispiel Knochen von Tieren aus der Eiszeit. Fachleute können nicht jeden Fund ansehen. Ein niederländisches Team hat deshalb eine KI mit über 100.000 Fotos von Funden trainiert, viele davon von Hobbysammlern. Im Test bestimmte die KI manche Funde besser als Fachleute, aber nicht immer. Dabei zeigte sich auch: Selbst die Fachleute waren sich oft nicht einig.
-
-Warum das wichtig ist: Die KI ist frei nutzbar. Wer etwas findet, erfährt so schneller, was es sein könnte, und seltene Funde fallen eher auf.
-
-Vorbehalt: Die KI kennt nur Funde aus dem Nordseeraum. Weil auch die Fachleute oft uneins sind, ist schwer zu sagen, was die richtige Antwort ist.
-
-Quelle: PeerJ Computer Science – https://peerj.com/articles/cs-4049/</description>
-  </item>
-  <item>
-   <title>Fischschwärme sind in der Evolution immer wieder neu entstanden</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-fische-schwarm-evolution</link>
-   <guid isPermaLink="false">2026-11-23-fische-schwarm-evolution</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Warum schwimmen manche Fische im Schwarm und andere allein? Forschende aus den USA haben dafür fast 3.000 Fischarten untersucht. Eine KI las dazu Artbeschreibungen und wertete Fotos und Videos von Hobbytauchern aus. Ergebnis: Schwärme sind im Lauf von 350 Millionen Jahren rund 60-mal neu entstanden und noch viel öfter wieder verschwunden. Vor allem Fische, die selbst gefressen werden, schwimmen gern im Schwarm.
-
-Warum das wichtig ist: Im Schwarm ist der Einzelne sicherer vor Räubern, und das zeigt sich hier über Tausende Arten. Außerdem zeigt die Studie, dass Alltagsfotos von Naturfreunden echte Forschung möglich machen.
-
-Vorbehalt: Ob ein Fisch im Schwarm lebt, hat die KI teils aus Texten geschätzt, nicht gemessen. Warum Schwärme so oft wieder verschwanden, bleibt offen.
-
-Quelle: PNAS via Cornell Chronicle – https://news.cornell.edu/stories/2026/11/machine-learning-helps-explain-evolution-fish-schools</description>
-  </item>
-  <item>
-   <title>Ein Mikrofon erkennt am Summen, ob Honigbienen oder Hummeln unterwegs sind</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-bienen-brummen-erkennen</link>
-   <guid isPermaLink="false">2026-11-23-bienen-brummen-erkennen</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Wer wissen will, wie viele Bienen es an einem Ort gibt, stellt bisher meist Fallen auf. Dabei sterben viele Insekten. Ein Team aus den USA hat stattdessen Mikrofone aufgestellt und eine KI mit fünf Jahren Tonaufnahmen trainiert. Die KI hört, wie viele Bienen unterwegs sind, und unterscheidet Honigbienen von Hummeln. Sie erkannte über 90 Prozent der Bienen, ähnlich gut wie geschulte Beobachter.
-
-Warum das wichtig ist: Bienen sind für unsere Lebensmittel unverzichtbar, und viele Arten werden seltener. Ein Mikrofon zählt, ohne ein einziges Tier zu töten, auch in Baumkronen und an anderen schwer erreichbaren Orten.
-
-Vorbehalt: Die KI unterscheidet nur zwei Gruppen, nicht die vielen Wildbienenarten. Getestet wurde nur im Nordosten der USA.
-
-Quelle: Approaches in Entomology via UMass Amherst – https://www.umass.edu/news/article/listening-buzz-umass-amherst-ecologist-develops-new-tool-monitoring-bee-populations</description>
-  </item>
-  <item>
-   <title>KI als Forscherin: Alle getesteten Systeme machen dieselben Fehler</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-autoresearcheval</link>
-   <guid isPermaLink="false">2026-11-23-autoresearcheval</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Können KI-Programme selbstständig forschen, von der Idee bis zum fertigen Bericht? Ein Forschungsteam hat acht solcher Systeme an 100 echten Forschungsaufgaben getestet. Dabei fanden sie 45 typische Fehler, und zwar bei allen Systemen, auch bei den besten. Das Hauptproblem: Die KI prüft ihre eigene Arbeit nicht nach. Sie hinterfragt weder ihre Ergebnisse noch ihren Weg dorthin.
-
-Warum das wichtig ist: Gute Forschung lebt davon, die eigenen Ergebnisse kritisch zu prüfen. Genau das können diese Programme noch nicht, deshalb müssen weiter Menschen nachkontrollieren.
-
-Vorbehalt: Die Studie ist noch nicht von unabhängigen Fachleuten geprüft. Ausgewertet wurden die Fehler großteils wiederum von einer KI.
-
-Quelle: arXiv: How Do Agents Fail on AutoResearch – https://arxiv.org/abs/2608.14905</description>
-  </item>
-  <item>
-   <title>KI hilft, 3.000 Jahre alte chinesische Schriftzeichen zu entziffern</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-alphaoracle-orakelknochen</link>
-   <guid isPermaLink="false">2026-11-23-alphaoracle-orakelknochen</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Die ältesten Schriftzeichen Chinas stehen auf Knochen und Schildkrötenpanzern, mit denen man früher die Zukunft befragte. Von etwa 4.500 bekannten Zeichen kann man rund 3.000 bis heute nicht lesen. Forschende in China haben eine KI gebaut, die wie Fachleute vorgeht. Sie schaut sich die Form des Zeichens und den Text drumherum an und vergleicht mit alten Büchern. Im Test schlug sie bei fast jedem vierten Zeichen gleich die richtige Lesung vor.
-
-Warum das wichtig ist: Jedes neu gelesene Zeichen erzählt etwas über das Leben vor über 3.000 Jahren. Die KI zeigt dabei auch, wie sie auf ihre Antwort kommt, sodass Fachleute sie prüfen können.
-
-Vorbehalt: Die KI macht nur Vorschläge, entscheiden müssen weiterhin Menschen. Bei drei von vier Zeichen lag ihr erster Vorschlag daneben.
-
-Quelle: The Innovation via EurekAlert – https://www.eurekalert.org/news-releases/1151020</description>
-  </item>
-  <item>
-   <title>KI warnt bis zu sechs Tage vor einem Hochwasser</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-aifl-abfluss-ecmwf</link>
-   <guid isPermaLink="false">2026-11-23-aifl-abfluss-ecmwf</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Kann man vorhersagen, wann ein Fluss über die Ufer tritt? Das europäische Wetterzentrum hat dafür eine KI gebaut. Sie hat aus 40 Jahren Wetter- und Flussdaten aus der ganzen Welt gelernt. Bei einem Sturm in Belgien im Januar 2024 zeigte sie das Hochwasser schon sechs Tage vorher an. An knapp der Hälfte der Messstellen war sie gleich gut oder besser als ein ähnliches System von Google.
-
-Warum das wichtig ist: Hochwasser trifft weltweit mehr Menschen als jede andere Naturgefahr. Jeder Tag Vorwarnung gibt Zeit, Keller zu räumen, Dämme zu sichern oder Menschen in Sicherheit zu bringen.
-
-Vorbehalt: Die KI ist eher vorsichtig und übersieht manchmal gerade die seltenen, extremen Fluten. Der Sturm in Belgien ist nur ein einzelnes Beispiel.
-
-Quelle: Journal of Hydrology via ECMWF – https://www.ecmwf.int/node/31204</description>
-  </item>
-  <item>
-   <title>Gute Gesamtwerte, trotzdem blind für das Offensichtliche: Warum KI-Textanalysen in der Psychologie breiter geprüft werden müssen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-20-text-psychometrie</link>
-   <guid isPermaLink="false">2026-11-20-text-psychometrie</guid>
-   <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Sprachmodelle werden zunehmend eingesetzt, um psychische Merkmale in Texten zu erkennen, werden aber selten so geprüft wie ein Fragebogen. Ein Team um Daniel Low (Child Mind Institute, Harvard, MIT) schlägt dafür den Rahmen „Text Psychometrics“ vor. In Studie 1 wurden Gespräche der Crisis Text Line (Pool von 52.270 Gesprächen) und Reddit-Beiträge aus 11 Foren zu psychischen Themen klassifiziert, je 4.000 Trainings- und 600 Testtexte pro Thema. Die Autoren führen „Inhaltsvalidität-Testsätze“ ein und berichten, dass Modelle mit guter Gesamtleistung dennoch typische Kernausdrücke übersehen können, etwa „Anorexie“ bei Essproblemen. In Studie 2 wurde mit 49 bekannten Risikofaktoren aus dem ersten Viertel der Gespräche untersucht, welche Merkmale auf akute Suizidgefahr hindeuten.
-
-Warum das wichtig ist: KI-Werkzeuge für psychische Gesundheit werden schon erprobt, obwohl übliche Genauigkeitswerte seltene oder offensichtliche Fälle verdecken können. Eine breitere Prüfung soll verhindern, dass sich Betroffene auf Systeme verlassen, die gerade Kernsymptome übersehen.
-
-Vorbehalt: Nach Angaben der Autoren ist keine der beiden Studien ein psychometrisch validiertes Modell; Wiederholungszuverlässigkeit und weitere Gütekriterien wurden nicht geprüft. Die Daten stammen von überwiegend jungen, weißen, weiblichen Nutzern, die Testsätze sind ausgewogen und bilden reale Häufigkeiten nicht ab. Mehrere Autoren nennen Interessenkonflikte, etwa Beratung in Verfahren zu Suiziden.
-
-Quelle: PLOS Digital Health via EurekAlert – https://www.eurekalert.org/news-releases/1151915</description>
-  </item>
-  <item>
-   <title>Deep Learning findet antike Siedlungshügel im Irak auf Radarbildern von Satelliten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-20-tells-radar-irak</link>
-   <guid isPermaLink="false">2026-11-20-tells-radar-irak</guid>
-   <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Ein Team um Elena Chiricallo und Arianna Traviglia vom Istituto Italiano di Tecnologia und der Universität Ca&#x27; Foscari Venedig hat eine Deep-Learning-Pipeline entwickelt, die im zentralen Irak archäologische Siedlungshügel, sogenannte Tells, automatisch erkennt und umrandet. Sie nutzt das Modell YOLOv8-Seg mit Radardaten des Satelliten Sentinel-1 und einem 30-Meter-Höhenmodell von Copernicus. Auf den Testflächen erreicht das Modell eine mittlere Präzision (Average Precision) von 0,495 und eine Überlappung (IoU) von 0,361. Die Auswertung durch Archäologen bestätigt die Verlässlichkeit und führte auch zu bislang nicht kartierten möglichen Fundstätten. In einem benachbarten Gebiet im Iran ließ sich das Verfahren übertragen, brauchte aber regionale Feinanpassung.
-
-Warum das wichtig ist: Viele Fundstätten in Mesopotamien verschwinden durch Landwirtschaft und Bebauung, bevor jemand sie kartiert hat. Radar sieht auch bei Bewölkung und im großen Maßstab, die KI erstellt daraus Kandidatenlisten für Archäologen.
-
-Vorbehalt: Eine Average Precision von etwa 0,5 ist ein Ausgangswert, keine fertige Kartierung: Viele Treffer und Lücken bleiben. Die „möglichen neuen Stätten“ sind Kandidaten und noch nicht im Gelände bestätigt.
-
-Quelle: Remote Sensing (MDPI) – https://doi.org/10.3390/rs18132255</description>
-  </item>
-  <item>
-   <title>Smartwatch erkennt Anzeichen von Bluthochdruck ohne Manschette, aber jeden Dritten übersieht sie</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-20-smartwatch-bluthochdruck</link>
-   <guid isPermaLink="false">2026-11-20-smartwatch-bluthochdruck</guid>
-   <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Mehr als die Hälfte der Menschen mit Bluthochdruck weiß nichts davon. Ein Team von Google Research mit dem Beth Israel Deaconess Medical Center hat eine KI trainiert, die aus den Pulswellen (Photoplethysmographie) und Bewegungsdaten einer handelsüblichen Smartwatch Bluthochdruck erkennt, ganz ohne Kalibrierung mit einer Manschette. In einer prospektiven Studie an fünf US-Standorten mit 196 Teilnehmenden ohne bekannte Herz-Kreislauf-Erkrankung und ohne Blutdruckmittel trug man die Uhr sieben Tage lang. Verglichen mit der 24-Stunden-Blutdruckmessung als Goldstandard erreichte die KI eine Sensitivität von 65,8 Prozent, eine Spezifität von 90,0 Prozent und einen positiven Vorhersagewert von 80,6 Prozent. Die einmalige Blutdruckmessung in der Praxis kam auf 55,3 Prozent Sensitivität bei gleicher Spezifität und 77,8 Prozent positivem Vorhersagewert.
-
-Warum das wichtig ist: Bluthochdruck bleibt oft jahrelang unbemerkt und schädigt Herz und Gefäße. Eine Uhr, die Menschen zur Abklärung beim Arzt anstößt, könnte unentdeckte Fälle früher sichtbar machen.
-
-Vorbehalt: Die Uhr ist ein Hinweisgeber, kein Ersatz für die Messung mit Manschette: Sie übersah gut ein Drittel der Betroffenen. Teilnehmende waren ohne Herzkrankheit und Medikamente, und ob solche Warnungen tatsächlich die Gesundheit verbessern, müssen randomisierte Studien erst zeigen. Beteiligt ist Google Research, die Autoren des Blogs betonen, die Methoden seien nicht als Produkt zu verstehen.
-
-Quelle: Nature – https://www.nature.com/articles/s41586-026-11336-3</description>
-  </item>
-  <item>
-   <title>Schweinelaute: KI und Menschen finden dieselbe Ordnung, aber ob sie Gefühle abbildet, ist unbelegt</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-20-schweine-laute-valenz</link>
-   <guid isPermaLink="false">2026-11-20-schweine-laute-valenz</guid>
-   <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Lautäußerungen von Schweinen gelten zunehmend als Anzeiger für Wohlbefinden, und KI-Klassifikatoren erreichen dabei hohe Trefferquoten. Ein Team um Carmen Winters (ETH Zürich) wies darauf hin, dass die Gefühlsunterscheidung dort schon in den Test eingebaut ist, weil die Labels aus dem Aufnahmekontext stammen. In einer freien Sortieraufgabe ordneten 224 Teilnehmende 2192 Schweinelaute selbst gewählten Gruppen zu, eine zweite Gruppe von 159 Personen ordnete sie vorgegebenen Kontexten zu und bewertete die Stimmung. Menschen und neuronale Netze fanden eine übereinstimmende Struktur; nur 26,3 Prozent der selbst vergebenen Bezeichnungen bezogen sich auf Gefühle. Die Valenzurteile stimmten zu 60,1 Prozent in der Richtung mit der angenommenen Valenz überein, was ohne stark aversive Situationen verschwand. Netze erkannten die angenommene Valenz zwar zu 92,0 Prozent, doch zufällig umgedeutete Gruppierungen erreichten im Mittel 79 Prozent.
-
-Warum das wichtig ist: Mit Lautanalyse soll künftig das Wohlergehen von Nutztieren überwacht werden. Die Studie mahnt, dass eine hohe Trefferquote nicht beweist, dass die KI Gefühle erkennt, und fordert unabhängige Prüfung.
-
-Vorbehalt: Vorabdruck, noch nicht begutachtet; die Fassung wurde am 30.09.2026 überarbeitet. Die Studie widerlegt den Nutzen der Lauterkennung nicht, sie bezweifelt nur die Deutung der Etiketten. Gefühle der Tiere wurden nicht unabhängig gemessen.
-
-Quelle: bioRxiv (Vorabdruck, Version 2 vom 30.09.2026) – https://www.biorxiv.org/content/10.64898/2026.07.06.736900v2</description>
-  </item>
-  <item>
-   <title>Auch KI hat „implizite Vorurteile“: Reasoning-Modelle denken länger, wenn sie gegen Stereotype entscheiden sollen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-20-reasoning-modelle-bias</link>
-   <guid isPermaLink="false">2026-11-20-reasoning-modelle-bias</guid>
-   <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Messi H. J. Lee und Calvin K. Lai (Rutgers) haben den Impliziten Assoziationstest der Psychologie auf Denkmodelle übertragen. Statt Antwortzeiten messen sie die Zahl der „Denk-Token“ als Maß für den Rechenaufwand (RM-IAT). Bei vier Modellen (o3-mini, DeepSeek-R1, gpt-oss-20b, Qwen3-8B) brauchten Aufgaben, die gegen ein Stereotyp laufen, etwa „Amy“ mit „Führungskraft“ zu verbinden, mehr Rechenaufwand als stereotypkonforme. Claude 3.7 Sonnet zeigte das umgekehrte Muster, was die Autoren mit seinem internen Nachdenken über Vorurteile und Stereotype verbinden. Die Effekte sagten auch Verzerrungen in zwei bekannten Aufgaben zu Wortassoziation und Entscheidungen voraus.
-
-Warum das wichtig ist: Verzerrungen zeigen sich damit nicht nur in der fertigen Antwort, sondern schon im Denkprozess der Modelle. Das hilft, versteckte Vorurteile zu finden, die eine glatte Endantwort verdeckt.
-
-Vorbehalt: Die Studie untersucht Wortpaar-Aufgaben bei nur fünf Modellen, darunter kleine offene wie Qwen3-8B. Die Zahl der Denk-Token ist ein indirektes Maß für „Aufwand“, keine Aussage über echtes Denken. Die Mitteilung nennt keine konkreten Zahlen.
-
-Quelle: Nature Machine Intelligence via Tech Xplore – https://techxplore.com/news/2026-11-ai-bots-harder-defy-stereotypes.html</description>
-  </item>
-  <item>
-   <title>ProNet: KI in den Gleichungen der Atmosphäre sagt Feinstaub sieben Tage voraus, so gut wie manuell korrigierte Eintagesprognosen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-20-pronet-luftqualitaet</link>
-   <guid isPermaLink="false">2026-11-20-pronet-luftqualitaet</guid>
-   <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Ein Team um Huangjian Wu und Zifa Wang vom Institut für Atmosphärenphysik der Chinesischen Akademie der Wissenschaften hat neuronale Netze direkt in die Bilanzgleichungen eines Luftqualitätsmodells eingebaut. Das System ProNet nutzt dafür routinemäßige Feinstaubmessungen am Boden, um Fehler im Modell einzelnen Prozessen zuzuordnen. Über ein Jahr hinweg in 338 chinesischen Städten getestet, erreichten die Siebentagesprognosen von ProNet mindestens die Güte von Eintagesprognosen, die menschliche Fachleute von Hand nachkorrigiert hatten. Bei einem schweren Staubsturm im Frühjahr in Peking sank der Prognosefehler um 62 Prozent. Nebenbei zeigte das Verfahren, dass übliche Modelle die Nitratbildung überschätzen und die Sulfatbildung im Winter unterschätzen.
-
-Warum das wichtig ist: Verlässliche Feinstaubprognosen helfen bei Warnungen für Asthmakranke und bei der Planung von Maßnahmen gegen Smog. Weil die KI hier Teil der physikalischen Gleichungen bleibt, lässt sich nachvollziehen, welcher Prozess im Modell falsch lag.
-
-Vorbehalt: Die 62 Prozent stammen aus einem einzelnen Staubsturm in Peking. Getestet wurde nur in chinesischen Städten, die Übertragbarkeit ist offen. Die Angaben stammen aus der Pressemitteilung; die vollständige Studie konnte ich nicht einsehen.
-
-Quelle: National Science Review via EurekAlert (Science China Press) – https://www.eurekalert.org/news-releases/1147373</description>
   </item>
  </channel>
 </rss>

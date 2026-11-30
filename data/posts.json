@@ -1,7 +1,541 @@
 {
- "generated": "2026-11-27T05:13:50Z",
- "count": 106,
+ "generated": "2026-11-30T05:09:09Z",
+ "count": 118,
  "posts": [
+  {
+   "published": "2026-11-19",
+   "countries": [
+    "AU"
+   ],
+   "institution": "University of New South Wales, Sydney",
+   "maturity": "study",
+   "source": {
+    "name": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-026-81020-z"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41598-026-81020-z",
+     "url": "https://doi.org/10.1038/s41598-026-81020-z"
+    }
+   ],
+   "de": {
+    "title": "KI-Verfahren misst den Takt von Walgesängen und findet: Die Pausen zwischen den Rufen der Zwergblauwale im Indischen Ozean verändern sich über die Jahre",
+    "summary": "Blauwale singen unter Wasser Lieder, die immer nach demselben Muster aufgebaut sind. Wie schnell sie sich wiederholen, also wie viel Zeit zwischen einem Ruf und dem nächsten vergeht, verrät etwas über die Tiere und darüber, wie sich ihr Gesang über Jahre verändert. Das nachzumessen ist aber mühsam: Im Meer tragen Töne sehr weit, auf einer Aufnahme singen deshalb oft mehrere Wale durcheinander, und dazu kommen Echos, die wie Doppelgänger desselben Rufs klingen. Bisher haben Fachleute solche Aufnahmen deshalb meist von Hand ausgewertet, was langsam ist und nur für kleine Datenmengen taugt. Ein Team aus Australien hat dafür ein automatisches Verfahren entwickelt. Es sortiert die Rufe nach der Richtung, aus der sie kommen, trennt die Sänger voneinander, blendet die Echos aus und misst dann, wie regelmäßig jeder Wal singt. Als Test nutzten die Forschenden 25 Jahre Unterwasseraufnahmen vom Gesang der Zwergblauwale im Indischen Ozean (bei den Chagos-Inseln). Ergebnis: Die Pausen zwischen den Rufen der Population verändern sich über die Jahre, und einzelne Tiere singen innerhalb eines Gesangsabschnitts sehr gleichmäßig.",
+    "why": "Gesänge sind ein Stück Kultur der Wale. Wer sie über Jahrzehnte automatisch auswerten kann, sieht, wie sich solche Tiergruppen verändern, ohne dass jemand tausende Stunden Aufnahmen von Hand durchhören muss.",
+    "caveat": "Gezeigt wurde das nur an einer einzigen Walgruppe und einem einzigen Aufnahmegebiet. Die Studie erklärt nicht, warum sich der Takt verändert, und das Verfahren baut auf einem bereits vorhandenen Programm auf, das die Rufe erst einmal findet. Ob es bei anderen Walarten genauso gut klappt, ist noch offen."
+   },
+   "en": {
+    "title": "AI method measures the rhythm of whale song and finds that the call timing of pygmy blue whales in the Indian Ocean is changing over the years",
+    "summary": "Blue whales sing underwater songs that follow the same pattern again and again. How fast they repeat, meaning how much time passes between one call and the next, says something about the animals and about how their song changes over the years. Measuring it is laborious, though. Sound travels very far in the sea, so a recording often has several whales singing at once, and echoes add phantom copies of the same call. Until now experts have mostly gone through such recordings by hand, which is slow and only works for small amounts of data. A team from Australia developed an automatic method for this. It sorts the calls by the direction they come from, separates the singers, filters out the echoes, and then measures how regularly each whale sings. To test it, the researchers used 25 years of underwater recordings of pygmy blue whale song in the Indian Ocean (near the Chagos Islands). The result: the pauses between calls in this population change over the years, and individual animals sing very evenly within a single singing bout.",
+    "why": "Songs are part of whale culture. If they can be analysed automatically over decades, we can see how such animal groups change, without anyone having to listen through thousands of hours of recordings by hand.",
+    "caveat": "This was shown on just one group of whales and one recording area. The study does not explain why the timing changes, and the method builds on an existing program that first has to find the calls. Whether it works equally well for other whale species is still open."
+   },
+   "ru": {
+    "title": "ИИ-метод измеряет ритм песен китов и показывает: у карликовых синих китов в Индийском океане интервалы между звуками меняются год от года",
+    "summary": "Синие киты поют под водой песни, которые всегда строятся по одному образцу. Как быстро они повторяются, то есть сколько времени проходит между одним звуком и следующим, многое говорит о самих животных и о том, как их пение меняется с годами. Но измерять это трудно. Звук в море распространяется очень далеко, поэтому на записи часто поют сразу несколько китов, а эхо добавляет «двойников» одного и того же звука. Раньше специалисты в основном разбирали такие записи вручную, это медленно и подходит только для небольших объёмов. Команда из Австралии разработала для этого автоматический метод. Он сортирует звуки по направлению, откуда они пришли, разделяет певцов, убирает эхо и затем измеряет, насколько ровно поёт каждый кит. Для проверки исследователи взяли 25 лет подводных записей песни карликовых синих китов в Индийском океане (у островов Чагос). Результат: паузы между звуками у этой популяции с годами меняются, а отдельные киты в рамках одного периода пения поют очень ровно.",
+    "why": "Песни входят в культуру китов. Если их можно автоматически анализировать десятилетиями, видно, как меняются такие группы животных, и никому не нужно вручную прослушивать тысячи часов записей.",
+    "caveat": "Это показано лишь на одной группе китов и в одном районе записи. Исследование не объясняет, почему меняется ритм, а метод опирается на готовую программу, которая сначала находит сами звуки. Работает ли он так же хорошо у других видов китов, пока неизвестно."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-81020-z/MediaObjects/41598_2026_81020_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Scientific Reports",
+    "link": "https://www.nature.com/articles/s41598-026-81020-z"
+   },
+   "id": "2026-11-30-wal-gesang-rhythmus",
+   "date": "2026-11-30",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-10-27",
+   "countries": [
+    "SG"
+   ],
+   "institution": "Singapore General Hospital und Duke-NUS Medical School, Singapur",
+   "maturity": "deployed",
+   "source": {
+    "name": "npj Digital Medicine",
+    "url": "https://www.nature.com/articles/s41746-026-03313-x"
+   },
+   "more": [],
+   "de": {
+    "title": "Knochenbrüche auf Röntgenbildern: KI half erfahrenem Fachpersonal in der Notaufnahme nur ein ganz klein wenig",
+    "summary": "Viele Programme, die Knochenbrüche auf Röntgenbildern erkennen sollen, glänzen in Labortests. Wie gut sie im echten Klinikalltag helfen, ist viel seltener untersucht. In einer Notaufnahme in Singapur haben dreizehn Röntgenassistenten drei Monate lang knapp 2.500 Aufnahmen von Knochen und Gelenken beurteilt. Erst schauten sie allein, dann sahen sie, was ein handelsübliches KI-Programm meldete, und legten sich endgültig fest. Ein Radiologe, also ein Facharzt für Bilder, diente als Maßstab. Allein fand die KI nur etwa drei von vier Brüchen, bei schwer erkennbaren Brüchen weniger als die Hälfte. Die Assistenten lagen ohne Hilfe schon bei gut neun von zehn Brüchen richtig. Mit der KI wurden sie nur geringfügig besser: Sie korrigierten elf Fehler und machten einen neuen.",
+    "why": "KI ist kein Ersatz für geübte Augen, kann aber als zweite Meinung ein paar übersehene Fälle auffangen. Für Patienten ist wichtig, dass trotzdem Menschen die Bilder prüfen.",
+    "caveat": "Die Studie lief nur in einer einzigen Notaufnahme und drei Monate lang. Bei fast jeder zehnten Aufnahme lieferte das Programm gar kein oder nur ein unvollständiges Ergebnis. Ob Patienten dadurch gesünder wurden, wurde nicht gemessen."
+   },
+   "en": {
+    "title": "Broken bones on X-rays: AI helped experienced staff in an emergency department only a tiny bit",
+    "summary": "Many programs designed to spot broken bones on X-ray images shine in lab tests. How well they help in everyday hospital work has rarely been studied. In an emergency department in Singapore, thirteen radiographers (specially trained X-ray staff) assessed almost 2,500 bone and joint images over three months. First they looked on their own, then they saw what a commercial AI program reported and made their final call. A radiologist, a doctor specialised in images, served as the reference. On its own, the AI found only about three out of four fractures, and fewer than half of the hard-to-see ones. The radiographers were already right on well over nine out of ten fractures without help. With the AI they improved only slightly: they corrected eleven mistakes and introduced one new one.",
+    "why": "AI is no replacement for trained eyes, but as a second opinion it can catch a few missed cases. For patients it matters that humans still check the images.",
+    "caveat": "The study took place in just one emergency department and lasted three months. For almost one in ten images the program returned no result or an incomplete one. Whether patients ended up healthier was not measured."
+   },
+   "ru": {
+    "title": "Переломы на рентгене: ИИ лишь совсем немного помог опытным сотрудникам приёмного отделения",
+    "summary": "Многие программы для поиска переломов на рентгеновских снимках блестяще показывают себя в лабораторных тестах. Как они помогают в повседневной работе больницы, изучено гораздо реже. В приёмном отделении в Сингапуре тринадцать рентгенолаборантов (специально обученных сотрудников) в течение трёх месяцев оценивали почти 2500 снимков костей и суставов. Сначала они смотрели сами, затем видели, что сообщила коммерческая программа с ИИ, и принимали окончательное решение. Эталоном служил радиолог, то есть врач, специализирующийся на снимках. Сам по себе ИИ находил лишь около трёх переломов из четырёх, а среди трудноразличимых меньше половины. Лаборанты без помощи уже правильно определяли заметно больше девяти переломов из десяти. С ИИ они улучшились лишь незначительно: исправили одиннадцать ошибок и допустили одну новую.",
+    "why": "ИИ не заменяет опытный глаз, но как второе мнение может уловить несколько пропущенных случаев. Для пациентов важно, что снимки по-прежнему проверяют люди.",
+    "caveat": "Исследование прошло лишь в одном приёмном отделении и длилось три месяца. Почти в каждом десятом случае программа не выдала результата или выдала неполный. Стали ли пациенты здоровее, не измеряли."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03313-x/MediaObjects/41746_2026_3313_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+    "link": "https://www.nature.com/articles/s41746-026-03313-x"
+   },
+   "id": "2026-11-30-roentgen-frakturen-radiographer",
+   "date": "2026-11-30",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-11-04",
+   "countries": [
+    "US"
+   ],
+   "institution": "Rensselaer Polytechnic Institute, Troy; University of Pennsylvania",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Aging via Rensselaer Polytechnic Institute",
+    "url": "https://news.rpi.edu/2026/11/04/rpi-team-builds-ai-model-more-effective-early-parkinsons-screening"
+   },
+   "more": [
+    {
+     "name": "Nature Aging, DOI 10.1038/s43587-026-01260-6",
+     "url": "https://www.nature.com/articles/s43587-026-01260-6"
+    }
+   ],
+   "de": {
+    "title": "Ein Fragebogen genügt: KI erkennt Parkinson-Hinweise aus den Antworten, aber sie stellt keine Diagnose",
+    "summary": "Die Parkinson-Krankheit wird meist erst entdeckt, wenn Zittern oder Steifheit schon deutlich sind. Forschende aus den USA wollten wissen, ob man mit einem einfachen Fragebogen früher Hinweise finden kann, ganz ohne teure Untersuchungen. Sie nutzten Antworten aus zwei großen Studien, in denen Menschen mit und ohne Parkinson Fragen zu Schlaf, Stimmung, Alltag und Umwelt beantwortet hatten. Ein Sprachprogramm verstand dabei die Bedeutung jeder Frage, auch wenn Fragebögen unterschiedlich formuliert oder nur teilweise ausgefüllt waren. In den Daten beider Studien unterschied das Programm Menschen mit Parkinson von Gesunden sehr zuverlässig, deutlich besser als frühere Verfahren. Schon eine Kurzfassung mit den 30 aussagekräftigsten Fragen war fast so gut wie die langen Bögen.",
+    "why": "Ein solcher Fragebogen könnte in der Hausarztpraxis helfen zu entscheiden, wer zum Spezialisten gehen sollte. Wer Beschwerden hat, sollte aber nicht auf ein solches Programm warten, sondern ärztlichen Rat suchen.",
+    "caveat": "Getestet wurde, ob Menschen schon als Parkinson-Patienten bekannt waren, nicht, ob die KI Betroffene Jahre vor der Diagnose findet. Die Teilnehmenden an diesen Studien sind keine Querschnitt der Bevölkerung. Es gibt falschen Alarm und übersehene Fälle, und viele Antworten, etwa zu Schlaf oder Angst, treffen auch auf andere Leiden zu."
+   },
+   "en": {
+    "title": "One questionnaire is enough: AI picks up signs of Parkinson's from the answers, but it does not make a diagnosis",
+    "summary": "Parkinson's disease is usually found only once tremor or stiffness is clearly visible. Researchers in the USA wanted to know whether a simple questionnaire could reveal earlier hints, without expensive tests. They used answers from two large studies in which people with and without Parkinson's had answered questions about sleep, mood, daily life and environment. A language program understood the meaning of each question, even when questionnaires were worded differently or only partly filled in. In the data of both studies the program separated people with Parkinson's from healthy people very reliably, clearly better than earlier methods. Even a short version with the 30 most telling questions was almost as good as the long ones.",
+    "why": "A questionnaire like this could help family doctors decide who should see a specialist. If you have symptoms, though, don't wait for such a program but seek medical advice.",
+    "caveat": "The test was whether people were already known to have Parkinson's, not whether the AI finds affected people years before diagnosis. People in these studies are not a cross-section of the population. There are false alarms and missed cases, and many answers, such as about sleep or anxiety, also apply to other conditions."
+   },
+   "ru": {
+    "title": "Хватит анкеты: ИИ находит признаки болезни Паркинсона по ответам, но диагноза не ставит",
+    "summary": "Болезнь Паркинсона обычно обнаруживают, лишь когда дрожь или скованность уже хорошо заметны. Исследователи из США хотели выяснить, можно ли найти ранние намёки с помощью простой анкеты, без дорогих обследований. Они использовали ответы из двух крупных исследований, где люди с болезнью Паркинсона и без неё отвечали на вопросы о сне, настроении, повседневной жизни и окружающей среде. Языковая программа понимала смысл каждого вопроса, даже если анкеты были сформулированы по-разному или заполнены не полностью. На данных обоих исследований программа очень надёжно отличала людей с болезнью Паркинсона от здоровых, заметно лучше прежних методов. Даже краткий вариант из 30 самых показательных вопросов оказался почти таким же хорошим, как длинные анкеты.",
+    "why": "Такая анкета могла бы помочь семейным врачам решать, кого направить к специалисту. Но если у вас есть жалобы, не ждите подобной программы, а обратитесь к врачу.",
+    "caveat": "Проверяли, отличает ли программа людей, уже известных как больные Паркинсоном, а не находит ли ИИ заболевших за годы до диагноза. Участники этих исследований не отражают население в целом. Бывают ложные тревоги и пропущенные случаи, а многие ответы, например о сне или тревоге, подходят и к другим болезням."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43587-026-01260-6/MediaObjects/43587_2026_1260_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Aging",
+    "link": "https://www.nature.com/articles/s43587-026-01260-6"
+   },
+   "id": "2026-11-30-parkinson-fragebogen-ki",
+   "date": "2026-11-30",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-11-23",
+   "countries": [
+    "US"
+   ],
+   "institution": "Brigham and Women's Hospital und Massachusetts General Hospital, Harvard Medical School",
+   "maturity": "study",
+   "source": {
+    "name": "npj Digital Medicine",
+    "url": "https://www.nature.com/articles/s41746-026-03441-4"
+   },
+   "more": [],
+   "de": {
+    "title": "KI schätzt aus Befunden von Bauchspeicheldrüsen-Zysten, wer später Krebs bekommt, deutlich besser als die bisherigen Leitlinien",
+    "summary": "Viele Menschen haben kleine mit Flüssigkeit gefüllte Hohlräume in der Bauchspeicheldrüse, sogenannte Zysten. Meist sind sie harmlos, manche sind aber Vorstufen von Bauchspeicheldrüsenkrebs. Ärzte müssen also abwägen, wen sie engmaschig kontrollieren und wen sie in Ruhe lassen können, und die gängigen Regeln dafür sind kompliziert und nicht besonders treffsicher. Forschende aus den USA haben ein Computerprogramm darauf trainiert, die Texte der Befunde aus CT- und MRT-Untersuchungen (Schichtbildern des Körpers) zusammen mit weiteren Patientendaten zu lesen. Dafür nutzten sie Daten von knapp 8.700 Patientinnen und Patienten aus 13 Jahren, von denen etwa jeder Sechzigste später tatsächlich Krebs bekam. Das Programm sagte das Krebsrisiko für die nächsten ein bis fünf Jahre deutlich besser voraus als die bisherigen Leitlinien. Bei Untersuchungen im letzten Jahr vor der Krebsdiagnose erkannte es in 82 von 100 Fällen ein Risiko, die Radiologen in der Praxis in gut 51 von 100.",
+    "why": "Wer eine Zyste an der Bauchspeicheldrüse hat, wird oft über Jahre kontrolliert. Solche Programme könnten künftig helfen, die Kontrollen gezielter auf die Menschen zu richten, die sie wirklich brauchen. Für dich ändert sich heute noch nichts.",
+    "caveat": "Die Forschenden haben nur rückblickend alte Daten aus einem Krankenhausverbund ausgewertet. Ob das Programm in anderen Kliniken genauso gut funktioniert und ob Patienten dadurch bessere Behandlungen bekommen, wurde nicht geprüft. Weil Krebs in dieser Gruppe selten ist, ist ein Teil der Warnungen zwangsläufig falscher Alarm."
+   },
+   "en": {
+    "title": "AI estimates from pancreatic cyst reports who will later develop cancer, clearly better than current guidelines",
+    "summary": "Many people have small fluid-filled pockets in the pancreas, called cysts. Most are harmless, but some are precursors of pancreatic cancer. Doctors therefore have to decide who needs close follow-up and who can be left alone, and the usual rules for this are complicated and not very accurate. Researchers in the USA trained a computer program to read the written reports of CT and MRI scans (cross-section pictures of the body) together with other patient data. They used data from almost 8,700 patients over 13 years, of whom roughly one in sixty later developed cancer. The program predicted cancer risk over the next one to five years clearly better than the existing guidelines. For scans taken in the last year before the cancer diagnosis, it flagged a risk in 82 of 100 cases, while radiologists in routine practice did so in a little over 51 of 100.",
+    "why": "People with a cyst in the pancreas are often monitored for years. Programs like this could help focus check-ups on those who really need them. Nothing changes for you today.",
+    "caveat": "The researchers only looked back at old data from one hospital network. They did not test whether the program works as well in other hospitals or whether patients get better treatment because of it. Because cancer is rare in this group, some of the warnings are bound to be false alarms."
+   },
+   "ru": {
+    "title": "ИИ по описаниям кист поджелудочной железы оценивает, у кого позже разовьётся рак, заметно лучше нынешних рекомендаций",
+    "summary": "У многих людей в поджелудочной железе есть небольшие полости с жидкостью, кисты. Чаще всего они безвредны, но некоторые являются предстадией рака поджелудочной железы. Поэтому врачам приходится решать, за кем наблюдать пристально, а кого можно не беспокоить, и принятые для этого правила сложны и не очень точны. Исследователи из США обучили компьютерную программу читать тексты заключений по КТ и МРТ (послойным снимкам тела) вместе с другими данными пациентов. Они использовали данные почти 8700 пациентов за 13 лет, примерно у каждого шестидесятого из которых позже действительно развился рак. Программа предсказывала риск рака на один-пять лет вперёд заметно лучше действующих рекомендаций. По снимкам за последний год до постановки диагноза она отметила риск в 82 случаях из 100, а радиологи в обычной практике чуть больше чем в 51 из 100.",
+    "why": "Людей с кистой поджелудочной железы часто наблюдают годами. Такие программы могли бы помочь направлять проверки на тех, кому они действительно нужны. Для вас сегодня ничего не меняется.",
+    "caveat": "Исследователи лишь оглянулись назад на старые данные одной сети больниц. Они не проверяли, так же ли хорошо программа работает в других клиниках и получают ли пациенты из-за неё лучшее лечение. Поскольку в этой группе рак редок, часть тревожных сигналов неизбежно окажется ложной."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03441-4/MediaObjects/41746_2026_3441_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+    "link": "https://www.nature.com/articles/s41746-026-03441-4"
+   },
+   "id": "2026-11-30-pankreaszysten-risiko",
+   "date": "2026-11-30",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-09-30",
+   "category": "mythen",
+   "countries": [
+    "US"
+   ],
+   "institution": "Columbia University, New York University",
+   "maturity": "study",
+   "evidence": "cohort",
+   "verdict": "open",
+   "source": {
+    "name": "Journal of Alzheimer's Disease",
+    "url": "https://doi.org/10.1177/13872877261491694"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1177/13872877261491694",
+     "url": "https://doi.org/10.1177/13872877261491694"
+    }
+   ],
+   "de": {
+    "myth": "Übergewicht ist immer schlecht für die Lebenserwartung, auch bei einer Demenz.",
+    "title": "Demenz: Wer bei der Diagnose übergewichtig war, lebte danach im Schnitt länger, aber das ist kein Rat zum Zunehmen",
+    "summary": "Bei den meisten Krankheiten gilt: Mehr Gewicht ist schlechter. Forschende aus den USA wollten wissen, ob das auch nach einer Demenz-Diagnose stimmt. Sie nutzten die Daten einer großen US-Langzeitbefragung älterer Menschen und schauten sich gut 4.500 Personen an, die zu Beginn noch keine Demenz hatten, sie aber später bekamen. Dann verglichen sie, wie lange diese Menschen nach der Diagnose lebten, je nach Gewicht zum Zeitpunkt der Diagnose. Wer normalgewichtig war, starb im Schnitt eher als Übergewichtige. Bei leichter Fettleibigkeit war das Sterberisiko etwa 27 Prozent niedriger, bei Übergewicht etwa 16 Prozent. Die Forschenden prüften, ob ein früherer Gewichtsverlust oder andere Verzerrungen das erklären, fanden dafür aber keine ausreichenden Hinweise.",
+    "why": "Das Gewicht bei der Diagnose kann ein Hinweis auf den weiteren Verlauf sein, und Ernährung sollte in der Demenzpflege ernst genommen werden. Ein Grund, mit Demenz zuzunehmen, ist es nicht.",
+    "caveat": "Es war eine Beobachtungsstudie, sie zeigt also nur einen Zusammenhang, keine Ursache. Warum es so ist, wissen die Forschenden nicht, vermuten aber, dass Reserven helfen, die Krankheit besser zu verkraften. Die Studie sagt nichts darüber, ob Zunehmen hilft, und die Autoren raten ausdrücklich nicht dazu. Sie betrifft nur Menschen, die schon an Demenz erkrankt sind."
+   },
+   "en": {
+    "myth": "Excess weight is always bad for life expectancy, including with dementia.",
+    "title": "Dementia: people who were overweight at diagnosis lived longer on average, but that is not advice to gain weight",
+    "summary": "For most illnesses, more weight means worse outcomes. Researchers in the US wanted to know whether this also holds after a dementia diagnosis. They used data from a large US long-term survey of older people and looked at more than 4,500 people who did not have dementia at the start but developed it later. Then they compared how long these people lived after the diagnosis, depending on their weight at the time. People of normal weight died sooner on average than overweight people. With mild obesity the risk of dying was about 27 percent lower, with overweight about 16 percent lower. The researchers checked whether earlier weight loss or other distortions could explain this, but found no sufficient evidence for that.",
+    "why": "Weight at diagnosis may be a hint about the course ahead, and nutrition deserves attention in dementia care. It is not a reason to gain weight with dementia.",
+    "caveat": "This was an observational study, so it shows only a link, not a cause. The researchers do not know why; they suspect that reserves help the body withstand the disease. The study does not test whether gaining weight helps, and the authors explicitly do not recommend it. It applies only to people who already have dementia."
+   },
+   "ru": {
+    "myth": "Лишний вес всегда вреден для продолжительности жизни, в том числе при деменции.",
+    "title": "Деменция: люди с избыточным весом на момент диагноза жили в среднем дольше, но это не совет поправляться",
+    "summary": "При большинстве болезней больший вес означает худший прогноз. Исследователи из США хотели узнать, верно ли это после диагноза деменции. Они использовали данные большого американского долгосрочного опроса пожилых людей и взяли более 4500 человек, у которых в начале деменции не было, а позже она появилась. Затем сравнили, как долго они жили после диагноза в зависимости от веса на тот момент. Люди с нормальным весом умирали в среднем раньше, чем люди с избыточным. При лёгкой степени ожирения риск смерти был примерно на 27 процентов ниже, при избыточном весе примерно на 16 процентов. Исследователи проверили, не объясняют ли это прежняя потеря веса или другие искажения, но достаточных признаков этого не нашли.",
+    "why": "Вес на момент диагноза может быть подсказкой о дальнейшем течении, а питанию при уходе за людьми с деменцией стоит уделять внимание. Но это не повод поправляться при деменции.",
+    "caveat": "Это наблюдательное исследование, оно показывает лишь связь, а не причину. Почему так, исследователи не знают, предполагают, что запасы помогают организму легче переносить болезнь. Исследование не проверяло, помогает ли набор веса, и авторы прямо не рекомендуют его. Оно относится только к людям, у которых деменция уже есть."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Senior-3336451_1920.jpg/960px-Senior-3336451_1920.jpg",
+    "kind": "photo",
+    "credit": "Foto: pasja1000, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Senior-3336451_1920.jpg"
+   },
+   "id": "2026-11-30-mythos-uebergewicht-demenz",
+   "date": "2026-11-30"
+  },
+  {
+   "published": "2026-05-15",
+   "category": "mythen",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Brunel University of London / City St George's, University of London",
+   "maturity": "study",
+   "evidence": "single",
+   "verdict": "partly",
+   "source": {
+    "name": "Psychological Research",
+    "url": "https://link.springer.com/article/10.1007/s00426-026-02279-5"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1007/s00426-026-02279-5",
+     "url": "https://doi.org/10.1007/s00426-026-02279-5"
+    }
+   ],
+   "de": {
+    "myth": "Frauen können besser mehrere Dinge gleichzeitig erledigen als Männer.",
+    "title": "Multitasking: Frauen sind nicht besser, nur beim Mitreden schneiden Männer schlechter ab",
+    "summary": "Dass Frauen mehrere Dinge gleichzeitig besser im Griff haben, hört man oft. Forschende aus Großbritannien haben das mit einem Alltagstest geprüft: 41 Männer und 37 Frauen sollten gleichzeitig fünf Aufgaben erledigen, zum Beispiel einem Küchenrezept folgen, Telefonnummern heraussuchen, Zahlen und Buchstaben zuordnen, bei einer Diashow auf bestimmte Wörter achten und alle 20 Sekunden eine Frage beantworten, die ihnen im Gespräch gestellt wurde. Bei vier der fünf Aufgaben schnitten beide Geschlechter ähnlich ab. Nur bei den Gesprächsfragen gab es einen Unterschied: Männer ließen sie mehr als doppelt so oft unbeantwortet. In einem zweiten Teil sahen 160 Personen Videos der Testrunden, ohne etwas über das Ergebnis zu wissen. Sie hielten die Frauen für beherrschter und besser, und dieser Eindruck kam vor allem vom Gespräch. Das könnte erklären, warum sich das Klischee so hartnäckig hält.",
+    "why": "Wenn jemand beim Multitasking „besser wirkt“, muss er nicht besser sein. Wer nebenbei auch noch freundlich antwortet, wirkt souveräner, auch wenn die übrige Arbeit gleich gut läuft.",
+    "caveat": "Es war eine einzelne Studie mit gut 70 Teilnehmenden im Labor, das ist nicht der ganze Alltag. Warum Männer die Gesprächsfragen öfter übergingen, haben die Forschenden nicht untersucht. Dass Frauen allgemein besser im Multitasking seien, bestätigt sich aber nicht."
+   },
+   "en": {
+    "myth": "Women are better at doing several things at once than men.",
+    "title": "Multitasking: women are not better overall, men only fall behind when it comes to joining the conversation",
+    "summary": "People often say that women handle several things at once better than men. Researchers in Britain tested this with an everyday-style task: 41 men and 37 women had to do five things at the same time, such as following a kitchen recipe, looking up phone numbers, matching numbers with letters, watching a slideshow for particular words, and answering a question put to them in conversation every 20 seconds. On four of the five tasks both sexes did about equally well. Only the conversation questions differed: men left them unanswered more than twice as often. In a second part, 160 people watched videos of the test sessions without knowing the result. They rated the women as more in control and better, and this impression came mostly from the conversation. That could explain why the stereotype is so persistent.",
+    "why": "Someone who looks better at multitasking is not necessarily better. Answering politely on the side makes a person seem more capable, even if the rest of the work is equally good.",
+    "caveat": "It was a single laboratory study with about 80 participants, which is not the same as everyday life. The researchers did not test why men skipped more conversation questions. The general claim that women are better multitaskers is not supported, though."
+   },
+   "ru": {
+    "myth": "Женщины умеют делать несколько дел одновременно лучше, чем мужчины.",
+    "title": "Многозадачность: женщины не лучше в целом, мужчины отстают лишь в поддержании разговора",
+    "summary": "Часто говорят, что женщины лучше справляются с несколькими делами сразу. Исследователи из Великобритании проверили это на задании, похожем на повседневность: 41 мужчина и 37 женщин должны были одновременно делать пять вещей, например следовать кухонному рецепту, искать телефонные номера, сопоставлять цифры с буквами, следить в слайд-шоу за определёнными словами и каждые 20 секунд отвечать на вопрос в разговоре. В четырёх из пяти заданий результаты были схожими. Различие нашлось только в вопросах разговора: мужчины оставляли их без ответа более чем вдвое чаще. Во второй части 160 человек смотрели видеозаписи, не зная результата. Они сочли женщин более собранными и успешными, и это впечатление в основном складывалось из разговора. Возможно, этим и объясняется живучесть стереотипа.",
+    "why": "Кто кажется лучше в многозадачности, не обязательно лучше. Тот, кто попутно ещё и вежливо отвечает, выглядит увереннее, даже если остальная работа сделана одинаково.",
+    "caveat": "Это одно лабораторное исследование примерно с 80 участниками, а не повседневная жизнь. Почему мужчины чаще пропускали вопросы разговора, исследователи не проверяли. Но утверждение, что женщины в целом лучше в многозадачности, не подтвердилось."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs00426-026-02279-5/MediaObjects/426_2026_2279_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Psychological Research",
+    "link": "https://link.springer.com/article/10.1007/s00426-026-02279-5"
+   },
+   "id": "2026-11-30-mythos-multitasking-frauen",
+   "date": "2026-11-30"
+  },
+  {
+   "published": "2026-06-02",
+   "category": "mythen",
+   "countries": [
+    "HU"
+   ],
+   "institution": "Semmelweis-Universität",
+   "maturity": "review",
+   "evidence": "meta",
+   "verdict": "partly",
+   "source": {
+    "name": "Sports Medicine - Open",
+    "url": "https://doi.org/10.1186/s40798-026-00986-2"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1186/s40798-026-00986-2",
+     "url": "https://doi.org/10.1186/s40798-026-00986-2"
+    }
+   ],
+   "de": {
+    "myth": "Spazierengehen und Krafttraining halten die Knochen stark.",
+    "title": "Knochen und Training: Nur kräftiges, intensives Training erhöhte ein Knochen-Aufbausignal, Gehen und Krafttraining nicht",
+    "summary": "Man hört oft, dass Bewegung die Knochen stärkt, und Spazierengehen oder Krafttraining gelten als sichere Tipps. Forschende aus Ungarn haben deshalb alle passenden Versuche zusammengetragen, in denen Teilnehmende per Los zu Trainingsprogrammen eingeteilt wurden. Am Ende standen 24 Studien mit zusammen 1.238 gesunden Erwachsenen. Gemessen wurde nicht die Knochendichte, sondern ein Stoff im Blut, der anzeigt, dass der Körper gerade neuen Knochen aufbaut. Bei Ausdauertraining, also zum Beispiel Gehen oder lockerem Joggen, bei Krafttraining und bei gemischtem Training änderte sich dieser Wert im Mittel nicht erkennbar. Nur bei besonders intensivem Training stieg er deutlich an. Die Knochendichte selbst veränderte sich in keiner der Trainingsarten spürbar.",
+    "why": "Bewegung bleibt wichtig für Herz, Muskeln und Gleichgewicht. Für die Knochen ist offenbar die Wucht der Belastung entscheidend, etwa Sprünge, schnelle Richtungswechsel oder Ballspiele. Wer Knochenprobleme hat, sollte intensives Training vorher mit der Ärztin besprechen.",
+    "caveat": "Gemessen wurde nur ein Blutwert, nicht ob Knochen tatsächlich dichter werden oder seltener brechen. Die Sicherheit der Aussage für das intensive Training wird von den Forschenden als mittel bis gering eingestuft. Untersucht wurden gesunde Erwachsene, nicht Menschen mit Osteoporose. Aufhören mit Gehen oder Krafttraining ist daraus nicht abzuleiten."
+   },
+   "en": {
+    "myth": "Walking and weight training keep your bones strong.",
+    "title": "Bones and exercise: only vigorous, high-intensity training raised a bone-building signal, walking and weights did not",
+    "summary": "People often hear that exercise strengthens bones, and walking or weight training are seen as safe bets. Researchers in Hungary therefore gathered all suitable trials in which participants were assigned by lot to training programmes. They ended up with 24 studies covering 1,238 healthy adults in total. They did not measure bone density but a substance in the blood that shows the body is currently building new bone. With endurance training, such as walking or easy jogging, with weight training and with mixed training, this value showed no clear change on average. Only very intense training raised it clearly. Bone density itself did not change noticeably with any type of training.",
+    "why": "Exercise remains important for the heart, muscles and balance. For bones, the force of the load seems to matter, such as jumps, quick changes of direction or ball games. Anyone with bone problems should discuss intense training with a doctor first.",
+    "caveat": "Only one blood value was measured, not whether bones actually become denser or break less often. The researchers rate the certainty for the intense-training result as moderate to low. The people studied were healthy adults, not people with osteoporosis. This is no reason to stop walking or lifting weights."
+   },
+   "ru": {
+    "myth": "Ходьба и силовые тренировки укрепляют кости.",
+    "title": "Кости и тренировки: сигнал роста кости повысили только интенсивные нагрузки, ходьба и силовые тренировки нет",
+    "summary": "Часто говорят, что движение укрепляет кости, а ходьба и силовые тренировки считаются надёжным советом. Исследователи из Венгрии собрали все подходящие опыты, где участников случайным образом распределяли по программам тренировок. В итоге получилось 24 исследования с 1238 здоровыми взрослыми. Измеряли не плотность костей, а вещество в крови, показывающее, что организм сейчас строит новую костную ткань. При выносливостных нагрузках, например ходьбе или лёгком беге, при силовых и при смешанных тренировках этот показатель в среднем заметно не менялся. Только очень интенсивные тренировки явно повышали его. Сама плотность костей не менялась заметно ни при одном виде тренировок.",
+    "why": "Движение по-прежнему важно для сердца, мышц и равновесия. Для костей, похоже, важна резкость нагрузки: прыжки, быстрые смены направления, игры с мячом. Тем, у кого проблемы с костями, интенсивные тренировки стоит заранее обсудить с врачом.",
+    "caveat": "Измерялся только один показатель в крови, а не то, становятся ли кости плотнее и ломаются ли реже. Исследователи оценивают надёжность вывода об интенсивных тренировках как среднюю или низкую. Изучали здоровых взрослых, а не людей с остеопорозом. Бросать ходьбу или силовые тренировки из-за этого не нужно."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs40798-026-00986-2/MediaObjects/40798_2026_986_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Sports Medicine - Open",
+    "link": "https://doi.org/10.1186/s40798-026-00986-2"
+   },
+   "id": "2026-11-30-mythos-knochen-training",
+   "date": "2026-11-30"
+  },
+  {
+   "published": "2026-08-31",
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "institution": "University of Glasgow; Collaborative Earth",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2608.30789"
+   },
+   "more": [],
+   "de": {
+    "title": "Wenn Freiwillige sich uneins sind, lernt die Tierfoto-KI sogar besser: Test mit Fotos aus Kamerafallen",
+    "summary": "Naturschützer stellen Kamerafallen auf, die bei Bewegung Fotos von Wildtieren machen. Damit eine KI diese Millionen Bilder sortieren kann, muss sie erst an Beispielen lernen, auf denen ein Mensch vermerkt hat, welches Tier zu sehen ist. Oft stammen diese Angaben von freiwilligen Helfern im Internet. Bei schwierigen Bildern, etwa unscharf, nachts oder halb verdeckt, sind sich die Freiwilligen aber nicht immer einig. Üblich ist, solche Bilder auszusortieren oder nur eine eindeutige Mehrheitsmeinung zu behalten. Ein Team aus Schottland und den USA hat nachgeprüft, was passiert, wenn man die uneinigen Fälle ganz bewusst mit ins Training nimmt. Sie nutzten zwei frei zugängliche Fotosammlungen, zu denen sowohl Angaben von Freiwilligen als auch von Fachleuten vorlagen. Ergebnis: Die KI erkannte die Tiere insgesamt besser, vor allem auf Bildern, die schon für Menschen schwierig waren. Die Forschenden empfehlen deshalb, etwas Uneinigkeit im Training zuzulassen und eine KI zu nehmen, die vorher auf allgemeinen Alltagsfotos vorgeübt wurde.",
+    "why": "Wer Wildtiere zählt, spart viel Handarbeit, wenn KI die Fotos vorsortiert. Die Studie zeigt, dass man dafür nicht unbedingt perfekt geprüfte Daten braucht, sondern auch mit den ehrlichen Zweifeln der Freiwilligen gut lernen kann.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Es wurden nur zwei Fotosammlungen untersucht. Auf Fotos aus einem anderen Gebiet wurde die KI nicht besser, und seltene Tierarten schnitten schlechter ab, wenn es von anderen Arten viel mehr Bilder gab."
+   },
+   "en": {
+    "title": "When volunteers disagree, wildlife photo AI actually learns better: a test with camera trap images",
+    "summary": "Conservationists set up camera traps that take photos of wildlife whenever something moves. For an AI to sort these millions of images, it first has to learn from examples where a person has noted which animal is shown. Often these labels come from online volunteers. For hard images, such as blurry, night-time or half-hidden animals, the volunteers do not always agree. The usual approach is to throw such images out or keep only a clear majority opinion. A team from Scotland and the US checked what happens if the disputed cases are deliberately included in training. They used two openly available photo collections that had labels from both volunteers and experts. Result: the AI recognised animals better overall, especially in images that were already hard for people. The researchers therefore recommend allowing some disagreement in training and using an AI that was first warmed up on general everyday photos.",
+    "why": "Counting wildlife saves a lot of manual work when AI pre-sorts the photos. The study suggests that this does not require perfectly checked data; the honest doubts of volunteers can be a good basis for learning.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. Only two photo collections were examined. On photos from a different region the AI did not get better, and rare species did worse when other species had far more pictures."
+   },
+   "ru": {
+    "title": "Когда волонтёры расходятся во мнениях, ИИ для фото животных учится даже лучше: тест на снимках фотоловушек",
+    "summary": "Защитники природы ставят фотоловушки, которые снимают диких животных при любом движении. Чтобы ИИ мог разобрать эти миллионы снимков, он сначала должен научиться на примерах, где человек отметил, какое животное на фото. Часто такие отметки ставят волонтёры в интернете. Но на трудных снимках, например размытых, ночных или с наполовину скрытым зверем, волонтёры не всегда согласны друг с другом. Обычно такие снимки выбрасывают или оставляют только случаи с чётким большинством. Команда из Шотландии и США проверила, что будет, если спорные случаи намеренно оставить в обучении. Они взяли две открытые коллекции фото, где были отметки и волонтёров, и специалистов. Результат: ИИ в целом узнавал животных лучше, особенно на снимках, которые трудны и для людей. Поэтому исследователи советуют допускать в обучении некоторое несогласие и брать ИИ, заранее потренированный на обычных бытовых фотографиях.",
+    "why": "Подсчёт диких животных экономит много ручной работы, если ИИ заранее сортирует фото. Исследование показывает, что для этого не обязательны идеально проверенные данные: учиться можно и на честных сомнениях волонтёров.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверили. Изучены только две коллекции фото. На снимках из другого региона ИИ лучше не стал, а редкие виды работали хуже, когда снимков других видов было намного больше."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2608.30789v1/image_examples_outlines.png",
+    "kind": "figure",
+    "credit": "Abbildung aus dem Vorabdruck, arXiv (University of Glasgow)",
+    "link": "https://arxiv.org/abs/2608.30789"
+   },
+   "id": "2026-11-30-kamerafallen-unsichere-labels",
+   "date": "2026-11-30",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-10-30",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Huazhong-Universität für Wissenschaft und Technik, Wuhan; Tsinghua-Universität, Peking",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Communications",
+    "url": "https://www.nature.com/articles/s41467-026-78739-8"
+   },
+   "more": [],
+   "de": {
+    "title": "Gebärmutterhalskrebs-Vorsorge: KI-gestützter Abstrich plus HPV-Test findet am meisten, mit wenigen unnötigen Überweisungen",
+    "summary": "Zur Vorsorge gegen Gebärmutterhalskrebs gibt es zwei Wege. Beim Abstrich wird untersucht, ob Zellen des Gebärmutterhalses auffällig aussehen, und neuerdings übernimmt eine KI einen Teil dieser Arbeit. Beim HPV-Test sucht man nach Viren, die den Krebs auslösen können. In der chinesischen Stadt Wuhan wurden gut 284.000 Frauen mit beiden Verfahren untersucht. Die Forschenden verglichen dann neun Kombinationen und fragten, wie viele echte Krebsvorstufen jede findet und wie viele Frauen sie zur Spiegelung des Gebärmutterhalses überweist. Der KI-Abstrich allein fand etwa 84 von 100 Vorstufen, der HPV-Test allein etwa 95. Beide zusammen erreichten gut 96 von 100, bei einer Überweisungsquote von knapp vier von 100 Frauen. Das ist deutlich weniger als beim HPV-Test allein, der gut neun von 100 Frauen weiterschickte.",
+    "why": "Wo es zu wenige geschulte Fachleute für Abstriche gibt, könnte KI helfen, ohne dass dafür mehr Frauen unnötig zur Nachuntersuchung müssen. Wer zur Vorsorge geht, sollte sich davon nicht abhalten lassen, denn der Test selbst bleibt wichtig.",
+    "caveat": "Die Frauen wurden nicht über Jahre begleitet, und nicht alle bekamen eine Gewebeprobe; die Forschenden mussten das statistisch ausgleichen. Die Daten stammen aus einer einzigen chinesischen Stadt, und ob sich das auf andere Länder übertragen lässt, ist offen."
+   },
+   "en": {
+    "title": "Cervical cancer screening: AI-assisted smear plus HPV test finds the most, with few unnecessary referrals",
+    "summary": "There are two main ways to screen for cervical cancer. A smear examines whether cells from the cervix look abnormal, and nowadays an AI can take over part of that work. An HPV test looks for the viruses that can cause the cancer. In the Chinese city of Wuhan, more than 284,000 women were examined with both methods. The researchers then compared nine combinations and asked how many true precancers each finds and how many women it sends for a closer look at the cervix. The AI smear alone found about 84 of 100 precancers, the HPV test alone about 95. Both together reached a little over 96 of 100, with fewer than four in 100 women referred. That is clearly fewer than the HPV test alone, which sent on more than nine in 100.",
+    "why": "Where there are too few trained experts to read smears, AI could help without sending more women for unnecessary follow-up. If you are invited to screening, don't skip it because of this: the test itself stays important.",
+    "caveat": "The women were not followed for years, and not all had a tissue sample taken; the researchers had to correct for this statistically. The data come from a single Chinese city, and whether the results carry over to other countries is open."
+   },
+   "ru": {
+    "title": "Скрининг рака шейки матки: мазок с помощью ИИ вместе с ВПЧ-тестом находит больше всего при малом числе лишних направлений",
+    "summary": "Для профилактики рака шейки матки есть два основных пути. Мазок показывает, выглядят ли клетки шейки матки подозрительно, и сегодня часть этой работы может взять на себя ИИ. ВПЧ-тест ищет вирусы, способные вызвать рак. В китайском городе Ухань более 284 тысяч женщин обследовали обоими методами. Затем исследователи сравнили девять сочетаний и посмотрели, сколько настоящих предраковых изменений находит каждое и скольких женщин направляет на более подробный осмотр шейки матки. Мазок с ИИ в одиночку находил около 84 предраковых изменений из 100, ВПЧ-тест около 95. Вместе они достигли немного больше 96 из 100 при направлении менее четырёх женщин из 100. Это заметно меньше, чем у одного ВПЧ-теста, который отправлял дальше больше девяти женщин из 100.",
+    "why": "Там, где мало обученных специалистов для чтения мазков, ИИ мог бы помочь, не отправляя лишних женщин на дообследование. Если вас приглашают на скрининг, не отказывайтесь из-за этого: сам тест по-прежнему важен.",
+    "caveat": "За женщинами не наблюдали годами, и не всем взяли образец ткани; исследователям пришлось статистически это скорректировать. Данные взяты из одного китайского города, и перенос результатов на другие страны остаётся под вопросом."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-78739-8/MediaObjects/41467_2026_78739_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Communications",
+    "link": "https://www.nature.com/articles/s41467-026-78739-8"
+   },
+   "id": "2026-11-30-gebaermutterhals-abstrich-ki-wuhan",
+   "date": "2026-11-30",
+   "category": "gesundheit"
+  },
+  {
+   "id": "2026-11-30-bodenkohlenstoff-binn",
+   "date": "2026-11-30",
+   "published": "2026-07-24",
+   "category": "klima",
+   "countries": [
+    "US"
+   ],
+   "institution": "Cornell University",
+   "maturity": "lab",
+   "source": {
+    "name": "Geoscientific Model Development via Phys.org",
+    "url": "https://phys.org/news/2026-07-soil-carbon-effectively-efficient-ai.html"
+   },
+   "more": [
+    {
+     "name": "DOI 10.5194/gmd-19-6777-2026",
+     "url": "https://doi.org/10.5194/gmd-19-6777-2026"
+    }
+   ],
+   "de": {
+    "title": "Neues KI-Verfahren rechnet Kohlenstoff im Boden mehr als 50-mal schneller aus als bisherige Methoden",
+    "summary": "Im Boden steckt etwa drei Viertel des Kohlenstoffs, der an Land gespeichert ist, und wie schnell Pflanzenreste dort zersetzt werden, entscheidet mit, wie viel davon als Klimagas entweicht. Wie schnell das geht, kann man aber nicht direkt messen, sondern muss es aus Bodenproben und Umweltdaten rückwärts errechnen. Das ist bisher sehr rechenaufwendig. Forschende aus den USA haben ein Programm gebaut, das Wissen über die Abläufe im Boden fest einbaut und zugleich wie eine KI aus Daten lernt. Sie testeten es an fast 26.000 Bodenprofilen aus den gesamten USA. Die Werte, die das Programm für sechs Teilabläufe, etwa den Abbau von Pflanzenresten, herausfand, stimmten gut mit denen einer bewährten, aber viel langsameren Methode überein. Dabei war es mehr als 50-mal schneller.",
+    "why": "Boden ist ein riesiger Kohlenstoffspeicher, und vielerorts wird überlegt, ihn durch andere Landwirtschaft noch zu vergrößern. Dafür muss man verstehen, was im Boden vor sich geht. Ein schnelleres Werkzeug erlaubt, mehr Szenarien durchzuspielen und Landkarten genauer zu machen.",
+    "caveat": "Die Forschenden sprechen selbst von einem ersten Machbarkeitsnachweis. Genauer als die bisherigen Methoden ist das Programm nicht, sondern nur schneller. Getestet wurde es nur mit Daten aus den USA, und ob es wie erhofft auch für andere Abläufe wie Bodenatmung oder Waldwachstum taugt, ist noch nicht gezeigt. Die Zahlen stammen aus der Studie und der Pressemeldung von Phys.org."
+   },
+   "en": {
+    "title": "New AI method calculates soil carbon more than 50 times faster than earlier methods",
+    "summary": "Soil holds about three quarters of the carbon stored on land, and how fast plant remains break down there helps decide how much of it escapes as a climate gas. But that speed cannot be measured directly. It has to be worked out backwards from soil samples and environmental data, which has so far been very demanding on computers. Researchers in the USA built a program that has knowledge of the processes in soil built in, and at the same time learns from data like an AI. They tested it on almost 26,000 soil profiles from across the USA. The values the program found for six sub-processes, such as the breakdown of plant remains, agreed well with those of a proven but much slower method. It was more than 50 times faster.",
+    "why": "Soil is a huge carbon store, and in many places people are considering enlarging it through different farming. For that, you need to understand what goes on in the soil. A faster tool makes it possible to play through more scenarios and to make maps more accurate.",
+    "caveat": "The researchers themselves call it a first proof of principle. The program is not more accurate than earlier methods, only faster. It was tested only with data from the USA, and whether it works as hoped for other processes such as soil respiration or forest growth has not yet been shown. The numbers come from the study and the Phys.org report."
+   },
+   "ru": {
+    "title": "Новый метод ИИ считает углерод в почве более чем в 50 раз быстрее прежних способов",
+    "summary": "В почве хранится около трёх четвертей углерода, накопленного на суше, и от того, как быстро там разлагаются растительные остатки, зависит, сколько его уходит в атмосферу в виде парникового газа. Эту скорость нельзя измерить напрямую: её приходится вычислять в обратную сторону по пробам почвы и данным об окружающей среде, и это требует очень много вычислений. Исследователи из США создали программу, в которую заложены знания о процессах в почве и которая при этом учится на данных, как ИИ. Они проверили её почти на 26 000 профилей почвы со всей территории США. Значения для шести частных процессов, например разложения растительных остатков, хорошо совпали с результатами проверенного, но гораздо более медленного метода. При этом программа работала более чем в 50 раз быстрее.",
+    "why": "Почва — огромное хранилище углерода, и во многих местах думают, как увеличить его за счёт иного земледелия. Для этого нужно понимать, что происходит в почве. Более быстрый инструмент позволяет проигрывать больше сценариев и делать карты точнее.",
+    "caveat": "Сами исследователи называют работу первым доказательством принципа. Программа не точнее прежних методов, а только быстрее. Её проверяли лишь на данных из США, а подойдёт ли она, как надеются, для других процессов, например дыхания почвы или роста леса, пока не показано. Цифры взяты из исследования и сообщения Phys.org."
+   },
+   "image": {
+    "src": "https://gmd.copernicus.org/articles/19/6777/2026/gmd-19-6777-2026-f01-web.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Geoscientific Model Development",
+    "link": "https://gmd.copernicus.org/articles/19/6777/2026/"
+   }
+  },
+  {
+   "published": "2026-10-12",
+   "countries": [
+    "CN",
+    "NL",
+    "US",
+    "SS"
+   ],
+   "institution": "Sun Yat-Sen University; University of Twente; Princeton University; African Parks",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2610.17067"
+   },
+   "more": [],
+   "de": {
+    "title": "KI zählt Antilopen auf Flugzeugfotos und macht rund ein Fünftel weniger Zählfehler als ein gängiges Vergleichsprogramm",
+    "summary": "Große Tierherden in Afrika werden oft aus kleinen Flugzeugen gezählt. Ein Mensch schaut aus dem Fenster, ein weiterer fotografiert, und später muss jemand auf Tausenden Bildern Tiere zählen. Das ist mühsam und fehleranfällig, auch weil sich aufeinanderfolgende Fotos überlappen und dieselben Tiere zweimal auftauchen. Ein internationales Team hat deshalb ein System aus drei Teilen gebaut. Der erste erkennt die Stäbe an den Flugzeugstreben, die den Streifen markieren, in dem gezählt wird. Der zweite findet heraus, welche Bildteile sich überlappen, und zwar ohne GPS-Daten. Der dritte erkennt und zählt die Tiere. Getestet wurde das System mit Flugzeugfotos von vier Antilopenarten aus dem Gebiet der großen Nil-Wanderung im Südsudan. Verglichen mit einem verbreiteten Erkennungsprogramm für Bilder (YOLO11) lag der durchschnittliche Zählfehler um etwa 21 Prozent niedriger.",
+    "why": "Viele Schutzgebiete brauchen verlässliche Tierzahlen, haben aber wenig Personal. Wenn KI die Bildauswertung übernimmt, kann dieselbe Zählung schneller und einheitlicher ausgewertet werden.",
+    "caveat": "Das ist ein Vorabdruck ohne unabhängige Begutachtung. Getestet wurden nur vier Arten in einem einzigen Gebiet und nur gegen ein einziges Vergleichsprogramm. Wie gut das System in Wäldern, bei anderen Tieren oder anderer Kamera-Technik funktioniert, zeigt die Arbeit nicht."
+   },
+   "en": {
+    "title": "AI counts antelope in aircraft photos and makes about a fifth fewer counting errors than a common comparison program",
+    "summary": "Large herds in Africa are often counted from small aircraft. One person looks out of the window, another takes photos, and later someone has to count animals on thousands of images. This is laborious and error-prone, partly because consecutive photos overlap and the same animals appear twice. An international team therefore built a system with three parts. The first recognises the rods on the aircraft struts that mark the strip in which animals are counted. The second works out which parts of the images overlap, without needing GPS data. The third detects and counts the animals. The system was tested on aircraft photos of four antelope species from the Great Nile Migration landscape in South Sudan. Compared with a widely used image detection program (YOLO11), the average counting error was about 21 percent lower.",
+    "why": "Many protected areas need reliable animal numbers but have little staff. If AI takes over the image analysis, the same survey can be evaluated faster and more consistently.",
+    "caveat": "This is a preprint without independent review. Only four species in a single area were tested, and only against one comparison program. How well the system works in forests, with other animals or with different camera technology is not shown."
+   },
+   "ru": {
+    "title": "ИИ считает антилоп на снимках с самолёта и делает примерно на пятую часть меньше ошибок, чем распространённая программа для сравнения",
+    "summary": "Большие стада в Африке часто считают с небольших самолётов. Один человек смотрит в окно, другой фотографирует, а потом кто-то должен пересчитывать животных на тысячах снимков. Это утомительно и чревато ошибками, в том числе потому, что соседние снимки перекрываются и одни и те же животные попадают в кадр дважды. Поэтому международная команда построила систему из трёх частей. Первая находит на стойках самолёта метки-штанги, которые обозначают полосу подсчёта. Вторая определяет, какие части снимков перекрываются, без данных GPS. Третья находит и считает животных. Систему проверили на снимках с самолёта четырёх видов антилоп из района большой нильской миграции в Южном Судане. По сравнению с широко используемой программой распознавания изображений (YOLO11) средняя ошибка подсчёта была примерно на 21 процент ниже.",
+    "why": "Многим заповедникам нужны надёжные данные о численности животных, а людей не хватает. Если анализ снимков берёт на себя ИИ, одну и ту же авиаперепись можно обработать быстрее и единообразнее.",
+    "caveat": "Это препринт без независимой проверки. Испытаны только четыре вида в одном районе и только против одной программы сравнения. Как система работает в лесу, с другими животными или другой камерой, работа не показывает."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tiang_at_Rigueik_in_Zakouma_National_Park_in_Chad.jpg/960px-Tiang_at_Rigueik_in_Zakouma_National_Park_in_Chad.jpg",
+    "kind": "photo",
+    "credit": "Foto: inyathi, CC BY-SA 2.0, Wikimedia Commons (Symbolbild: Tiang-Antilope)",
+    "link": "https://commons.wikimedia.org/wiki/File:Tiang_at_Rigueik_in_Zakouma_National_Park_in_Chad.jpg"
+   },
+   "id": "2026-11-30-antilopen-luftzaehlung",
+   "date": "2026-11-30",
+   "category": "tiere"
+  },
+  {
+   "id": "2026-11-30-albany-hurrikan-test",
+   "date": "2026-11-30",
+   "published": "2026-11-19",
+   "category": "klima",
+   "countries": [
+    "US"
+   ],
+   "institution": "University at Albany (Staatliche Universität New York)",
+   "maturity": "study",
+   "source": {
+    "name": "Geophysical Research Letters via Phys.org",
+    "url": "https://phys.org/news/2026-11-google-ai-hurricane.html"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1029/2026GL123211",
+     "url": "https://doi.org/10.1029/2026GL123211"
+    }
+   ],
+   "de": {
+    "title": "Unabhängiger Test: Googles KI-Wirbelsturmmodell schlägt das US-Modell, unterschätzt aber die stärksten Stürme",
+    "summary": "Wenn ein Unternehmen sagt, sein Wettermodell sei besonders gut, will man wissen, ob andere das bestätigen. Forschende einer US-Universität haben deshalb Googles KI-Modell für Wirbelstürme selbst überprüft. Sie verglichen seine Vorhersagen mit dem, was in 385 Stürmen weltweit zwischen Juni 2022 und Mai 2026 wirklich passierte, und stellten sie neben die offiziellen Vorhersagen der Wetterdienste und andere gängige Programme. Ergebnis: Bei der Sturmstärke war die KI für jede Vorhersage von einem bis zu fünf Tagen im Voraus genauer als das beste Computermodell der US-Wetterbehörde. Ab dem zweiten Tag war sie so gut wie die menschlichen Vorhersagenden. Auch bei plötzlichen, starken Verstärkungen eines Sturms gab sie weniger Fehlalarme als ein führendes Spezialwerkzeug.",
+    "why": "Stürme werden schon heute auch mit KI vorhergesagt, und es ist wichtig, dass unabhängige Fachleute prüfen, wie gut das wirklich klappt. Für Menschen in Sturmgebieten zählt vor allem, dass Warnungen früh und verlässlich kommen.",
+    "caveat": "Die KI unterschätzt die Höchststärke von Stürmen, und zwar umso mehr, je weiter die Vorhersage in die Zukunft reicht. Gerade die gefährlichsten Stürme erwischt sie also nicht gut. Im östlichen Nordpazifik vor der amerikanischen Westküste war sie am schwächsten, im Nordatlantik am besten. Ihre Spannbreite möglicher Verläufe war oft zu eng, sodass die Wirklichkeit häufig daneben lag. Eine neuere Modellversion wurde nicht getestet. Als Datum ist das der Pressemeldung angegeben; das Online-Datum der Studie ließ sich nicht prüfen."
+   },
+   "en": {
+    "title": "Independent test: Google's AI hurricane model beats the US model, but underestimates the strongest storms",
+    "summary": "When a company says its weather model is especially good, you want to know whether others confirm it. So researchers at a US university checked Google's AI model for tropical cyclones themselves. They compared its forecasts with what really happened in 385 storms worldwide between June 2022 and May 2026, and set them next to the official forecasts of the weather services and other common programs. The result: for storm strength, the AI was more accurate at every forecast time from one to five days ahead than the best computer model of the US weather agency. From the second day on, it was as good as the human forecasters. It also gave fewer false alarms than a leading special tool when a storm suddenly strengthens a lot.",
+    "why": "Storms are already being forecast with AI today, and it matters that independent experts check how well this really works. For people in storm regions, what counts most is that warnings come early and reliably.",
+    "caveat": "The AI underestimates the peak strength of storms, and the further ahead the forecast, the more so. So it does not handle the most dangerous storms well. It was weakest in the eastern North Pacific off the American west coast and best in the North Atlantic. Its range of possible outcomes was often too narrow, so reality frequently fell outside it. A newer model version was not tested. The date given is that of the press report; the online date of the study could not be checked."
+   },
+   "ru": {
+    "title": "Независимая проверка: ИИ-модель Google для ураганов лучше американской модели, но занижает самые сильные штормы",
+    "summary": "Когда компания говорит, что её модель погоды особенно хороша, хочется знать, подтверждают ли это другие. Поэтому исследователи одного американского университета сами проверили ИИ-модель Google для тропических циклонов. Они сравнили её прогнозы с тем, что на самом деле происходило в 385 штормах по всему миру с июня 2022 по май 2026 года, и поставили рядом официальные прогнозы метеослужб и другие распространённые программы. Результат: по силе шторма ИИ на любом сроке от одного до пяти суток был точнее лучшей компьютерной модели американской метеослужбы. Со второго дня она была не хуже прогнозистов-людей. Кроме того, при внезапном сильном усилении шторма она давала меньше ложных тревог, чем один из ведущих специальных инструментов.",
+    "why": "Штормы уже сегодня прогнозируют с помощью ИИ, и важно, чтобы независимые специалисты проверяли, насколько хорошо это работает. Жителям штормовых регионов важнее всего, чтобы предупреждения приходили рано и были надёжными.",
+    "caveat": "ИИ занижает максимальную силу штормов, и чем дальше прогноз, тем сильнее. Значит, с самыми опасными штормами он справляется плохо. Слабее всего он был в восточной части Тихого океана у западного побережья Америки, лучше всего — в северной Атлантике. Диапазон возможных вариантов часто был слишком узким, так что реальность нередко оказывалась за его пределами. Более новую версию модели не проверяли. Указана дата сообщения Phys.org; дату публикации исследования в журнале проверить не удалось."
+   },
+   "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/a-photo-of-screens-wit.jpg",
+    "kind": "press",
+    "credit": "Bild: Phys.org / Patrick Dodson, University at Albany",
+    "link": "https://phys.org/news/2026-11-google-ai-hurricane.html"
+   }
+  },
   {
    "published": "2026-10-26",
    "category": "tiere",

@@ -1,0 +1,50 @@
+{
+  "published": "2026-06-02",
+  "category": "mythen",
+  "countries": [
+    "HU"
+  ],
+  "institution": "Semmelweis-Universität",
+  "maturity": "review",
+  "evidence": "meta",
+  "verdict": "partly",
+  "source": {
+    "name": "Sports Medicine - Open",
+    "url": "https://doi.org/10.1186/s40798-026-00986-2"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1186/s40798-026-00986-2",
+      "url": "https://doi.org/10.1186/s40798-026-00986-2"
+    }
+  ],
+  "de": {
+    "myth": "Spazierengehen und Krafttraining halten die Knochen stark.",
+    "title": "Knochen und Training: Nur kräftiges, intensives Training erhöhte ein Knochen-Aufbausignal, Gehen und Krafttraining nicht",
+    "summary": "Man hört oft, dass Bewegung die Knochen stärkt, und Spazierengehen oder Krafttraining gelten als sichere Tipps. Forschende aus Ungarn haben deshalb alle passenden Versuche zusammengetragen, in denen Teilnehmende per Los zu Trainingsprogrammen eingeteilt wurden. Am Ende standen 24 Studien mit zusammen 1.238 gesunden Erwachsenen. Gemessen wurde nicht die Knochendichte, sondern ein Stoff im Blut, der anzeigt, dass der Körper gerade neuen Knochen aufbaut. Bei Ausdauertraining, also zum Beispiel Gehen oder lockerem Joggen, bei Krafttraining und bei gemischtem Training änderte sich dieser Wert im Mittel nicht erkennbar. Nur bei besonders intensivem Training stieg er deutlich an. Die Knochendichte selbst veränderte sich in keiner der Trainingsarten spürbar.",
+    "why": "Bewegung bleibt wichtig für Herz, Muskeln und Gleichgewicht. Für die Knochen ist offenbar die Wucht der Belastung entscheidend, etwa Sprünge, schnelle Richtungswechsel oder Ballspiele. Wer Knochenprobleme hat, sollte intensives Training vorher mit der Ärztin besprechen.",
+    "caveat": "Gemessen wurde nur ein Blutwert, nicht ob Knochen tatsächlich dichter werden oder seltener brechen. Die Sicherheit der Aussage für das intensive Training wird von den Forschenden als mittel bis gering eingestuft. Untersucht wurden gesunde Erwachsene, nicht Menschen mit Osteoporose. Aufhören mit Gehen oder Krafttraining ist daraus nicht abzuleiten."
+  },
+  "en": {
+    "myth": "Walking and weight training keep your bones strong.",
+    "title": "Bones and exercise: only vigorous, high-intensity training raised a bone-building signal, walking and weights did not",
+    "summary": "People often hear that exercise strengthens bones, and walking or weight training are seen as safe bets. Researchers in Hungary therefore gathered all suitable trials in which participants were assigned by lot to training programmes. They ended up with 24 studies covering 1,238 healthy adults in total. They did not measure bone density but a substance in the blood that shows the body is currently building new bone. With endurance training, such as walking or easy jogging, with weight training and with mixed training, this value showed no clear change on average. Only very intense training raised it clearly. Bone density itself did not change noticeably with any type of training.",
+    "why": "Exercise remains important for the heart, muscles and balance. For bones, the force of the load seems to matter, such as jumps, quick changes of direction or ball games. Anyone with bone problems should discuss intense training with a doctor first.",
+    "caveat": "Only one blood value was measured, not whether bones actually become denser or break less often. The researchers rate the certainty for the intense-training result as moderate to low. The people studied were healthy adults, not people with osteoporosis. This is no reason to stop walking or lifting weights."
+  },
+  "ru": {
+    "myth": "Ходьба и силовые тренировки укрепляют кости.",
+    "title": "Кости и тренировки: сигнал роста кости повысили только интенсивные нагрузки, ходьба и силовые тренировки нет",
+    "summary": "Часто говорят, что движение укрепляет кости, а ходьба и силовые тренировки считаются надёжным советом. Исследователи из Венгрии собрали все подходящие опыты, где участников случайным образом распределяли по программам тренировок. В итоге получилось 24 исследования с 1238 здоровыми взрослыми. Измеряли не плотность костей, а вещество в крови, показывающее, что организм сейчас строит новую костную ткань. При выносливостных нагрузках, например ходьбе или лёгком беге, при силовых и при смешанных тренировках этот показатель в среднем заметно не менялся. Только очень интенсивные тренировки явно повышали его. Сама плотность костей не менялась заметно ни при одном виде тренировок.",
+    "why": "Движение по-прежнему важно для сердца, мышц и равновесия. Для костей, похоже, важна резкость нагрузки: прыжки, быстрые смены направления, игры с мячом. Тем, у кого проблемы с костями, интенсивные тренировки стоит заранее обсудить с врачом.",
+    "caveat": "Измерялся только один показатель в крови, а не то, становятся ли кости плотнее и ломаются ли реже. Исследователи оценивают надёжность вывода об интенсивных тренировках как среднюю или низкую. Изучали здоровых взрослых, а не людей с остеопорозом. Бросать ходьбу или силовые тренировки из-за этого не нужно."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs40798-026-00986-2/MediaObjects/40798_2026_986_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Sports Medicine - Open",
+    "link": "https://doi.org/10.1186/s40798-026-00986-2"
+  },
+  "id": "2026-11-30-mythos-knochen-training",
+  "date": "2026-11-30"
+}
