@@ -1,0 +1,40 @@
+{
+  "published": "2026-10-27",
+  "countries": [
+    "SG"
+  ],
+  "institution": "Singapore General Hospital und Duke-NUS Medical School, Singapur",
+  "maturity": "deployed",
+  "source": {
+    "name": "npj Digital Medicine",
+    "url": "https://www.nature.com/articles/s41746-026-03313-x"
+  },
+  "more": [],
+  "de": {
+    "title": "Knochenbrüche auf Röntgenbildern: KI half erfahrenem Fachpersonal in der Notaufnahme nur ein ganz klein wenig",
+    "summary": "Viele Programme, die Knochenbrüche auf Röntgenbildern erkennen sollen, glänzen in Labortests. Wie gut sie im echten Klinikalltag helfen, ist viel seltener untersucht. In einer Notaufnahme in Singapur haben dreizehn Röntgenassistenten drei Monate lang knapp 2.500 Aufnahmen von Knochen und Gelenken beurteilt. Erst schauten sie allein, dann sahen sie, was ein handelsübliches KI-Programm meldete, und legten sich endgültig fest. Ein Radiologe, also ein Facharzt für Bilder, diente als Maßstab. Allein fand die KI nur etwa drei von vier Brüchen, bei schwer erkennbaren Brüchen weniger als die Hälfte. Die Assistenten lagen ohne Hilfe schon bei gut neun von zehn Brüchen richtig. Mit der KI wurden sie nur geringfügig besser: Sie korrigierten elf Fehler und machten einen neuen.",
+    "why": "KI ist kein Ersatz für geübte Augen, kann aber als zweite Meinung ein paar übersehene Fälle auffangen. Für Patienten ist wichtig, dass trotzdem Menschen die Bilder prüfen.",
+    "caveat": "Die Studie lief nur in einer einzigen Notaufnahme und drei Monate lang. Bei fast jeder zehnten Aufnahme lieferte das Programm gar kein oder nur ein unvollständiges Ergebnis. Ob Patienten dadurch gesünder wurden, wurde nicht gemessen."
+  },
+  "en": {
+    "title": "Broken bones on X-rays: AI helped experienced staff in an emergency department only a tiny bit",
+    "summary": "Many programs designed to spot broken bones on X-ray images shine in lab tests. How well they help in everyday hospital work has rarely been studied. In an emergency department in Singapore, thirteen radiographers (specially trained X-ray staff) assessed almost 2,500 bone and joint images over three months. First they looked on their own, then they saw what a commercial AI program reported and made their final call. A radiologist, a doctor specialised in images, served as the reference. On its own, the AI found only about three out of four fractures, and fewer than half of the hard-to-see ones. The radiographers were already right on well over nine out of ten fractures without help. With the AI they improved only slightly: they corrected eleven mistakes and introduced one new one.",
+    "why": "AI is no replacement for trained eyes, but as a second opinion it can catch a few missed cases. For patients it matters that humans still check the images.",
+    "caveat": "The study took place in just one emergency department and lasted three months. For almost one in ten images the program returned no result or an incomplete one. Whether patients ended up healthier was not measured."
+  },
+  "ru": {
+    "title": "Переломы на рентгене: ИИ лишь совсем немного помог опытным сотрудникам приёмного отделения",
+    "summary": "Многие программы для поиска переломов на рентгеновских снимках блестяще показывают себя в лабораторных тестах. Как они помогают в повседневной работе больницы, изучено гораздо реже. В приёмном отделении в Сингапуре тринадцать рентгенолаборантов (специально обученных сотрудников) в течение трёх месяцев оценивали почти 2500 снимков костей и суставов. Сначала они смотрели сами, затем видели, что сообщила коммерческая программа с ИИ, и принимали окончательное решение. Эталоном служил радиолог, то есть врач, специализирующийся на снимках. Сам по себе ИИ находил лишь около трёх переломов из четырёх, а среди трудноразличимых меньше половины. Лаборанты без помощи уже правильно определяли заметно больше девяти переломов из десяти. С ИИ они улучшились лишь незначительно: исправили одиннадцать ошибок и допустили одну новую.",
+    "why": "ИИ не заменяет опытный глаз, но как второе мнение может уловить несколько пропущенных случаев. Для пациентов важно, что снимки по-прежнему проверяют люди.",
+    "caveat": "Исследование прошло лишь в одном приёмном отделении и длилось три месяца. Почти в каждом десятом случае программа не выдала результата или выдала неполный. Стали ли пациенты здоровее, не измеряли."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03313-x/MediaObjects/41746_2026_3313_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+    "link": "https://www.nature.com/articles/s41746-026-03313-x"
+  },
+  "id": "2026-11-30-roentgen-frakturen-radiographer",
+  "date": "2026-11-30",
+  "category": "gesundheit"
+}

@@ -1,0 +1,40 @@
+{
+  "published": "2026-11-23",
+  "countries": [
+    "US"
+  ],
+  "institution": "Brigham and Women's Hospital und Massachusetts General Hospital, Harvard Medical School",
+  "maturity": "study",
+  "source": {
+    "name": "npj Digital Medicine",
+    "url": "https://www.nature.com/articles/s41746-026-03441-4"
+  },
+  "more": [],
+  "de": {
+    "title": "KI schätzt aus Befunden von Bauchspeicheldrüsen-Zysten, wer später Krebs bekommt, deutlich besser als die bisherigen Leitlinien",
+    "summary": "Viele Menschen haben kleine mit Flüssigkeit gefüllte Hohlräume in der Bauchspeicheldrüse, sogenannte Zysten. Meist sind sie harmlos, manche sind aber Vorstufen von Bauchspeicheldrüsenkrebs. Ärzte müssen also abwägen, wen sie engmaschig kontrollieren und wen sie in Ruhe lassen können, und die gängigen Regeln dafür sind kompliziert und nicht besonders treffsicher. Forschende aus den USA haben ein Computerprogramm darauf trainiert, die Texte der Befunde aus CT- und MRT-Untersuchungen (Schichtbildern des Körpers) zusammen mit weiteren Patientendaten zu lesen. Dafür nutzten sie Daten von knapp 8.700 Patientinnen und Patienten aus 13 Jahren, von denen etwa jeder Sechzigste später tatsächlich Krebs bekam. Das Programm sagte das Krebsrisiko für die nächsten ein bis fünf Jahre deutlich besser voraus als die bisherigen Leitlinien. Bei Untersuchungen im letzten Jahr vor der Krebsdiagnose erkannte es in 82 von 100 Fällen ein Risiko, die Radiologen in der Praxis in gut 51 von 100.",
+    "why": "Wer eine Zyste an der Bauchspeicheldrüse hat, wird oft über Jahre kontrolliert. Solche Programme könnten künftig helfen, die Kontrollen gezielter auf die Menschen zu richten, die sie wirklich brauchen. Für dich ändert sich heute noch nichts.",
+    "caveat": "Die Forschenden haben nur rückblickend alte Daten aus einem Krankenhausverbund ausgewertet. Ob das Programm in anderen Kliniken genauso gut funktioniert und ob Patienten dadurch bessere Behandlungen bekommen, wurde nicht geprüft. Weil Krebs in dieser Gruppe selten ist, ist ein Teil der Warnungen zwangsläufig falscher Alarm."
+  },
+  "en": {
+    "title": "AI estimates from pancreatic cyst reports who will later develop cancer, clearly better than current guidelines",
+    "summary": "Many people have small fluid-filled pockets in the pancreas, called cysts. Most are harmless, but some are precursors of pancreatic cancer. Doctors therefore have to decide who needs close follow-up and who can be left alone, and the usual rules for this are complicated and not very accurate. Researchers in the USA trained a computer program to read the written reports of CT and MRI scans (cross-section pictures of the body) together with other patient data. They used data from almost 8,700 patients over 13 years, of whom roughly one in sixty later developed cancer. The program predicted cancer risk over the next one to five years clearly better than the existing guidelines. For scans taken in the last year before the cancer diagnosis, it flagged a risk in 82 of 100 cases, while radiologists in routine practice did so in a little over 51 of 100.",
+    "why": "People with a cyst in the pancreas are often monitored for years. Programs like this could help focus check-ups on those who really need them. Nothing changes for you today.",
+    "caveat": "The researchers only looked back at old data from one hospital network. They did not test whether the program works as well in other hospitals or whether patients get better treatment because of it. Because cancer is rare in this group, some of the warnings are bound to be false alarms."
+  },
+  "ru": {
+    "title": "ИИ по описаниям кист поджелудочной железы оценивает, у кого позже разовьётся рак, заметно лучше нынешних рекомендаций",
+    "summary": "У многих людей в поджелудочной железе есть небольшие полости с жидкостью, кисты. Чаще всего они безвредны, но некоторые являются предстадией рака поджелудочной железы. Поэтому врачам приходится решать, за кем наблюдать пристально, а кого можно не беспокоить, и принятые для этого правила сложны и не очень точны. Исследователи из США обучили компьютерную программу читать тексты заключений по КТ и МРТ (послойным снимкам тела) вместе с другими данными пациентов. Они использовали данные почти 8700 пациентов за 13 лет, примерно у каждого шестидесятого из которых позже действительно развился рак. Программа предсказывала риск рака на один-пять лет вперёд заметно лучше действующих рекомендаций. По снимкам за последний год до постановки диагноза она отметила риск в 82 случаях из 100, а радиологи в обычной практике чуть больше чем в 51 из 100.",
+    "why": "Людей с кистой поджелудочной железы часто наблюдают годами. Такие программы могли бы помочь направлять проверки на тех, кому они действительно нужны. Для вас сегодня ничего не меняется.",
+    "caveat": "Исследователи лишь оглянулись назад на старые данные одной сети больниц. Они не проверяли, так же ли хорошо программа работает в других клиниках и получают ли пациенты из-за неё лучшее лечение. Поскольку в этой группе рак редок, часть тревожных сигналов неизбежно окажется ложной."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03441-4/MediaObjects/41746_2026_3441_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+    "link": "https://www.nature.com/articles/s41746-026-03441-4"
+  },
+  "id": "2026-11-30-pankreaszysten-risiko",
+  "date": "2026-11-30",
+  "category": "gesundheit"
+}

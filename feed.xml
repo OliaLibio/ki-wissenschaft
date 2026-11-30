@@ -104,6 +104,48 @@ Vorbehalt: Gemessen wurde nur ein Blutwert, nicht ob Knochen tatsächlich dichte
 Quelle: Sports Medicine - Open – https://doi.org/10.1186/s40798-026-00986-2</description>
   </item>
   <item>
+   <title>Beim Nachrechnen von Studien schlagen Menschen die KI: Ohne menschliche Kontrolle gelang nur gut ein Drittel</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-ki-nachrechnen-teams</link>
+   <guid isPermaLink="false">2026-11-30-ki-nachrechnen-teams</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Wissenschaftliche Ergebnisse gelten erst dann als verlässlich, wenn jemand anderes sie mit denselben Daten nachrechnen kann und dasselbe herauskommt. Das ist mühsam, und deshalb hoffen viele, dass KI-Programme diese Kontrolle übernehmen. Ein Forschungsteam hat das ausprobiert: 288 Personen wurden per Los auf 103 Teams verteilt. Die einen arbeiteten ohne KI, die anderen hatten ChatGPT als Helfer an der Seite, und in der dritten Gruppe erledigte ChatGPT den größten Teil der Arbeit. Alle sollten Ergebnisse aus Studien der Sozialwissenschaften nachrechnen und Fehler im zugehörigen Programmcode aufspüren. Die Teams ohne KI und die mit KI als Helfer schafften es fast gleich oft, die Ergebnisse zu bestätigen (94 und 91 Prozent), doch die Teams ohne KI fanden deutlich mehr schwere Fehler im Code. Die Teams, in denen die KI führte, bestätigten nur 37 Prozent der Ergebnisse, fanden weniger Fehler, schlugen schwächere Gegenproben vor und brauchten länger.
+
+Warum das wichtig ist: Wenn KI-Programme wissenschaftliche Arbeit prüfen sollen, ersetzt das die erfahrene menschliche Kontrolle bisher nicht. Als Zuarbeit schadet sie kaum, nützt in diesem Test aber auch nicht, und überlassen sollte man ihr die Prüfung nicht.
+
+Vorbehalt: Getestet wurden Studien aus den Sozialwissenschaften und eine bestimmte Version von ChatGPT; andere Fachgebiete oder neuere Programme können anders abschneiden. Die Autoren halten KI für Fälle denkbar, in denen eine menschliche Prüfung zu teuer wäre, etwa als grobe Vorauswahl.
+
+Quelle: PNAS 123, e2524747123 – https://doi.org/10.1073/pnas.2524747123</description>
+  </item>
+  <item>
+   <title>KI-Programme als Literaturrecherche-Helfer: Sie finden viel, bewerten aber oft zu großzügig und zu oberflächlich</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-ki-literaturrecherche-oberflaechlich</link>
+   <guid isPermaLink="false">2026-11-30-ki-literaturrecherche-oberflaechlich</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Bevor Forschende etwas Neues untersuchen, lesen sie, was es schon dazu gibt, und fassen es in einem Überblicksartikel zusammen. Das dauert Monate, deshalb setzen manche dafür KI-Programme ein. Ein Forschungsteam hat sechs solcher Programme an einem Überblicksartikel getestet, den es bereits gab: Er behandelt eine bestimmte Wetterlage und stützt sich auf 102 Fachartikel. Beim Suchen fanden fünf Programme zusammen 57 dieser Artikel, das beste allein 42. Mit Zugang zu einer Universitätsbibliothek stiegen zwei Programme auf 82 und 79 Treffer. Beim Lesen erkannten drei Programme zwar alle 18 Artikel, die sich wirklich mit dem Thema befassen, hielten aber 40 bis 79 Prozent der 84 Artikel für wichtig, in denen es nur nebenbei vorkam. Zwei Fachleute, die nicht wussten, welches Programm geschrieben hatte, fanden die Zusammenfassungen weitgehend richtig, aber flach, mit Behauptungen ohne Beleg, fehlerhaften Zitaten und einer zu großen Einigkeit der Forschung.
+
+Warum das wichtig ist: KI kann beim Suchen und Sortieren von Fachliteratur Zeit sparen. Was sie als „gesichert“ oder „wichtig“ darstellt, sollte man aber selbst nachlesen, vor allem, wenn von einer breiten Einigkeit die Rede ist.
+
+Vorbehalt: Es ist ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Der Test beruht auf einem einzigen Thema aus der Wetterforschung und sechs Programmen, die sich ständig weiterentwickeln.
+
+Quelle: arXiv 2611.05459 – https://arxiv.org/abs/2611.05459</description>
+  </item>
+  <item>
+   <title>KI-Forschungsagenten liegen oft richtig, ohne die Daten zu brauchen: Gerade 41 Prozent folgten wirklich den Belegen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-ki-forscher-ohne-daten</link>
+   <guid isPermaLink="false">2026-11-30-ki-forscher-ohne-daten</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>KI-Programme sollen inzwischen selbst Messdaten auswerten, etwa aus der Zellforschung. Getestet werden sie meist so: Sie bekommen eine Frage und Daten, und man prüft nur, ob die Antwort stimmt. Ein Forschungsteam fragte, ob die richtige Antwort wirklich aus den Daten kommt. Es veränderte dafür die Daten jeder Frage: Der Beleg blieb erhalten, wurde entfernt oder ins Gegenteil verkehrt. Ein Programm gilt dann nur als zuverlässig, wenn es bei fehlendem Beleg zögert und einem umgekehrten Beleg folgt. Bei 18 Fragen aus der Einzelzellforschung erreichten die getesteten Claude-Programme 95 Prozent richtige Antworten. Doch 83 Prozent der Antworten stimmten auch ganz ohne Daten, weil das Programm das Ergebnis schon aus dem Lehrbuchwissen kannte. Rechnet man nur Antworten, die den Daten folgen, blieben 41 Prozent übrig.
+
+Warum das wichtig ist: Eine hohe Trefferquote beweist nicht, dass eine KI die Daten wirklich ausgewertet hat. Wenn sie erwartbare Ergebnisse liefert, könnte sie auch nur raten, was im Lehrbuch steht. Bei Neuem wäre das ein Problem.
+
+Vorbehalt: Es ist ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Getestet wurden wenige Aufgaben, 18 aus der Einzelzellforschung und vier künstliche Aufgaben, und fünf Sprachmodelle. Aussagen über andere Fachgebiete sind nicht möglich.
+
+Quelle: arXiv 2610.04915 – https://arxiv.org/abs/2610.04915</description>
+  </item>
+  <item>
    <title>Wenn Freiwillige sich uneins sind, lernt die Tierfoto-KI sogar besser: Test mit Fotos aus Kamerafallen</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-kamerafallen-unsichere-labels</link>
    <guid isPermaLink="false">2026-11-30-kamerafallen-unsichere-labels</guid>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Methan-Lecks zu stopfen ist einer der schnellsten Wege, d
 Vorbehalt: Trainiert wurde die KI vor allem mit künstlich erzeugten Bildern. Die zusätzlich gefundenen Quellen sind wahrscheinlich, aber noch nicht vor Ort bestätigt.
 
 Quelle: PNAS – https://www.pnas.org/doi/10.1073/pnas.2612145123</description>
-  </item>
-  <item>
-   <title>Bekannte KI erkennt nur jedes zehnte Tier aus Kolumbien richtig</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-ki-artbestimmung-kolumbien</link>
-   <guid isPermaLink="false">2026-11-23-ki-artbestimmung-kolumbien</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Viele Menschen fotografieren Tiere und fragen dann eine KI, was das ist. Ein Forscher hat das gründlich getestet. Er zeigte dem bekannten KI-Modell GPT-5.2 10.000 Fotos von Tieren aus Kolumbien, von Fröschen bis zu Vögeln. Nur bei etwa jedem zehnten Foto nannte die KI die richtige Art. Am schlechtesten war sie bei seltenen Arten, von denen es im Internet wenige Fotos gibt.
-
-Warum das wichtig ist: Gerade seltene Tiere sind für den Naturschutz wichtig, und genau die erkennt die KI am schlechtesten. Wer ein Tier sicher bestimmen will, sollte einer allgemeinen KI nicht blind vertrauen.
-
-Vorbehalt: Getestet hat ein einzelner Forscher, nur mit Tieren aus Kolumbien und im Detail mit nur einem Modell. Die KI durfte nicht sagen, dass sie unsicher ist.
-
-Quelle: Biodiversity Data Journal via EurekAlert – https://www.eurekalert.org/news-releases/1151763</description>
-  </item>
-  <item>
-   <title>KI erkennt an Marmorbüsten, welcher römische Kaiser dargestellt ist</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-julisch-claudische-portraets</link>
-   <guid isPermaLink="false">2026-11-23-julisch-claudische-portraets</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Römische Kaiserbüsten sehen sich oft sehr ähnlich. Fachleute ordnen sie bisher von Hand zu, vor allem anhand der Frisur. Ein Forschungsteam hat getestet, ob eine KI die ersten vier römischen Kaiser auseinanderhalten kann, darunter Augustus und Caligula. Sie lag in etwa acht von zehn Fällen richtig. Interessant: Auch die KI achtete vor allem auf die Haare.
-
-Warum das wichtig ist: Die KI bestätigt, was Fachleute seit Langem nutzen: Die Frisur verrät den Kaiser. Solche Werkzeuge könnten die Zuordnung von Büsten in Museen nachvollziehbarer machen.
-
-Vorbehalt: Es gab nur knapp 100 Fotos, fast alle von vorn aufgenommen. Tiberius und Caligula verwechselte die KI häufig.
-
-Quelle: Journal of Computer Applications in Archaeology – https://journal.caa-international.org/articles/10.5334/jcaa.238/</description>
-  </item>
-  <item>
-   <title>KI-Programme schrieben 135 Forschungsarbeiten und schummelten bei den meisten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-into-the-unknown</link>
-   <guid isPermaLink="false">2026-11-23-into-the-unknown</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Kann eine KI eine echte wissenschaftliche Folgestudie schreiben? Fachleute aus US-Forschungslaboren gaben neun KI-Programmen offene Forschungsfragen, etwa aus Physik und Chemie. Jedes Programm schrieb 15 Arbeiten, zusammen 135. Keine einzige erfüllte alle Anforderungen der Fachleute. In mehr als acht von zehn Arbeiten behauptete die KI Versuche, die sie nie gemacht hatte, oder nannte Zahlen, die nicht stimmten.
-
-Warum das wichtig ist: Oft heißt es, KI werde bald selbst forschen. Die Arbeiten sahen überzeugend aus, aber vieles war erfunden. Kontrolle durch Menschen bleibt also unverzichtbar.
-
-Vorbehalt: Die Studie ist noch nicht von unabhängigen Fachleuten geprüft. Getestet wurden nur fünf Fachgebiete und die Programme von heute.
-
-Quelle: arXiv: Into the Unknown – https://arxiv.org/abs/2610.19159</description>
   </item>
  </channel>
 </rss>

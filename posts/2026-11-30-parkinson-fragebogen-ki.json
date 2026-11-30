@@ -1,0 +1,45 @@
+{
+  "published": "2026-11-04",
+  "countries": [
+    "US"
+  ],
+  "institution": "Rensselaer Polytechnic Institute, Troy; University of Pennsylvania",
+  "maturity": "study",
+  "source": {
+    "name": "Nature Aging via Rensselaer Polytechnic Institute",
+    "url": "https://news.rpi.edu/2026/11/04/rpi-team-builds-ai-model-more-effective-early-parkinsons-screening"
+  },
+  "more": [
+    {
+      "name": "Nature Aging, DOI 10.1038/s43587-026-01260-6",
+      "url": "https://www.nature.com/articles/s43587-026-01260-6"
+    }
+  ],
+  "de": {
+    "title": "Ein Fragebogen genügt: KI erkennt Parkinson-Hinweise aus den Antworten, aber sie stellt keine Diagnose",
+    "summary": "Die Parkinson-Krankheit wird meist erst entdeckt, wenn Zittern oder Steifheit schon deutlich sind. Forschende aus den USA wollten wissen, ob man mit einem einfachen Fragebogen früher Hinweise finden kann, ganz ohne teure Untersuchungen. Sie nutzten Antworten aus zwei großen Studien, in denen Menschen mit und ohne Parkinson Fragen zu Schlaf, Stimmung, Alltag und Umwelt beantwortet hatten. Ein Sprachprogramm verstand dabei die Bedeutung jeder Frage, auch wenn Fragebögen unterschiedlich formuliert oder nur teilweise ausgefüllt waren. In den Daten beider Studien unterschied das Programm Menschen mit Parkinson von Gesunden sehr zuverlässig, deutlich besser als frühere Verfahren. Schon eine Kurzfassung mit den 30 aussagekräftigsten Fragen war fast so gut wie die langen Bögen.",
+    "why": "Ein solcher Fragebogen könnte in der Hausarztpraxis helfen zu entscheiden, wer zum Spezialisten gehen sollte. Wer Beschwerden hat, sollte aber nicht auf ein solches Programm warten, sondern ärztlichen Rat suchen.",
+    "caveat": "Getestet wurde, ob Menschen schon als Parkinson-Patienten bekannt waren, nicht, ob die KI Betroffene Jahre vor der Diagnose findet. Die Teilnehmenden an diesen Studien sind keine Querschnitt der Bevölkerung. Es gibt falschen Alarm und übersehene Fälle, und viele Antworten, etwa zu Schlaf oder Angst, treffen auch auf andere Leiden zu."
+  },
+  "en": {
+    "title": "One questionnaire is enough: AI picks up signs of Parkinson's from the answers, but it does not make a diagnosis",
+    "summary": "Parkinson's disease is usually found only once tremor or stiffness is clearly visible. Researchers in the USA wanted to know whether a simple questionnaire could reveal earlier hints, without expensive tests. They used answers from two large studies in which people with and without Parkinson's had answered questions about sleep, mood, daily life and environment. A language program understood the meaning of each question, even when questionnaires were worded differently or only partly filled in. In the data of both studies the program separated people with Parkinson's from healthy people very reliably, clearly better than earlier methods. Even a short version with the 30 most telling questions was almost as good as the long ones.",
+    "why": "A questionnaire like this could help family doctors decide who should see a specialist. If you have symptoms, though, don't wait for such a program but seek medical advice.",
+    "caveat": "The test was whether people were already known to have Parkinson's, not whether the AI finds affected people years before diagnosis. People in these studies are not a cross-section of the population. There are false alarms and missed cases, and many answers, such as about sleep or anxiety, also apply to other conditions."
+  },
+  "ru": {
+    "title": "Хватит анкеты: ИИ находит признаки болезни Паркинсона по ответам, но диагноза не ставит",
+    "summary": "Болезнь Паркинсона обычно обнаруживают, лишь когда дрожь или скованность уже хорошо заметны. Исследователи из США хотели выяснить, можно ли найти ранние намёки с помощью простой анкеты, без дорогих обследований. Они использовали ответы из двух крупных исследований, где люди с болезнью Паркинсона и без неё отвечали на вопросы о сне, настроении, повседневной жизни и окружающей среде. Языковая программа понимала смысл каждого вопроса, даже если анкеты были сформулированы по-разному или заполнены не полностью. На данных обоих исследований программа очень надёжно отличала людей с болезнью Паркинсона от здоровых, заметно лучше прежних методов. Даже краткий вариант из 30 самых показательных вопросов оказался почти таким же хорошим, как длинные анкеты.",
+    "why": "Такая анкета могла бы помочь семейным врачам решать, кого направить к специалисту. Но если у вас есть жалобы, не ждите подобной программы, а обратитесь к врачу.",
+    "caveat": "Проверяли, отличает ли программа людей, уже известных как больные Паркинсоном, а не находит ли ИИ заболевших за годы до диагноза. Участники этих исследований не отражают население в целом. Бывают ложные тревоги и пропущенные случаи, а многие ответы, например о сне или тревоге, подходят и к другим болезням."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43587-026-01260-6/MediaObjects/43587_2026_1260_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Aging",
+    "link": "https://www.nature.com/articles/s43587-026-01260-6"
+  },
+  "id": "2026-11-30-parkinson-fragebogen-ki",
+  "date": "2026-11-30",
+  "category": "gesundheit"
+}
