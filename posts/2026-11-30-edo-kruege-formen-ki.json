@@ -1,0 +1,45 @@
+{
+  "published": "2026-08-19",
+  "category": "archaeologie",
+  "countries": [
+    "JP"
+  ],
+  "institution": "Institute of Science Tokyo",
+  "maturity": "study",
+  "source": {
+    "name": "Open Archaeology",
+    "url": "https://doi.org/10.1515/opar-2025-0083"
+  },
+  "more": [
+    {
+      "name": "Institute of Science Tokyo (Pressemitteilung)",
+      "url": "https://admissions.isct.ac.jp/en/news/efap5x5vudz7"
+    }
+  ],
+  "de": {
+    "title": "Computer vergleicht die Form von 243 japanischen Riesenkrügen und zeigt: Sie wurden im Lauf der Zeit immer einheitlicher",
+    "summary": "In Japan wurden in der Edo-Zeit, also zwischen 1603 und 1868, große Steinzeugkrüge hergestellt. Man bewahrte darin Wasser, Sojasoße und sogar Dünger auf, manche dienten aber auch als Gefäße für Bestattungen. Bisher vermutete man nur, dass diese Krüge mit der Zeit immer gleichförmiger wurden, etwa weil die Töpfereien größer wurden und mehr Menschen und Händler beliefern mussten. Ein Forscher aus Japan wollte das erstmals nachmessen. Er nahm die Umrisse von 243 Krügen aus Töpferei- und Grabfundstellen im Südwesten des Landes und ließ den Computer die Form jedes Umrisses in Zahlen fassen. Ein lernendes Programm, das aus Beispielen Muster erkennt (ein sogenannter Random Forest), sortierte die Krüge anschließend in Zeitabschnitte, auch solche, deren Alter nicht sicher bekannt war. Das Ergebnis: Krüge aus dem frühen 17. Jahrhundert sahen noch sehr verschieden aus, im 18. Jahrhundert wurden sie deutlich einheitlicher. Außerdem unterschieden sich Krüge aus Töpfereien von denen aus Gräbern: Die aus den Töpfereien hatten breite Schultern und einen ausgestellten Rand, die aus den Gräbern waren höher, schmaler und geschlossener.",
+    "why": "Alltagsgegenstände wie Vorratskrüge erzählen oft mehr über das Leben früherer Menschen als Prunkstücke. Die Studie zeigt, dass sich solche Veränderungen nicht nur erahnen, sondern messen lassen, und dass ein Computer dabei helfen kann, undatierte Scherben und Gefäße grob einzuordnen.",
+    "caveat": "Es sind nur Krüge aus zwei Regionen im Südwesten Japans, und der Autor nennt seine Arbeit selbst eine erste, erkundende Studie. Die Verbindung zu großen historischen Ereignissen, etwa dem damaligen Handelsverbot Chinas für Schiffe, ist eine Deutung, kein Beweis. In der Pressemitteilung steht nicht, wie oft das Programm die Zeitabschnitte richtig getroffen hat."
+  },
+  "en": {
+    "title": "Computer compares the shape of 243 Japanese giant jars and shows they became more and more alike over time",
+    "summary": "In Japan's Edo period, between 1603 and 1868, large stoneware jars were made to hold water, soy sauce and even fertiliser, and some were used as containers for burials. Until now, scholars only suspected that these jars became more uniform over time, perhaps because workshops grew and had to supply more people and traders. A researcher from Japan set out to measure this for the first time. He took the outlines of 243 jars from pottery workshops and burial sites in the south-west of the country and had a computer turn the shape of each outline into numbers. A learning program that picks up patterns from examples (called a random forest) then sorted the jars into time periods, including jars whose age was not securely known. The result: jars from the early 17th century still looked very different from one another, while those from the 18th century were much more alike. Jars from workshops also differed from jars from graves: the workshop jars had broad shoulders and a flared rim, while the grave jars were taller, narrower and more closed.",
+    "why": "Everyday objects like storage jars often say more about how people lived than showpieces do. The study shows that such changes can be measured and not just guessed, and that a computer can help to roughly place undated pots and fragments in time.",
+    "caveat": "These are only jars from two regions in south-west Japan, and the author himself calls the work a first, exploratory study. Linking the trend to big historical events, such as the Chinese ban on sea trade at the time, is an interpretation, not proof. The press release does not say how often the program placed the jars in the right time period."
+  },
+  "ru": {
+    "title": "Компьютер сравнил форму 243 японских больших кувшинов и показал: со временем они становились всё более одинаковыми",
+    "summary": "В Японии в эпоху Эдо, между 1603 и 1868 годами, делали большие керамические кувшины. В них хранили воду, соевый соус и даже удобрения, а некоторые служили сосудами для захоронений. До сих пор учёные лишь предполагали, что со временем такие кувшины становились всё более однотипными, например потому, что мастерские росли и должны были снабжать больше людей и торговцев. Японский исследователь решил впервые это измерить. Он взял контуры 243 кувшинов из гончарных мастерских и мест захоронений на юго-западе страны, и компьютер записал форму каждого контура в виде чисел. Затем обучающаяся программа, которая находит закономерности по примерам (так называемый случайный лес), разложила кувшины по периодам времени, в том числе те, чей возраст точно не известен. Результат: кувшины начала XVII века ещё сильно различались, а в XVIII веке стали заметно более похожими. Кувшины из мастерских отличались и от кувшинов из могил: у мастерских были широкие плечи и отогнутый край, а у могильных кувшины были выше, уже и более закрытыми.",
+    "why": "Бытовые вещи вроде кувшинов для запасов нередко рассказывают о жизни людей больше, чем парадные предметы. Исследование показывает, что такие перемены можно не только угадывать, но и измерять, и что компьютер может помочь грубо определить время недатированных сосудов и черепков.",
+    "caveat": "Это кувшины лишь из двух регионов на юго-западе Японии, и сам автор называет работу первым, поисковым исследованием. Связь с большими историческими событиями, например с тогдашним китайским запретом морской торговли, является толкованием, а не доказательством. В пресс-релизе не сказано, как часто программа правильно определяла период."
+  },
+  "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/uncovering-the-evoluti.jpg",
+    "kind": "press",
+    "credit": "Bild: Institute of Science Tokyo (via Phys.org)",
+    "link": "https://phys.org/news/2026-08-uncovering-evolution-edo-period-japanese.html"
+  },
+  "id": "2026-11-30-edo-kruege-formen-ki",
+  "date": "2026-11-30"
+}

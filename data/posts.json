@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T05:10:26Z",
- "count": 125,
+ "generated": "2026-11-30T05:10:42Z",
+ "count": 124,
  "posts": [
   {
    "id": "2026-11-30-zooplankton-nordsee-prognose",
@@ -95,51 +95,6 @@
    "id": "2026-11-30-wal-gesang-rhythmus",
    "date": "2026-11-30",
    "category": "tiere"
-  },
-  {
-   "published": "2026-04-27",
-   "category": "archaeologie",
-   "countries": [
-    "US"
-   ],
-   "institution": "US-Forschende (Kisatchie National Forest, Louisiana)",
-   "maturity": "study",
-   "source": {
-    "name": "Advances in Archaeological Practice",
-    "url": "https://doi.org/10.1017/aap.2025.10130"
-   },
-   "more": [
-    {
-     "name": "Archaeology Magazine (Bericht)",
-     "url": "https://archaeologymag.com/2026/08/ai-trained-on-simulated-sites-finds-unknown-features/"
-    }
-   ],
-   "de": {
-    "title": "KI sucht nach Teeröfen im Wald und findet etwas anderes: Mit künstlichen Übungsbeispielen trainiert, aber mit vielen Fehlalarmen",
-    "summary": "In einem Nationalforst in Louisiana (USA) fielen auf Laserscans des Geländes zwölf runde Strukturen auf, die an alte Teeröfen erinnerten, in denen früher aus Kiefernholz Teer gewonnen wurde. Das Problem: Um ein Computerprogramm zum Erkennen solcher Strukturen zu trainieren, braucht man viele Beispiele, und es gab nur zwölf. Forschende aus den USA setzten deshalb am Computer künstlich erzeugte Ofenformen in echte Geländescans ein und trainierten damit ein Bilderkennungsprogramm. Das beste Modell fand alle zwölf Strukturen wieder und dazu elf weitere Kandidaten. Aber es schlug auch sehr oft falschen Alarm, bei über 680 Treffern. Dann gingen die Forschenden ins Gelände, schauten sich elf Stellen an und bohrten an zwei davon. Es gab keine Spuren von Holzkohle oder verkohltem Kiefernholz, wie man sie bei Teeröfen erwarten würde. Die Strukturen liegen in der Nähe eines früheren Truppenübungsplatzes und stammen wahrscheinlich aus dessen Nutzung, vielleicht von Geschützstellungen.",
-    "why": "Das Beispiel zeigt, wie KI Archäologen die Suche in großen Waldgebieten erleichtern kann, selbst wenn es kaum echte Beispiele gibt. Es zeigt aber auch, dass am Ende jemand vor Ort nachsehen muss: Die KI hat die Formen gefunden, gedeutet haben sie Menschen.",
-    "caveat": "Das Programm fand die gesuchten Formen, aber bei weitem nicht alles, was es markierte, war echt: Das beste Modell hatte hunderte Fehlalarme, etwa durch Wasserbecken, Entwässerungsgräben oder natürliche Hügel. Außerdem erwiesen sich die Strukturen gar nicht als Teeröfen. Die Studie ist schon im April erschienen, also über sieben Monate alt."
-   },
-   "en": {
-    "title": "AI searches a forest for tar kilns and finds something else: trained on artificial practice examples, but with many false alarms",
-    "summary": "In a national forest in Louisiana (USA), laser scans of the terrain showed twelve round structures that looked like old tar kilns, in which tar used to be made from pine wood. The problem: training a computer program to spot such structures takes many examples, and there were only twelve. Researchers from the US therefore placed computer-generated kiln shapes into real terrain scans and used them to train an image-recognition program. The best model found all twelve structures again, plus eleven more candidates. But it also raised a false alarm very often, with over 680 hits that were wrong. The researchers then went into the field, looked at eleven spots and drilled at two of them. There were no traces of charcoal or charred pine wood, as would be expected at tar kilns. The structures lie near a former military training ground and most likely date from its use, perhaps from gun positions.",
-    "why": "The example shows how AI can make it easier for archaeologists to search large forests, even when real examples are scarce. It also shows that in the end someone has to check on the ground: the AI found the shapes, but people interpreted them.",
-    "caveat": "The program found the shapes it was looking for, but far from everything it marked was real: the best model had hundreds of false alarms, for example from water basins, drainage ditches or natural mounds. And the structures turned out not to be tar kilns at all. The study appeared in April, so it is more than seven months old."
-   },
-   "ru": {
-    "title": "ИИ ищет в лесу смоляные печи и находит нечто другое: обучен на искусственных примерах, но даёт много ложных тревог",
-    "summary": "В национальном лесу в Луизиане (США) на лазерных снимках местности заметили двенадцать круглых структур, похожих на старые смолокурные печи, где раньше из сосны получали смолу. Проблема в том, что для обучения компьютерной программы распознавать такие структуры нужно много примеров, а их было только двенадцать. Поэтому американские исследователи вставили созданные на компьютере формы печей в настоящие снимки местности и обучили на них программу распознавания изображений. Лучшая модель снова нашла все двенадцать структур и ещё одиннадцать кандидатов. Но она очень часто давала и ложные тревоги, более 680 неверных срабатываний. Затем исследователи пошли на местность, осмотрели одиннадцать мест и в двух пробурили грунт. Следов древесного угля или обугленной сосны, которые ожидаются у смолокурных печей, не нашлось. Структуры лежат рядом с бывшим военным полигоном и, вероятно, связаны с его использованием, возможно, это огневые позиции орудий.",
-    "why": "Пример показывает, как ИИ может облегчить археологам поиск в больших лесах, даже когда настоящих примеров мало. Но он показывает и то, что в конце кто-то должен проверить на месте: формы нашёл ИИ, а истолковали их люди.",
-    "caveat": "Программа нашла искомые формы, но далеко не всё, что она отметила, было настоящим: у лучшей модели были сотни ложных тревог, например из-за водоёмов, дренажных канав или естественных холмов. К тому же структуры оказались вовсе не смолокурными печами. Исследование вышло в апреле, то есть ему больше семи месяцев."
-   },
-   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kisatchie_National_Forest%2C_Evangeline_Camp_01.jpg/960px-Kisatchie_National_Forest%2C_Evangeline_Camp_01.jpg",
-    "kind": "photo",
-    "credit": "Foto: Ktkvtsh, CC BY 4.0, Wikimedia Commons",
-    "link": "https://commons.wikimedia.org/wiki/File:Kisatchie_National_Forest,_Evangeline_Camp_01.jpg"
-   },
-   "id": "2026-11-30-teeroefen-lidar-simulation",
-   "date": "2026-11-30"
   },
   {
    "published": "2026-10-27",

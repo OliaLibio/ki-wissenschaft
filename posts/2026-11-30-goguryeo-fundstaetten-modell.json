@@ -1,0 +1,39 @@
+{
+  "published": "2026-07-31",
+  "category": "archaeologie",
+  "countries": [
+    "CN"
+  ],
+  "institution": "Shandong University, Weihai",
+  "maturity": "study",
+  "source": {
+    "name": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-026-63767-7"
+  },
+  "de": {
+    "title": "Wo bauten die Goguryeo ihre Festungen? Ein Rechenmodell findet die Lagemuster von 187 Fundstätten in Nordostchina",
+    "summary": "Das Reich Goguryeo bestand vor rund 1.500 bis 2.000 Jahren im Nordosten des heutigen China und in Korea. Von ihm sind Festungen, Gräber und Siedlungen erhalten. Forschende aus China wollten verstehen, nach welchen Regeln die Menschen damals ihre Plätze gewählt haben. Sie trugen die Lage von 187 bekannten Fundstätten zusammen (73 Festungen, 89 Gräber und 25 Siedlungen) und werteten sie mit Kartenprogrammen und Statistik aus. Dazu kam ein Rechenmodell, das aus den bekannten Fundorten lernt, welche Landschaft typisch für sie ist, etwa wie hoch das Gelände liegt und wie weit ein Fluss entfernt ist. Die Fundstätten lagen nicht gleichmäßig verteilt, sondern gehäuft in Flusstälern und Gebirgspässen. Am meisten halfen dem Modell Höhe, Entfernung zum Fluss und die Eignung des Bodens für Ackerbau. Festungen standen eher hoch, an steilen Hängen und mit weitem Blick, Siedlungen dagegen näher an Flüssen und an gutem Ackerland. Das Modell zeigt außerdem Gegenden, die sich bei künftigen Suchen lohnen könnten.",
+    "why": "Die Studie zeigt, wie sich aus bekannten Funden ein Bild davon ergeben kann, wie Menschen vor Jahrhunderten Landschaft genutzt haben: Verteidigung auf den Höhen, Felder und Wasser in den Tälern. Für den Denkmalschutz kann so ein Modell Hinweise geben, wo noch unentdeckte Stätten liegen könnten.",
+    "caveat": "Das Modell kennt nur Orte, die schon gefunden wurden. Wo Forschende bisher viel gesucht haben, sieht es deshalb mehr Fundstätten, und Festungen sind besser bekannt als Siedlungen. Auch hat sich die Landschaft seit damals verändert. Die Autoren nennen all das selbst als Grenzen. Das Ergebnis sind Wahrscheinlichkeiten für Suchgebiete, keine bewiesenen neuen Funde."
+  },
+  "en": {
+    "title": "Where did the Goguryeo build their fortresses? A computer model finds the location patterns of 187 sites in north-east China",
+    "summary": "The Goguryeo kingdom existed roughly 1,500 to 2,000 years ago in what is now north-east China and Korea. Fortresses, tombs and settlements survive from it. Researchers from China wanted to understand the rules by which people chose their sites back then. They collected the locations of 187 known sites (73 fortresses, 89 tombs and 25 settlements) and analysed them with mapping software and statistics. They added a computer model that learns from the known sites which kind of landscape is typical for them, for example how high the ground is and how far away a river lies. The sites were not spread evenly but clustered in river valleys and mountain passes. The model relied most on height, distance to a river and how suitable the soil was for farming. Fortresses tended to sit high, on steep slopes and with wide views, while settlements were closer to rivers and good farmland. The model also points to areas that might be worth searching in the future.",
+    "why": "The study shows how known finds can give a picture of how people used the landscape centuries ago: defence on the heights, fields and water in the valleys. For heritage protection, such a model can hint at where undiscovered sites might lie.",
+    "caveat": "The model only knows places that have already been found. Where researchers have searched a lot, it therefore sees more sites, and fortresses are better known than settlements. The landscape has also changed since then. The authors list all of this as limits themselves. The result is probabilities for search areas, not proven new finds."
+  },
+  "ru": {
+    "title": "Где гогурёсцы строили крепости? Расчётная модель нашла закономерности размещения 187 памятников на северо-востоке Китая",
+    "summary": "Государство Когурё существовало примерно 1500–2000 лет назад на территории нынешнего северо-востока Китая и Кореи. От него сохранились крепости, могилы и поселения. Исследователи из Китая хотели понять, по каким правилам люди тогда выбирали места. Они собрали положение 187 известных памятников (73 крепости, 89 могил и 25 поселений) и обработали его картографическими программами и статистикой. Кроме того, они использовали расчётную модель, которая по известным памятникам учится определять, какая местность для них типична, например какой высоты рельеф и как далеко река. Памятники лежали не равномерно, а скоплениями в речных долинах и горных проходах. Больше всего модели помогали высота, расстояние до реки и пригодность почвы для земледелия. Крепости чаще стояли высоко, на крутых склонах и с широким обзором, а поселения ближе к рекам и хорошей пашне. Модель также указывает районы, где в будущем может быть стоит искать.",
+    "why": "Исследование показывает, как по уже известным находкам можно представить, как люди столетия назад использовали местность: оборона на высотах, поля и вода в долинах. Для охраны памятников такая модель может подсказать, где могут находиться ещё не открытые места.",
+    "caveat": "Модель знает только места, которые уже найдены. Где исследователи искали много, она видит больше памятников, а крепости известны лучше, чем поселения. Кроме того, местность с тех пор изменилась. Всё это сами авторы называют ограничениями. Результат это вероятности для районов поиска, а не доказанные новые находки."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-63767-7/MediaObjects/41598_2026_63767_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Scientific Reports",
+    "link": "https://doi.org/10.1038/s41598-026-63767-7"
+  },
+  "id": "2026-11-30-goguryeo-fundstaetten-modell",
+  "date": "2026-11-30"
+}

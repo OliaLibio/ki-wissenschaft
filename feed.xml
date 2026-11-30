@@ -34,20 +34,6 @@ Vorbehalt: Gezeigt wurde das nur an einer einzigen Walgruppe und einem einzigen 
 Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-81020-z</description>
   </item>
   <item>
-   <title>KI sucht nach Teeröfen im Wald und findet etwas anderes: Mit künstlichen Übungsbeispielen trainiert, aber mit vielen Fehlalarmen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-teeroefen-lidar-simulation</link>
-   <guid isPermaLink="false">2026-11-30-teeroefen-lidar-simulation</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>In einem Nationalforst in Louisiana (USA) fielen auf Laserscans des Geländes zwölf runde Strukturen auf, die an alte Teeröfen erinnerten, in denen früher aus Kiefernholz Teer gewonnen wurde. Das Problem: Um ein Computerprogramm zum Erkennen solcher Strukturen zu trainieren, braucht man viele Beispiele, und es gab nur zwölf. Forschende aus den USA setzten deshalb am Computer künstlich erzeugte Ofenformen in echte Geländescans ein und trainierten damit ein Bilderkennungsprogramm. Das beste Modell fand alle zwölf Strukturen wieder und dazu elf weitere Kandidaten. Aber es schlug auch sehr oft falschen Alarm, bei über 680 Treffern. Dann gingen die Forschenden ins Gelände, schauten sich elf Stellen an und bohrten an zwei davon. Es gab keine Spuren von Holzkohle oder verkohltem Kiefernholz, wie man sie bei Teeröfen erwarten würde. Die Strukturen liegen in der Nähe eines früheren Truppenübungsplatzes und stammen wahrscheinlich aus dessen Nutzung, vielleicht von Geschützstellungen.
-
-Warum das wichtig ist: Das Beispiel zeigt, wie KI Archäologen die Suche in großen Waldgebieten erleichtern kann, selbst wenn es kaum echte Beispiele gibt. Es zeigt aber auch, dass am Ende jemand vor Ort nachsehen muss: Die KI hat die Formen gefunden, gedeutet haben sie Menschen.
-
-Vorbehalt: Das Programm fand die gesuchten Formen, aber bei weitem nicht alles, was es markierte, war echt: Das beste Modell hatte hunderte Fehlalarme, etwa durch Wasserbecken, Entwässerungsgräben oder natürliche Hügel. Außerdem erwiesen sich die Strukturen gar nicht als Teeröfen. Die Studie ist schon im April erschienen, also über sieben Monate alt.
-
-Quelle: Advances in Archaeological Practice – https://doi.org/10.1017/aap.2025.10130</description>
-  </item>
-  <item>
    <title>Knochenbrüche auf Röntgenbildern: KI half erfahrenem Fachpersonal in der Notaufnahme nur ein ganz klein wenig</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-roentgen-frakturen-radiographer</link>
    <guid isPermaLink="false">2026-11-30-roentgen-frakturen-radiographer</guid>
@@ -844,6 +830,20 @@ Warum das wichtig ist: Ein Foto vom Auge ist schmerzfrei, dauert Sekunden und br
 Vorbehalt: In fremden Kliniken war die Vorhersage nur mittelmäßig. Ob der Test im Alltag wirklich Schwangeren hilft, muss erst eine weitere Studie zeigen.
 
 Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03463-y</description>
+  </item>
+  <item>
+   <title>Fischöl-Kapseln schützen das Gedächtnis nicht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-mythos-fischoel-gehirn</link>
+   <guid isPermaLink="false">2026-11-23-mythos-fischoel-gehirn</guid>
+   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Fischöl gilt als Nahrung fürs Gehirn, und entsprechend viele Kapseln werden verkauft. Ein Team aus Los Angeles gab 365 älteren Menschen mit erhöhtem Alzheimer-Risiko zwei Jahre lang täglich viel von einem Fischöl-Baustein namens DHA. Eine Vergleichsgruppe bekam Scheinkapseln. Der Stoff kam nachweislich im Gehirn an. Trotzdem blieben Gedächtnis und Denkvermögen gleich, und der Abbau im Gehirn wurde nicht gebremst.
+
+Warum das wichtig ist: Dass ein Stoff im Gehirn ankommt, heißt noch nicht, dass er dort hilft. Wer Fischöl-Kapseln nur fürs Gedächtnis nimmt, hat dafür keinen Beleg.
+
+Vorbehalt: Getestet wurde nur ein Baustein von Fischöl, bei älteren Menschen, die selten Fisch essen. Fisch als Lebensmittel bleibt laut den Forschenden trotzdem gesund.
+
+Quelle: eBioMedicine via ScienceDaily – https://www.sciencedaily.com/releases/2026/10/261020085427.htm</description>
   </item>
  </channel>
 </rss>
