@@ -34,6 +34,20 @@ Vorbehalt: Gezeigt wurde das nur an einer einzigen Walgruppe und einem einzigen 
 Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-81020-z</description>
   </item>
   <item>
+   <title>Sprachmodelle ergänzen Lücken in mittelalterlichen Urkunden: Etwa jeder zweite Vorschlag stimmt, aber nur, wenn die Länge der Lücke bekannt ist</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-urkunden-luecken-sprachmodelle</link>
+   <guid isPermaLink="false">2026-11-30-urkunden-luecken-sprachmodelle</guid>
+   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Alte Urkunden sind oft beschädigt: Löcher, abgeriebene Stellen oder abgerissene Ränder lassen Wörter fehlen. Wer sie liest, muss raten, was dort stand. Forschende aus Italien wollten wissen, wie gut Computerprogramme, die Sprache gelernt haben, dabei helfen können. Sie nahmen rund 1.200 lateinische Urkunden von Notaren aus Bologna aus dem 11. bis 13. Jahrhundert. Aus unbeschädigten Stellen versteckten sie Textstücke und ließen verschiedene Programme raten, was dort gestanden hatte. So konnten sie die Vorschläge mit dem echten Text vergleichen. Das beste Programm, das ursprünglich für lateinische Inschriften gebaut wurde, traf bei bekannter Lückenlänge in gut der Hälfte der Fälle genau den fehlenden Text. Bei kurzen Lücken lag es in etwa sieben von zehn Fällen richtig, bei langen nur in knapp drei von zehn. Wusste das Programm nicht, wie lang die Lücke ist, wurden die Ergebnisse deutlich schlechter. Gut gelang es bei Standardformeln, mit denen Urkunden immer beginnen und enden, schlecht bei den freien Teilen mittendrin.
+
+Warum das wichtig ist: Die Studie zeigt, wo KI Fachleuten beim Lesen alter Texte wirklich nützt: als Vorschlagsgeber, der Möglichkeiten liefert, die ein Kenner dann prüft. Und sie zeigt, dass es auf Kleinigkeiten ankommt, etwa darauf, ob man weiß, wie viel Platz im Original fehlt.
+
+Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Lücken waren künstlich erzeugt, nicht echt, denn nur so kennt man die richtige Antwort. Alle Texte stammen aus einem einzigen Archiv in Bologna, ob es anderswo genauso klappt, ist offen. Die Autoren schreiben selbst, dass sich das Ergänzen nicht vollständig automatisieren lässt.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2608.28170</description>
+  </item>
+  <item>
    <title>Knochenbrüche auf Röntgenbildern: KI half erfahrenem Fachpersonal in der Notaufnahme nur ein ganz klein wenig</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-roentgen-frakturen-radiographer</link>
    <guid isPermaLink="false">2026-11-30-roentgen-frakturen-radiographer</guid>
@@ -830,20 +844,6 @@ Warum das wichtig ist: Ein Foto vom Auge ist schmerzfrei, dauert Sekunden und br
 Vorbehalt: In fremden Kliniken war die Vorhersage nur mittelmäßig. Ob der Test im Alltag wirklich Schwangeren hilft, muss erst eine weitere Studie zeigen.
 
 Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03463-y</description>
-  </item>
-  <item>
-   <title>Fischöl-Kapseln schützen das Gedächtnis nicht</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-mythos-fischoel-gehirn</link>
-   <guid isPermaLink="false">2026-11-23-mythos-fischoel-gehirn</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Fischöl gilt als Nahrung fürs Gehirn, und entsprechend viele Kapseln werden verkauft. Ein Team aus Los Angeles gab 365 älteren Menschen mit erhöhtem Alzheimer-Risiko zwei Jahre lang täglich viel von einem Fischöl-Baustein namens DHA. Eine Vergleichsgruppe bekam Scheinkapseln. Der Stoff kam nachweislich im Gehirn an. Trotzdem blieben Gedächtnis und Denkvermögen gleich, und der Abbau im Gehirn wurde nicht gebremst.
-
-Warum das wichtig ist: Dass ein Stoff im Gehirn ankommt, heißt noch nicht, dass er dort hilft. Wer Fischöl-Kapseln nur fürs Gedächtnis nimmt, hat dafür keinen Beleg.
-
-Vorbehalt: Getestet wurde nur ein Baustein von Fischöl, bei älteren Menschen, die selten Fisch essen. Fisch als Lebensmittel bleibt laut den Forschenden trotzdem gesund.
-
-Quelle: eBioMedicine via ScienceDaily – https://www.sciencedaily.com/releases/2026/10/261020085427.htm</description>
   </item>
  </channel>
 </rss>

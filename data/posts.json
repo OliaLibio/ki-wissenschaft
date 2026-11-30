@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T05:10:42Z",
- "count": 124,
+ "generated": "2026-11-30T05:12:32Z",
+ "count": 125,
  "posts": [
   {
    "id": "2026-11-30-zooplankton-nordsee-prognose",
@@ -95,6 +95,45 @@
    "id": "2026-11-30-wal-gesang-rhythmus",
    "date": "2026-11-30",
    "category": "tiere"
+  },
+  {
+   "published": "2026-08-28",
+   "category": "archaeologie",
+   "countries": [
+    "IT"
+   ],
+   "institution": "Universität Bologna",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2608.28170"
+   },
+   "de": {
+    "title": "Sprachmodelle ergänzen Lücken in mittelalterlichen Urkunden: Etwa jeder zweite Vorschlag stimmt, aber nur, wenn die Länge der Lücke bekannt ist",
+    "summary": "Alte Urkunden sind oft beschädigt: Löcher, abgeriebene Stellen oder abgerissene Ränder lassen Wörter fehlen. Wer sie liest, muss raten, was dort stand. Forschende aus Italien wollten wissen, wie gut Computerprogramme, die Sprache gelernt haben, dabei helfen können. Sie nahmen rund 1.200 lateinische Urkunden von Notaren aus Bologna aus dem 11. bis 13. Jahrhundert. Aus unbeschädigten Stellen versteckten sie Textstücke und ließen verschiedene Programme raten, was dort gestanden hatte. So konnten sie die Vorschläge mit dem echten Text vergleichen. Das beste Programm, das ursprünglich für lateinische Inschriften gebaut wurde, traf bei bekannter Lückenlänge in gut der Hälfte der Fälle genau den fehlenden Text. Bei kurzen Lücken lag es in etwa sieben von zehn Fällen richtig, bei langen nur in knapp drei von zehn. Wusste das Programm nicht, wie lang die Lücke ist, wurden die Ergebnisse deutlich schlechter. Gut gelang es bei Standardformeln, mit denen Urkunden immer beginnen und enden, schlecht bei den freien Teilen mittendrin.",
+    "why": "Die Studie zeigt, wo KI Fachleuten beim Lesen alter Texte wirklich nützt: als Vorschlagsgeber, der Möglichkeiten liefert, die ein Kenner dann prüft. Und sie zeigt, dass es auf Kleinigkeiten ankommt, etwa darauf, ob man weiß, wie viel Platz im Original fehlt.",
+    "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Lücken waren künstlich erzeugt, nicht echt, denn nur so kennt man die richtige Antwort. Alle Texte stammen aus einem einzigen Archiv in Bologna, ob es anderswo genauso klappt, ist offen. Die Autoren schreiben selbst, dass sich das Ergänzen nicht vollständig automatisieren lässt."
+   },
+   "en": {
+    "title": "Language models fill gaps in medieval documents: about every second suggestion is right, but only if the length of the gap is known",
+    "summary": "Old documents are often damaged: holes, rubbed-off spots or torn edges leave words missing. Whoever reads them has to guess what stood there. Researchers from Italy wanted to know how well computer programs that have learned language can help. They took about 1,200 Latin documents written by notaries in Bologna between the 11th and 13th centuries. In undamaged places they hid pieces of text and let different programs guess what had been there. That way they could compare the suggestions with the real text. The best program, which was originally built for Latin inscriptions, hit the missing text exactly in a little more than half of the cases when the length of the gap was known. For short gaps it was right in about seven of ten cases, for long gaps only in a little under three of ten. When the program did not know how long the gap was, results got clearly worse. It did well with standard phrases that documents always begin and end with, and poorly with the free parts in the middle.",
+    "why": "The study shows where AI really helps experts read old texts: as a source of suggestions that a specialist then checks. And it shows that small details matter, such as whether one knows how much space is missing in the original.",
+    "caveat": "This is a preprint that other experts have not yet reviewed. The gaps were created artificially, not real, because only then is the right answer known. All texts come from a single archive in Bologna, so it is open whether it works as well elsewhere. The authors themselves write that restoring gaps cannot be fully automated."
+   },
+   "ru": {
+    "title": "Языковые модели восполняют пропуски в средневековых документах: примерно каждое второе предложение верно, но только если известна длина пропуска",
+    "summary": "Старые документы часто повреждены: дыры, стёртые места или оторванные края приводят к тому, что слова пропадают. Тому, кто их читает, приходится гадать, что там было. Исследователи из Италии хотели узнать, насколько хорошо могут помочь компьютерные программы, обученные языку. Они взяли около 1200 латинских документов, написанных нотариусами в Болонье в XI–XIII веках. В неповреждённых местах они скрывали кусочки текста и просили разные программы угадать, что там было. Так предложения можно было сравнить с настоящим текстом. Лучшая программа, изначально созданная для латинских надписей, при известной длине пропуска точно угадывала пропавший текст чуть более чем в половине случаев. Для коротких пропусков она была права примерно в семи случаях из десяти, для длинных меньше чем в трёх из десяти. Если программа не знала длины пропуска, результаты заметно ухудшались. Хорошо получалось с готовыми формулами, которыми документы всегда начинаются и заканчиваются, и плохо со свободными частями посередине.",
+    "why": "Исследование показывает, где ИИ действительно помогает специалистам читать старые тексты: как источник предложений, которые знаток затем проверяет. И оно показывает, что важны мелочи, например знание того, сколько места не хватает в оригинале.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. Пропуски были созданы искусственно, а не настоящие, потому что только так известен верный ответ. Все тексты из одного архива в Болонье, поэтому неизвестно, так ли хорошо это работает в других местах. Сами авторы пишут, что восполнение пропусков нельзя полностью автоматизировать."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2608.28170v1/aeneas_known_length_hitrate.png",
+    "kind": "figure",
+    "credit": "Abbildung der Studie (Trefferquote nach Lückenlänge), arXiv-Vorabdruck",
+    "link": "https://arxiv.org/abs/2608.28170"
+   },
+   "id": "2026-11-30-urkunden-luecken-sprachmodelle",
+   "date": "2026-11-30"
   },
   {
    "published": "2026-10-27",
