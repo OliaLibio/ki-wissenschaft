@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-02-birdflow-zugvoegel-arten",
+  "published": "2026-06-10",
+  "countries": [
+    "US"
+  ],
+  "institution": "Cornell University, University of Massachusetts, University of Illinois Urbana-Champaign",
+  "maturity": "study",
+  "source": {
+    "name": "Cornell University via Phys.org (Global Ecology and Biogeography, Movement Ecology)",
+    "url": "https://phys.org/news/2026-06-methods-tracking-individual-bird-species.html"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1111/geb.70236",
+      "url": "https://doi.org/10.1111/geb.70236"
+    },
+    {
+      "name": "DOI 10.1186/s40462-026-00651-z",
+      "url": "https://doi.org/10.1186/s40462-026-00651-z"
+    }
+  ],
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs40462-026-00651-z/MediaObjects/40462_2026_651_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Movement Ecology",
+    "link": "https://doi.org/10.1186/s40462-026-00651-z"
+  },
+  "de": {
+    "title": "Welche Vogelart zieht gerade durch? Ein Rechenmodell mit Beobachtungen von Hobby-Ornithologen schätzt den Vogelzug für 153 Arten",
+    "summary": "Wetterradar zeigt, wie viele Vögel nachts über das Land ziehen, aber nicht, welche Arten es sind: Eine Wolke auf dem Radar kann eine Drossel sein oder ein Singvogel von ganz anderer Sorte. Ein US-Team hat das Problem mit einem Rechenmodell angepackt, das aus Millionen Meldungen von Hobby-Vogelbeobachtern lernt. Genutzt wurden rund zwei Milliarden Beobachtungen aus dem Meldeportal eBird. Das Modell schätzt daraus für jede Woche, wie stark 153 nordamerikanische Zugvogelarten unterwegs sind und wohin sie fliegen. Zur Probe verglich das Team die Schätzungen mit 28 Jahren Daten von 152 Wetterradaren: Beide stimmten gut überein. Ein zweiter Teil verknüpft das Modell mit Sendern, Funkdaten und Beringungen einzelner Vögel. So ergeben sich Zugrouten, die zu den Wegen echter, mit GPS verfolgter Vögel passen.",
+    "why": "Wer wissen will, wann bedrohte Arten über eine Stadt oder ein Windrad ziehen, bekommt hier womöglich eine Grundlage, um Lichter zu dimmen oder Anlagen zu steuern. Gleichzeitig zeigt es, dass die Meldungen von Hobby-Beobachtern echte Forschung tragen können.",
+    "caveat": "Das Radar sieht Vögel, aber keine Arten. Das Modell schätzt nur, welche Art am wahrscheinlichsten dahintersteckt, bestätigt ist das nicht. Es hängt davon ab, wo Hobby-Beobachter überhaupt melden. Dinge wie Warnungen oder Seuchenvorhersagen sind bisher nur Pläne. Die Pressemitteilung nennt keine Fehlerquote für die Artbestimmung."
+  },
+  "en": {
+    "title": "Which bird species is passing through? A computer model fed with hobby birdwatchers' sightings estimates bird migration for 153 species",
+    "summary": "Weather radar shows how many birds fly over the land at night, but not which species they are: a cloud on the radar could be a thrush or a songbird of a very different kind. A US team tackled the problem with a computer model that learns from millions of reports by hobby birdwatchers. It used about two billion sightings from the reporting portal eBird. From these, the model estimates for each week how strongly 153 North American migratory bird species are on the move and where they are heading. As a test, the team compared the estimates with 28 years of data from 152 weather radars: the two agreed well. A second part links the model with transmitters, radio data and ringing records of individual birds. This yields migration routes that fit the paths of real birds tracked by GPS.",
+    "why": "Anyone who wants to know when threatened species pass over a city or a wind turbine may get a basis here for dimming lights or steering installations. It also shows that hobby birdwatchers' reports can carry real research.",
+    "caveat": "Radar sees birds, but not species. The model only estimates which species is most likely behind it; that is not confirmed. It depends on where hobby observers report at all. Things like warnings or disease forecasts are so far only plans. The press release gives no error rate for the species assignment."
+  },
+  "ru": {
+    "title": "Какой вид птиц сейчас пролетает? Модель на данных любителей-орнитологов оценивает миграцию 153 видов",
+    "summary": "Метеорадар показывает, сколько птиц ночью летит над страной, но не показывает, какие это виды: облачко на радаре может быть дроздом или совсем другой певчей птицей. Американская команда взялась за эту проблему с помощью компьютерной модели, которая учится на миллионах сообщений любителей-орнитологов. Использовали около двух миллиардов наблюдений с портала eBird. По ним модель оценивает для каждой недели, насколько активно летят 153 вида североамериканских перелётных птиц и куда. Для проверки команда сравнила оценки с данными 28 лет от 152 метеорадаров: они хорошо совпали. Вторая часть связывает модель с передатчиками, радиоданными и кольцеванием отдельных птиц. Получаются маршруты, которые соответствуют путям настоящих птиц, отслеженных по GPS.",
+    "why": "Тем, кто хочет знать, когда над городом или ветряком пролетают редкие виды, это может дать основу, чтобы приглушать свет или управлять установками. Заодно видно, что сообщения любителей способны питать настоящую науку.",
+    "caveat": "Радар видит птиц, но не видит видов. Модель лишь оценивает, какой вид вероятнее всего за этим стоит, это не подтверждено. Она зависит от того, где вообще сообщают любители. Предупреждения или прогнозы болезней пока только планы. В пресс-релизе нет доли ошибок при определении вида."
+  },
+  "date": "2026-12-02",
+  "category": "tiere"
+}

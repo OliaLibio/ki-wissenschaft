@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-02-kapuziner-touchscreen-ki",
+  "published": "2026-08-01",
+  "countries": [
+    "US",
+    "CR"
+  ],
+  "institution": "Emory University und Georgia Institute of Technology",
+  "maturity": "study",
+  "source": {
+    "name": "Emory University via Phys.org (Studie in American Journal of Primatology)",
+    "url": "https://phys.org/news/2026-07-ai-era-cognitive-wild-primates.html"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1002/ajp.70194",
+      "url": "https://doi.org/10.1002/ajp.70194"
+    }
+  ],
+  "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-opens-new-era-in-co.jpg",
+    "kind": "press",
+    "credit": "Bild: Emory University / Phys.org",
+    "link": "https://phys.org/news/2026-07-ai-era-cognitive-wild-primates.html"
+  },
+  "de": {
+    "title": "Gesichtserkennung für wilde Affen: Ein Touchscreen im Wald erkennt einzelne Kapuzineraffen und lässt sie Aufgaben lösen",
+    "summary": "Wie klug sind wilde Tiere wirklich? Das lässt sich schwer testen, denn Denkaufgaben gab es bisher meist nur im Labor oder in Zoos. Ein US-Team hat deshalb eine kleine Testbox für den Regenwald in Costa Rica gebaut: ein Holzkasten mit Touchscreen, Kamera, Kleinstcomputer, Akku und einem Futterautomaten. Eine Gesichtserkennung, also ein Programm, das Gesichter anhand von Bildern auseinanderhält, erkennt, welcher Kapuzineraffe vor der Box sitzt. Berührt der Affe einen blauen Fleck auf dem Bildschirm, gibt es eine Belohnung. Das Gesichtsprogramm wurde mit Kamerabildern wilder Tiere angelernt, die Studierende von Hand markiert hatten. Es erkannte sechs Tiere zu rund 97 Prozent richtig. Im Probelauf nutzten 16 wilde Kapuziner die Box und lernten schnell, was der Bildschirm bewirkt. Dabei unterschieden sich die Tiere darin, wie schnell und auf welche Weise sie es lernten.",
+    "why": "So könnten Forschende irgendwann Denkfähigkeiten wilder Tiere im eigenen Lebensraum vergleichen, statt nur Tiere in Gefangenschaft zu testen. Dass Tiere sich in ihrem Lernen unterscheiden, kann man hier schon sehen.",
+    "caveat": "Es ist ein Prototyp. Die 97 Prozent gelten nur für sechs Tiere, in dem Gebiet leben aber rund 100 Kapuziner, von vielen fehlen gute Videos zum Anlernen. Die eigentlichen Denktests, etwa zu Gedächtnis oder Selbstbeherrschung, sind noch in Vorbereitung. Ein Nasenbär versuchte sogar, an der Box herumzuhantieren."
+  },
+  "en": {
+    "title": "Face recognition for wild monkeys: a touchscreen in the forest identifies individual capuchins and lets them solve tasks",
+    "summary": "How smart are wild animals really? That is hard to test, because thinking tasks were mostly set up in labs or zoos. A US team therefore built a small test box for the rainforest in Costa Rica: a wooden case with a touchscreen, a camera, a tiny computer, a battery and a food dispenser. A face recognition program, that is, software that tells faces apart from pictures, identifies which capuchin monkey is sitting in front of the box. If the monkey touches a blue square on the screen, it gets a reward. The face program was trained on camera footage of wild animals that students had marked by hand. It recognized six animals correctly about 97 percent of the time. In a trial run, 16 wild capuchins used the box and quickly learned what the screen does. The animals differed in how fast and in what way they learned it.",
+    "why": "This could one day let researchers compare thinking abilities of wild animals in their own habitat, instead of only testing animals in captivity. That animals differ in how they learn can already be seen here.",
+    "caveat": "It is a prototype. The 97 percent applies to only six animals, while about 100 capuchins live in the area, and for many there is no good video for training. The actual thinking tests, for example on memory or self-control, are still being prepared. A coati even tried to tamper with the box."
+  },
+  "ru": {
+    "title": "Распознавание лиц для диких обезьян: сенсорный экран в лесу узнаёт отдельных капуцинов и даёт им задания",
+    "summary": "Насколько умны дикие животные на самом деле? Проверить трудно, ведь задания на мышление чаще всего давали в лабораториях или зоопарках. Поэтому американская команда построила небольшую испытательную коробку для тропического леса в Коста-Рике: деревянный ящик с сенсорным экраном, камерой, миникомпьютером, аккумулятором и автоматом для корма. Программа распознавания лиц, то есть ПО, которое различает лица по снимкам, определяет, какой капуцин сидит перед коробкой. Если обезьяна касается синего квадрата на экране, она получает награду. Программу обучили на кадрах диких животных, которые студенты разметили вручную. Шесть животных она узнала верно примерно в 97 процентах случаев. В пробном запуске коробкой воспользовались 16 диких капуцинов, и они быстро поняли, что делает экран. Животные различались тем, как быстро и каким способом они это усваивали.",
+    "why": "Так исследователи когда-нибудь смогут сравнивать умственные способности диких животных в их естественной среде, а не только тестировать животных в неволе. То, что животные учатся по-разному, здесь уже видно.",
+    "caveat": "Это прототип. 97 процентов относятся лишь к шести животным, а в районе живёт около 100 капуцинов, и по многим нет хороших видео для обучения. Сами тесты на мышление, например на память или самоконтроль, ещё готовятся. Один носуха даже пытался хозяйничать у коробки."
+  },
+  "date": "2026-12-02",
+  "category": "tiere"
+}

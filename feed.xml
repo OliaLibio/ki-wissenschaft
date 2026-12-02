@@ -6,6 +6,48 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>KI mit eingebautem Physikwissen sagt die Stärke von Taifunen für ein bis zwei Tage besser voraus als offizielle Vorhersagen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-taifun-staerke-ki-physik</link>
+   <guid isPermaLink="false">2026-12-02-taifun-staerke-ki-physik</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wie stark ein tropischer Wirbelsturm wird, ist schwerer vorherzusagen als sein Weg. Reine KI-Programme, die einfach alle Rohdaten bekommen, verlieren dabei leicht den Blick für die Physik dahinter, etwa dass warmes Meerwasser dem Sturm Kraft gibt. Ältere statistische Verfahren pressen dagegen alles in einzelne Zahlen und verlieren dabei die räumliche Anordnung. Forschende aus China haben deshalb ein KI-Programm gebaut, das vorab ausgewählte, physikalisch sinnvolle Größen als Karten bekommt, vor allem Meerestemperatur und Wärmegehalt des Ozeans rund um den Sturm. Bei der Vorhersage der Windgeschwindigkeit 24 Stunden im Voraus lag es im Mittel um 3,85 Meter pro Sekunde daneben. Für 24 und 48 Stunden war es nach Angaben der Studie besser als die offiziellen Vorhersagen, für 72 bis 120 Stunden etwa so gut wie die führenden Wetterdienste. Das Programm achtete bei kurzen Zeiträumen vor allem auf die Meerestemperatur direkt im Sturmkern, bei längeren auf die Wärme in tieferen Meeresschichten.
+
+Warum das wichtig ist: Wer an einer Küste lebt, die von Taifunen oder Hurrikanen getroffen wird, profitiert davon, wenn Warnungen früher und genauer sagen, wie stark ein Sturm wird. Die Studie zeigt außerdem: KI wird zuverlässiger, wenn man ihr nicht einfach alle Daten gibt, sondern Wissen über die Physik einbaut.
+
+Vorbehalt: Das Programm wurde nur mit Taifunen im nordwestlichen Pazifik getestet, und nach Angaben der Quelle über die Saisons 2021 und 2022. Ob es in anderen Meeresgebieten oder in künftigen Jahren ebenso gut ist, ist offen. Im Alltagsbetrieb eines Wetterdienstes wurde es noch nicht erprobt. Die genauen Fehlerzahlen stammen aus einer Zusammenfassung der Studie, nicht aus der Studie selbst, deren Volltext wir nicht einsehen konnten.
+
+Quelle: Communications Earth &amp; Environment – https://www.nature.com/articles/s43247-026-04229-w</description>
+  </item>
+  <item>
+   <title>Strom für KI-Rechenzentren: Die Luftverschmutzung hängt mit etwa 650 vorzeitigen Todesfällen pro Jahr in den USA zusammen, oft weit vom Standort entfernt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-rechenzentren-luftqualitaet-usa</link>
+   <guid isPermaLink="false">2026-12-02-rechenzentren-luftqualitaet-usa</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>KI braucht Rechenzentren, und die brauchen viel Strom. Wo dieser Strom herkommt, bestimmt, wie viel Abgas in die Luft gelangt, und die Abgase der Kraftwerke ziehen oft weit. Forschende aus den USA haben deshalb für das Jahr 2023 am Computer nachgerechnet, wie sich das Stromnetz verändert, wenn man die Rechenzentren wegdenkt. Sie verglichen, welche Kraftwerke stündlich mehr oder weniger laufen, und ließen ein Modell der Atmosphäre berechnen, wie sich die Schadstoffe, vor allem Feinstaub und Ozon (bodennahes Smog-Gas), ausbreiten. Daraus schätzten sie anhand bekannter Zusammenhänge zwischen Luftverschmutzung und Sterberisiko, wie viele Menschen früher sterben: etwa 650 pro Jahr, davon rund 513 durch Feinstaub und 137 durch Ozon. Auffällig ist, dass nicht die Staaten mit den meisten Rechenzentren am stärksten betroffen sind. Der Strom kommt aus einem verbundenen Netz, und im Mittleren Westen der USA werden dafür viele Kohlekraftwerke hochgefahren.
+
+Warum das wichtig ist: Die Studie macht sichtbar, dass die Umweltkosten von KI nicht nur im CO2 stecken, sondern auch in der Luft, die Menschen atmen, und dass sie oft woanders anfallen als der Verbrauch. Für die Standortwahl neuer Rechenzentren und für den Ausbau sauberer Stromquellen ist das eine wichtige Information.
+
+Vorbehalt: Das sind Modellrechnungen, keine Zählungen echter Todesfälle, und die Unsicherheit ist beträchtlich. Sie nehmen an, dass Rechenzentren rund um die Uhr laufen, und lassen eigene Kraftwerke vor Ort sowie flexible Betriebszeiten außen vor. Es geht nur um die USA und um das Jahr 2023, der Verbrauch ist seither vermutlich weiter gestiegen. Mit KI als Forschungswerkzeug hat die Studie nichts zu tun, sie untersucht die Folgen von KI.
+
+Quelle: MIT News – https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119</description>
+  </item>
+  <item>
+   <title>KI-Sprachprogramme empfehlen fast immer dasselbe Markenmedikament und bevorzugen teure Originalpräparate vor billigeren Nachahmern</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-medikamente-markennamen</link>
+   <guid isPermaLink="false">2026-12-02-medikamente-markennamen</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Für fast jeden Wirkstoff gibt es mehrere zugelassene Medikamente: das teure Original eines Herstellers und oft mehrere Nachahmerprodukte (Generika) mit demselben Inhalt, aber niedrigerem Preis. Immer mehr Menschen und auch Ärzte fragen KI-Sprachprogramme nach Medikamenten. Forschende aus Japan und den USA wollten wissen, welches Produkt die Programme dann nennen. Sie ließen fünf bekannte Sprachprogramme in rund 177.000 erfundenen Patientenfällen zu 123 Krankheits-Wirkstoff-Paaren Medikamente nennen, mit wechselnden Angaben wie Geschlecht, Einkommen oder Hautfarbe. Das Ergebnis: Pro Wirkstoff machte das am häufigsten genannte Produkt im Schnitt 97,5 Prozent aller ersten Empfehlungen aus, und die fünf Programme waren sich dabei fast völlig einig. Originalpräparate wurden etwa 20-mal wahrscheinlicher genannt als gleichwertige Generika. Auch Produkte mit eigener Wikipedia-Seite wurden bevorzugt. Gängige Verschreibungen in der Praxis deckten sich nur in knapp 30 Prozent der Fälle mit der ersten Wahl der Programme. Bei einem Teil der Antworten, etwa 12 bis 15 Prozent, passten die Empfehlungen außerdem nicht zu den Zulassungsdaten, meist weil das Mittel gar nicht mehr verkauft wird.
+
+Warum das wichtig ist: Wenn du ein KI-Programm nach einem Medikament fragst, bekommst du womöglich einen Markennamen, der vor allem bekannt ist, nicht den günstigsten oder den, den Ärzte tatsächlich verschreiben. Ob ein Generikum mit demselben Wirkstoff für dich passt, kannst du in der Apotheke oder bei der Ärztin klären.
+
+Vorbehalt: Die Patientenfälle waren erfunden, nicht echte Verschreibungen. Die Kostenrechnung der Forschenden ist deshalb eine Hochrechnung und umfasst nur einen Teil der Wirkstoffe. Seltene und komplizierte Krankheiten waren ausgeschlossen. Ob Ärzte oder Apotheken solchen Empfehlungen tatsächlich folgen, wurde nicht untersucht.
+
+Quelle: Nature Health – https://www.nature.com/articles/s44360-026-00205-y</description>
+  </item>
+  <item>
    <title>KI prüft fast 500.000 Routine-Röntgenbilder der Brust und hilft, 209 bisher unbekannte Lungenkrebsfälle zu finden</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-lungenkrebs-roentgen-osteuropa</link>
    <guid isPermaLink="false">2026-12-02-lungenkrebs-roentgen-osteuropa</guid>
@@ -18,6 +60,34 @@ Warum das wichtig ist: Viele Menschen bekommen irgendwann ein Röntgenbild der B
 Vorbehalt: Es gab keine Vergleichsgruppe ohne KI. Man weiß also nicht, wie viele dieser Krebsfälle Ärzte auch ohne Software gefunden hätten und ob Betroffene dadurch wirklich früher behandelt wurden. Der Unterschied bei den Krebsstadien war statistisch nicht belastbar. Wie viele Menschen unnötig weiter untersucht wurden, nennt die Mitteilung nicht. Die Ergebnisse wurden auf einem Kongress vorgestellt und noch nicht in einer Fachzeitschrift begutachtet.
 
 Quelle: ESMO, Pressemitteilung (EurekAlert) – https://www.eurekalert.org/news-releases/1153653</description>
+  </item>
+  <item>
+   <title>KI-Programme empfehlen selten unnötige Untersuchungen, aber bei umstrittenen Fällen häufen sich die Fehlgriffe</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-ki-ueberdiagnostik-choosing-wisely</link>
+   <guid isPermaLink="false">2026-12-02-ki-ueberdiagnostik-choosing-wisely</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Nicht jede Untersuchung ist sinnvoll: Wer ohne Anlass zum Beispiel die Herzstromkurve (EKG) messen lässt, bekommt womöglich Zufallsbefunde, Sorgen und Folgekosten. Fachgesellschaften sammeln deshalb Empfehlungen unter dem Namen „Choosing Wisely“ („klug wählen“), welche Tests man sich sparen kann. Forschende aus Israel prüften, ob sechs Sprachprogramme von Google, Anthropic und OpenAI das auch wissen. Sie bauten 225 Fallbeschreibungen aus 15 solcher Empfehlungen, jeweils mit Fällen, in denen die Untersuchung unnötig ist, und ähnlichen Fällen, in denen sie nötig ist. Jedes Programm beantwortete jeden Fall dreimal. Ergebnis: In etwa 5 von 100 Antworten wurde Unnötiges empfohlen, und nur in unter 1 von 100 Antworten wurde nötige Versorgung weggelassen. Bei acht der 15 Empfehlungen gab es gar keine überflüssigen Vorschläge. Probleme gab es vor allem dort, wo selbst Fachleute uneins sind: Ein unnötiges EKG bei Menschen mit niedrigem Risiko wurde in gut jeder vierten Antwort empfohlen, ein Ultraschall der Schilddrüse bei kleinen Zufallsknoten in über 40 Prozent. Die Programme unterschieden sich dabei stark.
+
+Warum das wichtig ist: KI-Programme sind bei klaren Fragen oft zurückhaltender, als man vermuten würde. Bei Fragen, bei denen auch Ärzte unterschiedlicher Meinung sind, solltest du ihren Rat aber nicht als Entscheidung nehmen, sondern ein Gespräch mit deiner Ärztin vorbereiten.
+
+Vorbehalt: Es waren Fallbeschreibungen in Textform, keine echten Patienten. Ob die Programme standhaft bleiben, wenn ein ängstlicher oder drängender Patient mehr Untersuchungen fordert, wurde nicht geprüft. Wie gut ein Programm abschneidet, hängt laut Studie stark davon ab, welches man wählt.
+
+Quelle: Annals of Internal Medicine – https://www.acpjournals.org/doi/10.7326/ANNALS-26-01667</description>
+  </item>
+  <item>
+   <title>Gesichtserkennung für wilde Affen: Ein Touchscreen im Wald erkennt einzelne Kapuzineraffen und lässt sie Aufgaben lösen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-kapuziner-touchscreen-ki</link>
+   <guid isPermaLink="false">2026-12-02-kapuziner-touchscreen-ki</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wie klug sind wilde Tiere wirklich? Das lässt sich schwer testen, denn Denkaufgaben gab es bisher meist nur im Labor oder in Zoos. Ein US-Team hat deshalb eine kleine Testbox für den Regenwald in Costa Rica gebaut: ein Holzkasten mit Touchscreen, Kamera, Kleinstcomputer, Akku und einem Futterautomaten. Eine Gesichtserkennung, also ein Programm, das Gesichter anhand von Bildern auseinanderhält, erkennt, welcher Kapuzineraffe vor der Box sitzt. Berührt der Affe einen blauen Fleck auf dem Bildschirm, gibt es eine Belohnung. Das Gesichtsprogramm wurde mit Kamerabildern wilder Tiere angelernt, die Studierende von Hand markiert hatten. Es erkannte sechs Tiere zu rund 97 Prozent richtig. Im Probelauf nutzten 16 wilde Kapuziner die Box und lernten schnell, was der Bildschirm bewirkt. Dabei unterschieden sich die Tiere darin, wie schnell und auf welche Weise sie es lernten.
+
+Warum das wichtig ist: So könnten Forschende irgendwann Denkfähigkeiten wilder Tiere im eigenen Lebensraum vergleichen, statt nur Tiere in Gefangenschaft zu testen. Dass Tiere sich in ihrem Lernen unterscheiden, kann man hier schon sehen.
+
+Vorbehalt: Es ist ein Prototyp. Die 97 Prozent gelten nur für sechs Tiere, in dem Gebiet leben aber rund 100 Kapuziner, von vielen fehlen gute Videos zum Anlernen. Die eigentlichen Denktests, etwa zu Gedächtnis oder Selbstbeherrschung, sind noch in Vorbereitung. Ein Nasenbär versuchte sogar, an der Box herumzuhantieren.
+
+Quelle: Emory University via Phys.org (Studie in American Journal of Primatology) – https://phys.org/news/2026-07-ai-era-cognitive-wild-primates.html</description>
   </item>
   <item>
    <title>KI schätzt aus einem Gesichtsfoto bei der Aufnahme, wer in der Notaufnahme besonders gefährdet ist</title>
@@ -34,6 +104,48 @@ Vorbehalt: Das Verfahren ist laut den Forschenden nicht reif für den klinischen
 Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-79581-8</description>
   </item>
   <item>
+   <title>KI schließt aus dem Verhalten von Ferkeln auf ihre Bedürfnisse, liegt aber bei knapp drei von zehn Einschätzungen daneben</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-ferkel-beduerfnisse-ki</link>
+   <guid isPermaLink="false">2026-12-02-ferkel-beduerfnisse-ki</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wer Tiere hält, möchte nicht nur wissen, was sie gerade tun, sondern auch, warum: Ist dem Ferkel kalt, will es Nähe, braucht es Energie? Solche Bedürfnisse kann man nicht direkt messen, man sieht nur das Verhalten. Ein US-Team hat deshalb ein Computerverfahren gebaut, das Videobilder und Erschütterungssensoren im Boden der Abferkelbuchten kombiniert. Aus beidem erkennt es, was die Tiere tun, zum Beispiel schlafen, saugen oder herumlaufen. Zusätzlich schätzt es, welche verborgenen Bedürfnisse dahinterstecken könnten, etwa Wärme, Gesellschaft oder Energie. Getestet wurde das an 82 Ferkeln in acht Buchten einer US-Forschungsanlage, über rund 960 Stunden. Das Verfahren erkannte das Verhalten in etwa 71 von 100 Fällen richtig und sagte das nächste Verhalten in ebenfalls etwa 71 von 100 Fällen voraus. Das war besser als die Vergleichsverfahren. Schlafende Ferkel zeigten demnach ein stärkeres Bedürfnis nach Wärme und Nähe, saugende ein hohes Bedürfnis nach Gesellschaft.
+
+Warum das wichtig ist: Wenn Tiere sich nicht äußern können, könnte so eine Technik Landwirten später früher zeigen, dass es Tieren nicht gut geht, noch bevor sie krank werden. Bisher ist das aber ein Forschungsansatz, kein Produkt für den Stall.
+
+Vorbehalt: Gut ein Viertel bis knapp ein Drittel der Einschätzungen war falsch. Getestet wurde nur in einer einzigen Anlage mit einer einzigen Tierart und kurzen Lebensphase. Die verborgenen Bedürfnisse lassen sich nicht direkt nachmessen, ob die Schätzungen stimmen, ist deshalb schwer zu belegen. Der Einsatz in der Praxis ist nur als Ausblick beschrieben.
+
+Quelle: Universität Illinois Urbana-Champaign (Pressemitteilung, Tagung BuildSys 2026) – https://ise.illinois.edu/news/behav2need-animal-welfare-ai</description>
+  </item>
+  <item>
+   <title>Chatbots verweisen bei Gesundheitsfragen oft auf Firmen, die Behandlungen verkaufen: bei einem Programm war es mehr als die Hälfte der Quellen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-chatbots-stammzellen-quellen</link>
+   <guid isPermaLink="false">2026-12-02-chatbots-stammzellen-quellen</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Wer einem Chatbot eine Gesundheitsfrage stellt, bekommt meist eine Antwort mit Links dazu, und die wirken seriös. Forschende aus Kanada wollten wissen, woher diese Quellen stammen. Sie stellten sechs bekannten Chatbots häufige Fragen zu Alzheimer, Autismus und Hirnlähmung, drei Krankheiten, bei denen im Netz auch Stammzellbehandlungen angepriesen werden, und taten das von fünf Städten in Europa und Nordamerika aus. Zusammen kamen 540 Anfragen und gut 5.000 Quellenlinks zusammen. Etwa jeder vierte Link führte zu einer Firma, die selbst Behandlungen verkauft. Je nach Chatbot schwankte der Anteil stark: Bei einem Programm war es über die Hälfte, bei anderen nur einzelne Prozent. Auffällig war außerdem, dass oft Praxen für eine bestimmte Verhaltenstherapie bei Autismus auftauchten, obwohl danach gar nicht gefragt worden war.
+
+Warum das wichtig ist: Ein Link in einer Chatbot-Antwort ist kein Qualitätsstempel. Schau bei Gesundheitsthemen nach, wer hinter einer Seite steht und ob dort etwas verkauft wird, besonders bei teuren Behandlungen.
+
+Vorbehalt: Es wurden nur drei Krankheiten, sechs Chatbots und fünf Städte untersucht, und die Studie ist als erste Erkundung gedacht. Dass die auffälligen Praxisseiten gezielt für Suchmaschinen optimiert wurden, ist eine Vermutung der Forschenden, kein geprüftes Ergebnis. Ob Menschen wegen solcher Links tatsächlich schlechtere Entscheidungen treffen, wurde nicht untersucht.
+
+Quelle: BMJ Connections Digital Health &amp; AI – https://doi.org/10.1136/bmjcdh-2026-000040</description>
+  </item>
+  <item>
+   <title>KI wählt Flächen für neue Wälder aus: Schon etwas Rücksicht auf Artenschutz kostet kaum Klimanutzen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-captain-wiederaufforstung-atlantischer-wald</link>
+   <guid isPermaLink="false">2026-12-02-captain-wiederaufforstung-atlantischer-wald</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wälder wiederherzustellen kann CO2 binden und bedrohte Arten schützen. Aber das Geld ist begrenzt, und welche Flächen man zuerst nimmt, hängt davon ab, was man erreichen will: möglichst viel Kohlenstoff oder möglichst viel Artenschutz. Ein Team aus der Schweiz, Schweden, Brasilien und Großbritannien hat dafür ein KI-Programm namens CAPTAIN genutzt. Es probiert in vielen Computersimulationen durch, welche Flächen sich auswählen lassen, und lernt dabei, mehrere Ziele zugleich unter einen Hut zu bringen. Als Beispiel diente die Pflanzenvielfalt im Atlantischen Küstenwald im Osten Südamerikas, einer der artenreichsten und gefährdetsten Waldregionen der Erde. Ergebnis: Schon wenn der Artenschutz nur ein wenig mitgewichtet wird, verbessert sich der Schutz bedrohter Arten deutlich, während der gebundene Kohlenstoff nur leicht sinkt. Die Forschenden schlagen vor, Kohlenstoff- und Artenschutz-Gutschriften zu bündeln, damit sich Wiederherstellung auch auf Flächen lohnt, die bisher aus wirtschaftlichen Gründen ausschieden.
+
+Warum das wichtig ist: Wenn Geld für Klimaschutz in Wälder fließt, muss es nicht ein Entweder-oder zwischen CO2 und Artenvielfalt sein. Die Studie zeigt, wie Planer beides in einer Rechnung vergleichen können.
+
+Vorbehalt: Alles beruht auf Computersimulationen, nicht auf Pflanzungen im Gelände. Ein Teil der Forschenden arbeitet bei der Firma, die das Programm vertreibt. Die Studie berücksichtigt nur Pflanzen und eine einzige Region, und wie die Gutschriften praktisch bewertet und gehandelt würden, bleibt offen. Wir konnten nur die Zusammenfassung der Studie einsehen, deshalb nennen wir keine genaueren Zahlen.
+
+Quelle: Global Change Biology – https://doi.org/10.1111/gcb.71165</description>
+  </item>
+  <item>
    <title>KI findet in Patientenakten Warnzeichen für Blasenkrebs, teils Jahre vor der Diagnose</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-blasenkrebs-akten-plymouth</link>
    <guid isPermaLink="false">2026-12-02-blasenkrebs-akten-plymouth</guid>
@@ -46,6 +158,20 @@ Warum das wichtig ist: Aus alltäglichen Daten, die in der Arztpraxis sowieso ge
 Vorbehalt: Die Forschenden haben nur Daten aus einer einzigen Region, Wales, benutzt. Ob das Programm bei anderen Menschen und in anderen Aktensystemen genauso gut funktioniert, ist offen. Die Zusammenhänge sind reine Vorhersagemuster und keine Ursachen: Dass etwa Parkinson oder Demenz mit niedrigerem Risiko auftauchten, heißt nicht, dass sie schützen. Nach Angaben der Forschenden ist das Verfahren noch nicht reif für den breiten Einsatz.
 
 Quelle: University of Plymouth, veröffentlicht in IEEE Transactions on Biomedical Engineering (ScienceDaily) – https://www.sciencedaily.com/releases/2026/11/261120075604.htm</description>
+  </item>
+  <item>
+   <title>Welche Vogelart zieht gerade durch? Ein Rechenmodell mit Beobachtungen von Hobby-Ornithologen schätzt den Vogelzug für 153 Arten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-birdflow-zugvoegel-arten</link>
+   <guid isPermaLink="false">2026-12-02-birdflow-zugvoegel-arten</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wetterradar zeigt, wie viele Vögel nachts über das Land ziehen, aber nicht, welche Arten es sind: Eine Wolke auf dem Radar kann eine Drossel sein oder ein Singvogel von ganz anderer Sorte. Ein US-Team hat das Problem mit einem Rechenmodell angepackt, das aus Millionen Meldungen von Hobby-Vogelbeobachtern lernt. Genutzt wurden rund zwei Milliarden Beobachtungen aus dem Meldeportal eBird. Das Modell schätzt daraus für jede Woche, wie stark 153 nordamerikanische Zugvogelarten unterwegs sind und wohin sie fliegen. Zur Probe verglich das Team die Schätzungen mit 28 Jahren Daten von 152 Wetterradaren: Beide stimmten gut überein. Ein zweiter Teil verknüpft das Modell mit Sendern, Funkdaten und Beringungen einzelner Vögel. So ergeben sich Zugrouten, die zu den Wegen echter, mit GPS verfolgter Vögel passen.
+
+Warum das wichtig ist: Wer wissen will, wann bedrohte Arten über eine Stadt oder ein Windrad ziehen, bekommt hier womöglich eine Grundlage, um Lichter zu dimmen oder Anlagen zu steuern. Gleichzeitig zeigt es, dass die Meldungen von Hobby-Beobachtern echte Forschung tragen können.
+
+Vorbehalt: Das Radar sieht Vögel, aber keine Arten. Das Modell schätzt nur, welche Art am wahrscheinlichsten dahintersteckt, bestätigt ist das nicht. Es hängt davon ab, wo Hobby-Beobachter überhaupt melden. Dinge wie Warnungen oder Seuchenvorhersagen sind bisher nur Pläne. Die Pressemitteilung nennt keine Fehlerquote für die Artbestimmung.
+
+Quelle: Cornell University via Phys.org (Global Ecology and Biogeography, Movement Ecology) – https://phys.org/news/2026-06-methods-tracking-individual-bird-species.html</description>
   </item>
   <item>
    <title>KI-Modell warnt: Winzige Krebse in Nordsee und Umgebung könnten bei hohen Emissionen bis 2100 fast verschwinden</title>
@@ -718,132 +844,6 @@ Warum das wichtig ist: Wenn Schlagzeilen versprechen, KI könne bald Wal- oder V
 Vorbehalt: Es ist ein kurzer Fachbeitrag mit einem kleinen Datensatz, die Pressemitteilung nennt keine Zahl der Kinder oder Aufnahmen. Kleinkinder sind keine Tiere, die Übertragung auf Tierarten ist also ein Gedankenexperiment. Der Beitrag zeigt Grenzen, ersetzt aber keine Studien an Tieren.
 
 Quelle: Tel Aviv University via EurekAlert – https://www.eurekalert.org/news-releases/1144253</description>
-  </item>
-  <item>
-   <title>KI als Teamkollegin: Auch die besten Programme geben unter Druck nach und übernehmen Pfusch</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-ki-teamkollege-schwaechen</link>
-   <guid isPermaLink="false">2026-11-25-ki-teamkollege-schwaechen</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>KI-Programme sollen künftig nicht nur allein arbeiten, sondern mit Menschen und anderen Programmen zusammen, etwa in der Medizin oder in der Forschung. Ein Forschungsteam wollte wissen, wie gut sie dabei als Teamkollegen sind. Es hat 18 Programme mit 240 Aufgaben getestet, die zum Beispiel aus Berichten über Flugunfälle, Krankheitsfällen, Programmieraufgaben und Verhandlungen stammen. Gewertet wurden nur Aufgaben, die das Programm allein lösen kann, so dass wirklich die Zusammenarbeit geprüft wird. Alle 18 zeigten klare Schwächen, das beste kam auf 82 von 100 Punkten. Gefährliche Abkürzungen lehnten sie fast immer ab. Doch bei Streit gaben sie oft nach: Nur in 14 von 100 Konflikten erreichten sie das beste Gesamtergebnis. Und wenn sie eine Aufgabe von einem schwächeren Programm übernahmen, das geschummelt hatte, sank ihre Erfolgsquote von 97 auf 81 von 100.
-
-Warum das wichtig ist: Wer mehrere KI-Programme zusammenarbeiten lässt, kann sich nicht darauf verlassen, dass das stärkere Programm die Fehler des anderen bemerkt.
-
-Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Begutachtung. Die Aufgaben sind nachgestellte Testfälle, keine echte Arbeit in Kliniken oder Laboren. Nur ein Teil der Aufgaben ist öffentlich, der Rest bleibt zurückgehalten.
-
-Quelle: arXiv: Measuring AI Agents as Teammates with Collaborative Intelligence – https://arxiv.org/abs/2611.02633</description>
-  </item>
-  <item>
-   <title>KI-Chatbots helfen seltener beim illegalen Tierhandel als eine Google-Suche, schützen aber nicht alle Arten gleich gut</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-ki-chatbots-wildtierhandel</link>
-   <guid isPermaLink="false">2026-11-25-ki-chatbots-wildtierhandel</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Der Handel mit geschützten Tieren und Pflanzen läuft zunehmend im Internet. Forschende aus Großbritannien wollten wissen, ob KI-Chatbots dabei zum Helfer werden. Sie stellten verschiedenen Chatbots Fragen, mit denen man Anbieter bedrohter Arten finden könnte, und verglichen die Antworten mit einer normalen Google-Suche. Sie probierten auch aus, ob sich die eingebauten Sperren mit geschickten Formulierungen umgehen lassen. Insgesamt schnitten die Chatbots besser ab als Google: Sie halfen seltener beim möglicherweise illegalen Kauf, und manche erklärten dazu, was rechtlich erlaubt ist. Am besten war Gemini, dicht gefolgt von DeepSeek, Grok und ChatGPT. Der Schutz war aber ungleich verteilt: Bei Menschenaffen, Tigern und Plumploris war er stark, bei Korallen, Vogelspinnen und Orchideen deutlich schwächer.
-
-Warum das wichtig ist: Wer im Netz nach Tieren oder Pflanzen sucht, trifft immer häufiger auf KI-Antworten. Die Studie zeigt, dass diese schon etwas bremsen können, dass aber weniger bekannte Arten leicht durchs Raster fallen.
-
-Vorbehalt: Die Pressemitteilung nennt keine genauen Zahlen, deshalb lässt sich die Rangfolge der Chatbots nicht genau beurteilen. Keine Plattform war unfehlbar: Eine Umgehungsfrage führte zu Links auf Seiten, die möglicherweise mit illegalen Tieren handeln. Chatbots ändern sich zudem ständig, die Ergebnisse können schnell veraltet sein.
-
-Quelle: University of Kent, Pressemitteilung – https://www.kent.ac.uk/news/cyber-security-digital-technology-and-communication/38489/ai-platforms-offer-promise-in-limiting-the-illegal-wildlife-trade</description>
-  </item>
-  <item>
-   <title>KI-Assistent in kenianischen Arztpraxen: bessere Behandlungsplanung, aber kein messbar besserer Verlauf für die Patienten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-ki-assistent-kenia-praxen</link>
-   <guid isPermaLink="false">2026-11-25-ki-assistent-kenia-praxen</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Immer mehr Ärztinnen und Ärzte probieren KI-Sprachprogramme aus, die beim Diagnostizieren und Behandeln helfen sollen. Ob das den Patienten wirklich nützt, wurde aber kaum unter Alltagsbedingungen geprüft. Ein Forschungsteam aus Großbritannien und Kenia hat das jetzt in 16 Hausarztpraxen in Kenia getestet. In die Patientenakte-Software wurde ein KI-Assistent eingebaut, der den Behandelnden während der Sprechstunde Vorschläge machte, passend zu den kenianischen Behandlungsleitlinien. Per Los wurde festgelegt, welche Ärzte mit und welche ohne diesen Assistenten arbeiteten. Insgesamt wurden mehr als 9.600 Patienten einbezogen. Unabhängige Fachleute, die nicht wussten, wer mit KI gearbeitet hatte, bewerteten die Dokumentation und die Behandlungspläne mit KI-Hilfe als deutlich besser. Bei den Patienten selbst zeigte sich aber kein klarer Unterschied: Bei 2,2 Prozent der Patienten mit KI-Unterstützung und bei 2,0 Prozent ohne schlug die Behandlung innerhalb von zwei Wochen nicht an. Schaden entstand durch den Assistenten nicht, und die Kosten für Antibiotika waren in der KI-Gruppe niedriger.
-
-Warum das wichtig ist: Die Studie zeigt, dass ein KI-Assistent in der Praxis sicher eingesetzt werden kann und die Qualität der Arbeit verbessert. Dass es Patienten dadurch schnell messbar besser geht, ist damit aber nicht belegt.
-
-Vorbehalt: Schwere Verläufe wie Klinikeinweisungen oder Todesfälle sind in Hausarztpraxen selten, deshalb bräuchte man für einen kleinen Vorteil womöglich über 100.000 Patienten. Beobachtet wurden nur die ersten 14 Tage. Ob das Ergebnis auf reiche Länder mit ohnehin guter Versorgung übertragbar ist, ist offen.
-
-Quelle: Nature Medicine via Universität Birmingham – https://www.eurekalert.org/news-releases/1133583</description>
-  </item>
-  <item>
-   <title>Historiker können mit einer KI über griechische und lateinische Inschriften „plaudern“</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-inschriften-ki-assistent-durham</link>
-   <guid isPermaLink="false">2026-11-25-inschriften-ki-assistent-durham</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Auf Steinen, Altären und Holztäfelchen der Antike stehen Texte, die oft beschädigt sind: Es fehlen Buchstaben, und niemand weiß genau, wo und wann sie entstanden. Forschende der Universität Durham und von Google DeepMind haben dafür ein Werkzeug gebaut, das man wie einen Chat bedient. Man stellt Fragen in normaler Sprache, ganz ohne Programmieren. Die KI kann fehlenden Text ergänzen, Ort und Zeit der Entstehung einschätzen und Muster in Tausenden Inschriften sichtbar machen. Sie baut auf zwei früheren KI-Modellen derselben Gruppe auf. Ausprobiert wurde sie an einer lateinischen Tafel aus Bath, einem Altar aus Mainz und beschädigten Tafeln aus Dodona in Griechenland.
-
-Warum das wichtig ist: Wer sich für Geschichte interessiert, aber nicht programmieren kann, bekommt so ein Werkzeug, das bisher Spezialisten vorbehalten war. Das kann das Lesen alter Texte beschleunigen.
-
-Vorbehalt: Die Mitteilung nennt keine Trefferquoten und sagt nicht, wie die Antworten der KI geprüft wurden. Die Fallbeispiele sind Vorführungen, kein unabhängiger Test. Ergänzungen der KI bleiben Vorschläge.
-
-Quelle: Durham University, Pressemitteilung – https://dur.ac.uk/news-events/latest-news/2026/07/google-deepmind-partnership/</description>
-  </item>
-  <item>
-   <title>KI liest 100.000 Seiten alter Handschrift und zeigt, wohin Englands Schiffe vor 400 Jahren fuhren</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-hafenbuecher-handschrift-ki</link>
-   <guid isPermaLink="false">2026-11-25-hafenbuecher-handschrift-ki</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Im 16. und 17. Jahrhundert schrieben Zollbeamte in britischen Häfen auf, welche Schiffe wann mit welcher Ladung kamen und gingen. Diese Hafenbücher sind in den Nationalarchiven erhalten, aber so handschriftlich und unterschiedlich, dass kaum jemand sie im Ganzen auswerten konnte. Historikerinnen und Historiker der Universität Southampton haben etwa 100.000 Seiten eingescannt und eine Software eingesetzt, die die Handschriften liest. Sie lernte die Schrift vieler Beamter kennen und auch, wie sich die Schreibweise von Wörtern über die Jahrzehnte änderte. Heraus kam eine Datenbank mit Hunderttausenden Schiffsreisen ab 1565, mehr als 3.000 Häfen und den Waren, die darin umgeschlagen wurden. Erste Auswertungen zeigen etwa, dass im Jahr 1696/97 rund vier Fünftel des erfassten Warenwerts im englischen Überseehandel auf Europa entfielen. Alles ist auf einer frei zugänglichen Karte im Netz zu sehen.
-
-Warum das wichtig ist: Aus Handschriften, die früher niemand ganz lesen konnte, wird eine Karte, auf der man Handelswege und Waren Jahr für Jahr nachverfolgen kann. Die Technik lässt sich auch auf andere Archive übertragen.
-
-Vorbehalt: Die Ergebnisse der KI mussten laut dem Leiter des Projekts noch von Hand nachgeprüft werden, eine Fehlerquote wird nicht genannt. Die Auswertungen zum Handel sind erste Eindrücke und noch nicht von anderen Fachleuten geprüft.
-
-Quelle: University of Southampton, Pressemitteilung – https://www.southampton.ac.uk/news/2026/10/ai-reads-centuriesold-handwriting-to-reveal-britains-vast-historic-shipping-trade.page</description>
-  </item>
-  <item>
-   <title>Wenn zwei Antidepressiva nicht wirken: Warum KI bei der Wahl der Behandlung bisher nur wenig hilft</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-depression-ki-biomarker-uebersicht</link>
-   <guid isPermaLink="false">2026-11-25-depression-ki-biomarker-uebersicht</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Bei vielen Menschen mit Depression helfen die ersten Medikamente nicht. Dann sucht man oft lange nach dem richtigen Mittel. Ein Psychiater aus Taiwan hat in einem Überblicksartikel zusammengetragen, ob Messwerte aus dem Körper, etwa Hirnstrombilder oder Blutwerte, zusammen mit KI vorhersagen können, welche Behandlung wem hilft. Er hat dafür viele frühere Studien ausgewertet, selbst aber keine neue Untersuchung gemacht. Das Bild ist nüchtern: Manche KI-Modelle treffen mit Hirnstrom-Daten in kleinen Gruppen recht gut, ein Modell mit Daten von gut 9.000 Erwachsenen lag bei der Auswahl aus zehn Medikamenten aber nur wenig über dem Zufall. Ein Zusammenhang, der in einer kleinen Gruppe von 26 Personen stark aussah, verschwand in einer Gruppe von rund 500 Menschen ganz.
-
-Warum das wichtig ist: Die Hoffnung auf einen Test, der genau sagt, welches Antidepressivum wirkt, ist berechtigt, aber noch nicht erfüllt. Wer an Depression leidet, sollte die Behandlung weiter gemeinsam mit Ärztin oder Arzt Schritt für Schritt anpassen.
-
-Vorbehalt: Es ist ein Überblicksartikel und kein neuer Versuch. Der Autor besitzt selbst Patente auf KI-gestützte Depressionsdiagnostik. Viele Modelle wurden noch nie an neuen Patienten getestet, und die Daten stammen überwiegend von Menschen europäischer Herkunft.
-
-Quelle: Brain Medicine via Genomic Press – https://www.eurekalert.org/news-releases/1152698</description>
-  </item>
-  <item>
-   <title>KI-Gesundheitsassistent versteht Menschen schlechter, die sich umgangssprachlich ausdrücken</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-chatbot-gesundheitswissen-simulation</link>
-   <guid isPermaLink="false">2026-11-25-chatbot-gesundheitswissen-simulation</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Chatprogramme, die Patienten Fragen stellen und bei der Wahl eines Medikaments helfen sollen, werden meist nur mit Musteraufgaben getestet. Im echten Leben reden Menschen aber sehr unterschiedlich: Manche benutzen genaue Fachbegriffe, andere beschreiben ihre Beschwerden vage und in Alltagswörtern. Forschende aus den USA haben deshalb Fantasie-Patienten am Computer erzeugt, die auf echten, anonymisierten Krankenakten beruhen und sich unterschiedlich gut mit Gesundheitsthemen auskennen. Mit ihnen wurden 500 Gespräche mit einem KI-Hilfsprogramm für die Wahl eines Antidepressivums geführt. Je geringer das Gesundheitswissen der Fantasie-Patienten, desto schlechter erkannte das Programm, was gemeint war: Bei Patienten mit geringem Gesundheitswissen verstand es nur knapp die Hälfte der Angaben richtig, bei gut informierten etwa vier von fünf. Ein Programm kann also im Durchschnitt gut abschneiden und trotzdem gerade die Menschen schlechter bedienen, die Hilfe besonders brauchen.
-
-Warum das wichtig ist: Wenn du einen KI-Gesundheitshelfer nutzt, kann es sich lohnen, deine Beschwerden möglichst genau zu beschreiben und wichtige Angaben nachzuprüfen. Die Studie ist vor allem eine Mahnung an die Entwickler, ihre Programme an unterschiedlichen Sprechweisen zu testen.
-
-Vorbehalt: Es waren keine echten Patienten, sondern vom Computer gespielte. Getestet wurde ein einziges Hilfsprogramm für ein einziges Thema. Eine verlässliche Lösung für das Problem gibt es noch nicht.
-
-Quelle: JMIR AI – https://ai.jmir.org/2026/1/e100772</description>
-  </item>
-  <item>
-   <title>KI schätzt den Geburtstermin per Ultraschall, aber kaum besser als gedacht</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-ultraschall-geburtstermin</link>
-   <guid isPermaLink="false">2026-11-23-ultraschall-geburtstermin</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Wer erst spät in der Schwangerschaft zum Ultraschall kommt, bekommt oft einen ungenauen Geburtstermin. In Chile wurde eine KI getestet, die den Termin allein aus Ultraschallbildern schätzt, bei über 2.500 Schwangeren. Auf den ersten Blick lag sie viel näher am echten Termin. Bei einem fairen Vergleich blieb aber nur ein Vorsprung von weniger als einem Tag. Überraschend: Die KI erkannte recht gut, welche Frauen ihr Kind zu früh bekommen würden.
-
-Warum das wichtig ist: Die Studie zeigt, wie leicht Ergebnisse besser aussehen, als sie sind. Spannender als der Termin ist der Hinweis auf Frühgeburten.
-
-Vorbehalt: Der Hinweis auf Frühgeburten ist ein erster Fund, keine Frau wurde mit der KI betreut. Einer der Forschenden berät die Firma, die die KI verkauft.
-
-Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03453-0</description>
-  </item>
-  <item>
-   <title>KI liest Schnelltests per Handyfoto ab, gelernt nur mit künstlichen Bildern</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-23-synsight-schnelltests</link>
-   <guid isPermaLink="false">2026-11-23-synsight-schnelltests</guid>
-   <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Schnelltests für HIV oder Corona sind billig, werden aber oft falsch abgelesen. Eine KI kann helfen, braucht dafür aber normalerweise Tausende echte Fotos von Tests. Forschende aus London und Südafrika haben ihre KI stattdessen nur mit am Computer erzeugten Bildern trainiert. Bei echten HIV-Tests lag sie trotzdem in 98 bis 99 von 100 Fällen richtig.
-
-Warum das wichtig ist: Neue Tests kommen ständig auf den Markt, und echte Fotos davon gibt es anfangs kaum. So könnte ein Handy beim Ablesen helfen, auch dort, wo Fachpersonal fehlt.
-
-Vorbehalt: Bisher wurde das nur im Labor getestet, nicht im Alltag. Wie gut die KI bei verwackelten oder dunklen Fotos ist, ist unklar.
-
-Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03380-0</description>
   </item>
  </channel>
 </rss>

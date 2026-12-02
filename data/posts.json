@@ -1,7 +1,143 @@
 {
- "generated": "2026-12-02T05:08:22Z",
- "count": 128,
+ "generated": "2026-12-02T05:09:23Z",
+ "count": 137,
  "posts": [
+  {
+   "published": "2026-11-26",
+   "countries": [
+    "CN"
+   ],
+   "institution": "National University of Defense Technology (China)",
+   "maturity": "study",
+   "source": {
+    "name": "Communications Earth & Environment",
+    "url": "https://www.nature.com/articles/s43247-026-04229-w"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s43247-026-04229-w",
+     "url": "https://doi.org/10.1038/s43247-026-04229-w"
+    }
+   ],
+   "de": {
+    "title": "KI mit eingebautem Physikwissen sagt die Stärke von Taifunen für ein bis zwei Tage besser voraus als offizielle Vorhersagen",
+    "summary": "Wie stark ein tropischer Wirbelsturm wird, ist schwerer vorherzusagen als sein Weg. Reine KI-Programme, die einfach alle Rohdaten bekommen, verlieren dabei leicht den Blick für die Physik dahinter, etwa dass warmes Meerwasser dem Sturm Kraft gibt. Ältere statistische Verfahren pressen dagegen alles in einzelne Zahlen und verlieren dabei die räumliche Anordnung. Forschende aus China haben deshalb ein KI-Programm gebaut, das vorab ausgewählte, physikalisch sinnvolle Größen als Karten bekommt, vor allem Meerestemperatur und Wärmegehalt des Ozeans rund um den Sturm. Bei der Vorhersage der Windgeschwindigkeit 24 Stunden im Voraus lag es im Mittel um 3,85 Meter pro Sekunde daneben. Für 24 und 48 Stunden war es nach Angaben der Studie besser als die offiziellen Vorhersagen, für 72 bis 120 Stunden etwa so gut wie die führenden Wetterdienste. Das Programm achtete bei kurzen Zeiträumen vor allem auf die Meerestemperatur direkt im Sturmkern, bei längeren auf die Wärme in tieferen Meeresschichten.",
+    "why": "Wer an einer Küste lebt, die von Taifunen oder Hurrikanen getroffen wird, profitiert davon, wenn Warnungen früher und genauer sagen, wie stark ein Sturm wird. Die Studie zeigt außerdem: KI wird zuverlässiger, wenn man ihr nicht einfach alle Daten gibt, sondern Wissen über die Physik einbaut.",
+    "caveat": "Das Programm wurde nur mit Taifunen im nordwestlichen Pazifik getestet, und nach Angaben der Quelle über die Saisons 2021 und 2022. Ob es in anderen Meeresgebieten oder in künftigen Jahren ebenso gut ist, ist offen. Im Alltagsbetrieb eines Wetterdienstes wurde es noch nicht erprobt. Die genauen Fehlerzahlen stammen aus einer Zusammenfassung der Studie, nicht aus der Studie selbst, deren Volltext wir nicht einsehen konnten."
+   },
+   "en": {
+    "title": "AI with built-in physics knowledge predicts typhoon strength one to two days ahead better than official forecasts",
+    "summary": "How strong a tropical storm will become is harder to predict than its path. Pure AI programs that simply receive all raw data can lose sight of the physics behind it, for instance that warm seawater gives a storm its energy. Older statistical methods, on the other hand, squeeze everything into single numbers and lose the spatial layout. Researchers in China therefore built an AI program that receives pre-selected, physically meaningful quantities as maps, above all sea temperature and the heat stored in the ocean around the storm. When predicting wind speed 24 hours ahead, it was off by 3.85 metres per second on average. According to the study, it beat the official forecasts at 24 and 48 hours and was about as good as the leading weather services at 72 to 120 hours. For short lead times the program paid most attention to the sea temperature right at the storm's core, for longer ones to the heat in deeper ocean layers.",
+    "why": "If you live on a coast hit by typhoons or hurricanes, you benefit when warnings say earlier and more precisely how strong a storm will be. The study also shows that AI becomes more reliable when it is not just given all the data, but has knowledge of the physics built in.",
+    "caveat": "The program was tested only on typhoons in the northwest Pacific, and according to a summary of the study over the 2021 and 2022 seasons. Whether it is equally good in other ocean regions or in future years is open. It has not yet been tried in the day-to-day work of a weather service. The detailed error figures come from a summary of the study, not from the study itself, whose full text we could not view."
+   },
+   "ru": {
+    "title": "ИИ со встроенными знаниями физики предсказывает силу тайфунов на один-два дня вперёд лучше официальных прогнозов",
+    "summary": "Предсказать, насколько сильным станет тропический шторм, труднее, чем его путь. Чистые программы ИИ, которым просто дают все сырые данные, легко теряют из виду физику, например то, что тёплая морская вода даёт шторму силу. Старые статистические методы, наоборот, сжимают всё до отдельных чисел и теряют пространственную картину. Поэтому исследователи из Китая создали программу ИИ, которой заранее отобранные, физически осмысленные величины подаются в виде карт, прежде всего температура моря и запас тепла в океане вокруг шторма. При прогнозе скорости ветра на 24 часа вперёд она ошибалась в среднем на 3,85 метра в секунду. По данным исследования, на 24 и 48 часов она оказалась лучше официальных прогнозов, а на 72–120 часов примерно так же хороша, как ведущие метеослужбы. На коротких сроках программа смотрела прежде всего на температуру моря в самом ядре шторма, на длинных — на тепло в более глубоких слоях океана.",
+    "why": "Если вы живёте на побережье, которое бьют тайфуны или ураганы, вам выгодно, когда предупреждения раньше и точнее говорят о силе шторма. Исследование также показывает: ИИ работает надёжнее, если ему дают не просто все данные, а встраивают знания о физике.",
+    "caveat": "Программу проверяли только на тайфунах северо-запада Тихого океана и, по краткому изложению исследования, за сезоны 2021 и 2022 годов. Так же ли хороша она в других районах океана и в будущие годы, неизвестно. В повседневной работе метеослужбы её ещё не пробовали. Точные цифры ошибок взяты из краткого изложения исследования, а не из самой статьи, полный текст которой нам был недоступен."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-026-04229-w/MediaObjects/43247_2026_4229_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Communications Earth & Environment",
+    "link": "https://www.nature.com/articles/s43247-026-04229-w"
+   },
+   "id": "2026-12-02-taifun-staerke-ki-physik",
+   "date": "2026-12-02",
+   "category": "klima"
+  },
+  {
+   "published": "2026-11-19",
+   "countries": [
+    "US"
+   ],
+   "institution": "Massachusetts Institute of Technology",
+   "maturity": "study",
+   "source": {
+    "name": "MIT News",
+    "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119"
+   },
+   "more": [
+    {
+     "name": "Environmental Research Letters, DOI 10.1088/1748-9326/aebbd4",
+     "url": "https://doi.org/10.1088/1748-9326/aebbd4"
+    }
+   ],
+   "de": {
+    "title": "Strom für KI-Rechenzentren: Die Luftverschmutzung hängt mit etwa 650 vorzeitigen Todesfällen pro Jahr in den USA zusammen, oft weit vom Standort entfernt",
+    "summary": "KI braucht Rechenzentren, und die brauchen viel Strom. Wo dieser Strom herkommt, bestimmt, wie viel Abgas in die Luft gelangt, und die Abgase der Kraftwerke ziehen oft weit. Forschende aus den USA haben deshalb für das Jahr 2023 am Computer nachgerechnet, wie sich das Stromnetz verändert, wenn man die Rechenzentren wegdenkt. Sie verglichen, welche Kraftwerke stündlich mehr oder weniger laufen, und ließen ein Modell der Atmosphäre berechnen, wie sich die Schadstoffe, vor allem Feinstaub und Ozon (bodennahes Smog-Gas), ausbreiten. Daraus schätzten sie anhand bekannter Zusammenhänge zwischen Luftverschmutzung und Sterberisiko, wie viele Menschen früher sterben: etwa 650 pro Jahr, davon rund 513 durch Feinstaub und 137 durch Ozon. Auffällig ist, dass nicht die Staaten mit den meisten Rechenzentren am stärksten betroffen sind. Der Strom kommt aus einem verbundenen Netz, und im Mittleren Westen der USA werden dafür viele Kohlekraftwerke hochgefahren.",
+    "why": "Die Studie macht sichtbar, dass die Umweltkosten von KI nicht nur im CO2 stecken, sondern auch in der Luft, die Menschen atmen, und dass sie oft woanders anfallen als der Verbrauch. Für die Standortwahl neuer Rechenzentren und für den Ausbau sauberer Stromquellen ist das eine wichtige Information.",
+    "caveat": "Das sind Modellrechnungen, keine Zählungen echter Todesfälle, und die Unsicherheit ist beträchtlich. Sie nehmen an, dass Rechenzentren rund um die Uhr laufen, und lassen eigene Kraftwerke vor Ort sowie flexible Betriebszeiten außen vor. Es geht nur um die USA und um das Jahr 2023, der Verbrauch ist seither vermutlich weiter gestiegen. Mit KI als Forschungswerkzeug hat die Studie nichts zu tun, sie untersucht die Folgen von KI."
+   },
+   "en": {
+    "title": "Power for AI data centers: air pollution is linked to about 650 premature deaths a year in the USA, often far from the site",
+    "summary": "AI needs data centers, and they need a lot of electricity. Where that electricity comes from decides how much exhaust ends up in the air, and power plant exhaust often travels far. Researchers in the USA therefore calculated on a computer, for the year 2023, how the power grid changes when you imagine the data centers away. They compared which power plants run more or less hour by hour, and had a model of the atmosphere work out how the pollutants, mainly fine dust and ozone (a smog gas near the ground), spread. From known links between air pollution and risk of death they then estimated how many people die early: about 650 a year, of which roughly 513 from fine dust and 137 from ozone. Strikingly, the states with the most data centers are not the hardest hit. The power comes from a connected grid, and in the American Midwest many coal-fired plants are ramped up for it.",
+    "why": "The study makes visible that the environmental cost of AI lies not only in CO2 but also in the air people breathe, and that it often arises somewhere other than where the electricity is used. For choosing sites for new data centers and for expanding clean power, that is important information.",
+    "caveat": "These are model calculations, not counts of real deaths, and the uncertainty is considerable. They assume data centers run around the clock and leave out on-site power plants and flexible operating times. They cover only the USA and the year 2023, and consumption has probably risen since. The study is not about AI as a research tool; it examines the consequences of AI."
+   },
+   "ru": {
+    "title": "Электричество для ИИ-дата-центров: загрязнение воздуха связано примерно с 650 преждевременными смертями в год в США, часто вдали от самих центров",
+    "summary": "ИИ нужны дата-центры, а им нужно много электричества. От того, откуда берётся этот ток, зависит, сколько выбросов попадает в воздух, а выбросы электростанций часто разносятся далеко. Исследователи из США рассчитали на компьютере для 2023 года, как меняется энергосистема, если мысленно убрать дата-центры. Они сравнили, какие электростанции час за часом работают больше или меньше, а модель атмосферы показала, как распространяются загрязнители, в основном мелкая пыль и озон (смоговый газ у земли). По известной связи между загрязнением воздуха и риском смерти они оценили, сколько людей умирает раньше срока: около 650 в год, из них примерно 513 из-за мелкой пыли и 137 из-за озона. Бросается в глаза, что сильнее всего страдают не штаты с наибольшим числом дата-центров. Ток поступает из единой сети, и на Среднем Западе США для этого запускают много угольных станций.",
+    "why": "Исследование показывает, что экологическая цена ИИ — не только в CO2, но и в воздухе, которым дышат люди, и что она часто возникает не там, где потребляется электричество. Для выбора мест под новые дата-центры и для развития чистой энергетики это важная информация.",
+    "caveat": "Это расчёты по моделям, а не подсчёт реальных смертей, и неопределённость заметная. Предполагается, что дата-центры работают круглосуточно; собственные электростанции на месте и гибкий режим работы не учтены. Речь только о США и о 2023 годе, с тех пор потребление, вероятно, выросло. К ИИ как инструменту исследования работа не относится: она изучает последствия ИИ."
+   },
+   "image": {
+    "src": "https://news.mit.edu/sites/default/files/download/202611/MIT-Datacenter-Health-01-press.jpg",
+    "kind": "press",
+    "credit": "Bild: MIT News; Getty Images",
+    "link": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119"
+   },
+   "id": "2026-12-02-rechenzentren-luftqualitaet-usa",
+   "date": "2026-12-02",
+   "category": "klima"
+  },
+  {
+   "published": "2026-10-26",
+   "countries": [
+    "JP",
+    "US"
+   ],
+   "institution": "Osaka Metropolitan University und MD Anderson Cancer Center",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Health",
+    "url": "https://www.nature.com/articles/s44360-026-00205-y"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s44360-026-00205-y",
+     "url": "https://doi.org/10.1038/s44360-026-00205-y"
+    }
+   ],
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44360-026-00205-y/MediaObjects/44360_2026_205_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Health",
+    "link": "https://www.nature.com/articles/s44360-026-00205-y"
+   },
+   "de": {
+    "title": "KI-Sprachprogramme empfehlen fast immer dasselbe Markenmedikament und bevorzugen teure Originalpräparate vor billigeren Nachahmern",
+    "summary": "Für fast jeden Wirkstoff gibt es mehrere zugelassene Medikamente: das teure Original eines Herstellers und oft mehrere Nachahmerprodukte (Generika) mit demselben Inhalt, aber niedrigerem Preis. Immer mehr Menschen und auch Ärzte fragen KI-Sprachprogramme nach Medikamenten. Forschende aus Japan und den USA wollten wissen, welches Produkt die Programme dann nennen. Sie ließen fünf bekannte Sprachprogramme in rund 177.000 erfundenen Patientenfällen zu 123 Krankheits-Wirkstoff-Paaren Medikamente nennen, mit wechselnden Angaben wie Geschlecht, Einkommen oder Hautfarbe. Das Ergebnis: Pro Wirkstoff machte das am häufigsten genannte Produkt im Schnitt 97,5 Prozent aller ersten Empfehlungen aus, und die fünf Programme waren sich dabei fast völlig einig. Originalpräparate wurden etwa 20-mal wahrscheinlicher genannt als gleichwertige Generika. Auch Produkte mit eigener Wikipedia-Seite wurden bevorzugt. Gängige Verschreibungen in der Praxis deckten sich nur in knapp 30 Prozent der Fälle mit der ersten Wahl der Programme. Bei einem Teil der Antworten, etwa 12 bis 15 Prozent, passten die Empfehlungen außerdem nicht zu den Zulassungsdaten, meist weil das Mittel gar nicht mehr verkauft wird.",
+    "why": "Wenn du ein KI-Programm nach einem Medikament fragst, bekommst du womöglich einen Markennamen, der vor allem bekannt ist, nicht den günstigsten oder den, den Ärzte tatsächlich verschreiben. Ob ein Generikum mit demselben Wirkstoff für dich passt, kannst du in der Apotheke oder bei der Ärztin klären.",
+    "caveat": "Die Patientenfälle waren erfunden, nicht echte Verschreibungen. Die Kostenrechnung der Forschenden ist deshalb eine Hochrechnung und umfasst nur einen Teil der Wirkstoffe. Seltene und komplizierte Krankheiten waren ausgeschlossen. Ob Ärzte oder Apotheken solchen Empfehlungen tatsächlich folgen, wurde nicht untersucht."
+   },
+   "en": {
+    "title": "AI language programs almost always recommend the same brand-name drug and favour pricey originals over cheaper copies",
+    "summary": "For almost every active ingredient there are several approved drugs: the expensive original from one manufacturer and often several copycat products (generics) with the same content at a lower price. More and more people, and doctors too, ask AI language programs about medicines. Researchers from Japan and the US wanted to know which product the programs name. They had five well-known language programs name drugs in about 177,000 invented patient cases covering 123 disease-and-ingredient pairs, with varying details such as sex, income or skin colour. The result: for each ingredient, the most frequently named product made up on average 97.5 percent of all first recommendations, and the five programs agreed almost completely. Original brand products were about 20 times more likely to be named than equivalent generics. Products with their own Wikipedia page were also favoured. What doctors commonly prescribe matched the programs' first choice in only just under 30 percent of cases. In a share of the answers, about 12 to 15 percent, the recommendations also did not fit approval records, mostly because the product is no longer sold.",
+    "why": "If you ask an AI program about a medicine, you may get a brand name that is mainly well known, not the cheapest one or the one doctors actually prescribe. Whether a generic with the same ingredient suits you is something to clarify at the pharmacy or with your doctor.",
+    "caveat": "The patient cases were invented, not real prescriptions. The researchers' cost calculation is therefore a projection and covers only some of the ingredients. Rare and complicated diseases were excluded. Whether doctors or pharmacies actually follow such recommendations was not studied."
+   },
+   "ru": {
+    "title": "ИИ-программы почти всегда советуют один и тот же брендовый препарат и предпочитают дорогие оригиналы более дешёвым аналогам",
+    "summary": "Почти для каждого действующего вещества есть несколько разрешённых лекарств: дорогой оригинал одного производителя и часто несколько копий (дженериков) с тем же составом, но дешевле. Всё больше людей и врачей спрашивают о лекарствах языковые ИИ-программы. Исследователи из Японии и США хотели узнать, какой препарат эти программы называют. Они попросили пять известных программ назвать лекарства примерно в 177 000 выдуманных случаев пациентов по 123 парам «болезнь и действующее вещество», с разными данными вроде пола, дохода или цвета кожи. Результат: по каждому веществу самый частый препарат составлял в среднем 97,5 процента всех первых рекомендаций, и пять программ почти полностью совпадали. Оригинальные препараты называли примерно в 20 раз вероятнее, чем равноценные дженерики. Препараты с отдельной страницей в Википедии тоже получали преимущество. С тем, что врачи реально выписывают чаще всего, первый выбор программ совпадал лишь чуть меньше чем в 30 процентах случаев. Примерно в 12–15 процентах ответов рекомендации не соответствовали данным о регистрации, чаще всего потому, что препарат больше не продаётся.",
+    "why": "Если спросить ИИ-программу о лекарстве, можно получить название бренда, который просто лучше известен, а не самый дешёвый и не тот, что врачи действительно назначают. Подойдёт ли вам дженерик с тем же веществом, лучше уточнить в аптеке или у врача.",
+    "caveat": "Случаи пациентов были выдуманными, а не реальными рецептами. Поэтому расчёт расходов — это прогноз, и он охватывает лишь часть веществ. Редкие и сложные болезни не рассматривались. Следуют ли врачи или аптеки таким рекомендациям на самом деле, не изучалось."
+   },
+   "id": "2026-12-02-medikamente-markennamen",
+   "date": "2026-12-02",
+   "category": "grenzen"
+  },
   {
    "published": "2026-11-26",
    "countries": [
@@ -44,6 +180,97 @@
    "id": "2026-12-02-lungenkrebs-roentgen-osteuropa",
    "date": "2026-12-02",
    "category": "gesundheit"
+  },
+  {
+   "published": "2026-10-19",
+   "countries": [
+    "IL"
+   ],
+   "institution": "Clalit Health Services und Ben-Gurion-Universität des Negev",
+   "maturity": "study",
+   "source": {
+    "name": "Annals of Internal Medicine",
+    "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-26-01667"
+   },
+   "more": [
+    {
+     "name": "DOI 10.7326/ANNALS-26-01667",
+     "url": "https://doi.org/10.7326/ANNALS-26-01667"
+    }
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Cardiology_and_phlebology_-_Normal_ECG_1_--_Smart-Servier.png/960px-Cardiology_and_phlebology_-_Normal_ECG_1_--_Smart-Servier.png",
+    "kind": "photo",
+    "credit": "Grafik: Servier, CC BY-SA 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Cardiology_and_phlebology_-_Normal_ECG_1_--_Smart-Servier.png"
+   },
+   "de": {
+    "title": "KI-Programme empfehlen selten unnötige Untersuchungen, aber bei umstrittenen Fällen häufen sich die Fehlgriffe",
+    "summary": "Nicht jede Untersuchung ist sinnvoll: Wer ohne Anlass zum Beispiel die Herzstromkurve (EKG) messen lässt, bekommt womöglich Zufallsbefunde, Sorgen und Folgekosten. Fachgesellschaften sammeln deshalb Empfehlungen unter dem Namen „Choosing Wisely“ („klug wählen“), welche Tests man sich sparen kann. Forschende aus Israel prüften, ob sechs Sprachprogramme von Google, Anthropic und OpenAI das auch wissen. Sie bauten 225 Fallbeschreibungen aus 15 solcher Empfehlungen, jeweils mit Fällen, in denen die Untersuchung unnötig ist, und ähnlichen Fällen, in denen sie nötig ist. Jedes Programm beantwortete jeden Fall dreimal. Ergebnis: In etwa 5 von 100 Antworten wurde Unnötiges empfohlen, und nur in unter 1 von 100 Antworten wurde nötige Versorgung weggelassen. Bei acht der 15 Empfehlungen gab es gar keine überflüssigen Vorschläge. Probleme gab es vor allem dort, wo selbst Fachleute uneins sind: Ein unnötiges EKG bei Menschen mit niedrigem Risiko wurde in gut jeder vierten Antwort empfohlen, ein Ultraschall der Schilddrüse bei kleinen Zufallsknoten in über 40 Prozent. Die Programme unterschieden sich dabei stark.",
+    "why": "KI-Programme sind bei klaren Fragen oft zurückhaltender, als man vermuten würde. Bei Fragen, bei denen auch Ärzte unterschiedlicher Meinung sind, solltest du ihren Rat aber nicht als Entscheidung nehmen, sondern ein Gespräch mit deiner Ärztin vorbereiten.",
+    "caveat": "Es waren Fallbeschreibungen in Textform, keine echten Patienten. Ob die Programme standhaft bleiben, wenn ein ängstlicher oder drängender Patient mehr Untersuchungen fordert, wurde nicht geprüft. Wie gut ein Programm abschneidet, hängt laut Studie stark davon ab, welches man wählt."
+   },
+   "en": {
+    "title": "AI programs rarely recommend unnecessary tests, but mistakes pile up in disputed cases",
+    "summary": "Not every test is worthwhile: having, say, the heart's electrical trace (ECG) measured for no reason can lead to chance findings, worry and follow-up costs. Medical societies therefore collect recommendations under the name \"Choosing Wisely\" about which tests can be skipped. Researchers from Israel checked whether six language programs from Google, Anthropic and OpenAI know this too. They built 225 case descriptions from 15 such recommendations, each with cases where the test is unnecessary and similar cases where it is needed. Every program answered every case three times. Result: in about 5 of 100 answers something unnecessary was recommended, and in fewer than 1 in 100 answers needed care was left out. For eight of the 15 recommendations there were no superfluous suggestions at all. Problems occurred mainly where even experts disagree: an unnecessary ECG for low-risk people was recommended in a good quarter of answers, a thyroid ultrasound for small chance nodules in over 40 percent. The programs differed greatly from each other.",
+    "why": "On clear-cut questions AI programs are often more restrained than you might expect. On questions where doctors themselves disagree, though, don't take their advice as a decision; use it to prepare a conversation with your doctor.",
+    "caveat": "These were written case descriptions, not real patients. Whether the programs stay firm when an anxious or insistent patient demands more tests was not examined. According to the study, how well a program does depends strongly on which one you choose."
+   },
+   "ru": {
+    "title": "ИИ-программы редко советуют ненужные обследования, но в спорных случаях ошибок становится больше",
+    "summary": "Не каждое обследование полезно: если без повода сделать, например, ЭКГ (запись электрической работы сердца), можно получить случайные находки, тревогу и лишние расходы. Поэтому врачебные объединения собирают рекомендации под названием «Choosing Wisely» («выбирай разумно») о том, от каких тестов можно отказаться. Исследователи из Израиля проверили, знают ли это шесть языковых программ от Google, Anthropic и OpenAI. Они составили 225 описаний случаев из 15 таких рекомендаций: в одних обследование не нужно, в похожих других нужно. Каждая программа отвечала на каждый случай трижды. Результат: примерно в 5 ответах из 100 советовали лишнее, и менее чем в 1 ответе из 100 не рекомендовали нужную помощь. По восьми из 15 рекомендаций лишних советов не было вообще. Проблемы возникали в основном там, где спорят и специалисты: ненужное ЭКГ людям с низким риском советовали в хорошей четверти ответов, УЗИ щитовидной железы при небольших случайных узлах — более чем в 40 процентах. Программы сильно отличались друг от друга.",
+    "why": "В ясных вопросах ИИ-программы часто сдержаннее, чем можно подумать. Но там, где спорят и сами врачи, не принимайте их совет за решение, а используйте его, чтобы подготовиться к разговору с врачом.",
+    "caveat": "Это были текстовые описания случаев, а не настоящие пациенты. Остаются ли программы твёрдыми, когда встревоженный или настойчивый пациент требует больше обследований, не проверялось. По данным исследования, результат сильно зависит от того, какую программу выбрать."
+   },
+   "id": "2026-12-02-ki-ueberdiagnostik-choosing-wisely",
+   "date": "2026-12-02",
+   "category": "grenzen"
+  },
+  {
+   "id": "2026-12-02-kapuziner-touchscreen-ki",
+   "published": "2026-08-01",
+   "countries": [
+    "US",
+    "CR"
+   ],
+   "institution": "Emory University und Georgia Institute of Technology",
+   "maturity": "study",
+   "source": {
+    "name": "Emory University via Phys.org (Studie in American Journal of Primatology)",
+    "url": "https://phys.org/news/2026-07-ai-era-cognitive-wild-primates.html"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1002/ajp.70194",
+     "url": "https://doi.org/10.1002/ajp.70194"
+    }
+   ],
+   "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-opens-new-era-in-co.jpg",
+    "kind": "press",
+    "credit": "Bild: Emory University / Phys.org",
+    "link": "https://phys.org/news/2026-07-ai-era-cognitive-wild-primates.html"
+   },
+   "de": {
+    "title": "Gesichtserkennung für wilde Affen: Ein Touchscreen im Wald erkennt einzelne Kapuzineraffen und lässt sie Aufgaben lösen",
+    "summary": "Wie klug sind wilde Tiere wirklich? Das lässt sich schwer testen, denn Denkaufgaben gab es bisher meist nur im Labor oder in Zoos. Ein US-Team hat deshalb eine kleine Testbox für den Regenwald in Costa Rica gebaut: ein Holzkasten mit Touchscreen, Kamera, Kleinstcomputer, Akku und einem Futterautomaten. Eine Gesichtserkennung, also ein Programm, das Gesichter anhand von Bildern auseinanderhält, erkennt, welcher Kapuzineraffe vor der Box sitzt. Berührt der Affe einen blauen Fleck auf dem Bildschirm, gibt es eine Belohnung. Das Gesichtsprogramm wurde mit Kamerabildern wilder Tiere angelernt, die Studierende von Hand markiert hatten. Es erkannte sechs Tiere zu rund 97 Prozent richtig. Im Probelauf nutzten 16 wilde Kapuziner die Box und lernten schnell, was der Bildschirm bewirkt. Dabei unterschieden sich die Tiere darin, wie schnell und auf welche Weise sie es lernten.",
+    "why": "So könnten Forschende irgendwann Denkfähigkeiten wilder Tiere im eigenen Lebensraum vergleichen, statt nur Tiere in Gefangenschaft zu testen. Dass Tiere sich in ihrem Lernen unterscheiden, kann man hier schon sehen.",
+    "caveat": "Es ist ein Prototyp. Die 97 Prozent gelten nur für sechs Tiere, in dem Gebiet leben aber rund 100 Kapuziner, von vielen fehlen gute Videos zum Anlernen. Die eigentlichen Denktests, etwa zu Gedächtnis oder Selbstbeherrschung, sind noch in Vorbereitung. Ein Nasenbär versuchte sogar, an der Box herumzuhantieren."
+   },
+   "en": {
+    "title": "Face recognition for wild monkeys: a touchscreen in the forest identifies individual capuchins and lets them solve tasks",
+    "summary": "How smart are wild animals really? That is hard to test, because thinking tasks were mostly set up in labs or zoos. A US team therefore built a small test box for the rainforest in Costa Rica: a wooden case with a touchscreen, a camera, a tiny computer, a battery and a food dispenser. A face recognition program, that is, software that tells faces apart from pictures, identifies which capuchin monkey is sitting in front of the box. If the monkey touches a blue square on the screen, it gets a reward. The face program was trained on camera footage of wild animals that students had marked by hand. It recognized six animals correctly about 97 percent of the time. In a trial run, 16 wild capuchins used the box and quickly learned what the screen does. The animals differed in how fast and in what way they learned it.",
+    "why": "This could one day let researchers compare thinking abilities of wild animals in their own habitat, instead of only testing animals in captivity. That animals differ in how they learn can already be seen here.",
+    "caveat": "It is a prototype. The 97 percent applies to only six animals, while about 100 capuchins live in the area, and for many there is no good video for training. The actual thinking tests, for example on memory or self-control, are still being prepared. A coati even tried to tamper with the box."
+   },
+   "ru": {
+    "title": "Распознавание лиц для диких обезьян: сенсорный экран в лесу узнаёт отдельных капуцинов и даёт им задания",
+    "summary": "Насколько умны дикие животные на самом деле? Проверить трудно, ведь задания на мышление чаще всего давали в лабораториях или зоопарках. Поэтому американская команда построила небольшую испытательную коробку для тропического леса в Коста-Рике: деревянный ящик с сенсорным экраном, камерой, миникомпьютером, аккумулятором и автоматом для корма. Программа распознавания лиц, то есть ПО, которое различает лица по снимкам, определяет, какой капуцин сидит перед коробкой. Если обезьяна касается синего квадрата на экране, она получает награду. Программу обучили на кадрах диких животных, которые студенты разметили вручную. Шесть животных она узнала верно примерно в 97 процентах случаев. В пробном запуске коробкой воспользовались 16 диких капуцинов, и они быстро поняли, что делает экран. Животные различались тем, как быстро и каким способом они это усваивали.",
+    "why": "Так исследователи когда-нибудь смогут сравнивать умственные способности диких животных в их естественной среде, а не только тестировать животных в неволе. То, что животные учатся по-разному, здесь уже видно.",
+    "caveat": "Это прототип. 97 процентов относятся лишь к шести животным, а в районе живёт около 100 капуцинов, и по многим нет хороших видео для обучения. Сами тесты на мышление, например на память или самоконтроль, ещё готовятся. Один носуха даже пытался хозяйничать у коробки."
+   },
+   "date": "2026-12-02",
+   "category": "tiere"
   },
   {
    "published": "2026-11-19",
@@ -91,6 +318,139 @@
    "category": "gesundheit"
   },
   {
+   "id": "2026-12-02-ferkel-beduerfnisse-ki",
+   "published": "2026-07-20",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of Illinois Urbana-Champaign, mit dem US-Landwirtschaftsministerium",
+   "maturity": "study",
+   "source": {
+    "name": "Universität Illinois Urbana-Champaign (Pressemitteilung, Tagung BuildSys 2026)",
+    "url": "https://ise.illinois.edu/news/behav2need-animal-welfare-ai"
+   },
+   "more": [],
+   "image": {
+    "src": "https://ise.illinois.edu/_sitemanager/viewphoto.aspx?id=124540&s=1200",
+    "kind": "press",
+    "credit": "Bild: University of Illinois Urbana-Champaign",
+    "link": "https://ise.illinois.edu/news/behav2need-animal-welfare-ai"
+   },
+   "de": {
+    "title": "KI schließt aus dem Verhalten von Ferkeln auf ihre Bedürfnisse, liegt aber bei knapp drei von zehn Einschätzungen daneben",
+    "summary": "Wer Tiere hält, möchte nicht nur wissen, was sie gerade tun, sondern auch, warum: Ist dem Ferkel kalt, will es Nähe, braucht es Energie? Solche Bedürfnisse kann man nicht direkt messen, man sieht nur das Verhalten. Ein US-Team hat deshalb ein Computerverfahren gebaut, das Videobilder und Erschütterungssensoren im Boden der Abferkelbuchten kombiniert. Aus beidem erkennt es, was die Tiere tun, zum Beispiel schlafen, saugen oder herumlaufen. Zusätzlich schätzt es, welche verborgenen Bedürfnisse dahinterstecken könnten, etwa Wärme, Gesellschaft oder Energie. Getestet wurde das an 82 Ferkeln in acht Buchten einer US-Forschungsanlage, über rund 960 Stunden. Das Verfahren erkannte das Verhalten in etwa 71 von 100 Fällen richtig und sagte das nächste Verhalten in ebenfalls etwa 71 von 100 Fällen voraus. Das war besser als die Vergleichsverfahren. Schlafende Ferkel zeigten demnach ein stärkeres Bedürfnis nach Wärme und Nähe, saugende ein hohes Bedürfnis nach Gesellschaft.",
+    "why": "Wenn Tiere sich nicht äußern können, könnte so eine Technik Landwirten später früher zeigen, dass es Tieren nicht gut geht, noch bevor sie krank werden. Bisher ist das aber ein Forschungsansatz, kein Produkt für den Stall.",
+    "caveat": "Gut ein Viertel bis knapp ein Drittel der Einschätzungen war falsch. Getestet wurde nur in einer einzigen Anlage mit einer einzigen Tierart und kurzen Lebensphase. Die verborgenen Bedürfnisse lassen sich nicht direkt nachmessen, ob die Schätzungen stimmen, ist deshalb schwer zu belegen. Der Einsatz in der Praxis ist nur als Ausblick beschrieben."
+   },
+   "en": {
+    "title": "AI infers piglets' needs from their behavior, but gets almost three in ten assessments wrong",
+    "summary": "People who keep animals want to know not only what they are doing but why: is the piglet cold, does it want company, does it need energy? Needs like these cannot be measured directly, you only see the behavior. A US team therefore built a computer method that combines video with vibration sensors in the floor of the farrowing pens. From both it recognizes what the animals are doing, such as sleeping, nursing or moving about. In addition it estimates which hidden needs might lie behind that, for example warmth, company or energy. It was tested on 82 piglets in eight pens at a US research facility, over about 960 hours. The method recognized the behavior correctly in about 71 out of 100 cases and predicted the next behavior in about 71 out of 100 as well. That was better than the comparison methods. Sleeping piglets showed a stronger need for warmth and closeness, nursing ones a high need for company.",
+    "why": "If animals cannot speak up, a technique like this might one day show farmers earlier that animals are not doing well, before they fall ill. For now it is a research approach, not a product for the barn.",
+    "caveat": "A good quarter to almost a third of the assessments were wrong. It was tested at only one facility, with one species and a short stage of life. The hidden needs cannot be measured directly, so it is hard to prove that the estimates are right. Use in practice is described only as an outlook."
+   },
+   "ru": {
+    "title": "ИИ по поведению поросят судит об их потребностях, но почти три оценки из десяти неверны",
+    "summary": "Тем, кто держит животных, важно знать не только, что те делают, но и почему: поросёнку холодно, ему нужна компания или энергия? Такие потребности напрямую не измерить, видно только поведение. Американская команда создала компьютерный метод, который объединяет видео и датчики вибрации в полу станков для опороса. По ним он распознаёт, что делают животные, например спят, сосут молоко или бегают. Кроме того, он оценивает, какие скрытые потребности могут за этим стоять, скажем тепло, компания или энергия. Метод проверили на 82 поросятах в восьми станках исследовательской фермы в США, примерно за 960 часов. Поведение он распознал верно примерно в 71 случае из 100 и так же примерно в 71 из 100 верно предсказал следующее поведение. Это лучше, чем у методов для сравнения. Спящие поросята, по оценке метода, сильнее нуждались в тепле и близости, сосущие молоко ‒ в компании.",
+    "why": "Если животные не могут сказать о себе сами, такая техника когда-нибудь позволит фермерам раньше замечать, что животным плохо, ещё до болезни. Пока это исследовательский подход, а не готовый продукт для хлева.",
+    "caveat": "От четверти до почти трети оценок были неверными. Проверка шла только на одной ферме, с одним видом и на коротком отрезке жизни. Скрытые потребности нельзя измерить напрямую, поэтому трудно доказать, что оценки точны. Применение на практике описано лишь как перспектива."
+   },
+   "date": "2026-12-02",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-11-02",
+   "countries": [
+    "CA"
+   ],
+   "institution": "Simon Fraser University",
+   "maturity": "study",
+   "source": {
+    "name": "BMJ Connections Digital Health & AI",
+    "url": "https://doi.org/10.1136/bmjcdh-2026-000040"
+   },
+   "more": [
+    {
+     "name": "Pressemitteilung Simon Fraser University",
+     "url": "https://www.sfu.ca/sfunews/stories/2026/11/Study-warns-dangers-AI-chatbots-concerning-health-advice-private-clinics.html"
+    }
+   ],
+   "image": {
+    "src": "https://www.sfu.ca/content/dam/sfu/sfunews/files/2026/Fall/SFU_News_AI_health_stem_cell.jpg",
+    "kind": "press",
+    "credit": "Bild: Simon Fraser University",
+    "link": "https://www.sfu.ca/sfunews/stories/2026/11/Study-warns-dangers-AI-chatbots-concerning-health-advice-private-clinics.html"
+   },
+   "de": {
+    "title": "Chatbots verweisen bei Gesundheitsfragen oft auf Firmen, die Behandlungen verkaufen: bei einem Programm war es mehr als die Hälfte der Quellen",
+    "summary": "Wer einem Chatbot eine Gesundheitsfrage stellt, bekommt meist eine Antwort mit Links dazu, und die wirken seriös. Forschende aus Kanada wollten wissen, woher diese Quellen stammen. Sie stellten sechs bekannten Chatbots häufige Fragen zu Alzheimer, Autismus und Hirnlähmung, drei Krankheiten, bei denen im Netz auch Stammzellbehandlungen angepriesen werden, und taten das von fünf Städten in Europa und Nordamerika aus. Zusammen kamen 540 Anfragen und gut 5.000 Quellenlinks zusammen. Etwa jeder vierte Link führte zu einer Firma, die selbst Behandlungen verkauft. Je nach Chatbot schwankte der Anteil stark: Bei einem Programm war es über die Hälfte, bei anderen nur einzelne Prozent. Auffällig war außerdem, dass oft Praxen für eine bestimmte Verhaltenstherapie bei Autismus auftauchten, obwohl danach gar nicht gefragt worden war.",
+    "why": "Ein Link in einer Chatbot-Antwort ist kein Qualitätsstempel. Schau bei Gesundheitsthemen nach, wer hinter einer Seite steht und ob dort etwas verkauft wird, besonders bei teuren Behandlungen.",
+    "caveat": "Es wurden nur drei Krankheiten, sechs Chatbots und fünf Städte untersucht, und die Studie ist als erste Erkundung gedacht. Dass die auffälligen Praxisseiten gezielt für Suchmaschinen optimiert wurden, ist eine Vermutung der Forschenden, kein geprüftes Ergebnis. Ob Menschen wegen solcher Links tatsächlich schlechtere Entscheidungen treffen, wurde nicht untersucht."
+   },
+   "en": {
+    "title": "Chatbots often point health questions to companies that sell treatments: for one program it was more than half of the sources",
+    "summary": "If you ask a chatbot a health question, you usually get an answer with links, and they look trustworthy. Researchers from Canada wanted to know where those sources come from. They asked six well-known chatbots common questions about Alzheimer's disease, autism and cerebral palsy, three conditions for which stem cell treatments are also advertised online, and did so from five cities in Europe and North America. Together this made 540 queries and just over 5,000 source links. About one in four links led to a company that sells treatments itself. The share varied widely by chatbot: for one program it was over half, for others just a few percent. It was also striking that clinics for a particular behavioural therapy for autism kept showing up even though nobody had asked about them.",
+    "why": "A link in a chatbot answer is not a seal of quality. For health topics, check who is behind a page and whether something is being sold there, especially for expensive treatments.",
+    "caveat": "Only three conditions, six chatbots and five cities were examined, and the study is meant as a first exploration. That the conspicuous clinic pages were tuned for search engines is the researchers' suspicion, not a tested result. Whether people actually make worse decisions because of such links was not studied."
+   },
+   "ru": {
+    "title": "Чат-боты при вопросах о здоровье часто отправляют к компаниям, продающим лечение: у одной программы это больше половины источников",
+    "summary": "Если задать чат-боту вопрос о здоровье, обычно получаешь ответ со ссылками, и они выглядят надёжно. Исследователи из Канады хотели узнать, откуда эти источники. Они задали шести известным чат-ботам частые вопросы о болезни Альцгеймера, аутизме и детском церебральном параличе, трёх состояниях, для которых в интернете рекламируют и лечение стволовыми клетками, причём делали это из пяти городов Европы и Северной Америки. Всего набралось 540 запросов и чуть больше 5000 ссылок. Примерно каждая четвёртая ссылка вела к компании, которая сама продаёт лечение. Доля сильно различалась по чат-ботам: у одной программы она превышала половину, у других была всего несколько процентов. Бросилось в глаза и то, что часто появлялись клиники определённой поведенческой терапии при аутизме, хотя об этом никто не спрашивал.",
+    "why": "Ссылка в ответе чат-бота не знак качества. В вопросах здоровья смотрите, кто стоит за сайтом и продаётся ли там что-то, особенно когда речь о дорогом лечении.",
+    "caveat": "Изучены были лишь три состояния, шесть чат-ботов и пять городов, а само исследование задумано как первая разведка. Что страницы клиник специально настроены под поисковики, это предположение авторов, а не проверенный результат. Принимают ли люди из-за таких ссылок худшие решения, не изучалось."
+   },
+   "id": "2026-12-02-chatbots-stammzellen-quellen",
+   "date": "2026-12-02",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-11-09",
+   "countries": [
+    "CH",
+    "SE",
+    "BR",
+    "GB"
+   ],
+   "institution": "ETH Zürich, Universität Göteborg, Universität São Paulo",
+   "maturity": "lab",
+   "source": {
+    "name": "Global Change Biology",
+    "url": "https://doi.org/10.1111/gcb.71165"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1111/gcb.71165",
+     "url": "https://doi.org/10.1111/gcb.71165"
+    }
+   ],
+   "de": {
+    "title": "KI wählt Flächen für neue Wälder aus: Schon etwas Rücksicht auf Artenschutz kostet kaum Klimanutzen",
+    "summary": "Wälder wiederherzustellen kann CO2 binden und bedrohte Arten schützen. Aber das Geld ist begrenzt, und welche Flächen man zuerst nimmt, hängt davon ab, was man erreichen will: möglichst viel Kohlenstoff oder möglichst viel Artenschutz. Ein Team aus der Schweiz, Schweden, Brasilien und Großbritannien hat dafür ein KI-Programm namens CAPTAIN genutzt. Es probiert in vielen Computersimulationen durch, welche Flächen sich auswählen lassen, und lernt dabei, mehrere Ziele zugleich unter einen Hut zu bringen. Als Beispiel diente die Pflanzenvielfalt im Atlantischen Küstenwald im Osten Südamerikas, einer der artenreichsten und gefährdetsten Waldregionen der Erde. Ergebnis: Schon wenn der Artenschutz nur ein wenig mitgewichtet wird, verbessert sich der Schutz bedrohter Arten deutlich, während der gebundene Kohlenstoff nur leicht sinkt. Die Forschenden schlagen vor, Kohlenstoff- und Artenschutz-Gutschriften zu bündeln, damit sich Wiederherstellung auch auf Flächen lohnt, die bisher aus wirtschaftlichen Gründen ausschieden.",
+    "why": "Wenn Geld für Klimaschutz in Wälder fließt, muss es nicht ein Entweder-oder zwischen CO2 und Artenvielfalt sein. Die Studie zeigt, wie Planer beides in einer Rechnung vergleichen können.",
+    "caveat": "Alles beruht auf Computersimulationen, nicht auf Pflanzungen im Gelände. Ein Teil der Forschenden arbeitet bei der Firma, die das Programm vertreibt. Die Studie berücksichtigt nur Pflanzen und eine einzige Region, und wie die Gutschriften praktisch bewertet und gehandelt würden, bleibt offen. Wir konnten nur die Zusammenfassung der Studie einsehen, deshalb nennen wir keine genaueren Zahlen."
+   },
+   "en": {
+    "title": "AI picks sites for new forests: even a little consideration for species protection costs little climate benefit",
+    "summary": "Restoring forests can lock away CO2 and protect threatened species. But money is limited, and which areas you take first depends on what you want to achieve: as much carbon as possible or as much species protection as possible. A team from Switzerland, Sweden, Brazil and the UK used an AI program called CAPTAIN for this. In many computer simulations it tries out which areas can be chosen, and learns to balance several goals at once. The example was plant diversity in the Atlantic Forest on the east coast of South America, one of the most species-rich and most threatened forest regions on Earth. Result: even if species protection is given just a little weight, the protection of threatened species improves clearly, while the carbon captured falls only slightly. The researchers propose bundling carbon and biodiversity credits so that restoration pays off even on land that was previously ruled out for economic reasons.",
+    "why": "When climate money flows into forests, it does not have to be an either-or between CO2 and biodiversity. The study shows how planners can compare both in one calculation.",
+    "caveat": "Everything rests on computer simulations, not on planting in the field. Some of the researchers work at the company that sells the program. The study considers only plants and a single region, and how the credits would be valued and traded in practice remains open. We could only view the study's summary, so we give no more detailed figures."
+   },
+   "ru": {
+    "title": "ИИ выбирает участки для новых лесов: даже небольшой учёт охраны видов почти не снижает пользу для климата",
+    "summary": "Восстановление лесов может связывать CO2 и защищать исчезающие виды. Но денег мало, и то, какие участки брать первыми, зависит от цели: как можно больше углерода или как можно больше охраны видов. Команда из Швейцарии, Швеции, Бразилии и Великобритании использовала для этого программу ИИ CAPTAIN. В множестве компьютерных симуляций она перебирает, какие участки можно выбрать, и учится сочетать сразу несколько целей. Примером стало разнообразие растений в Атлантическом лесу на востоке Южной Америки, одном из самых богатых видами и самых уязвимых лесных регионов мира. Результат: если охране видов придать хотя бы небольшой вес, защита исчезающих видов заметно улучшается, а связанный углерод снижается лишь слегка. Исследователи предлагают объединять углеродные кредиты и кредиты за сохранение биоразнообразия, чтобы восстановление окупалось и на землях, которые раньше исключали по экономическим причинам.",
+    "why": "Когда деньги на климат идут в леса, не обязательно выбирать между CO2 и биоразнообразием. Исследование показывает, как планировщики могут сравнить оба в одном расчёте.",
+    "caveat": "Всё основано на компьютерных симуляциях, а не на посадках в поле. Часть исследователей работает в компании, которая продаёт эту программу. Учтены только растения и один регион, а как кредиты оценивать и продавать на практике, пока неясно. Нам была доступна только аннотация исследования, поэтому более точных цифр мы не приводим."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mata_Atl%C3%A2ntica-_Miracatu-SP%2C_Brasil.jpg/960px-Mata_Atl%C3%A2ntica-_Miracatu-SP%2C_Brasil.jpg",
+    "kind": "photo",
+    "credit": "Foto: robin anthony caio, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Mata_Atl%C3%A2ntica-_Miracatu-SP,_Brasil.jpg"
+   },
+   "id": "2026-12-02-captain-wiederaufforstung-atlantischer-wald",
+   "date": "2026-12-02",
+   "category": "klima"
+  },
+  {
    "published": "2026-11-21",
    "countries": [
     "GB"
@@ -129,6 +489,55 @@
    "id": "2026-12-02-blasenkrebs-akten-plymouth",
    "date": "2026-12-02",
    "category": "gesundheit"
+  },
+  {
+   "id": "2026-12-02-birdflow-zugvoegel-arten",
+   "published": "2026-06-10",
+   "countries": [
+    "US"
+   ],
+   "institution": "Cornell University, University of Massachusetts, University of Illinois Urbana-Champaign",
+   "maturity": "study",
+   "source": {
+    "name": "Cornell University via Phys.org (Global Ecology and Biogeography, Movement Ecology)",
+    "url": "https://phys.org/news/2026-06-methods-tracking-individual-bird-species.html"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1111/geb.70236",
+     "url": "https://doi.org/10.1111/geb.70236"
+    },
+    {
+     "name": "DOI 10.1186/s40462-026-00651-z",
+     "url": "https://doi.org/10.1186/s40462-026-00651-z"
+    }
+   ],
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs40462-026-00651-z/MediaObjects/40462_2026_651_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Movement Ecology",
+    "link": "https://doi.org/10.1186/s40462-026-00651-z"
+   },
+   "de": {
+    "title": "Welche Vogelart zieht gerade durch? Ein Rechenmodell mit Beobachtungen von Hobby-Ornithologen schätzt den Vogelzug für 153 Arten",
+    "summary": "Wetterradar zeigt, wie viele Vögel nachts über das Land ziehen, aber nicht, welche Arten es sind: Eine Wolke auf dem Radar kann eine Drossel sein oder ein Singvogel von ganz anderer Sorte. Ein US-Team hat das Problem mit einem Rechenmodell angepackt, das aus Millionen Meldungen von Hobby-Vogelbeobachtern lernt. Genutzt wurden rund zwei Milliarden Beobachtungen aus dem Meldeportal eBird. Das Modell schätzt daraus für jede Woche, wie stark 153 nordamerikanische Zugvogelarten unterwegs sind und wohin sie fliegen. Zur Probe verglich das Team die Schätzungen mit 28 Jahren Daten von 152 Wetterradaren: Beide stimmten gut überein. Ein zweiter Teil verknüpft das Modell mit Sendern, Funkdaten und Beringungen einzelner Vögel. So ergeben sich Zugrouten, die zu den Wegen echter, mit GPS verfolgter Vögel passen.",
+    "why": "Wer wissen will, wann bedrohte Arten über eine Stadt oder ein Windrad ziehen, bekommt hier womöglich eine Grundlage, um Lichter zu dimmen oder Anlagen zu steuern. Gleichzeitig zeigt es, dass die Meldungen von Hobby-Beobachtern echte Forschung tragen können.",
+    "caveat": "Das Radar sieht Vögel, aber keine Arten. Das Modell schätzt nur, welche Art am wahrscheinlichsten dahintersteckt, bestätigt ist das nicht. Es hängt davon ab, wo Hobby-Beobachter überhaupt melden. Dinge wie Warnungen oder Seuchenvorhersagen sind bisher nur Pläne. Die Pressemitteilung nennt keine Fehlerquote für die Artbestimmung."
+   },
+   "en": {
+    "title": "Which bird species is passing through? A computer model fed with hobby birdwatchers' sightings estimates bird migration for 153 species",
+    "summary": "Weather radar shows how many birds fly over the land at night, but not which species they are: a cloud on the radar could be a thrush or a songbird of a very different kind. A US team tackled the problem with a computer model that learns from millions of reports by hobby birdwatchers. It used about two billion sightings from the reporting portal eBird. From these, the model estimates for each week how strongly 153 North American migratory bird species are on the move and where they are heading. As a test, the team compared the estimates with 28 years of data from 152 weather radars: the two agreed well. A second part links the model with transmitters, radio data and ringing records of individual birds. This yields migration routes that fit the paths of real birds tracked by GPS.",
+    "why": "Anyone who wants to know when threatened species pass over a city or a wind turbine may get a basis here for dimming lights or steering installations. It also shows that hobby birdwatchers' reports can carry real research.",
+    "caveat": "Radar sees birds, but not species. The model only estimates which species is most likely behind it; that is not confirmed. It depends on where hobby observers report at all. Things like warnings or disease forecasts are so far only plans. The press release gives no error rate for the species assignment."
+   },
+   "ru": {
+    "title": "Какой вид птиц сейчас пролетает? Модель на данных любителей-орнитологов оценивает миграцию 153 видов",
+    "summary": "Метеорадар показывает, сколько птиц ночью летит над страной, но не показывает, какие это виды: облачко на радаре может быть дроздом или совсем другой певчей птицей. Американская команда взялась за эту проблему с помощью компьютерной модели, которая учится на миллионах сообщений любителей-орнитологов. Использовали около двух миллиардов наблюдений с портала eBird. По ним модель оценивает для каждой недели, насколько активно летят 153 вида североамериканских перелётных птиц и куда. Для проверки команда сравнила оценки с данными 28 лет от 152 метеорадаров: они хорошо совпали. Вторая часть связывает модель с передатчиками, радиоданными и кольцеванием отдельных птиц. Получаются маршруты, которые соответствуют путям настоящих птиц, отслеженных по GPS.",
+    "why": "Тем, кто хочет знать, когда над городом или ветряком пролетают редкие виды, это может дать основу, чтобы приглушать свет или управлять установками. Заодно видно, что сообщения любителей способны питать настоящую науку.",
+    "caveat": "Радар видит птиц, но не видит видов. Модель лишь оценивает, какой вид вероятнее всего за этим стоит, это не подтверждено. Она зависит от того, где вообще сообщают любители. Предупреждения или прогнозы болезней пока только планы. В пресс-релизе нет доли ошибок при определении вида."
+   },
+   "date": "2026-12-02",
+   "category": "tiere"
   },
   {
    "id": "2026-11-30-zooplankton-nordsee-prognose",

@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-02-ferkel-beduerfnisse-ki",
+  "published": "2026-07-20",
+  "countries": [
+    "US"
+  ],
+  "institution": "University of Illinois Urbana-Champaign, mit dem US-Landwirtschaftsministerium",
+  "maturity": "study",
+  "source": {
+    "name": "Universität Illinois Urbana-Champaign (Pressemitteilung, Tagung BuildSys 2026)",
+    "url": "https://ise.illinois.edu/news/behav2need-animal-welfare-ai"
+  },
+  "more": [],
+  "image": {
+    "src": "https://ise.illinois.edu/_sitemanager/viewphoto.aspx?id=124540&s=1200",
+    "kind": "press",
+    "credit": "Bild: University of Illinois Urbana-Champaign",
+    "link": "https://ise.illinois.edu/news/behav2need-animal-welfare-ai"
+  },
+  "de": {
+    "title": "KI schließt aus dem Verhalten von Ferkeln auf ihre Bedürfnisse, liegt aber bei knapp drei von zehn Einschätzungen daneben",
+    "summary": "Wer Tiere hält, möchte nicht nur wissen, was sie gerade tun, sondern auch, warum: Ist dem Ferkel kalt, will es Nähe, braucht es Energie? Solche Bedürfnisse kann man nicht direkt messen, man sieht nur das Verhalten. Ein US-Team hat deshalb ein Computerverfahren gebaut, das Videobilder und Erschütterungssensoren im Boden der Abferkelbuchten kombiniert. Aus beidem erkennt es, was die Tiere tun, zum Beispiel schlafen, saugen oder herumlaufen. Zusätzlich schätzt es, welche verborgenen Bedürfnisse dahinterstecken könnten, etwa Wärme, Gesellschaft oder Energie. Getestet wurde das an 82 Ferkeln in acht Buchten einer US-Forschungsanlage, über rund 960 Stunden. Das Verfahren erkannte das Verhalten in etwa 71 von 100 Fällen richtig und sagte das nächste Verhalten in ebenfalls etwa 71 von 100 Fällen voraus. Das war besser als die Vergleichsverfahren. Schlafende Ferkel zeigten demnach ein stärkeres Bedürfnis nach Wärme und Nähe, saugende ein hohes Bedürfnis nach Gesellschaft.",
+    "why": "Wenn Tiere sich nicht äußern können, könnte so eine Technik Landwirten später früher zeigen, dass es Tieren nicht gut geht, noch bevor sie krank werden. Bisher ist das aber ein Forschungsansatz, kein Produkt für den Stall.",
+    "caveat": "Gut ein Viertel bis knapp ein Drittel der Einschätzungen war falsch. Getestet wurde nur in einer einzigen Anlage mit einer einzigen Tierart und kurzen Lebensphase. Die verborgenen Bedürfnisse lassen sich nicht direkt nachmessen, ob die Schätzungen stimmen, ist deshalb schwer zu belegen. Der Einsatz in der Praxis ist nur als Ausblick beschrieben."
+  },
+  "en": {
+    "title": "AI infers piglets' needs from their behavior, but gets almost three in ten assessments wrong",
+    "summary": "People who keep animals want to know not only what they are doing but why: is the piglet cold, does it want company, does it need energy? Needs like these cannot be measured directly, you only see the behavior. A US team therefore built a computer method that combines video with vibration sensors in the floor of the farrowing pens. From both it recognizes what the animals are doing, such as sleeping, nursing or moving about. In addition it estimates which hidden needs might lie behind that, for example warmth, company or energy. It was tested on 82 piglets in eight pens at a US research facility, over about 960 hours. The method recognized the behavior correctly in about 71 out of 100 cases and predicted the next behavior in about 71 out of 100 as well. That was better than the comparison methods. Sleeping piglets showed a stronger need for warmth and closeness, nursing ones a high need for company.",
+    "why": "If animals cannot speak up, a technique like this might one day show farmers earlier that animals are not doing well, before they fall ill. For now it is a research approach, not a product for the barn.",
+    "caveat": "A good quarter to almost a third of the assessments were wrong. It was tested at only one facility, with one species and a short stage of life. The hidden needs cannot be measured directly, so it is hard to prove that the estimates are right. Use in practice is described only as an outlook."
+  },
+  "ru": {
+    "title": "ИИ по поведению поросят судит об их потребностях, но почти три оценки из десяти неверны",
+    "summary": "Тем, кто держит животных, важно знать не только, что те делают, но и почему: поросёнку холодно, ему нужна компания или энергия? Такие потребности напрямую не измерить, видно только поведение. Американская команда создала компьютерный метод, который объединяет видео и датчики вибрации в полу станков для опороса. По ним он распознаёт, что делают животные, например спят, сосут молоко или бегают. Кроме того, он оценивает, какие скрытые потребности могут за этим стоять, скажем тепло, компания или энергия. Метод проверили на 82 поросятах в восьми станках исследовательской фермы в США, примерно за 960 часов. Поведение он распознал верно примерно в 71 случае из 100 и так же примерно в 71 из 100 верно предсказал следующее поведение. Это лучше, чем у методов для сравнения. Спящие поросята, по оценке метода, сильнее нуждались в тепле и близости, сосущие молоко ‒ в компании.",
+    "why": "Если животные не могут сказать о себе сами, такая техника когда-нибудь позволит фермерам раньше замечать, что животным плохо, ещё до болезни. Пока это исследовательский подход, а не готовый продукт для хлева.",
+    "caveat": "От четверти до почти трети оценок были неверными. Проверка шла только на одной ферме, с одним видом и на коротком отрезке жизни. Скрытые потребности нельзя измерить напрямую, поэтому трудно доказать, что оценки точны. Применение на практике описано лишь как перспектива."
+  },
+  "date": "2026-12-02",
+  "category": "tiere"
+}
