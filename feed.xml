@@ -34,6 +34,20 @@ Vorbehalt: Das sind Modellrechnungen, keine Zählungen echter Todesfälle, und d
 Quelle: MIT News – https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119</description>
   </item>
   <item>
+   <title>Computer liest 54.670 osmanische Gerichtsakten und misst „Ehre“ und „Individualismus“: bei manchen Werten kaum besser als Raten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-osmanische-gerichtsakten-ehre</link>
+   <guid isPermaLink="false">2026-12-02-osmanische-gerichtsakten-ehre</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Der Osmanische Staat ließ in seinen Gerichten über Jahrhunderte aufschreiben, was Richter entschieden: Erbschaften, Heiraten, Verträge, die Freilassung von Sklaven. Allein in Istanbul sind Zehntausende solcher Akten erhalten. Ein Team aus den USA und Finnland wollte wissen, ob ein Computer darin erkennen kann, wie stark Ideen wie Gemeinschaftsdenken, Individualismus und Ehre in den Texten zum Ausdruck kommen. Dafür haben sie ein Sprachmodell, also ein Programm, das aus Texten Bedeutungen ableitet, auf die Sprache dieser Akten angepasst und 54.670 Einträge aus 21 Gerichten zwischen 1513 und 1911 ausgewertet. Beim Wiederfinden passender Akten (84 von 100 Mal an erster Stelle) und beim Zuordnen von Fragebogensätzen (knapp 90 Prozent richtig) schnitt das angepasste Programm gut ab. Beim Vergleich mit dem Urteil von Fachleuten an 440 Akten war das Bild gemischt: Für „Individualismus“ lag das angepasste Modell kaum über dem Zufall, für „Ehre“ und „Gemeinschaftsdenken“ fielen die Werte mittelmäßig bis gut aus. Das Team stellt Modelle und eine Webseite zum Stöbern frei zur Verfügung. Ergebnisse über Veränderungen im Lauf der Jahrhunderte berichtet es in dieser Arbeit nicht.
+
+Warum das wichtig ist: Zeigt, wie Historikerinnen und Historiker versuchen, riesige Archive mit Computerhilfe zu lesen, die kein Mensch je ganz durcharbeiten könnte. Es zeigt auch, wie heikel es ist, abstrakte Begriffe wie „Ehre“ messen zu wollen.
+
+Vorbehalt: Das ist ein Vorabdruck ohne unabhängige Prüfung, und er liefert vor allem ein Werkzeug, noch keine Erkenntnis über die Geschichte. Die Fachleute haben nur 440 Akten bewertet, und für „Ehre“ gab es nur 31 passende. Hohe „Ehre“-Werte kamen vor allem von Freilassungsurkunden, das Programm erkennt also womöglich nur formelhafte Rechtssprache. Die Akten spiegeln zudem nur, was Schreiber über Gerichtsfälle notierten, nicht das Denken aller Menschen, und die Begriffe stammen aus heutiger, vor allem US-amerikanischer Psychologie.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2611.24981</description>
+  </item>
+  <item>
    <title>KI-Sprachprogramme empfehlen fast immer dasselbe Markenmedikament und bevorzugen teure Originalpräparate vor billigeren Nachahmern</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-medikamente-markennamen</link>
    <guid isPermaLink="false">2026-12-02-medikamente-markennamen</guid>
@@ -172,6 +186,34 @@ Warum das wichtig ist: Wer wissen will, wann bedrohte Arten über eine Stadt ode
 Vorbehalt: Das Radar sieht Vögel, aber keine Arten. Das Modell schätzt nur, welche Art am wahrscheinlichsten dahintersteckt, bestätigt ist das nicht. Es hängt davon ab, wo Hobby-Beobachter überhaupt melden. Dinge wie Warnungen oder Seuchenvorhersagen sind bisher nur Pläne. Die Pressemitteilung nennt keine Fehlerquote für die Artbestimmung.
 
 Quelle: Cornell University via Phys.org (Global Ecology and Biogeography, Movement Ecology) – https://phys.org/news/2026-06-methods-tracking-individual-bird-species.html</description>
+  </item>
+  <item>
+   <title>KI-Verfahren datiert babylonische Himmelstagebücher auf Tontafeln: Bei 120 Tafeln mit bekanntem Jahr lag es fast immer richtig</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-babylon-tagebuecher-datierung</link>
+   <guid isPermaLink="false">2026-12-02-babylon-tagebuecher-datierung</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>In Babylon schrieben Gelehrte fast sechs Jahrhunderte lang auf Tontafeln auf, was sie am Himmel sahen: den Mond, Planeten, Finsternisse. Dazwischen notierten sie Getreidepreise, Flusspegel und politische Ereignisse. Für Geschichtsforschende sind diese „Astronomischen Tagebücher“ eine Fundgrube, aber viele Tafeln sind zerbrochen, und das Jahr, in das sie gehören, fehlt. Man kann es nur ermitteln, indem man die beschriebenen Himmelsereignisse mit der Berechnung des damaligen Himmels vergleicht, tafelweise und von Hand. Ein Team aus den USA und Israel hat diesen Schritt automatisiert: Ein Programm mit festen Regeln liest die Beobachtungen aus dem Text, ein Sprachmodell prüft das und ergänzt Übersehenes, und Himmelsberechnungen testen dann jedes der 701 Jahre zwischen 626 vor und 75 nach Christus. Bei 120 Tafeln, deren Jahr schon bekannt ist, stand das veröffentlichte Jahr in 96 Prozent der Fälle in der Gruppe der bestplatzierten Jahre. Für 56 Tafeln ohne bekanntes Datum nannte das Programm eine Rangliste möglicher Jahre. Der gesamte Test kostete rund drei Dollar an Sprachmodell-Gebühren.
+
+Warum das wichtig ist: Eine Tontafel erzählt erst dann etwas über die Geschichte, wenn man weiß, wann sie entstand. Dass der Himmel dabei als Uhr dient, ist eine schöne Idee, und der Computer kann Fachleuten die Vorarbeit abnehmen, damit sie sich um die schwierigen Fälle kümmern können.
+
+Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Prüfung. Oft bleibt nicht ein einzelnes Jahr übrig, sondern eine Gruppe von mehreren, bei den undatierten Tafeln im Mittel rund hundert mögliche Jahre. Nur bei 10 von 417 datierten Tafeln legte sich das Programm auf ein einziges Jahr fest, und diese zehn stimmten alle. Es nutzt nur den Himmel, nicht etwa Namen von Königen oder die Schrift. Die Vorschläge für undatierte Tafeln müssen noch Fachleute prüfen.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2610.34297</description>
+  </item>
+  <item>
+   <title>Sprachmodell ergänzt Lücken in altgriechischen Texten: Bei kurzen Lücken in Alltagspapyri steht die richtige Lösung oft unter 20 Vorschlägen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-apollo-griechische-luecken</link>
+   <guid isPermaLink="false">2026-12-02-apollo-griechische-luecken</guid>
+   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Viele antike Texte sind nur Bruchstücke: Papyrus ist eingerissen, in Steininschriften sind Stellen abgeplatzt. Fachleute ergänzen die fehlenden Buchstaben und Wörter aus dem Zusammenhang, eine mühsame Detektivarbeit. Ein Forschungsteam aus dem Umfeld der Österreichischen Akademie der Wissenschaften hat dafür ein Sprachmodell, also ein Computerprogramm, das aus riesigen Textmengen gelernt hat, welche Wörter zusammenpassen, auf Altgriechisch trainiert. Es hat dazu rund 600 Millionen Wörter griechischer Texte aus der Antike bis ins Jahr 1900 gelesen und rund 156.000 Inschriften. Das Besondere: Es muss nicht wissen, wie viele Buchstaben fehlen, es schaut nur auf den Text vor und nach der Lücke. Bei Lücken von bis zu zehn Buchstaben stand die richtige Ergänzung bei Alltagsurkunden auf Papyrus in 80,6 Prozent der Fälle unter den 20 besten Vorschlägen, bei Inschriften auf Stein in 61 Prozent, bei literarischen Papyri in 54,6 Prozent. In einem Blindtest mit 20 Fachleuten bewerteten diese die Vorschläge in 77 Prozent der Fälle als mindestens so gut wie die Ergänzungen von Menschen. An einer verkohlten Schriftrolle aus Herculaneum, die beim Vesuvausbruch im Jahr 79 verschüttet wurde, schlug das Programm eine andere Lesart als die bisher veröffentlichte vor, die nun Fachleute prüfen können.
+
+Warum das wichtig ist: Wer sich fragt, wie wir überhaupt wissen, was vor 2.000 Jahren geschrieben wurde: Oft ist es eine Mischung aus Bruchstücken und kluger Ergänzung. Solche Programme können diese Arbeit beschleunigen und Fachleuten Ideen liefern, die sie dann prüfen. Entscheiden bleibt Menschensache.
+
+Vorbehalt: Das ist ein Vorabdruck, also eine Studie, die noch kein unabhängiges Fachgremium geprüft hat. Die guten Werte gelten für kurze Lücken, und es zählt schon, wenn die richtige Lösung irgendwo unter 20 Vorschlägen steht. Bei längeren Lücken, seltenen Dialekten oder mehreren Lücken nacheinander wird es schwerer. Der Blindtest zeigt nur, was Fachleute plausibel finden, nicht was wirklich dastand. Die neue Lesart der Herculaneum-Rolle ist ein Vorschlag, kein Beweis.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2609.22455</description>
   </item>
   <item>
    <title>KI-Modell warnt: Winzige Krebse in Nordsee und Umgebung könnten bei hohen Emissionen bis 2100 fast verschwinden</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Ein Ergebnis, das niemand mehr wiederholen kann, ist schw
 Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Begutachtung. Die Modellnamen suchte ein KI-Programm in den Zusammenfassungen, nur eine Stichprobe prüften Menschen nach. Ob sich ein Ergebnis mit einer neueren Version wiederholen lässt, hat die Studie nicht getestet.
 
 Quelle: arXiv: Model Retirement Creates Reproducibility Risk in Biomedical AI Publications – https://arxiv.org/abs/2609.04699</description>
-  </item>
-  <item>
-   <title>KI-Karten zeigen: Zentralafrikas Wälder verlieren mehr Kohlenstoff, als sie gewinnen, vor allem im Kongo</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-kongo-waldkohlenstoff-karten</link>
-   <guid isPermaLink="false">2026-11-25-kongo-waldkohlenstoff-karten</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Im Regenwald Zentralafrikas steckt sehr viel Kohlenstoff. Weil dort oft nur kleine Flecken Wald verloren gehen, etwa durch Holzeinschlag oder Felder, sind sie auf Satellitenbildern schwer zu erkennen. Ein internationales Team hat deshalb ein lernendes Programm mit Laserhöhenmessungen aus dem All und Bildern zweier Satelliten trainiert. Es zeichnet Karten der Baumhöhe, die jedes Stück von zehn mal zehn Metern zeigen, und daraus, wie sich der Kohlenstoff in den Bäumen zwischen 2019 und 2022 verändert hat. Fast neun von zehn Störungen waren kleiner als ein Hektar, also kleiner als etwa eineinhalb Fußballfelder. Unterm Strich verlor der Wald Kohlenstoff: Der Verlust war fast doppelt so groß wie der Zuwachs in nachwachsendem Wald. Besonders betroffen war die Demokratische Republik Kongo, auf die rund vier Fünftel des Nettoverlusts entfielen, vor allem durch geschädigte, aber nicht komplett gerodete Wälder.
-
-Warum das wichtig ist: Wer Wälder schützen oder Klimabilanzen von Ländern prüfen will, muss wissen, wo und wie viel Wald verloren geht. Solche genauen Karten machen das auch für schwer zugängliche Regionen möglich.
-
-Vorbehalt: Die Karten decken nur vier Jahre ab, und die Kohlenstoffmengen sind Schätzungen mit Unsicherheit. Sie stimmen aber im Großen und Ganzen mit den Angaben der Länder überein.
-
-Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-77531-y</description>
-  </item>
-  <item>
-   <title>Sprach-KI liest Kommentare von Vogelbeobachtern und findet Tierbeziehungen, die in keiner Datenbank stehen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-kommentare-voegel-llm</link>
-   <guid isPermaLink="false">2026-11-25-kommentare-voegel-llm</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Hobby-Vogelbeobachter tragen ihre Sichtungen in Online-Portale ein und schreiben oft einen kurzen Kommentar dazu, etwa „Meise jagt Spatz vom Futterhaus“. In diesen Kommentaren steckt Wissen darüber, wer mit wem zu tun hat, aber niemand kann Millionen Texte von Hand lesen. Forschende aus den USA ließen deshalb eine Sprach-KI, also ein Programm, das Texte versteht und sortiert, die Kommentare aus Vogelmeldungen durchsehen und die heraussuchen, in denen zwei Arten aufeinandertreffen. Die KI erledigte das in Minuten statt in Stunden und bildete dabei Beziehungen ab, die in bekannten Datenbanken fehlten. In einem zweiten Versuch wertete das Team Kommentare zu einem Schmetterling aus und fand Pflanzen, die in einer bekannten Datenbank für diesen Falter noch nicht standen.
-
-Warum das wichtig ist: Sichtungen von Hobby-Beobachtern sind ein riesiger Schatz, der bisher kaum genutzt wurde. Mit Hilfe der KI können Forschende daraus lernen, welche Tiere und Pflanzen aufeinander angewiesen sind, und das ist wichtig, um Artenschutz besser zu planen.
-
-Vorbehalt: Die KI übersah einen Teil der Kommentare mit Tierbegegnungen und machte Fehler, die Menschen korrigieren mussten. Getestet wurde nur an Vögeln und an einem Schmetterling. Wenn ein Falter eine Blume besucht, heißt das noch nicht, dass er sie auch bestäubt. Die genauen Zahlen der Studie konnten hier nicht aus dem Originaltext geprüft werden, deshalb stehen sie nicht im Beitrag.
-
-Quelle: PNAS (DOI 10.1073/pnas.2602244123) – https://doi.org/10.1073/pnas.2602244123</description>
-  </item>
-  <item>
-   <title>Warum KI Tiersprache nicht einfach „übersetzen“ kann: Test mit Kleinkindlauten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-kleinkinder-tiersprache-ki</link>
-   <guid isPermaLink="false">2026-11-25-kleinkinder-tiersprache-ki</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Immer wieder heißt es, KI werde bald verstehen, was Tiere einander sagen. Meist sortiert sie dafür Tierlaute danach, wie ähnlich sie klingen. Aber stimmt es, dass ähnlich klingende Laute auch dasselbe bedeuten? Forschende aus Israel, Großbritannien und Deutschland prüften das an Lauten von Kleinkindern, deren Bedeutung wir Menschen teilweise verstehen. Die Laute stammten aus drei Lagen: Unwohlsein, Rufen nach Mutter oder Vater und Betteln um Essen. Drei Verfahren sollten die Laute ordnen, eine klassische Klanganalyse und zwei lernende KI-Modelle, eines mit Tierlauten und eines mit Erwachsenensprache trainiert. Die KI-Modelle waren besser als die klassische Methode, trotzdem warfen sie Laute mit verschiedener Bedeutung zusammen und trennten Laute mit gleicher Absicht. Auch dass ein Rufen immer dringlicher wurde, was Zuhörende sofort merken, erkannten sie nicht.
-
-Warum das wichtig ist: Wenn Schlagzeilen versprechen, KI könne bald Wal- oder Vogelsprache übersetzen, lohnt Vorsicht. Klang allein verrät noch nicht, was ein Tier meint. Man muss auch beobachten, wie Artgenossen darauf reagieren.
-
-Vorbehalt: Es ist ein kurzer Fachbeitrag mit einem kleinen Datensatz, die Pressemitteilung nennt keine Zahl der Kinder oder Aufnahmen. Kleinkinder sind keine Tiere, die Übertragung auf Tierarten ist also ein Gedankenexperiment. Der Beitrag zeigt Grenzen, ersetzt aber keine Studien an Tieren.
-
-Quelle: Tel Aviv University via EurekAlert – https://www.eurekalert.org/news-releases/1144253</description>
   </item>
  </channel>
 </rss>

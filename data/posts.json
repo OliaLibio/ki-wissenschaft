@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T05:09:29Z",
- "count": 137,
+ "generated": "2026-12-02T05:11:21Z",
+ "count": 140,
  "posts": [
   {
    "published": "2026-11-26",
@@ -91,6 +91,47 @@
    "id": "2026-12-02-rechenzentren-luftqualitaet-usa",
    "date": "2026-12-02",
    "category": "klima"
+  },
+  {
+   "published": "2026-11-17",
+   "category": "archaeologie",
+   "countries": [
+    "US",
+    "FI"
+   ],
+   "institution": "University of Michigan, University of Helsinki, University of Massachusetts Amherst",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2611.24981"
+   },
+   "more": [],
+   "de": {
+    "title": "Computer liest 54.670 osmanische Gerichtsakten und misst „Ehre“ und „Individualismus“: bei manchen Werten kaum besser als Raten",
+    "summary": "Der Osmanische Staat ließ in seinen Gerichten über Jahrhunderte aufschreiben, was Richter entschieden: Erbschaften, Heiraten, Verträge, die Freilassung von Sklaven. Allein in Istanbul sind Zehntausende solcher Akten erhalten. Ein Team aus den USA und Finnland wollte wissen, ob ein Computer darin erkennen kann, wie stark Ideen wie Gemeinschaftsdenken, Individualismus und Ehre in den Texten zum Ausdruck kommen. Dafür haben sie ein Sprachmodell, also ein Programm, das aus Texten Bedeutungen ableitet, auf die Sprache dieser Akten angepasst und 54.670 Einträge aus 21 Gerichten zwischen 1513 und 1911 ausgewertet. Beim Wiederfinden passender Akten (84 von 100 Mal an erster Stelle) und beim Zuordnen von Fragebogensätzen (knapp 90 Prozent richtig) schnitt das angepasste Programm gut ab. Beim Vergleich mit dem Urteil von Fachleuten an 440 Akten war das Bild gemischt: Für „Individualismus“ lag das angepasste Modell kaum über dem Zufall, für „Ehre“ und „Gemeinschaftsdenken“ fielen die Werte mittelmäßig bis gut aus. Das Team stellt Modelle und eine Webseite zum Stöbern frei zur Verfügung. Ergebnisse über Veränderungen im Lauf der Jahrhunderte berichtet es in dieser Arbeit nicht.",
+    "why": "Zeigt, wie Historikerinnen und Historiker versuchen, riesige Archive mit Computerhilfe zu lesen, die kein Mensch je ganz durcharbeiten könnte. Es zeigt auch, wie heikel es ist, abstrakte Begriffe wie „Ehre“ messen zu wollen.",
+    "caveat": "Das ist ein Vorabdruck ohne unabhängige Prüfung, und er liefert vor allem ein Werkzeug, noch keine Erkenntnis über die Geschichte. Die Fachleute haben nur 440 Akten bewertet, und für „Ehre“ gab es nur 31 passende. Hohe „Ehre“-Werte kamen vor allem von Freilassungsurkunden, das Programm erkennt also womöglich nur formelhafte Rechtssprache. Die Akten spiegeln zudem nur, was Schreiber über Gerichtsfälle notierten, nicht das Denken aller Menschen, und die Begriffe stammen aus heutiger, vor allem US-amerikanischer Psychologie."
+   },
+   "en": {
+    "title": "Computer reads 54,670 Ottoman court records and measures \"honor\" and \"individualism\": for some measures barely better than guessing",
+    "summary": "For centuries, Ottoman courts had their judges' decisions written down: inheritances, marriages, contracts, the freeing of slaves. In Istanbul alone, tens of thousands of such records survive. A team from the US and Finland wanted to know whether a computer can tell how strongly ideas like community thinking, individualism and honor show up in these texts. They adapted a language model, a program that derives meanings from text, to the language of these records and analysed 54,670 entries from 21 courts between 1513 and 1911. At finding matching records (first place in 84 out of 100 cases) and at matching questionnaire sentences (almost 90 percent right), the adapted program did well. Compared with the judgment of specialists on 440 records, the picture was mixed: for \"individualism\" the adapted model was barely above chance, for \"honor\" and \"community thinking\" the scores were mediocre to good. The team makes the models and a website for browsing freely available. This paper reports no results about changes over the centuries.",
+    "why": "It shows how historians try to read huge archives with computer help that no person could ever work through completely. It also shows how tricky it is to try to measure abstract ideas like \"honor\".",
+    "caveat": "This is a preprint without independent review, and it mainly delivers a tool, not yet a finding about history. Specialists rated only 440 records, and for \"honor\" there were just 31 matching ones. High \"honor\" scores came mostly from deeds of freeing slaves, so the program may only be picking up formulaic legal language. The records also only reflect what scribes noted about court cases, not what everyone thought, and the concepts come from modern, mostly American psychology."
+   },
+   "ru": {
+    "title": "Компьютер прочитал 54 670 османских судебных записей и измерил «честь» и «индивидуализм»: по некоторым показателям едва лучше угадывания",
+    "summary": "Веками османские суды записывали решения судей: наследства, браки, договоры, освобождение рабов. Только в Стамбуле сохранились десятки тысяч таких записей. Группа из США и Финляндии хотела узнать, может ли компьютер определить, насколько сильно в этих текстах проявляются такие идеи, как коллективизм, индивидуализм и честь. Для этого они подстроили языковую модель, то есть программу, которая выводит значения из текстов, под язык этих записей и проанализировали 54 670 записей из 21 суда за период с 1513 по 1911 год. В поиске подходящих записей (на первом месте в 84 случаях из 100) и в сопоставлении фраз из опросников (почти 90 процентов верно) настроенная программа справилась хорошо. При сравнении с оценкой специалистов по 440 записям картина оказалась смешанной: для «индивидуализма» модель была едва выше случайного уровня, для «чести» и «коллективизма» результаты средние или хорошие. Группа открыто публикует модели и сайт для просмотра. Результатов об изменениях на протяжении веков в этой работе нет.",
+    "why": "Это показывает, как историки пытаются с помощью компьютера читать огромные архивы, которые ни один человек не смог бы прочесть полностью. Это также показывает, как непросто измерять такие абстрактные понятия, как «честь».",
+    "caveat": "Это препринт без независимой проверки, и он даёт прежде всего инструмент, а не знание об истории. Специалисты оценили лишь 440 записей, а подходящих для «чести» было всего 31. Высокие оценки «чести» шли в основном от грамот об освобождении рабов, так что программа, возможно, улавливает лишь формульный юридический язык. Записи отражают лишь то, что писцы отмечали о судебных делах, а не мысли всех людей, а сами понятия взяты из современной, в основном американской психологии."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2611.24981v1/change.png",
+    "kind": "figure",
+    "credit": "Abbildung der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2611.24981"
+   },
+   "id": "2026-12-02-osmanische-gerichtsakten-ehre",
+   "date": "2026-12-02"
   },
   {
    "published": "2026-10-26",
@@ -538,6 +579,86 @@
    },
    "date": "2026-12-02",
    "category": "tiere"
+  },
+  {
+   "published": "2026-10-25",
+   "category": "archaeologie",
+   "countries": [
+    "US"
+   ],
+   "institution": "Ohio State University, University of Chicago, Hebrew University of Jerusalem",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2610.34297"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Verfahren datiert babylonische Himmelstagebücher auf Tontafeln: Bei 120 Tafeln mit bekanntem Jahr lag es fast immer richtig",
+    "summary": "In Babylon schrieben Gelehrte fast sechs Jahrhunderte lang auf Tontafeln auf, was sie am Himmel sahen: den Mond, Planeten, Finsternisse. Dazwischen notierten sie Getreidepreise, Flusspegel und politische Ereignisse. Für Geschichtsforschende sind diese „Astronomischen Tagebücher“ eine Fundgrube, aber viele Tafeln sind zerbrochen, und das Jahr, in das sie gehören, fehlt. Man kann es nur ermitteln, indem man die beschriebenen Himmelsereignisse mit der Berechnung des damaligen Himmels vergleicht, tafelweise und von Hand. Ein Team aus den USA und Israel hat diesen Schritt automatisiert: Ein Programm mit festen Regeln liest die Beobachtungen aus dem Text, ein Sprachmodell prüft das und ergänzt Übersehenes, und Himmelsberechnungen testen dann jedes der 701 Jahre zwischen 626 vor und 75 nach Christus. Bei 120 Tafeln, deren Jahr schon bekannt ist, stand das veröffentlichte Jahr in 96 Prozent der Fälle in der Gruppe der bestplatzierten Jahre. Für 56 Tafeln ohne bekanntes Datum nannte das Programm eine Rangliste möglicher Jahre. Der gesamte Test kostete rund drei Dollar an Sprachmodell-Gebühren.",
+    "why": "Eine Tontafel erzählt erst dann etwas über die Geschichte, wenn man weiß, wann sie entstand. Dass der Himmel dabei als Uhr dient, ist eine schöne Idee, und der Computer kann Fachleuten die Vorarbeit abnehmen, damit sie sich um die schwierigen Fälle kümmern können.",
+    "caveat": "Es ist ein Vorabdruck ohne unabhängige Prüfung. Oft bleibt nicht ein einzelnes Jahr übrig, sondern eine Gruppe von mehreren, bei den undatierten Tafeln im Mittel rund hundert mögliche Jahre. Nur bei 10 von 417 datierten Tafeln legte sich das Programm auf ein einziges Jahr fest, und diese zehn stimmten alle. Es nutzt nur den Himmel, nicht etwa Namen von Königen oder die Schrift. Die Vorschläge für undatierte Tafeln müssen noch Fachleute prüfen."
+   },
+   "en": {
+    "title": "AI method dates Babylonian sky diaries on clay tablets: on 120 tablets with a known year it was almost always right",
+    "summary": "For almost six centuries, scholars in Babylon wrote down on clay tablets what they saw in the sky: the Moon, planets, eclipses. In between they noted grain prices, river levels and political events. These \"Astronomical Diaries\" are a treasure for historians, but many tablets are broken and the year they belong to is missing. It can only be worked out by comparing the described sky events with a calculation of the sky back then, tablet by tablet and by hand. A team from the US and Israel automated this step: a program with fixed rules reads the observations out of the text, a language model checks this and adds what was missed, and sky calculations then test each of the 701 years between 626 BC and AD 75. For 120 tablets whose year is already known, the published year was in the top-ranked group of years in 96 percent of cases. For 56 tablets without a known date, the program gave a ranked list of possible years. The whole test cost about three dollars in language model fees.",
+    "why": "A clay tablet only tells us about history once we know when it was made. Using the sky as a clock is a lovely idea, and the computer can do the groundwork for specialists so they can focus on the hard cases.",
+    "caveat": "This is a preprint without independent review. Often not a single year is left but a group of several, and for the undated tablets the typical range is around a hundred possible years. Only for 10 of 417 dated tablets did the program commit to a single year, and all ten were correct. It uses only the sky, not things like the names of kings or the handwriting. The suggestions for undated tablets still have to be checked by specialists."
+   },
+   "ru": {
+    "title": "ИИ-метод датирует вавилонские небесные дневники на глиняных табличках: на 120 табличках с известным годом он почти всегда был прав",
+    "summary": "Почти шесть веков учёные в Вавилоне записывали на глиняных табличках, что они видели на небе: Луну, планеты, затмения. Между делом они отмечали цены на зерно, уровень реки и политические события. Эти «Астрономические дневники» настоящий клад для историков, но многие таблички разбиты, и год, к которому они относятся, утрачен. Его можно установить, только сравнивая описанные небесные события с расчётом тогдашнего неба, табличка за табличкой и вручную. Группа из США и Израиля автоматизировала этот шаг: программа с жёсткими правилами вычитывает наблюдения из текста, языковая модель проверяет это и добавляет пропущенное, а расчёты неба затем проверяют каждый из 701 года между 626 годом до нашей эры и 75 годом нашей эры. Для 120 табличек с уже известным годом опубликованный год оказался в группе лучших лет в 96 процентах случаев. Для 56 табличек без известной даты программа выдала рейтинг возможных лет. Весь тест обошёлся примерно в три доллара за услуги языковой модели.",
+    "why": "Глиняная табличка рассказывает об истории лишь тогда, когда известно, когда она создана. Идея использовать небо как часы очень красива, а компьютер может взять на себя черновую работу, чтобы специалисты занимались трудными случаями.",
+    "caveat": "Это препринт без независимой проверки. Часто остаётся не один год, а группа из нескольких, а для недатированных табличек обычный разброс около ста возможных лет. Лишь для 10 из 417 датированных табличек программа назвала единственный год, и все десять были верными. Она использует только небо, а не, например, имена царей или почерк. Предложения для недатированных табличек ещё должны проверить специалисты."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2610.34297v1/fig2_diary.png",
+    "kind": "figure",
+    "credit": "Abbildung 2 der Studie (Tontafel), arXiv",
+    "link": "https://arxiv.org/abs/2610.34297"
+   },
+   "id": "2026-12-02-babylon-tagebuecher-datierung",
+   "date": "2026-12-02"
+  },
+  {
+   "published": "2026-09-18",
+   "category": "archaeologie",
+   "countries": [
+    "AT"
+   ],
+   "institution": "Österreichische Akademie der Wissenschaften (Initiative „Decoding Antiquity“)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2609.22455"
+   },
+   "more": [],
+   "de": {
+    "title": "Sprachmodell ergänzt Lücken in altgriechischen Texten: Bei kurzen Lücken in Alltagspapyri steht die richtige Lösung oft unter 20 Vorschlägen",
+    "summary": "Viele antike Texte sind nur Bruchstücke: Papyrus ist eingerissen, in Steininschriften sind Stellen abgeplatzt. Fachleute ergänzen die fehlenden Buchstaben und Wörter aus dem Zusammenhang, eine mühsame Detektivarbeit. Ein Forschungsteam aus dem Umfeld der Österreichischen Akademie der Wissenschaften hat dafür ein Sprachmodell, also ein Computerprogramm, das aus riesigen Textmengen gelernt hat, welche Wörter zusammenpassen, auf Altgriechisch trainiert. Es hat dazu rund 600 Millionen Wörter griechischer Texte aus der Antike bis ins Jahr 1900 gelesen und rund 156.000 Inschriften. Das Besondere: Es muss nicht wissen, wie viele Buchstaben fehlen, es schaut nur auf den Text vor und nach der Lücke. Bei Lücken von bis zu zehn Buchstaben stand die richtige Ergänzung bei Alltagsurkunden auf Papyrus in 80,6 Prozent der Fälle unter den 20 besten Vorschlägen, bei Inschriften auf Stein in 61 Prozent, bei literarischen Papyri in 54,6 Prozent. In einem Blindtest mit 20 Fachleuten bewerteten diese die Vorschläge in 77 Prozent der Fälle als mindestens so gut wie die Ergänzungen von Menschen. An einer verkohlten Schriftrolle aus Herculaneum, die beim Vesuvausbruch im Jahr 79 verschüttet wurde, schlug das Programm eine andere Lesart als die bisher veröffentlichte vor, die nun Fachleute prüfen können.",
+    "why": "Wer sich fragt, wie wir überhaupt wissen, was vor 2.000 Jahren geschrieben wurde: Oft ist es eine Mischung aus Bruchstücken und kluger Ergänzung. Solche Programme können diese Arbeit beschleunigen und Fachleuten Ideen liefern, die sie dann prüfen. Entscheiden bleibt Menschensache.",
+    "caveat": "Das ist ein Vorabdruck, also eine Studie, die noch kein unabhängiges Fachgremium geprüft hat. Die guten Werte gelten für kurze Lücken, und es zählt schon, wenn die richtige Lösung irgendwo unter 20 Vorschlägen steht. Bei längeren Lücken, seltenen Dialekten oder mehreren Lücken nacheinander wird es schwerer. Der Blindtest zeigt nur, was Fachleute plausibel finden, nicht was wirklich dastand. Die neue Lesart der Herculaneum-Rolle ist ein Vorschlag, kein Beweis."
+   },
+   "en": {
+    "title": "Language model fills gaps in ancient Greek texts: for short gaps in everyday papyri, the right answer is often among 20 suggestions",
+    "summary": "Many ancient texts survive only in pieces: papyrus is torn, and stone inscriptions have chipped-off spots. Experts fill in the missing letters and words from context, which is slow detective work. A research team linked to the Austrian Academy of Sciences trained a language model, a computer program that has learned from huge amounts of text which words belong together, on ancient Greek. It read about 600 million words of Greek from antiquity up to the year 1900, plus around 156,000 inscriptions. The special part: it does not need to know how many letters are missing, it only looks at the text before and after the gap. For gaps of up to ten letters, the correct restoration was among its 20 best suggestions in 80.6 percent of cases for everyday documents on papyrus, 61 percent for inscriptions on stone and 54.6 percent for literary papyri. In a blind test with 20 specialists, they rated its suggestions as at least as good as human restorations in 77 percent of cases. On a charred scroll from Herculaneum, buried in the eruption of Vesuvius in AD 79, the program proposed a different reading from the published one, which specialists can now examine.",
+    "why": "If you wonder how we know what was written 2,000 years ago: it is often a mix of fragments and educated filling-in. Programs like this can speed up that work and give experts ideas to check. The decisions stay with people.",
+    "caveat": "This is a preprint, meaning a study that no independent panel of experts has reviewed yet. The good numbers are for short gaps, and it already counts if the right answer appears somewhere among 20 suggestions. Longer gaps, rare dialects or several gaps in a row are harder. The blind test only shows what experts find plausible, not what the text really said. The new reading of the Herculaneum scroll is a proposal, not proof."
+   },
+   "ru": {
+    "title": "Языковая модель заполняет пропуски в древнегреческих текстах: при коротких пропусках в бытовых папирусах верный ответ часто есть среди 20 вариантов",
+    "summary": "Многие древние тексты дошли лишь обрывками: папирус надорван, а в каменных надписях выщерблены места. Специалисты восстанавливают недостающие буквы и слова по смыслу, это долгая детективная работа. Исследователи из круга Австрийской академии наук обучили на древнегреческом языковую модель, то есть программу, которая по огромным массивам текстов научилась понимать, какие слова сочетаются. Она прочитала около 600 миллионов слов греческих текстов от античности до 1900 года и около 156 тысяч надписей. Особенность в том, что ей не нужно знать, сколько букв пропало: она смотрит только на текст до и после пропуска. При пропусках до десяти букв верное восстановление оказывалось среди 20 лучших вариантов в 80,6 процента случаев для бытовых документов на папирусе, в 61 проценте для надписей на камне и в 54,6 процента для литературных папирусов. В слепом тесте 20 специалистов оценили её варианты как не хуже человеческих в 77 процентах случаев. На обугленном свитке из Геркуланума, засыпанном при извержении Везувия в 79 году, программа предложила прочтение, отличающееся от опубликованного, и теперь его могут проверить эксперты.",
+    "why": "Если вы думаете, откуда мы знаем, что писали 2000 лет назад: часто это сочетание обрывков и умелого домысливания. Такие программы могут ускорить эту работу и подсказать специалистам идеи для проверки. Решения остаются за людьми.",
+    "caveat": "Это препринт, то есть работа, которую независимые эксперты ещё не проверили. Хорошие цифры относятся к коротким пропускам, и засчитывается уже то, что верный ответ есть среди 20 вариантов. С длинными пропусками, редкими диалектами или несколькими пропусками подряд сложнее. Слепой тест показывает лишь, что специалисты считают правдоподобным, а не что было написано на самом деле. Новое прочтение свитка из Геркуланума это предложение, а не доказательство."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2609.22455v4/media/artifact_papyrus_cpr.jpg",
+    "kind": "figure",
+    "credit": "Abbildung der Studie (Papyrus mit Lücken), arXiv",
+    "link": "https://arxiv.org/abs/2609.22455"
+   },
+   "id": "2026-12-02-apollo-griechische-luecken",
+   "date": "2026-12-02"
   },
   {
    "id": "2026-11-30-zooplankton-nordsee-prognose",

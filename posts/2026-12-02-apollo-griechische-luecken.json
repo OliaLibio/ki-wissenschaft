@@ -1,0 +1,40 @@
+{
+  "published": "2026-09-18",
+  "category": "archaeologie",
+  "countries": [
+    "AT"
+  ],
+  "institution": "Österreichische Akademie der Wissenschaften (Initiative „Decoding Antiquity“)",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2609.22455"
+  },
+  "more": [],
+  "de": {
+    "title": "Sprachmodell ergänzt Lücken in altgriechischen Texten: Bei kurzen Lücken in Alltagspapyri steht die richtige Lösung oft unter 20 Vorschlägen",
+    "summary": "Viele antike Texte sind nur Bruchstücke: Papyrus ist eingerissen, in Steininschriften sind Stellen abgeplatzt. Fachleute ergänzen die fehlenden Buchstaben und Wörter aus dem Zusammenhang, eine mühsame Detektivarbeit. Ein Forschungsteam aus dem Umfeld der Österreichischen Akademie der Wissenschaften hat dafür ein Sprachmodell, also ein Computerprogramm, das aus riesigen Textmengen gelernt hat, welche Wörter zusammenpassen, auf Altgriechisch trainiert. Es hat dazu rund 600 Millionen Wörter griechischer Texte aus der Antike bis ins Jahr 1900 gelesen und rund 156.000 Inschriften. Das Besondere: Es muss nicht wissen, wie viele Buchstaben fehlen, es schaut nur auf den Text vor und nach der Lücke. Bei Lücken von bis zu zehn Buchstaben stand die richtige Ergänzung bei Alltagsurkunden auf Papyrus in 80,6 Prozent der Fälle unter den 20 besten Vorschlägen, bei Inschriften auf Stein in 61 Prozent, bei literarischen Papyri in 54,6 Prozent. In einem Blindtest mit 20 Fachleuten bewerteten diese die Vorschläge in 77 Prozent der Fälle als mindestens so gut wie die Ergänzungen von Menschen. An einer verkohlten Schriftrolle aus Herculaneum, die beim Vesuvausbruch im Jahr 79 verschüttet wurde, schlug das Programm eine andere Lesart als die bisher veröffentlichte vor, die nun Fachleute prüfen können.",
+    "why": "Wer sich fragt, wie wir überhaupt wissen, was vor 2.000 Jahren geschrieben wurde: Oft ist es eine Mischung aus Bruchstücken und kluger Ergänzung. Solche Programme können diese Arbeit beschleunigen und Fachleuten Ideen liefern, die sie dann prüfen. Entscheiden bleibt Menschensache.",
+    "caveat": "Das ist ein Vorabdruck, also eine Studie, die noch kein unabhängiges Fachgremium geprüft hat. Die guten Werte gelten für kurze Lücken, und es zählt schon, wenn die richtige Lösung irgendwo unter 20 Vorschlägen steht. Bei längeren Lücken, seltenen Dialekten oder mehreren Lücken nacheinander wird es schwerer. Der Blindtest zeigt nur, was Fachleute plausibel finden, nicht was wirklich dastand. Die neue Lesart der Herculaneum-Rolle ist ein Vorschlag, kein Beweis."
+  },
+  "en": {
+    "title": "Language model fills gaps in ancient Greek texts: for short gaps in everyday papyri, the right answer is often among 20 suggestions",
+    "summary": "Many ancient texts survive only in pieces: papyrus is torn, and stone inscriptions have chipped-off spots. Experts fill in the missing letters and words from context, which is slow detective work. A research team linked to the Austrian Academy of Sciences trained a language model, a computer program that has learned from huge amounts of text which words belong together, on ancient Greek. It read about 600 million words of Greek from antiquity up to the year 1900, plus around 156,000 inscriptions. The special part: it does not need to know how many letters are missing, it only looks at the text before and after the gap. For gaps of up to ten letters, the correct restoration was among its 20 best suggestions in 80.6 percent of cases for everyday documents on papyrus, 61 percent for inscriptions on stone and 54.6 percent for literary papyri. In a blind test with 20 specialists, they rated its suggestions as at least as good as human restorations in 77 percent of cases. On a charred scroll from Herculaneum, buried in the eruption of Vesuvius in AD 79, the program proposed a different reading from the published one, which specialists can now examine.",
+    "why": "If you wonder how we know what was written 2,000 years ago: it is often a mix of fragments and educated filling-in. Programs like this can speed up that work and give experts ideas to check. The decisions stay with people.",
+    "caveat": "This is a preprint, meaning a study that no independent panel of experts has reviewed yet. The good numbers are for short gaps, and it already counts if the right answer appears somewhere among 20 suggestions. Longer gaps, rare dialects or several gaps in a row are harder. The blind test only shows what experts find plausible, not what the text really said. The new reading of the Herculaneum scroll is a proposal, not proof."
+  },
+  "ru": {
+    "title": "Языковая модель заполняет пропуски в древнегреческих текстах: при коротких пропусках в бытовых папирусах верный ответ часто есть среди 20 вариантов",
+    "summary": "Многие древние тексты дошли лишь обрывками: папирус надорван, а в каменных надписях выщерблены места. Специалисты восстанавливают недостающие буквы и слова по смыслу, это долгая детективная работа. Исследователи из круга Австрийской академии наук обучили на древнегреческом языковую модель, то есть программу, которая по огромным массивам текстов научилась понимать, какие слова сочетаются. Она прочитала около 600 миллионов слов греческих текстов от античности до 1900 года и около 156 тысяч надписей. Особенность в том, что ей не нужно знать, сколько букв пропало: она смотрит только на текст до и после пропуска. При пропусках до десяти букв верное восстановление оказывалось среди 20 лучших вариантов в 80,6 процента случаев для бытовых документов на папирусе, в 61 проценте для надписей на камне и в 54,6 процента для литературных папирусов. В слепом тесте 20 специалистов оценили её варианты как не хуже человеческих в 77 процентах случаев. На обугленном свитке из Геркуланума, засыпанном при извержении Везувия в 79 году, программа предложила прочтение, отличающееся от опубликованного, и теперь его могут проверить эксперты.",
+    "why": "Если вы думаете, откуда мы знаем, что писали 2000 лет назад: часто это сочетание обрывков и умелого домысливания. Такие программы могут ускорить эту работу и подсказать специалистам идеи для проверки. Решения остаются за людьми.",
+    "caveat": "Это препринт, то есть работа, которую независимые эксперты ещё не проверили. Хорошие цифры относятся к коротким пропускам, и засчитывается уже то, что верный ответ есть среди 20 вариантов. С длинными пропусками, редкими диалектами или несколькими пропусками подряд сложнее. Слепой тест показывает лишь, что специалисты считают правдоподобным, а не что было написано на самом деле. Новое прочтение свитка из Геркуланума это предложение, а не доказательство."
+  },
+  "image": {
+    "src": "https://arxiv.org/html/2609.22455v4/media/artifact_papyrus_cpr.jpg",
+    "kind": "figure",
+    "credit": "Abbildung der Studie (Papyrus mit Lücken), arXiv",
+    "link": "https://arxiv.org/abs/2609.22455"
+  },
+  "id": "2026-12-02-apollo-griechische-luecken",
+  "date": "2026-12-02"
+}

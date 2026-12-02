@@ -1,0 +1,40 @@
+{
+  "published": "2026-10-25",
+  "category": "archaeologie",
+  "countries": [
+    "US"
+  ],
+  "institution": "Ohio State University, University of Chicago, Hebrew University of Jerusalem",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2610.34297"
+  },
+  "more": [],
+  "de": {
+    "title": "KI-Verfahren datiert babylonische Himmelstagebücher auf Tontafeln: Bei 120 Tafeln mit bekanntem Jahr lag es fast immer richtig",
+    "summary": "In Babylon schrieben Gelehrte fast sechs Jahrhunderte lang auf Tontafeln auf, was sie am Himmel sahen: den Mond, Planeten, Finsternisse. Dazwischen notierten sie Getreidepreise, Flusspegel und politische Ereignisse. Für Geschichtsforschende sind diese „Astronomischen Tagebücher“ eine Fundgrube, aber viele Tafeln sind zerbrochen, und das Jahr, in das sie gehören, fehlt. Man kann es nur ermitteln, indem man die beschriebenen Himmelsereignisse mit der Berechnung des damaligen Himmels vergleicht, tafelweise und von Hand. Ein Team aus den USA und Israel hat diesen Schritt automatisiert: Ein Programm mit festen Regeln liest die Beobachtungen aus dem Text, ein Sprachmodell prüft das und ergänzt Übersehenes, und Himmelsberechnungen testen dann jedes der 701 Jahre zwischen 626 vor und 75 nach Christus. Bei 120 Tafeln, deren Jahr schon bekannt ist, stand das veröffentlichte Jahr in 96 Prozent der Fälle in der Gruppe der bestplatzierten Jahre. Für 56 Tafeln ohne bekanntes Datum nannte das Programm eine Rangliste möglicher Jahre. Der gesamte Test kostete rund drei Dollar an Sprachmodell-Gebühren.",
+    "why": "Eine Tontafel erzählt erst dann etwas über die Geschichte, wenn man weiß, wann sie entstand. Dass der Himmel dabei als Uhr dient, ist eine schöne Idee, und der Computer kann Fachleuten die Vorarbeit abnehmen, damit sie sich um die schwierigen Fälle kümmern können.",
+    "caveat": "Es ist ein Vorabdruck ohne unabhängige Prüfung. Oft bleibt nicht ein einzelnes Jahr übrig, sondern eine Gruppe von mehreren, bei den undatierten Tafeln im Mittel rund hundert mögliche Jahre. Nur bei 10 von 417 datierten Tafeln legte sich das Programm auf ein einziges Jahr fest, und diese zehn stimmten alle. Es nutzt nur den Himmel, nicht etwa Namen von Königen oder die Schrift. Die Vorschläge für undatierte Tafeln müssen noch Fachleute prüfen."
+  },
+  "en": {
+    "title": "AI method dates Babylonian sky diaries on clay tablets: on 120 tablets with a known year it was almost always right",
+    "summary": "For almost six centuries, scholars in Babylon wrote down on clay tablets what they saw in the sky: the Moon, planets, eclipses. In between they noted grain prices, river levels and political events. These \"Astronomical Diaries\" are a treasure for historians, but many tablets are broken and the year they belong to is missing. It can only be worked out by comparing the described sky events with a calculation of the sky back then, tablet by tablet and by hand. A team from the US and Israel automated this step: a program with fixed rules reads the observations out of the text, a language model checks this and adds what was missed, and sky calculations then test each of the 701 years between 626 BC and AD 75. For 120 tablets whose year is already known, the published year was in the top-ranked group of years in 96 percent of cases. For 56 tablets without a known date, the program gave a ranked list of possible years. The whole test cost about three dollars in language model fees.",
+    "why": "A clay tablet only tells us about history once we know when it was made. Using the sky as a clock is a lovely idea, and the computer can do the groundwork for specialists so they can focus on the hard cases.",
+    "caveat": "This is a preprint without independent review. Often not a single year is left but a group of several, and for the undated tablets the typical range is around a hundred possible years. Only for 10 of 417 dated tablets did the program commit to a single year, and all ten were correct. It uses only the sky, not things like the names of kings or the handwriting. The suggestions for undated tablets still have to be checked by specialists."
+  },
+  "ru": {
+    "title": "ИИ-метод датирует вавилонские небесные дневники на глиняных табличках: на 120 табличках с известным годом он почти всегда был прав",
+    "summary": "Почти шесть веков учёные в Вавилоне записывали на глиняных табличках, что они видели на небе: Луну, планеты, затмения. Между делом они отмечали цены на зерно, уровень реки и политические события. Эти «Астрономические дневники» настоящий клад для историков, но многие таблички разбиты, и год, к которому они относятся, утрачен. Его можно установить, только сравнивая описанные небесные события с расчётом тогдашнего неба, табличка за табличкой и вручную. Группа из США и Израиля автоматизировала этот шаг: программа с жёсткими правилами вычитывает наблюдения из текста, языковая модель проверяет это и добавляет пропущенное, а расчёты неба затем проверяют каждый из 701 года между 626 годом до нашей эры и 75 годом нашей эры. Для 120 табличек с уже известным годом опубликованный год оказался в группе лучших лет в 96 процентах случаев. Для 56 табличек без известной даты программа выдала рейтинг возможных лет. Весь тест обошёлся примерно в три доллара за услуги языковой модели.",
+    "why": "Глиняная табличка рассказывает об истории лишь тогда, когда известно, когда она создана. Идея использовать небо как часы очень красива, а компьютер может взять на себя черновую работу, чтобы специалисты занимались трудными случаями.",
+    "caveat": "Это препринт без независимой проверки. Часто остаётся не один год, а группа из нескольких, а для недатированных табличек обычный разброс около ста возможных лет. Лишь для 10 из 417 датированных табличек программа назвала единственный год, и все десять были верными. Она использует только небо, а не, например, имена царей или почерк. Предложения для недатированных табличек ещё должны проверить специалисты."
+  },
+  "image": {
+    "src": "https://arxiv.org/html/2610.34297v1/fig2_diary.png",
+    "kind": "figure",
+    "credit": "Abbildung 2 der Studie (Tontafel), arXiv",
+    "link": "https://arxiv.org/abs/2610.34297"
+  },
+  "id": "2026-12-02-babylon-tagebuecher-datierung",
+  "date": "2026-12-02"
+}

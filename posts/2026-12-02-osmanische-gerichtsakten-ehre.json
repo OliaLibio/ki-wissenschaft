@@ -1,0 +1,41 @@
+{
+  "published": "2026-11-17",
+  "category": "archaeologie",
+  "countries": [
+    "US",
+    "FI"
+  ],
+  "institution": "University of Michigan, University of Helsinki, University of Massachusetts Amherst",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2611.24981"
+  },
+  "more": [],
+  "de": {
+    "title": "Computer liest 54.670 osmanische Gerichtsakten und misst „Ehre“ und „Individualismus“: bei manchen Werten kaum besser als Raten",
+    "summary": "Der Osmanische Staat ließ in seinen Gerichten über Jahrhunderte aufschreiben, was Richter entschieden: Erbschaften, Heiraten, Verträge, die Freilassung von Sklaven. Allein in Istanbul sind Zehntausende solcher Akten erhalten. Ein Team aus den USA und Finnland wollte wissen, ob ein Computer darin erkennen kann, wie stark Ideen wie Gemeinschaftsdenken, Individualismus und Ehre in den Texten zum Ausdruck kommen. Dafür haben sie ein Sprachmodell, also ein Programm, das aus Texten Bedeutungen ableitet, auf die Sprache dieser Akten angepasst und 54.670 Einträge aus 21 Gerichten zwischen 1513 und 1911 ausgewertet. Beim Wiederfinden passender Akten (84 von 100 Mal an erster Stelle) und beim Zuordnen von Fragebogensätzen (knapp 90 Prozent richtig) schnitt das angepasste Programm gut ab. Beim Vergleich mit dem Urteil von Fachleuten an 440 Akten war das Bild gemischt: Für „Individualismus“ lag das angepasste Modell kaum über dem Zufall, für „Ehre“ und „Gemeinschaftsdenken“ fielen die Werte mittelmäßig bis gut aus. Das Team stellt Modelle und eine Webseite zum Stöbern frei zur Verfügung. Ergebnisse über Veränderungen im Lauf der Jahrhunderte berichtet es in dieser Arbeit nicht.",
+    "why": "Zeigt, wie Historikerinnen und Historiker versuchen, riesige Archive mit Computerhilfe zu lesen, die kein Mensch je ganz durcharbeiten könnte. Es zeigt auch, wie heikel es ist, abstrakte Begriffe wie „Ehre“ messen zu wollen.",
+    "caveat": "Das ist ein Vorabdruck ohne unabhängige Prüfung, und er liefert vor allem ein Werkzeug, noch keine Erkenntnis über die Geschichte. Die Fachleute haben nur 440 Akten bewertet, und für „Ehre“ gab es nur 31 passende. Hohe „Ehre“-Werte kamen vor allem von Freilassungsurkunden, das Programm erkennt also womöglich nur formelhafte Rechtssprache. Die Akten spiegeln zudem nur, was Schreiber über Gerichtsfälle notierten, nicht das Denken aller Menschen, und die Begriffe stammen aus heutiger, vor allem US-amerikanischer Psychologie."
+  },
+  "en": {
+    "title": "Computer reads 54,670 Ottoman court records and measures \"honor\" and \"individualism\": for some measures barely better than guessing",
+    "summary": "For centuries, Ottoman courts had their judges' decisions written down: inheritances, marriages, contracts, the freeing of slaves. In Istanbul alone, tens of thousands of such records survive. A team from the US and Finland wanted to know whether a computer can tell how strongly ideas like community thinking, individualism and honor show up in these texts. They adapted a language model, a program that derives meanings from text, to the language of these records and analysed 54,670 entries from 21 courts between 1513 and 1911. At finding matching records (first place in 84 out of 100 cases) and at matching questionnaire sentences (almost 90 percent right), the adapted program did well. Compared with the judgment of specialists on 440 records, the picture was mixed: for \"individualism\" the adapted model was barely above chance, for \"honor\" and \"community thinking\" the scores were mediocre to good. The team makes the models and a website for browsing freely available. This paper reports no results about changes over the centuries.",
+    "why": "It shows how historians try to read huge archives with computer help that no person could ever work through completely. It also shows how tricky it is to try to measure abstract ideas like \"honor\".",
+    "caveat": "This is a preprint without independent review, and it mainly delivers a tool, not yet a finding about history. Specialists rated only 440 records, and for \"honor\" there were just 31 matching ones. High \"honor\" scores came mostly from deeds of freeing slaves, so the program may only be picking up formulaic legal language. The records also only reflect what scribes noted about court cases, not what everyone thought, and the concepts come from modern, mostly American psychology."
+  },
+  "ru": {
+    "title": "Компьютер прочитал 54 670 османских судебных записей и измерил «честь» и «индивидуализм»: по некоторым показателям едва лучше угадывания",
+    "summary": "Веками османские суды записывали решения судей: наследства, браки, договоры, освобождение рабов. Только в Стамбуле сохранились десятки тысяч таких записей. Группа из США и Финляндии хотела узнать, может ли компьютер определить, насколько сильно в этих текстах проявляются такие идеи, как коллективизм, индивидуализм и честь. Для этого они подстроили языковую модель, то есть программу, которая выводит значения из текстов, под язык этих записей и проанализировали 54 670 записей из 21 суда за период с 1513 по 1911 год. В поиске подходящих записей (на первом месте в 84 случаях из 100) и в сопоставлении фраз из опросников (почти 90 процентов верно) настроенная программа справилась хорошо. При сравнении с оценкой специалистов по 440 записям картина оказалась смешанной: для «индивидуализма» модель была едва выше случайного уровня, для «чести» и «коллективизма» результаты средние или хорошие. Группа открыто публикует модели и сайт для просмотра. Результатов об изменениях на протяжении веков в этой работе нет.",
+    "why": "Это показывает, как историки пытаются с помощью компьютера читать огромные архивы, которые ни один человек не смог бы прочесть полностью. Это также показывает, как непросто измерять такие абстрактные понятия, как «честь».",
+    "caveat": "Это препринт без независимой проверки, и он даёт прежде всего инструмент, а не знание об истории. Специалисты оценили лишь 440 записей, а подходящих для «чести» было всего 31. Высокие оценки «чести» шли в основном от грамот об освобождении рабов, так что программа, возможно, улавливает лишь формульный юридический язык. Записи отражают лишь то, что писцы отмечали о судебных делах, а не мысли всех людей, а сами понятия взяты из современной, в основном американской психологии."
+  },
+  "image": {
+    "src": "https://arxiv.org/html/2611.24981v1/change.png",
+    "kind": "figure",
+    "credit": "Abbildung der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2611.24981"
+  },
+  "id": "2026-12-02-osmanische-gerichtsakten-ehre",
+  "date": "2026-12-02"
+}
