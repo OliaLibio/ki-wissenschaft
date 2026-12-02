@@ -1,0 +1,45 @@
+{
+  "published": "2026-10-19",
+  "countries": [
+    "IL"
+  ],
+  "institution": "Clalit Health Services und Ben-Gurion-Universität des Negev",
+  "maturity": "study",
+  "source": {
+    "name": "Annals of Internal Medicine",
+    "url": "https://www.acpjournals.org/doi/10.7326/ANNALS-26-01667"
+  },
+  "more": [
+    {
+      "name": "DOI 10.7326/ANNALS-26-01667",
+      "url": "https://doi.org/10.7326/ANNALS-26-01667"
+    }
+  ],
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Cardiology_and_phlebology_-_Normal_ECG_1_--_Smart-Servier.png/960px-Cardiology_and_phlebology_-_Normal_ECG_1_--_Smart-Servier.png",
+    "kind": "photo",
+    "credit": "Grafik: Servier, CC BY-SA 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Cardiology_and_phlebology_-_Normal_ECG_1_--_Smart-Servier.png"
+  },
+  "de": {
+    "title": "KI-Programme empfehlen selten unnötige Untersuchungen, aber bei umstrittenen Fällen häufen sich die Fehlgriffe",
+    "summary": "Nicht jede Untersuchung ist sinnvoll: Wer ohne Anlass zum Beispiel die Herzstromkurve (EKG) messen lässt, bekommt womöglich Zufallsbefunde, Sorgen und Folgekosten. Fachgesellschaften sammeln deshalb Empfehlungen unter dem Namen „Choosing Wisely“ („klug wählen“), welche Tests man sich sparen kann. Forschende aus Israel prüften, ob sechs Sprachprogramme von Google, Anthropic und OpenAI das auch wissen. Sie bauten 225 Fallbeschreibungen aus 15 solcher Empfehlungen, jeweils mit Fällen, in denen die Untersuchung unnötig ist, und ähnlichen Fällen, in denen sie nötig ist. Jedes Programm beantwortete jeden Fall dreimal. Ergebnis: In etwa 5 von 100 Antworten wurde Unnötiges empfohlen, und nur in unter 1 von 100 Antworten wurde nötige Versorgung weggelassen. Bei acht der 15 Empfehlungen gab es gar keine überflüssigen Vorschläge. Probleme gab es vor allem dort, wo selbst Fachleute uneins sind: Ein unnötiges EKG bei Menschen mit niedrigem Risiko wurde in gut jeder vierten Antwort empfohlen, ein Ultraschall der Schilddrüse bei kleinen Zufallsknoten in über 40 Prozent. Die Programme unterschieden sich dabei stark.",
+    "why": "KI-Programme sind bei klaren Fragen oft zurückhaltender, als man vermuten würde. Bei Fragen, bei denen auch Ärzte unterschiedlicher Meinung sind, solltest du ihren Rat aber nicht als Entscheidung nehmen, sondern ein Gespräch mit deiner Ärztin vorbereiten.",
+    "caveat": "Es waren Fallbeschreibungen in Textform, keine echten Patienten. Ob die Programme standhaft bleiben, wenn ein ängstlicher oder drängender Patient mehr Untersuchungen fordert, wurde nicht geprüft. Wie gut ein Programm abschneidet, hängt laut Studie stark davon ab, welches man wählt."
+  },
+  "en": {
+    "title": "AI programs rarely recommend unnecessary tests, but mistakes pile up in disputed cases",
+    "summary": "Not every test is worthwhile: having, say, the heart's electrical trace (ECG) measured for no reason can lead to chance findings, worry and follow-up costs. Medical societies therefore collect recommendations under the name \"Choosing Wisely\" about which tests can be skipped. Researchers from Israel checked whether six language programs from Google, Anthropic and OpenAI know this too. They built 225 case descriptions from 15 such recommendations, each with cases where the test is unnecessary and similar cases where it is needed. Every program answered every case three times. Result: in about 5 of 100 answers something unnecessary was recommended, and in fewer than 1 in 100 answers needed care was left out. For eight of the 15 recommendations there were no superfluous suggestions at all. Problems occurred mainly where even experts disagree: an unnecessary ECG for low-risk people was recommended in a good quarter of answers, a thyroid ultrasound for small chance nodules in over 40 percent. The programs differed greatly from each other.",
+    "why": "On clear-cut questions AI programs are often more restrained than you might expect. On questions where doctors themselves disagree, though, don't take their advice as a decision; use it to prepare a conversation with your doctor.",
+    "caveat": "These were written case descriptions, not real patients. Whether the programs stay firm when an anxious or insistent patient demands more tests was not examined. According to the study, how well a program does depends strongly on which one you choose."
+  },
+  "ru": {
+    "title": "ИИ-программы редко советуют ненужные обследования, но в спорных случаях ошибок становится больше",
+    "summary": "Не каждое обследование полезно: если без повода сделать, например, ЭКГ (запись электрической работы сердца), можно получить случайные находки, тревогу и лишние расходы. Поэтому врачебные объединения собирают рекомендации под названием «Choosing Wisely» («выбирай разумно») о том, от каких тестов можно отказаться. Исследователи из Израиля проверили, знают ли это шесть языковых программ от Google, Anthropic и OpenAI. Они составили 225 описаний случаев из 15 таких рекомендаций: в одних обследование не нужно, в похожих других нужно. Каждая программа отвечала на каждый случай трижды. Результат: примерно в 5 ответах из 100 советовали лишнее, и менее чем в 1 ответе из 100 не рекомендовали нужную помощь. По восьми из 15 рекомендаций лишних советов не было вообще. Проблемы возникали в основном там, где спорят и специалисты: ненужное ЭКГ людям с низким риском советовали в хорошей четверти ответов, УЗИ щитовидной железы при небольших случайных узлах — более чем в 40 процентах. Программы сильно отличались друг от друга.",
+    "why": "В ясных вопросах ИИ-программы часто сдержаннее, чем можно подумать. Но там, где спорят и сами врачи, не принимайте их совет за решение, а используйте его, чтобы подготовиться к разговору с врачом.",
+    "caveat": "Это были текстовые описания случаев, а не настоящие пациенты. Остаются ли программы твёрдыми, когда встревоженный или настойчивый пациент требует больше обследований, не проверялось. По данным исследования, результат сильно зависит от того, какую программу выбрать."
+  },
+  "id": "2026-12-02-ki-ueberdiagnostik-choosing-wisely",
+  "date": "2026-12-02",
+  "category": "grenzen"
+}

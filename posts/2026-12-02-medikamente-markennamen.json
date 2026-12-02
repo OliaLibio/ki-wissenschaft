@@ -1,0 +1,46 @@
+{
+  "published": "2026-10-26",
+  "countries": [
+    "JP",
+    "US"
+  ],
+  "institution": "Osaka Metropolitan University und MD Anderson Cancer Center",
+  "maturity": "study",
+  "source": {
+    "name": "Nature Health",
+    "url": "https://www.nature.com/articles/s44360-026-00205-y"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1038/s44360-026-00205-y",
+      "url": "https://doi.org/10.1038/s44360-026-00205-y"
+    }
+  ],
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44360-026-00205-y/MediaObjects/44360_2026_205_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Health",
+    "link": "https://www.nature.com/articles/s44360-026-00205-y"
+  },
+  "de": {
+    "title": "KI-Sprachprogramme empfehlen fast immer dasselbe Markenmedikament und bevorzugen teure Originalpräparate vor billigeren Nachahmern",
+    "summary": "Für fast jeden Wirkstoff gibt es mehrere zugelassene Medikamente: das teure Original eines Herstellers und oft mehrere Nachahmerprodukte (Generika) mit demselben Inhalt, aber niedrigerem Preis. Immer mehr Menschen und auch Ärzte fragen KI-Sprachprogramme nach Medikamenten. Forschende aus Japan und den USA wollten wissen, welches Produkt die Programme dann nennen. Sie ließen fünf bekannte Sprachprogramme in rund 177.000 erfundenen Patientenfällen zu 123 Krankheits-Wirkstoff-Paaren Medikamente nennen, mit wechselnden Angaben wie Geschlecht, Einkommen oder Hautfarbe. Das Ergebnis: Pro Wirkstoff machte das am häufigsten genannte Produkt im Schnitt 97,5 Prozent aller ersten Empfehlungen aus, und die fünf Programme waren sich dabei fast völlig einig. Originalpräparate wurden etwa 20-mal wahrscheinlicher genannt als gleichwertige Generika. Auch Produkte mit eigener Wikipedia-Seite wurden bevorzugt. Gängige Verschreibungen in der Praxis deckten sich nur in knapp 30 Prozent der Fälle mit der ersten Wahl der Programme. Bei einem Teil der Antworten, etwa 12 bis 15 Prozent, passten die Empfehlungen außerdem nicht zu den Zulassungsdaten, meist weil das Mittel gar nicht mehr verkauft wird.",
+    "why": "Wenn du ein KI-Programm nach einem Medikament fragst, bekommst du womöglich einen Markennamen, der vor allem bekannt ist, nicht den günstigsten oder den, den Ärzte tatsächlich verschreiben. Ob ein Generikum mit demselben Wirkstoff für dich passt, kannst du in der Apotheke oder bei der Ärztin klären.",
+    "caveat": "Die Patientenfälle waren erfunden, nicht echte Verschreibungen. Die Kostenrechnung der Forschenden ist deshalb eine Hochrechnung und umfasst nur einen Teil der Wirkstoffe. Seltene und komplizierte Krankheiten waren ausgeschlossen. Ob Ärzte oder Apotheken solchen Empfehlungen tatsächlich folgen, wurde nicht untersucht."
+  },
+  "en": {
+    "title": "AI language programs almost always recommend the same brand-name drug and favour pricey originals over cheaper copies",
+    "summary": "For almost every active ingredient there are several approved drugs: the expensive original from one manufacturer and often several copycat products (generics) with the same content at a lower price. More and more people, and doctors too, ask AI language programs about medicines. Researchers from Japan and the US wanted to know which product the programs name. They had five well-known language programs name drugs in about 177,000 invented patient cases covering 123 disease-and-ingredient pairs, with varying details such as sex, income or skin colour. The result: for each ingredient, the most frequently named product made up on average 97.5 percent of all first recommendations, and the five programs agreed almost completely. Original brand products were about 20 times more likely to be named than equivalent generics. Products with their own Wikipedia page were also favoured. What doctors commonly prescribe matched the programs' first choice in only just under 30 percent of cases. In a share of the answers, about 12 to 15 percent, the recommendations also did not fit approval records, mostly because the product is no longer sold.",
+    "why": "If you ask an AI program about a medicine, you may get a brand name that is mainly well known, not the cheapest one or the one doctors actually prescribe. Whether a generic with the same ingredient suits you is something to clarify at the pharmacy or with your doctor.",
+    "caveat": "The patient cases were invented, not real prescriptions. The researchers' cost calculation is therefore a projection and covers only some of the ingredients. Rare and complicated diseases were excluded. Whether doctors or pharmacies actually follow such recommendations was not studied."
+  },
+  "ru": {
+    "title": "ИИ-программы почти всегда советуют один и тот же брендовый препарат и предпочитают дорогие оригиналы более дешёвым аналогам",
+    "summary": "Почти для каждого действующего вещества есть несколько разрешённых лекарств: дорогой оригинал одного производителя и часто несколько копий (дженериков) с тем же составом, но дешевле. Всё больше людей и врачей спрашивают о лекарствах языковые ИИ-программы. Исследователи из Японии и США хотели узнать, какой препарат эти программы называют. Они попросили пять известных программ назвать лекарства примерно в 177 000 выдуманных случаев пациентов по 123 парам «болезнь и действующее вещество», с разными данными вроде пола, дохода или цвета кожи. Результат: по каждому веществу самый частый препарат составлял в среднем 97,5 процента всех первых рекомендаций, и пять программ почти полностью совпадали. Оригинальные препараты называли примерно в 20 раз вероятнее, чем равноценные дженерики. Препараты с отдельной страницей в Википедии тоже получали преимущество. С тем, что врачи реально выписывают чаще всего, первый выбор программ совпадал лишь чуть меньше чем в 30 процентах случаев. Примерно в 12–15 процентах ответов рекомендации не соответствовали данным о регистрации, чаще всего потому, что препарат больше не продаётся.",
+    "why": "Если спросить ИИ-программу о лекарстве, можно получить название бренда, который просто лучше известен, а не самый дешёвый и не тот, что врачи действительно назначают. Подойдёт ли вам дженерик с тем же веществом, лучше уточнить в аптеке или у врача.",
+    "caveat": "Случаи пациентов были выдуманными, а не реальными рецептами. Поэтому расчёт расходов — это прогноз, и он охватывает лишь часть веществ. Редкие и сложные болезни не рассматривались. Следуют ли врачи или аптеки таким рекомендациям на самом деле, не изучалось."
+  },
+  "id": "2026-12-02-medikamente-markennamen",
+  "date": "2026-12-02",
+  "category": "grenzen"
+}

@@ -1,0 +1,45 @@
+{
+  "published": "2026-11-02",
+  "countries": [
+    "CA"
+  ],
+  "institution": "Simon Fraser University",
+  "maturity": "study",
+  "source": {
+    "name": "BMJ Connections Digital Health & AI",
+    "url": "https://doi.org/10.1136/bmjcdh-2026-000040"
+  },
+  "more": [
+    {
+      "name": "Pressemitteilung Simon Fraser University",
+      "url": "https://www.sfu.ca/sfunews/stories/2026/11/Study-warns-dangers-AI-chatbots-concerning-health-advice-private-clinics.html"
+    }
+  ],
+  "image": {
+    "src": "https://www.sfu.ca/content/dam/sfu/sfunews/files/2026/Fall/SFU_News_AI_health_stem_cell.jpg",
+    "kind": "press",
+    "credit": "Bild: Simon Fraser University",
+    "link": "https://www.sfu.ca/sfunews/stories/2026/11/Study-warns-dangers-AI-chatbots-concerning-health-advice-private-clinics.html"
+  },
+  "de": {
+    "title": "Chatbots verweisen bei Gesundheitsfragen oft auf Firmen, die Behandlungen verkaufen: bei einem Programm war es mehr als die Hälfte der Quellen",
+    "summary": "Wer einem Chatbot eine Gesundheitsfrage stellt, bekommt meist eine Antwort mit Links dazu, und die wirken seriös. Forschende aus Kanada wollten wissen, woher diese Quellen stammen. Sie stellten sechs bekannten Chatbots häufige Fragen zu Alzheimer, Autismus und Hirnlähmung, drei Krankheiten, bei denen im Netz auch Stammzellbehandlungen angepriesen werden, und taten das von fünf Städten in Europa und Nordamerika aus. Zusammen kamen 540 Anfragen und gut 5.000 Quellenlinks zusammen. Etwa jeder vierte Link führte zu einer Firma, die selbst Behandlungen verkauft. Je nach Chatbot schwankte der Anteil stark: Bei einem Programm war es über die Hälfte, bei anderen nur einzelne Prozent. Auffällig war außerdem, dass oft Praxen für eine bestimmte Verhaltenstherapie bei Autismus auftauchten, obwohl danach gar nicht gefragt worden war.",
+    "why": "Ein Link in einer Chatbot-Antwort ist kein Qualitätsstempel. Schau bei Gesundheitsthemen nach, wer hinter einer Seite steht und ob dort etwas verkauft wird, besonders bei teuren Behandlungen.",
+    "caveat": "Es wurden nur drei Krankheiten, sechs Chatbots und fünf Städte untersucht, und die Studie ist als erste Erkundung gedacht. Dass die auffälligen Praxisseiten gezielt für Suchmaschinen optimiert wurden, ist eine Vermutung der Forschenden, kein geprüftes Ergebnis. Ob Menschen wegen solcher Links tatsächlich schlechtere Entscheidungen treffen, wurde nicht untersucht."
+  },
+  "en": {
+    "title": "Chatbots often point health questions to companies that sell treatments: for one program it was more than half of the sources",
+    "summary": "If you ask a chatbot a health question, you usually get an answer with links, and they look trustworthy. Researchers from Canada wanted to know where those sources come from. They asked six well-known chatbots common questions about Alzheimer's disease, autism and cerebral palsy, three conditions for which stem cell treatments are also advertised online, and did so from five cities in Europe and North America. Together this made 540 queries and just over 5,000 source links. About one in four links led to a company that sells treatments itself. The share varied widely by chatbot: for one program it was over half, for others just a few percent. It was also striking that clinics for a particular behavioural therapy for autism kept showing up even though nobody had asked about them.",
+    "why": "A link in a chatbot answer is not a seal of quality. For health topics, check who is behind a page and whether something is being sold there, especially for expensive treatments.",
+    "caveat": "Only three conditions, six chatbots and five cities were examined, and the study is meant as a first exploration. That the conspicuous clinic pages were tuned for search engines is the researchers' suspicion, not a tested result. Whether people actually make worse decisions because of such links was not studied."
+  },
+  "ru": {
+    "title": "Чат-боты при вопросах о здоровье часто отправляют к компаниям, продающим лечение: у одной программы это больше половины источников",
+    "summary": "Если задать чат-боту вопрос о здоровье, обычно получаешь ответ со ссылками, и они выглядят надёжно. Исследователи из Канады хотели узнать, откуда эти источники. Они задали шести известным чат-ботам частые вопросы о болезни Альцгеймера, аутизме и детском церебральном параличе, трёх состояниях, для которых в интернете рекламируют и лечение стволовыми клетками, причём делали это из пяти городов Европы и Северной Америки. Всего набралось 540 запросов и чуть больше 5000 ссылок. Примерно каждая четвёртая ссылка вела к компании, которая сама продаёт лечение. Доля сильно различалась по чат-ботам: у одной программы она превышала половину, у других была всего несколько процентов. Бросилось в глаза и то, что часто появлялись клиники определённой поведенческой терапии при аутизме, хотя об этом никто не спрашивал.",
+    "why": "Ссылка в ответе чат-бота не знак качества. В вопросах здоровья смотрите, кто стоит за сайтом и продаётся ли там что-то, особенно когда речь о дорогом лечении.",
+    "caveat": "Изучены были лишь три состояния, шесть чат-ботов и пять городов, а само исследование задумано как первая разведка. Что страницы клиник специально настроены под поисковики, это предположение авторов, а не проверенный результат. Принимают ли люди из-за таких ссылок худшие решения, не изучалось."
+  },
+  "id": "2026-12-02-chatbots-stammzellen-quellen",
+  "date": "2026-12-02",
+  "category": "grenzen"
+}
