@@ -1,0 +1,50 @@
+{
+  "published": "2026-10-28",
+  "countries": [
+    "AU"
+  ],
+  "institution": "University of Technology Sydney, Cochrane",
+  "maturity": "review",
+  "evidence": "meta",
+  "verdict": "partly",
+  "source": {
+    "name": "Cochrane Database of Systematic Reviews",
+    "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD014644.pub2"
+  },
+  "more": [
+    {
+      "name": "Cochrane-Mitteilung",
+      "url": "https://www.cochrane.org/about-us/news/little-evidence-common-workplace-ergonomics-help-pain"
+    }
+  ],
+  "de": {
+    "myth": "Ergonomische Büromöbel und Schulungen verhindern Nacken-, Schulter- und Armschmerzen.",
+    "title": "Ergonomie am Arbeitsplatz: Kaum Wirkung auf Schmerzen in Nacken, Schulter und Arm",
+    "summary": "Ergonomische Stühle, höhenverstellbare Schreibtische und besondere Mäuse sollen Menschen helfen, die bei der Arbeit Schmerzen in Nacken, Schultern oder Armen haben. Die Organisation Cochrane hat dazu eine frühere Übersicht erneuert und 20 Studien mit 2.478 Beschäftigten ausgewertet, die meisten mit Computerarbeit. Untersucht wurden unter anderem andere Büromöbel, Schulungen zur richtigen Haltung, Steh-Sitz-Tische und Spezialtastaturen oder -mäuse, verglichen mit nichts, der üblichen Betreuung oder Scheinmaßnahmen. Das Ergebnis: Kurzfristig machen sie für die Schmerzen wohl wenig bis keinen Unterschied, und für Funktion, Krankmeldungen und Genesung wahrscheinlich ebenfalls kaum. Bewegungstraining wirkte offenbar besser.",
+    "why": "Eine teure Büroausstattung allein ist nach dieser Auswertung kein sicheres Mittel gegen Schmerzen. Hilfreicher scheint Bewegung zu sein. Wer Beschwerden hat, sollte nicht auf einen Wundertisch hoffen, sondern Trainingsangebote und Pausen nutzen und bei anhaltenden Schmerzen ärztlichen Rat suchen.",
+    "caveat": "Viele Studien hatten Mängel, deshalb ist die Sicherheit der Aussagen niedrig bis mittel. Für Lebensqualität und Arztbesuche gab es gemischte Hinweise mit geringer Sicherheit. Bei manchen Gruppen, etwa bei Sehnenentzündung der Schulter, können kleine Vorteile möglich sein. Ob Beschwerden später wiederkehren, wurde nicht untersucht."
+  },
+  "en": {
+    "myth": "Ergonomic office furniture and training prevent neck, shoulder and arm pain.",
+    "title": "Workplace ergonomics: little effect on neck, shoulder and arm pain",
+    "summary": "Ergonomic chairs, height-adjustable desks and special mice are meant to help people who get pain in the neck, shoulders or arms at work. Cochrane updated an earlier review and analysed 20 studies with 2,478 workers, most of them doing computer work. The studies looked at things like different office furniture, training in correct posture, sit-stand desks and special keyboards or mice, compared with nothing, usual care or sham measures. The result: in the short term they probably make little or no difference to pain, and probably hardly any to function, sick leave or recovery. Exercise training seemed to work better.",
+    "why": "According to this analysis, expensive office equipment alone is no sure remedy for pain. Exercise seems more helpful. If you have complaints, do not hope for a miracle desk but use exercise programmes and breaks, and see a doctor if the pain persists.",
+    "caveat": "Many studies had flaws, so the certainty of the findings is low to moderate. For quality of life and doctor visits the hints were mixed and of low certainty. For some groups, such as people with shoulder tendon inflammation, small benefits may be possible. Whether complaints come back later was not studied."
+  },
+  "ru": {
+    "myth": "Эргономичная офисная мебель и обучение предотвращают боли в шее, плечах и руках.",
+    "title": "Эргономика на рабочем месте: почти не влияет на боль в шее, плече и руке",
+    "summary": "Эргономичные кресла, столы с регулировкой высоты и особые мыши должны помогать людям, у которых на работе болят шея, плечи или руки. Организация Cochrane обновила прежний обзор и проанализировала 20 исследований с 2478 работниками, большинство из которых работали за компьютером. Изучали, в частности, другую офисную мебель, обучение правильной осанке, столы для работы стоя и сидя и специальные клавиатуры или мыши, сравнивая с отсутствием мер, обычной помощью или имитацией. Итог: в краткосрочной перспективе они, вероятно, мало или совсем не влияют на боль и, вероятно, почти не влияют на функцию, больничные и выздоровление. Тренировки с движением действовали, по-видимому, лучше.",
+    "why": "По этому анализу, дорогая офисная обстановка сама по себе не гарантирует избавления от боли. Полезнее, видимо, движение. Если есть жалобы, не стоит надеяться на чудо-стол: лучше заниматься, делать перерывы, а при затяжной боли обратиться к врачу.",
+    "caveat": "У многих исследований были недостатки, поэтому надёжность выводов низкая или средняя. По качеству жизни и обращениям к врачу данные смешанные и малонадёжные. В отдельных группах, например при воспалении сухожилия плеча, возможны небольшие выгоды. Возвращаются ли жалобы позже, не изучали."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Office%2C_Standing_Desk_%285155525455%29.jpg/960px-Office%2C_Standing_Desk_%285155525455%29.jpg",
+    "kind": "photo",
+    "credit": "Foto: Ryan Snyder, CC BY 2.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Office,_Standing_Desk_(5155525455).jpg"
+  },
+  "id": "2026-12-02-mythos-ergonomie-schmerzen",
+  "date": "2026-12-02",
+  "category": "mythen"
+}

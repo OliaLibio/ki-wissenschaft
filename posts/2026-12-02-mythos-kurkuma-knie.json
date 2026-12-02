@@ -1,0 +1,50 @@
+{
+  "published": "2026-11-19",
+  "countries": [
+    "INT"
+  ],
+  "institution": "Cochrane",
+  "maturity": "review",
+  "evidence": "meta",
+  "verdict": "open",
+  "source": {
+    "name": "Cochrane Database of Systematic Reviews",
+    "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD014683.pub2"
+  },
+  "more": [
+    {
+      "name": "Cochrane-Mitteilung",
+      "url": "https://www.cochrane.org/about-us/news/new-evidence-questions-benefits-turmeric-knee-arthritis"
+    }
+  ],
+  "de": {
+    "myth": "Kurkuma-Kapseln lindern die Schmerzen bei Kniearthrose.",
+    "title": "Kurkuma bei Kniearthrose: Kaum spürbare Schmerzlinderung",
+    "summary": "Kurkuma, das gelbe Gewürz aus dem Curry, wird als Kapsel oft gegen Schmerzen bei Kniearthrose empfohlen, also bei Verschleiß des Kniegelenks. Die unabhängige Organisation Cochrane, die Studien nach strengen Regeln zusammenfasst, hat dazu neun Studien mit 1.245 Menschen ausgewertet. Die Teilnehmenden waren im Schnitt zwischen 52 und 62 Jahre alt, etwa zwei Drittel waren Frauen, die Studien stammten aus Australien, Belgien, Indien und Thailand. Verglichen wurde Kurkuma mit Scheinmitteln, mit entzündungshemmenden Schmerzmitteln wie Ibuprofen und mit Paracetamol. Das Ergebnis: Kurkuma lindert die Schmerzen wahrscheinlich kaum oder gar nicht spürbar, und es wirkte nicht besser als die Scheinmittel oder die Medikamente.",
+    "why": "Wer Kurkuma als Gewürz mag, kann es weiter essen. Von Kapseln gegen Knieschmerzen ist nach dieser Auswertung wenig zu erwarten. Bei Kniearthrose haben andere Dinge einen besseren Ruf, etwa Bewegung. Das sollte man mit der Hausärztin besprechen.",
+    "caveat": "Die Studien waren kurz, sie dauerten vier Wochen bis drei Monate, und sie hatten Schwächen, daher ist die Beweislage unsicher. Zehn weitere Studien wurden wegen offener Zweifel an ihrer Verlässlichkeit nicht eingerechnet. Die Präparate unterschieden sich stark in Sorte und Dosis. Zu Nebenwirkungen macht die Mitteilung keine Angaben."
+  },
+  "en": {
+    "myth": "Turmeric capsules relieve pain from knee osteoarthritis.",
+    "title": "Turmeric for knee osteoarthritis: barely noticeable pain relief",
+    "summary": "Turmeric, the yellow spice in curry, is often recommended as a capsule against knee osteoarthritis pain, that is, wear and tear of the knee joint. Cochrane, an independent organisation that summarises studies under strict rules, analysed nine studies with 1,245 people. The participants were on average between 52 and 62 years old, about two thirds were women, and the studies came from Australia, Belgium, India and Thailand. Turmeric was compared with dummy pills, with anti-inflammatory painkillers such as ibuprofen and with paracetamol. The result: turmeric probably relieves pain little or not noticeably, and it did not work better than the dummy pills or the drugs.",
+    "why": "If you like turmeric as a spice, keep eating it. From capsules against knee pain, this analysis suggests little can be expected. For knee osteoarthritis other things have a better track record, such as exercise. Talk it over with your family doctor.",
+    "caveat": "The studies were short, lasting four weeks to three months, and had weaknesses, so the evidence is uncertain. Ten further studies were left out because of open doubts about their trustworthiness. The products differed a lot in type and dose. The announcement gives no information on side effects."
+  },
+  "ru": {
+    "myth": "Капсулы с куркумой облегчают боль при артрозе колена.",
+    "title": "Куркума при артрозе колена: боль почти не уменьшается",
+    "summary": "Куркуму, жёлтую приправу из карри, часто советуют в капсулах от боли при артрозе колена, то есть при износе коленного сустава. Независимая организация Cochrane, которая обобщает исследования по строгим правилам, проанализировала девять исследований с 1245 участниками. Им было в среднем от 52 до 62 лет, примерно две трети были женщины, исследования проводились в Австралии, Бельгии, Индии и Таиланде. Куркуму сравнивали с пустышками, с противовоспалительными обезболивающими вроде ибупрофена и с парацетамолом. Итог: куркума, вероятно, облегчает боль мало или незаметно и не действовала лучше пустышек или лекарств.",
+    "why": "Если вы любите куркуму как приправу, продолжайте её есть. От капсул против боли в колене, судя по этому анализу, многого ждать не стоит. При артрозе колена у других методов репутация лучше, например у физической нагрузки. Это стоит обсудить с семейным врачом.",
+    "caveat": "Исследования были короткими, от четырёх недель до трёх месяцев, и имели недостатки, поэтому доказательства неопределённы. Ещё десять исследований не учли из-за сомнений в их надёжности. Препараты сильно различались по виду и дозе. О побочных эффектах сообщение ничего не говорит."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Curcuma_longa_roots.jpg/960px-Curcuma_longa_roots.jpg",
+    "kind": "photo",
+    "credit": "Foto: Simon A. Eugster, CC BY-SA 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg"
+  },
+  "id": "2026-12-02-mythos-kurkuma-knie",
+  "date": "2026-12-02",
+  "category": "mythen"
+}

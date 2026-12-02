@@ -1,0 +1,52 @@
+{
+  "published": "2026-09-15",
+  "countries": [
+    "IR",
+    "GB",
+    "NO"
+  ],
+  "institution": "Universität für Medizinische Wissenschaften Täbris, Imperial College London",
+  "maturity": "review",
+  "evidence": "meta",
+  "verdict": "partly",
+  "source": {
+    "name": "European Heart Journal",
+    "url": "https://doi.org/10.1093/eurheartj/ehag519"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1093/eurheartj/ehag519",
+      "url": "https://doi.org/10.1093/eurheartj/ehag519"
+    }
+  ],
+  "de": {
+    "myth": "Vollkornprodukte verbessern Gewicht, Blutfette und Blutdruck spürbar.",
+    "title": "Vollkorn: Messbar besser bei Gewicht und Cholesterin, aber nur in kleinen Schritten",
+    "summary": "Dass Vollkornbrot, Haferflocken und Co. gesund sind, hört man ständig. Meist stützt sich das auf Beobachtungen: Menschen, die viel Vollkorn essen, bekommen seltener Herz-Kreislauf-Krankheiten, aber sie leben oft auch sonst gesünder. Forschende aus dem Iran, Großbritannien und Norwegen haben deshalb nur Versuche zusammengetragen, in denen Teilnehmende per Los zu mehr Vollkorn oder zu einer Vergleichskost eingeteilt wurden. Das waren 87 Versuche. Pro 48 Gramm Vollkorn am Tag, das entspricht grob drei Portionen, sank das Körpergewicht im Mittel um etwa 0,2 Kilogramm und das Gesamtcholesterin leicht. Auch das schädliche LDL-Cholesterin, der Blutzucker nüchtern und der obere Blutdruckwert gingen etwas zurück. Die größte Wirkung zeigte sich bei etwa 60 bis 100 Gramm am Tag.",
+    "why": "Vollkorn ist eine solide, aber keine Wunderzutat. Wer statt Weißbrot und Nudeln aus Weißmehl öfter Vollkorn wählt, verbessert seine Werte ein wenig. Für das Abnehmen allein lohnt es sich kaum, wohl aber als Teil einer insgesamt ausgewogenen Ernährung.",
+    "caveat": "Die Effekte sind klein, mehrere davon laut den Forschenden klinisch kaum bedeutsam: 0,2 Kilogramm sind weniger als ein Glas Wasser wiegt. Die Versuche dauerten im Mittel nur etwa acht Wochen, über Herzinfarkte oder Todesfälle sagen sie nichts. Bei einigen Werten ist die Sicherheit der Aussage nur mittel, und für hohe Mengen gibt es wenig Daten."
+  },
+  "en": {
+    "myth": "Whole grains noticeably improve weight, blood fats and blood pressure.",
+    "title": "Whole grains: measurably better weight and cholesterol, but only in small steps",
+    "summary": "People constantly hear that wholemeal bread, oats and the like are healthy. This mostly rests on observation: people who eat a lot of whole grains get heart disease less often, but they often live healthier in other ways too. Researchers from Iran, the UK and Norway therefore collected only trials in which participants were assigned by lot to more whole grains or to a comparison diet. There were 87 trials. For every 48 grams of whole grains a day, roughly three servings, body weight fell by about 0.2 kilograms on average and total cholesterol fell slightly. The harmful LDL cholesterol, fasting blood sugar and the upper blood pressure value also dropped a little. The biggest effect appeared at around 60 to 100 grams a day.",
+    "why": "Whole grains are a solid but not a miracle ingredient. Choosing them more often instead of white bread and white-flour pasta improves your numbers a little. They are hardly worth it for weight loss alone, but they fit well into an overall balanced diet.",
+    "caveat": "The effects are small, and the researchers say several are hardly meaningful in practice: 0.2 kilograms is less than a glass of water weighs. The trials lasted only about eight weeks on average and say nothing about heart attacks or deaths. For some values the certainty is only moderate, and there is little data on high intakes."
+  },
+  "ru": {
+    "myth": "Цельнозерновые продукты заметно улучшают вес, жиры в крови и давление.",
+    "title": "Цельное зерно: вес и холестерин улучшаются измеримо, но лишь чуть-чуть",
+    "summary": "Все слышали, что хлеб из цельного зерна и овсянка полезны. Обычно это основано на наблюдениях: люди, которые едят много цельного зерна, реже болеют болезнями сердца, но и живут они часто здоровее во всём остальном. Поэтому исследователи из Ирана, Великобритании и Норвегии собрали только опыты, где участников случайным образом делили на тех, кто ест больше цельного зерна, и тех, кто питается по-старому. Таких опытов было 87. На каждые 48 граммов цельного зерна в день, примерно три порции, вес в среднем снижался примерно на 0,2 килограмма, а общий холестерин немного уменьшался. Вредный холестерин ЛПНП, сахар натощак и верхнее давление тоже слегка снижались. Сильнее всего эффект был при 60–100 граммах в день.",
+    "why": "Цельное зерно — надёжный, но не волшебный продукт. Если чаще выбирать его вместо белого хлеба и макарон из белой муки, показатели чуть улучшатся. Только ради похудения оно почти не стоит усилий, но хорошо вписывается в сбалансированное питание.",
+    "caveat": "Эффекты малы, и по оценке исследователей некоторые из них практически почти не важны: 0,2 килограмма весит меньше стакана воды. Опыты длились в среднем лишь около восьми недель и ничего не говорят об инфарктах и смертности. По части показателей надёжность вывода лишь средняя, а данных о больших порциях мало."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Whole_grain_bread.jpg/960px-Whole_grain_bread.jpg",
+    "kind": "photo",
+    "credit": "Foto: stu_spivack, CC BY-SA 2.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Whole_grain_bread.jpg"
+  },
+  "id": "2026-12-02-mythos-vollkorn-risikofaktoren",
+  "date": "2026-12-02",
+  "category": "mythen"
+}
