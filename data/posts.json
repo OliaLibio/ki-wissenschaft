@@ -1,7 +1,135 @@
 {
- "generated": "2026-11-30T05:12:32Z",
- "count": 125,
+ "generated": "2026-12-02T05:08:22Z",
+ "count": 128,
  "posts": [
+  {
+   "published": "2026-11-26",
+   "countries": [
+    "CZ",
+    "HU",
+    "PL",
+    "RO"
+   ],
+   "institution": "Masaryk-Universität Brno und 41 Krankenhäuser in Tschechien, Ungarn, Polen und Rumänien (ESMO-Kongress)",
+   "maturity": "deployed",
+   "source": {
+    "name": "ESMO, Pressemitteilung (EurekAlert)",
+    "url": "https://www.eurekalert.org/news-releases/1153653"
+   },
+   "more": [],
+   "de": {
+    "title": "KI prüft fast 500.000 Routine-Röntgenbilder der Brust und hilft, 209 bisher unbekannte Lungenkrebsfälle zu finden",
+    "summary": "Lungenkrebs wird oft erst spät entdeckt, in manchen osteuropäischen Ländern besonders häufig. Forschende haben deshalb in 41 Krankenhäusern in Tschechien, Ungarn, Polen und Rumänien getestet, ob eine zugelassene KI-Software auf ganz normalen Röntgenbildern der Brust zufällig Krebs aufspüren kann. Von Anfang 2025 bis August 2026 wurden fast 495.000 Aufnahmen von Erwachsenen automatisch geprüft, die aus anderen Gründen gemacht worden waren. Ein Team von Radiologen sah sich die auffälligen Bilder an und wählte rund 4.300 aus, bei denen weitere Untersuchungen sinnvoll schienen. Bei 209 Menschen bestätigte sich ein bisher unbekannter Lungenkrebs, das sind etwa 4 von 10.000 untersuchten Röntgenbildern. Bei weiteren rund 245 Fällen läuft die Abklärung noch.",
+    "why": "Viele Menschen bekommen irgendwann ein Röntgenbild der Brust, etwa wegen Husten oder vor einer Operation. Das Ergebnis zeigt, dass solche Bilder zusätzlich als Frühwarnsystem dienen könnten, ohne dass jemand extra zur Untersuchung kommen muss. Für dich ändert sich heute nichts.",
+    "caveat": "Es gab keine Vergleichsgruppe ohne KI. Man weiß also nicht, wie viele dieser Krebsfälle Ärzte auch ohne Software gefunden hätten und ob Betroffene dadurch wirklich früher behandelt wurden. Der Unterschied bei den Krebsstadien war statistisch nicht belastbar. Wie viele Menschen unnötig weiter untersucht wurden, nennt die Mitteilung nicht. Die Ergebnisse wurden auf einem Kongress vorgestellt und noch nicht in einer Fachzeitschrift begutachtet."
+   },
+   "en": {
+    "title": "AI reviewing almost 500,000 routine chest X-rays flagged 209 previously unknown lung cancers",
+    "summary": "Lung cancer is often found late, and in some Eastern European countries it is especially common. Researchers therefore tested in 41 hospitals in Czechia, Hungary, Poland and Romania whether an approved AI software can spot cancer by chance on ordinary chest X-rays. From early 2025 to August 2026, almost 495,000 images of adults, taken for other reasons, were checked automatically. A team of radiologists looked at the flagged images and picked about 4,300 where further tests seemed worthwhile. In 209 people a previously unknown lung cancer was confirmed, roughly 4 per 10,000 X-rays examined. Around 245 more cases are still being worked up.",
+    "why": "Many people get a chest X-ray at some point, for example because of a cough or before surgery. The result suggests such images could double as an early-warning system without anyone needing a special appointment. Nothing changes for you today.",
+    "caveat": "There was no comparison group without AI. So it is unknown how many of these cancers doctors would have found anyway, or whether patients were really treated earlier. The difference in cancer stages was not statistically reliable. The release does not say how many people were examined further unnecessarily. The results were presented at a conference and have not yet been peer reviewed in a journal."
+   },
+   "ru": {
+    "title": "ИИ просмотрел почти 500 000 обычных рентгенов грудной клетки и отметил 209 ранее неизвестных случаев рака лёгкого",
+    "summary": "Рак лёгкого часто обнаруживают поздно, а в некоторых странах Восточной Европы он особенно распространён. Поэтому исследователи проверили в 41 больнице Чехии, Венгрии, Польши и Румынии, может ли разрешённая к применению программа с ИИ случайно заметить рак на обычных рентгеновских снимках грудной клетки. С начала 2025 года до августа 2026 года автоматически проверили почти 495 000 снимков взрослых, сделанных по другим причинам. Команда рентгенологов просмотрела отмеченные снимки и выбрала около 4300, где дальнейшие обследования казались оправданными. У 209 человек подтвердился ранее неизвестный рак лёгкого, это примерно 4 на 10 000 исследованных снимков. Ещё примерно у 245 человек обследование продолжается.",
+    "why": "Многим людям когда-нибудь делают рентген грудной клетки, например при кашле или перед операцией. Результат показывает, что такие снимки могли бы служить системой раннего предупреждения, и ради этого не нужно приходить на отдельное обследование. Для вас сегодня ничего не меняется.",
+    "caveat": "Группы сравнения без ИИ не было. Поэтому неизвестно, сколько из этих случаев врачи нашли бы и без программы и лечили ли людей действительно раньше. Разница в стадиях рака не была статистически надёжной. Сколько людей обследовали зря, в сообщении не сказано. Результаты представлены на конгрессе и пока не прошли рецензирование в журнале."
+   },
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Pancoast_Tumor_1.jpg/960px-Pancoast_Tumor_1.jpg",
+    "kind": "photo",
+    "credit": "Foto: Jmarchn, CC BY-SA 3.0, Wikimedia Commons (Röntgenbild der Brust mit Lungentumor)",
+    "link": "https://commons.wikimedia.org/wiki/File:Pancoast_Tumor_1.jpg"
+   },
+   "id": "2026-12-02-lungenkrebs-roentgen-osteuropa",
+   "date": "2026-12-02",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-11-19",
+   "countries": [
+    "DK"
+   ],
+   "institution": "Universität Kopenhagen, Daten des Herlev-Krankenhauses",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Communications",
+    "url": "https://www.nature.com/articles/s41467-026-79581-8"
+   },
+   "more": [
+    {
+     "name": "Medical Xpress, Pressemeldung",
+     "url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html"
+    }
+   ],
+   "de": {
+    "title": "KI schätzt aus einem Gesichtsfoto bei der Aufnahme, wer in der Notaufnahme besonders gefährdet ist",
+    "summary": "In der Notaufnahme müssen Ärzte schnell entscheiden, wer am dringendsten Hilfe braucht. Dafür gibt es einen Punktewert aus Atmung, Puls, Sauerstoff im Blut, Blutdruck und Bewusstsein. Forschende aus Dänemark haben nun ein Computerprogramm mit fast 28.000 Fotos von Patientinnen und Patienten trainiert, die bei der Aufnahme ohnehin zur Identifizierung gemacht wurden. Das Programm sollte abschätzen, wie wahrscheinlich ein Mensch innerhalb eines Tages, einer Woche oder eines Monats stirbt. Danach verglichen die Forschenden das mit den tatsächlichen Todesdaten aus den dänischen Registern. Nach ihren Angaben war die Schätzung etwa ein Drittel besser als der übliche Punktewert. Unter Menschen, die Ärzte als wenig gefährdet eingestuft hatten, fand das Programm eine Gruppe mit mehr als 13-fach erhöhtem Sterberisiko.",
+    "why": "Das Gesicht scheint mehr über den Gesundheitszustand zu verraten, als man ahnt, zum Beispiel über Haut und Augen. Als zusätzlicher Hinweis neben der Einschätzung durch Ärzte könnte das später helfen, gefährdete Menschen nicht zu übersehen. Heute wird es nicht eingesetzt.",
+    "caveat": "Das Verfahren ist laut den Forschenden nicht reif für den klinischen Alltag und muss erst in anderen Kliniken geprüft werden. Warum das Programm so entscheidet, ist unklar. Der Erstautor hat eine US-Firma gegründet, die medizinische KI-Risikomodelle entwickelt, ein möglicher Interessenkonflikt. Zudem wurde das Programm zusätzlich an Prominentenfotos getestet, die kaum mit Notaufnahme-Patienten vergleichbar sind."
+   },
+   "en": {
+    "title": "AI estimates from a face photo taken at admission who is most at risk in the emergency room",
+    "summary": "In the emergency room, doctors must quickly decide who needs help most urgently. A points score based on breathing, pulse, blood oxygen, blood pressure and consciousness is used for that. Researchers in Denmark trained a computer program on almost 28,000 photos of patients that were taken at admission anyway for identification. The program was to estimate how likely a person is to die within a day, a week or a month. The researchers then compared this with the actual death dates in Danish registers. According to them, the estimate was about a third better than the usual points score. Among people whom doctors had rated as low risk, the program found a group with more than 13 times higher risk of death.",
+    "why": "A face seems to reveal more about health than we might think, for example through skin and eyes. As an extra hint beside the doctors' judgement, it could later help to avoid overlooking people at risk. It is not used today.",
+    "caveat": "According to the researchers the method is not ready for everyday clinical use and must first be tested in other hospitals. Why the program decides as it does is unclear. The first author founded a US company that develops medical AI risk models, a possible conflict of interest. The program was also tested on celebrity photos, which are hardly comparable to emergency patients."
+   },
+   "ru": {
+    "title": "ИИ по фото лица при поступлении оценивает, кто в приёмном отделении в наибольшей опасности",
+    "summary": "В приёмном отделении врачам нужно быстро решить, кому помощь нужна срочнее всего. Для этого используют балльную шкалу по дыханию, пульсу, кислороду в крови, давлению и сознанию. Исследователи из Дании обучили компьютерную программу на почти 28 000 фотографий пациентов, которые при поступлении и так делали для идентификации. Программа должна была оценить, насколько вероятна смерть человека в течение дня, недели или месяца. Затем исследователи сравнили это с реальными датами смерти из датских регистров. По их данным, оценка оказалась примерно на треть лучше обычной шкалы. Среди людей, которых врачи сочли малоопасными, программа нашла группу с более чем 13-кратно повышенным риском смерти.",
+    "why": "Лицо, похоже, говорит о здоровье больше, чем мы думаем, например через кожу и глаза. Как дополнительная подсказка рядом с оценкой врачей это могло бы позже помочь не пропустить людей в опасности. Сегодня это не применяется.",
+    "caveat": "По словам исследователей, метод не готов для повседневной клинической работы и сначала должен быть проверен в других больницах. Почему программа решает именно так, неясно. Первый автор основал американскую компанию, которая разрабатывает медицинские модели риска на основе ИИ, это возможный конфликт интересов. Кроме того, программу проверяли на фотографиях знаменитостей, которые мало похожи на пациентов приёмного отделения."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79581-8/MediaObjects/41467_2026_79581_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Communications",
+    "link": "https://www.nature.com/articles/s41467-026-79581-8"
+   },
+   "id": "2026-12-02-gesichtsfoto-sterberisiko-notaufnahme",
+   "date": "2026-12-02",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-11-21",
+   "countries": [
+    "GB"
+   ],
+   "institution": "University of Plymouth, mit Kliniken des NHS Bristol",
+   "maturity": "study",
+   "source": {
+    "name": "University of Plymouth, veröffentlicht in IEEE Transactions on Biomedical Engineering (ScienceDaily)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm"
+   },
+   "more": [],
+   "de": {
+    "title": "KI findet in Patientenakten Warnzeichen für Blasenkrebs, teils Jahre vor der Diagnose",
+    "summary": "Blasenkrebs wird oft erst spät entdeckt, weil das erste Warnzeichen, Blut im Urin, auch viele harmlose Ursachen hat. Forschende aus Großbritannien wollten wissen, ob sich das Risiko schon früher in ganz gewöhnlichen Patientenakten ablesen lässt. Sie werteten dafür die elektronischen Akten von fast 70.000 Menschen aus Wales aus, die 25 Jahre umspannen. Ein Computerprogramm prüfte dabei mehr als 48.000 mögliche Hinweise, etwa Rauchen, Bewegung oder Medikamente, und behielt am Ende 38, die für die Vorhersage besonders nützlich waren. Das Programm erkannte 85 von 100 Menschen mit Blasenkrebs und stufte 91 von 100 Gesunden richtig als unauffällig ein. Damit war es besser als die bisherigen Überweisungsregeln des britischen Gesundheitsdienstes. Schon ein Jahr vor der Diagnose gab es Warnsignale, bei manchen sogar bis zu fünf Jahre vorher.",
+    "why": "Aus alltäglichen Daten, die in der Arztpraxis sowieso gespeichert werden, könnte künftig ein Hinweis entstehen, wer genauer untersucht werden sollte. Wer Blut im Urin bemerkt, sollte aber schon heute zum Arzt gehen und nicht auf so ein Programm warten.",
+    "caveat": "Die Forschenden haben nur Daten aus einer einzigen Region, Wales, benutzt. Ob das Programm bei anderen Menschen und in anderen Aktensystemen genauso gut funktioniert, ist offen. Die Zusammenhänge sind reine Vorhersagemuster und keine Ursachen: Dass etwa Parkinson oder Demenz mit niedrigerem Risiko auftauchten, heißt nicht, dass sie schützen. Nach Angaben der Forschenden ist das Verfahren noch nicht reif für den breiten Einsatz."
+   },
+   "en": {
+    "title": "AI finds warning signs of bladder cancer in patient records, sometimes years before diagnosis",
+    "summary": "Bladder cancer is often found late, because its first warning sign, blood in the urine, has many harmless causes too. Researchers in the UK wanted to know whether the risk can be read earlier from ordinary patient records. They analysed the electronic records of almost 70,000 people in Wales, covering 25 years. A computer program checked more than 48,000 possible clues, such as smoking, exercise or medicines, and kept 38 that were especially useful for prediction. It identified 85 of 100 people with bladder cancer and correctly classed 91 of 100 healthy people as unremarkable. That was better than the current referral rules of the British health service. Warning signals appeared at least a year before diagnosis, and in some people up to five years earlier.",
+    "why": "Everyday data that is stored in a doctor's practice anyway could one day point to who should be examined more closely. If you notice blood in your urine, though, see a doctor now rather than waiting for such a program.",
+    "caveat": "The researchers used data from one region only, Wales. Whether the program works as well for other people and other record systems is open. The links are prediction patterns, not causes: that Parkinson's or dementia showed up with lower risk does not mean they protect. According to the researchers, the method is not yet ready for wide use."
+   },
+   "ru": {
+    "title": "ИИ находит в медицинских картах признаки рака мочевого пузыря, иногда за годы до диагноза",
+    "summary": "Рак мочевого пузыря часто обнаруживают поздно, потому что первый тревожный признак, кровь в моче, имеет и много безобидных причин. Исследователи из Великобритании хотели узнать, можно ли распознать риск раньше по обычным медицинским картам. Они проанализировали электронные карты почти 70 000 жителей Уэльса за 25 лет. Компьютерная программа проверила более 48 000 возможных признаков, например курение, движение или лекарства, и оставила 38, особенно полезных для прогноза. Она распознала 85 из 100 людей с раком мочевого пузыря и правильно признала неподозрительными 91 из 100 здоровых. Это лучше действующих правил направления к врачу в британской системе здравоохранения. Тревожные сигналы появлялись минимум за год до диагноза, а у некоторых людей за пять лет.",
+    "why": "Обычные данные, которые и так хранятся в кабинете врача, могли бы когда-нибудь подсказывать, кого стоит обследовать внимательнее. Но если вы заметили кровь в моче, идите к врачу уже сейчас, а не ждите такой программы.",
+    "caveat": "Исследователи использовали данные только одного региона, Уэльса. Работает ли программа так же хорошо для других людей и в других системах учёта, неизвестно. Найденные связи являются закономерностями прогноза, а не причинами: то, что болезнь Паркинсона или деменция оказались связаны с меньшим риском, не значит, что они защищают. По словам исследователей, метод пока не готов к широкому применению."
+   },
+   "image": {
+    "src": "https://www.sciencedaily.com/images/1920/glowing-urinary-bladder-cancer.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm"
+   },
+   "id": "2026-12-02-blasenkrebs-akten-plymouth",
+   "date": "2026-12-02",
+   "category": "gesundheit"
+  },
   {
    "id": "2026-11-30-zooplankton-nordsee-prognose",
    "date": "2026-11-30",

@@ -1,0 +1,45 @@
+{
+  "published": "2026-11-19",
+  "countries": [
+    "DK"
+  ],
+  "institution": "Universität Kopenhagen, Daten des Herlev-Krankenhauses",
+  "maturity": "study",
+  "source": {
+    "name": "Nature Communications",
+    "url": "https://www.nature.com/articles/s41467-026-79581-8"
+  },
+  "more": [
+    {
+      "name": "Medical Xpress, Pressemeldung",
+      "url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html"
+    }
+  ],
+  "de": {
+    "title": "KI schätzt aus einem Gesichtsfoto bei der Aufnahme, wer in der Notaufnahme besonders gefährdet ist",
+    "summary": "In der Notaufnahme müssen Ärzte schnell entscheiden, wer am dringendsten Hilfe braucht. Dafür gibt es einen Punktewert aus Atmung, Puls, Sauerstoff im Blut, Blutdruck und Bewusstsein. Forschende aus Dänemark haben nun ein Computerprogramm mit fast 28.000 Fotos von Patientinnen und Patienten trainiert, die bei der Aufnahme ohnehin zur Identifizierung gemacht wurden. Das Programm sollte abschätzen, wie wahrscheinlich ein Mensch innerhalb eines Tages, einer Woche oder eines Monats stirbt. Danach verglichen die Forschenden das mit den tatsächlichen Todesdaten aus den dänischen Registern. Nach ihren Angaben war die Schätzung etwa ein Drittel besser als der übliche Punktewert. Unter Menschen, die Ärzte als wenig gefährdet eingestuft hatten, fand das Programm eine Gruppe mit mehr als 13-fach erhöhtem Sterberisiko.",
+    "why": "Das Gesicht scheint mehr über den Gesundheitszustand zu verraten, als man ahnt, zum Beispiel über Haut und Augen. Als zusätzlicher Hinweis neben der Einschätzung durch Ärzte könnte das später helfen, gefährdete Menschen nicht zu übersehen. Heute wird es nicht eingesetzt.",
+    "caveat": "Das Verfahren ist laut den Forschenden nicht reif für den klinischen Alltag und muss erst in anderen Kliniken geprüft werden. Warum das Programm so entscheidet, ist unklar. Der Erstautor hat eine US-Firma gegründet, die medizinische KI-Risikomodelle entwickelt, ein möglicher Interessenkonflikt. Zudem wurde das Programm zusätzlich an Prominentenfotos getestet, die kaum mit Notaufnahme-Patienten vergleichbar sind."
+  },
+  "en": {
+    "title": "AI estimates from a face photo taken at admission who is most at risk in the emergency room",
+    "summary": "In the emergency room, doctors must quickly decide who needs help most urgently. A points score based on breathing, pulse, blood oxygen, blood pressure and consciousness is used for that. Researchers in Denmark trained a computer program on almost 28,000 photos of patients that were taken at admission anyway for identification. The program was to estimate how likely a person is to die within a day, a week or a month. The researchers then compared this with the actual death dates in Danish registers. According to them, the estimate was about a third better than the usual points score. Among people whom doctors had rated as low risk, the program found a group with more than 13 times higher risk of death.",
+    "why": "A face seems to reveal more about health than we might think, for example through skin and eyes. As an extra hint beside the doctors' judgement, it could later help to avoid overlooking people at risk. It is not used today.",
+    "caveat": "According to the researchers the method is not ready for everyday clinical use and must first be tested in other hospitals. Why the program decides as it does is unclear. The first author founded a US company that develops medical AI risk models, a possible conflict of interest. The program was also tested on celebrity photos, which are hardly comparable to emergency patients."
+  },
+  "ru": {
+    "title": "ИИ по фото лица при поступлении оценивает, кто в приёмном отделении в наибольшей опасности",
+    "summary": "В приёмном отделении врачам нужно быстро решить, кому помощь нужна срочнее всего. Для этого используют балльную шкалу по дыханию, пульсу, кислороду в крови, давлению и сознанию. Исследователи из Дании обучили компьютерную программу на почти 28 000 фотографий пациентов, которые при поступлении и так делали для идентификации. Программа должна была оценить, насколько вероятна смерть человека в течение дня, недели или месяца. Затем исследователи сравнили это с реальными датами смерти из датских регистров. По их данным, оценка оказалась примерно на треть лучше обычной шкалы. Среди людей, которых врачи сочли малоопасными, программа нашла группу с более чем 13-кратно повышенным риском смерти.",
+    "why": "Лицо, похоже, говорит о здоровье больше, чем мы думаем, например через кожу и глаза. Как дополнительная подсказка рядом с оценкой врачей это могло бы позже помочь не пропустить людей в опасности. Сегодня это не применяется.",
+    "caveat": "По словам исследователей, метод не готов для повседневной клинической работы и сначала должен быть проверен в других больницах. Почему программа решает именно так, неясно. Первый автор основал американскую компанию, которая разрабатывает медицинские модели риска на основе ИИ, это возможный конфликт интересов. Кроме того, программу проверяли на фотографиях знаменитостей, которые мало похожи на пациентов приёмного отделения."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79581-8/MediaObjects/41467_2026_79581_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Communications",
+    "link": "https://www.nature.com/articles/s41467-026-79581-8"
+  },
+  "id": "2026-12-02-gesichtsfoto-sterberisiko-notaufnahme",
+  "date": "2026-12-02",
+  "category": "gesundheit"
+}

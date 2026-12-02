@@ -1,0 +1,40 @@
+{
+  "published": "2026-11-21",
+  "countries": [
+    "GB"
+  ],
+  "institution": "University of Plymouth, mit Kliniken des NHS Bristol",
+  "maturity": "study",
+  "source": {
+    "name": "University of Plymouth, veröffentlicht in IEEE Transactions on Biomedical Engineering (ScienceDaily)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm"
+  },
+  "more": [],
+  "de": {
+    "title": "KI findet in Patientenakten Warnzeichen für Blasenkrebs, teils Jahre vor der Diagnose",
+    "summary": "Blasenkrebs wird oft erst spät entdeckt, weil das erste Warnzeichen, Blut im Urin, auch viele harmlose Ursachen hat. Forschende aus Großbritannien wollten wissen, ob sich das Risiko schon früher in ganz gewöhnlichen Patientenakten ablesen lässt. Sie werteten dafür die elektronischen Akten von fast 70.000 Menschen aus Wales aus, die 25 Jahre umspannen. Ein Computerprogramm prüfte dabei mehr als 48.000 mögliche Hinweise, etwa Rauchen, Bewegung oder Medikamente, und behielt am Ende 38, die für die Vorhersage besonders nützlich waren. Das Programm erkannte 85 von 100 Menschen mit Blasenkrebs und stufte 91 von 100 Gesunden richtig als unauffällig ein. Damit war es besser als die bisherigen Überweisungsregeln des britischen Gesundheitsdienstes. Schon ein Jahr vor der Diagnose gab es Warnsignale, bei manchen sogar bis zu fünf Jahre vorher.",
+    "why": "Aus alltäglichen Daten, die in der Arztpraxis sowieso gespeichert werden, könnte künftig ein Hinweis entstehen, wer genauer untersucht werden sollte. Wer Blut im Urin bemerkt, sollte aber schon heute zum Arzt gehen und nicht auf so ein Programm warten.",
+    "caveat": "Die Forschenden haben nur Daten aus einer einzigen Region, Wales, benutzt. Ob das Programm bei anderen Menschen und in anderen Aktensystemen genauso gut funktioniert, ist offen. Die Zusammenhänge sind reine Vorhersagemuster und keine Ursachen: Dass etwa Parkinson oder Demenz mit niedrigerem Risiko auftauchten, heißt nicht, dass sie schützen. Nach Angaben der Forschenden ist das Verfahren noch nicht reif für den breiten Einsatz."
+  },
+  "en": {
+    "title": "AI finds warning signs of bladder cancer in patient records, sometimes years before diagnosis",
+    "summary": "Bladder cancer is often found late, because its first warning sign, blood in the urine, has many harmless causes too. Researchers in the UK wanted to know whether the risk can be read earlier from ordinary patient records. They analysed the electronic records of almost 70,000 people in Wales, covering 25 years. A computer program checked more than 48,000 possible clues, such as smoking, exercise or medicines, and kept 38 that were especially useful for prediction. It identified 85 of 100 people with bladder cancer and correctly classed 91 of 100 healthy people as unremarkable. That was better than the current referral rules of the British health service. Warning signals appeared at least a year before diagnosis, and in some people up to five years earlier.",
+    "why": "Everyday data that is stored in a doctor's practice anyway could one day point to who should be examined more closely. If you notice blood in your urine, though, see a doctor now rather than waiting for such a program.",
+    "caveat": "The researchers used data from one region only, Wales. Whether the program works as well for other people and other record systems is open. The links are prediction patterns, not causes: that Parkinson's or dementia showed up with lower risk does not mean they protect. According to the researchers, the method is not yet ready for wide use."
+  },
+  "ru": {
+    "title": "ИИ находит в медицинских картах признаки рака мочевого пузыря, иногда за годы до диагноза",
+    "summary": "Рак мочевого пузыря часто обнаруживают поздно, потому что первый тревожный признак, кровь в моче, имеет и много безобидных причин. Исследователи из Великобритании хотели узнать, можно ли распознать риск раньше по обычным медицинским картам. Они проанализировали электронные карты почти 70 000 жителей Уэльса за 25 лет. Компьютерная программа проверила более 48 000 возможных признаков, например курение, движение или лекарства, и оставила 38, особенно полезных для прогноза. Она распознала 85 из 100 людей с раком мочевого пузыря и правильно признала неподозрительными 91 из 100 здоровых. Это лучше действующих правил направления к врачу в британской системе здравоохранения. Тревожные сигналы появлялись минимум за год до диагноза, а у некоторых людей за пять лет.",
+    "why": "Обычные данные, которые и так хранятся в кабинете врача, могли бы когда-нибудь подсказывать, кого стоит обследовать внимательнее. Но если вы заметили кровь в моче, идите к врачу уже сейчас, а не ждите такой программы.",
+    "caveat": "Исследователи использовали данные только одного региона, Уэльса. Работает ли программа так же хорошо для других людей и в других системах учёта, неизвестно. Найденные связи являются закономерностями прогноза, а не причинами: то, что болезнь Паркинсона или деменция оказались связаны с меньшим риском, не значит, что они защищают. По словам исследователей, метод пока не готов к широкому применению."
+  },
+  "image": {
+    "src": "https://www.sciencedaily.com/images/1920/glowing-urinary-bladder-cancer.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm"
+  },
+  "id": "2026-12-02-blasenkrebs-akten-plymouth",
+  "date": "2026-12-02",
+  "category": "gesundheit"
+}
