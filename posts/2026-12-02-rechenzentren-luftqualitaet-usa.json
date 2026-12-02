@@ -1,0 +1,45 @@
+{
+  "published": "2026-11-19",
+  "countries": [
+    "US"
+  ],
+  "institution": "Massachusetts Institute of Technology",
+  "maturity": "study",
+  "source": {
+    "name": "MIT News",
+    "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119"
+  },
+  "more": [
+    {
+      "name": "Environmental Research Letters, DOI 10.1088/1748-9326/aebbd4",
+      "url": "https://doi.org/10.1088/1748-9326/aebbd4"
+    }
+  ],
+  "de": {
+    "title": "Strom für KI-Rechenzentren: Die Luftverschmutzung hängt mit etwa 650 vorzeitigen Todesfällen pro Jahr in den USA zusammen, oft weit vom Standort entfernt",
+    "summary": "KI braucht Rechenzentren, und die brauchen viel Strom. Wo dieser Strom herkommt, bestimmt, wie viel Abgas in die Luft gelangt, und die Abgase der Kraftwerke ziehen oft weit. Forschende aus den USA haben deshalb für das Jahr 2023 am Computer nachgerechnet, wie sich das Stromnetz verändert, wenn man die Rechenzentren wegdenkt. Sie verglichen, welche Kraftwerke stündlich mehr oder weniger laufen, und ließen ein Modell der Atmosphäre berechnen, wie sich die Schadstoffe, vor allem Feinstaub und Ozon (bodennahes Smog-Gas), ausbreiten. Daraus schätzten sie anhand bekannter Zusammenhänge zwischen Luftverschmutzung und Sterberisiko, wie viele Menschen früher sterben: etwa 650 pro Jahr, davon rund 513 durch Feinstaub und 137 durch Ozon. Auffällig ist, dass nicht die Staaten mit den meisten Rechenzentren am stärksten betroffen sind. Der Strom kommt aus einem verbundenen Netz, und im Mittleren Westen der USA werden dafür viele Kohlekraftwerke hochgefahren.",
+    "why": "Die Studie macht sichtbar, dass die Umweltkosten von KI nicht nur im CO2 stecken, sondern auch in der Luft, die Menschen atmen, und dass sie oft woanders anfallen als der Verbrauch. Für die Standortwahl neuer Rechenzentren und für den Ausbau sauberer Stromquellen ist das eine wichtige Information.",
+    "caveat": "Das sind Modellrechnungen, keine Zählungen echter Todesfälle, und die Unsicherheit ist beträchtlich. Sie nehmen an, dass Rechenzentren rund um die Uhr laufen, und lassen eigene Kraftwerke vor Ort sowie flexible Betriebszeiten außen vor. Es geht nur um die USA und um das Jahr 2023, der Verbrauch ist seither vermutlich weiter gestiegen. Mit KI als Forschungswerkzeug hat die Studie nichts zu tun, sie untersucht die Folgen von KI."
+  },
+  "en": {
+    "title": "Power for AI data centers: air pollution is linked to about 650 premature deaths a year in the USA, often far from the site",
+    "summary": "AI needs data centers, and they need a lot of electricity. Where that electricity comes from decides how much exhaust ends up in the air, and power plant exhaust often travels far. Researchers in the USA therefore calculated on a computer, for the year 2023, how the power grid changes when you imagine the data centers away. They compared which power plants run more or less hour by hour, and had a model of the atmosphere work out how the pollutants, mainly fine dust and ozone (a smog gas near the ground), spread. From known links between air pollution and risk of death they then estimated how many people die early: about 650 a year, of which roughly 513 from fine dust and 137 from ozone. Strikingly, the states with the most data centers are not the hardest hit. The power comes from a connected grid, and in the American Midwest many coal-fired plants are ramped up for it.",
+    "why": "The study makes visible that the environmental cost of AI lies not only in CO2 but also in the air people breathe, and that it often arises somewhere other than where the electricity is used. For choosing sites for new data centers and for expanding clean power, that is important information.",
+    "caveat": "These are model calculations, not counts of real deaths, and the uncertainty is considerable. They assume data centers run around the clock and leave out on-site power plants and flexible operating times. They cover only the USA and the year 2023, and consumption has probably risen since. The study is not about AI as a research tool; it examines the consequences of AI."
+  },
+  "ru": {
+    "title": "Электричество для ИИ-дата-центров: загрязнение воздуха связано примерно с 650 преждевременными смертями в год в США, часто вдали от самих центров",
+    "summary": "ИИ нужны дата-центры, а им нужно много электричества. От того, откуда берётся этот ток, зависит, сколько выбросов попадает в воздух, а выбросы электростанций часто разносятся далеко. Исследователи из США рассчитали на компьютере для 2023 года, как меняется энергосистема, если мысленно убрать дата-центры. Они сравнили, какие электростанции час за часом работают больше или меньше, а модель атмосферы показала, как распространяются загрязнители, в основном мелкая пыль и озон (смоговый газ у земли). По известной связи между загрязнением воздуха и риском смерти они оценили, сколько людей умирает раньше срока: около 650 в год, из них примерно 513 из-за мелкой пыли и 137 из-за озона. Бросается в глаза, что сильнее всего страдают не штаты с наибольшим числом дата-центров. Ток поступает из единой сети, и на Среднем Западе США для этого запускают много угольных станций.",
+    "why": "Исследование показывает, что экологическая цена ИИ — не только в CO2, но и в воздухе, которым дышат люди, и что она часто возникает не там, где потребляется электричество. Для выбора мест под новые дата-центры и для развития чистой энергетики это важная информация.",
+    "caveat": "Это расчёты по моделям, а не подсчёт реальных смертей, и неопределённость заметная. Предполагается, что дата-центры работают круглосуточно; собственные электростанции на месте и гибкий режим работы не учтены. Речь только о США и о 2023 годе, с тех пор потребление, вероятно, выросло. К ИИ как инструменту исследования работа не относится: она изучает последствия ИИ."
+  },
+  "image": {
+    "src": "https://news.mit.edu/sites/default/files/download/202611/MIT-Datacenter-Health-01-press.jpg",
+    "kind": "press",
+    "credit": "Bild: MIT News; Getty Images",
+    "link": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119"
+  },
+  "id": "2026-12-02-rechenzentren-luftqualitaet-usa",
+  "date": "2026-12-02",
+  "category": "klima"
+}

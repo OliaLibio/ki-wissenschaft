@@ -1,0 +1,45 @@
+{
+  "published": "2026-11-26",
+  "countries": [
+    "CN"
+  ],
+  "institution": "National University of Defense Technology (China)",
+  "maturity": "study",
+  "source": {
+    "name": "Communications Earth & Environment",
+    "url": "https://www.nature.com/articles/s43247-026-04229-w"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1038/s43247-026-04229-w",
+      "url": "https://doi.org/10.1038/s43247-026-04229-w"
+    }
+  ],
+  "de": {
+    "title": "KI mit eingebautem Physikwissen sagt die Stärke von Taifunen für ein bis zwei Tage besser voraus als offizielle Vorhersagen",
+    "summary": "Wie stark ein tropischer Wirbelsturm wird, ist schwerer vorherzusagen als sein Weg. Reine KI-Programme, die einfach alle Rohdaten bekommen, verlieren dabei leicht den Blick für die Physik dahinter, etwa dass warmes Meerwasser dem Sturm Kraft gibt. Ältere statistische Verfahren pressen dagegen alles in einzelne Zahlen und verlieren dabei die räumliche Anordnung. Forschende aus China haben deshalb ein KI-Programm gebaut, das vorab ausgewählte, physikalisch sinnvolle Größen als Karten bekommt, vor allem Meerestemperatur und Wärmegehalt des Ozeans rund um den Sturm. Bei der Vorhersage der Windgeschwindigkeit 24 Stunden im Voraus lag es im Mittel um 3,85 Meter pro Sekunde daneben. Für 24 und 48 Stunden war es nach Angaben der Studie besser als die offiziellen Vorhersagen, für 72 bis 120 Stunden etwa so gut wie die führenden Wetterdienste. Das Programm achtete bei kurzen Zeiträumen vor allem auf die Meerestemperatur direkt im Sturmkern, bei längeren auf die Wärme in tieferen Meeresschichten.",
+    "why": "Wer an einer Küste lebt, die von Taifunen oder Hurrikanen getroffen wird, profitiert davon, wenn Warnungen früher und genauer sagen, wie stark ein Sturm wird. Die Studie zeigt außerdem: KI wird zuverlässiger, wenn man ihr nicht einfach alle Daten gibt, sondern Wissen über die Physik einbaut.",
+    "caveat": "Das Programm wurde nur mit Taifunen im nordwestlichen Pazifik getestet, und nach Angaben der Quelle über die Saisons 2021 und 2022. Ob es in anderen Meeresgebieten oder in künftigen Jahren ebenso gut ist, ist offen. Im Alltagsbetrieb eines Wetterdienstes wurde es noch nicht erprobt. Die genauen Fehlerzahlen stammen aus einer Zusammenfassung der Studie, nicht aus der Studie selbst, deren Volltext wir nicht einsehen konnten."
+  },
+  "en": {
+    "title": "AI with built-in physics knowledge predicts typhoon strength one to two days ahead better than official forecasts",
+    "summary": "How strong a tropical storm will become is harder to predict than its path. Pure AI programs that simply receive all raw data can lose sight of the physics behind it, for instance that warm seawater gives a storm its energy. Older statistical methods, on the other hand, squeeze everything into single numbers and lose the spatial layout. Researchers in China therefore built an AI program that receives pre-selected, physically meaningful quantities as maps, above all sea temperature and the heat stored in the ocean around the storm. When predicting wind speed 24 hours ahead, it was off by 3.85 metres per second on average. According to the study, it beat the official forecasts at 24 and 48 hours and was about as good as the leading weather services at 72 to 120 hours. For short lead times the program paid most attention to the sea temperature right at the storm's core, for longer ones to the heat in deeper ocean layers.",
+    "why": "If you live on a coast hit by typhoons or hurricanes, you benefit when warnings say earlier and more precisely how strong a storm will be. The study also shows that AI becomes more reliable when it is not just given all the data, but has knowledge of the physics built in.",
+    "caveat": "The program was tested only on typhoons in the northwest Pacific, and according to a summary of the study over the 2021 and 2022 seasons. Whether it is equally good in other ocean regions or in future years is open. It has not yet been tried in the day-to-day work of a weather service. The detailed error figures come from a summary of the study, not from the study itself, whose full text we could not view."
+  },
+  "ru": {
+    "title": "ИИ со встроенными знаниями физики предсказывает силу тайфунов на один-два дня вперёд лучше официальных прогнозов",
+    "summary": "Предсказать, насколько сильным станет тропический шторм, труднее, чем его путь. Чистые программы ИИ, которым просто дают все сырые данные, легко теряют из виду физику, например то, что тёплая морская вода даёт шторму силу. Старые статистические методы, наоборот, сжимают всё до отдельных чисел и теряют пространственную картину. Поэтому исследователи из Китая создали программу ИИ, которой заранее отобранные, физически осмысленные величины подаются в виде карт, прежде всего температура моря и запас тепла в океане вокруг шторма. При прогнозе скорости ветра на 24 часа вперёд она ошибалась в среднем на 3,85 метра в секунду. По данным исследования, на 24 и 48 часов она оказалась лучше официальных прогнозов, а на 72–120 часов примерно так же хороша, как ведущие метеослужбы. На коротких сроках программа смотрела прежде всего на температуру моря в самом ядре шторма, на длинных — на тепло в более глубоких слоях океана.",
+    "why": "Если вы живёте на побережье, которое бьют тайфуны или ураганы, вам выгодно, когда предупреждения раньше и точнее говорят о силе шторма. Исследование также показывает: ИИ работает надёжнее, если ему дают не просто все данные, а встраивают знания о физике.",
+    "caveat": "Программу проверяли только на тайфунах северо-запада Тихого океана и, по краткому изложению исследования, за сезоны 2021 и 2022 годов. Так же ли хороша она в других районах океана и в будущие годы, неизвестно. В повседневной работе метеослужбы её ещё не пробовали. Точные цифры ошибок взяты из краткого изложения исследования, а не из самой статьи, полный текст которой нам был недоступен."
+  },
+  "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-026-04229-w/MediaObjects/43247_2026_4229_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Communications Earth & Environment",
+    "link": "https://www.nature.com/articles/s43247-026-04229-w"
+  },
+  "id": "2026-12-02-taifun-staerke-ki-physik",
+  "date": "2026-12-02",
+  "category": "klima"
+}

@@ -1,0 +1,48 @@
+{
+  "published": "2026-11-09",
+  "countries": [
+    "CH",
+    "SE",
+    "BR",
+    "GB"
+  ],
+  "institution": "ETH Zürich, Universität Göteborg, Universität São Paulo",
+  "maturity": "lab",
+  "source": {
+    "name": "Global Change Biology",
+    "url": "https://doi.org/10.1111/gcb.71165"
+  },
+  "more": [
+    {
+      "name": "DOI 10.1111/gcb.71165",
+      "url": "https://doi.org/10.1111/gcb.71165"
+    }
+  ],
+  "de": {
+    "title": "KI wählt Flächen für neue Wälder aus: Schon etwas Rücksicht auf Artenschutz kostet kaum Klimanutzen",
+    "summary": "Wälder wiederherzustellen kann CO2 binden und bedrohte Arten schützen. Aber das Geld ist begrenzt, und welche Flächen man zuerst nimmt, hängt davon ab, was man erreichen will: möglichst viel Kohlenstoff oder möglichst viel Artenschutz. Ein Team aus der Schweiz, Schweden, Brasilien und Großbritannien hat dafür ein KI-Programm namens CAPTAIN genutzt. Es probiert in vielen Computersimulationen durch, welche Flächen sich auswählen lassen, und lernt dabei, mehrere Ziele zugleich unter einen Hut zu bringen. Als Beispiel diente die Pflanzenvielfalt im Atlantischen Küstenwald im Osten Südamerikas, einer der artenreichsten und gefährdetsten Waldregionen der Erde. Ergebnis: Schon wenn der Artenschutz nur ein wenig mitgewichtet wird, verbessert sich der Schutz bedrohter Arten deutlich, während der gebundene Kohlenstoff nur leicht sinkt. Die Forschenden schlagen vor, Kohlenstoff- und Artenschutz-Gutschriften zu bündeln, damit sich Wiederherstellung auch auf Flächen lohnt, die bisher aus wirtschaftlichen Gründen ausschieden.",
+    "why": "Wenn Geld für Klimaschutz in Wälder fließt, muss es nicht ein Entweder-oder zwischen CO2 und Artenvielfalt sein. Die Studie zeigt, wie Planer beides in einer Rechnung vergleichen können.",
+    "caveat": "Alles beruht auf Computersimulationen, nicht auf Pflanzungen im Gelände. Ein Teil der Forschenden arbeitet bei der Firma, die das Programm vertreibt. Die Studie berücksichtigt nur Pflanzen und eine einzige Region, und wie die Gutschriften praktisch bewertet und gehandelt würden, bleibt offen. Wir konnten nur die Zusammenfassung der Studie einsehen, deshalb nennen wir keine genaueren Zahlen."
+  },
+  "en": {
+    "title": "AI picks sites for new forests: even a little consideration for species protection costs little climate benefit",
+    "summary": "Restoring forests can lock away CO2 and protect threatened species. But money is limited, and which areas you take first depends on what you want to achieve: as much carbon as possible or as much species protection as possible. A team from Switzerland, Sweden, Brazil and the UK used an AI program called CAPTAIN for this. In many computer simulations it tries out which areas can be chosen, and learns to balance several goals at once. The example was plant diversity in the Atlantic Forest on the east coast of South America, one of the most species-rich and most threatened forest regions on Earth. Result: even if species protection is given just a little weight, the protection of threatened species improves clearly, while the carbon captured falls only slightly. The researchers propose bundling carbon and biodiversity credits so that restoration pays off even on land that was previously ruled out for economic reasons.",
+    "why": "When climate money flows into forests, it does not have to be an either-or between CO2 and biodiversity. The study shows how planners can compare both in one calculation.",
+    "caveat": "Everything rests on computer simulations, not on planting in the field. Some of the researchers work at the company that sells the program. The study considers only plants and a single region, and how the credits would be valued and traded in practice remains open. We could only view the study's summary, so we give no more detailed figures."
+  },
+  "ru": {
+    "title": "ИИ выбирает участки для новых лесов: даже небольшой учёт охраны видов почти не снижает пользу для климата",
+    "summary": "Восстановление лесов может связывать CO2 и защищать исчезающие виды. Но денег мало, и то, какие участки брать первыми, зависит от цели: как можно больше углерода или как можно больше охраны видов. Команда из Швейцарии, Швеции, Бразилии и Великобритании использовала для этого программу ИИ CAPTAIN. В множестве компьютерных симуляций она перебирает, какие участки можно выбрать, и учится сочетать сразу несколько целей. Примером стало разнообразие растений в Атлантическом лесу на востоке Южной Америки, одном из самых богатых видами и самых уязвимых лесных регионов мира. Результат: если охране видов придать хотя бы небольшой вес, защита исчезающих видов заметно улучшается, а связанный углерод снижается лишь слегка. Исследователи предлагают объединять углеродные кредиты и кредиты за сохранение биоразнообразия, чтобы восстановление окупалось и на землях, которые раньше исключали по экономическим причинам.",
+    "why": "Когда деньги на климат идут в леса, не обязательно выбирать между CO2 и биоразнообразием. Исследование показывает, как планировщики могут сравнить оба в одном расчёте.",
+    "caveat": "Всё основано на компьютерных симуляциях, а не на посадках в поле. Часть исследователей работает в компании, которая продаёт эту программу. Учтены только растения и один регион, а как кредиты оценивать и продавать на практике, пока неясно. Нам была доступна только аннотация исследования, поэтому более точных цифр мы не приводим."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mata_Atl%C3%A2ntica-_Miracatu-SP%2C_Brasil.jpg/960px-Mata_Atl%C3%A2ntica-_Miracatu-SP%2C_Brasil.jpg",
+    "kind": "photo",
+    "credit": "Foto: robin anthony caio, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Mata_Atl%C3%A2ntica-_Miracatu-SP,_Brasil.jpg"
+  },
+  "id": "2026-12-02-captain-wiederaufforstung-atlantischer-wald",
+  "date": "2026-12-02",
+  "category": "klima"
+}
