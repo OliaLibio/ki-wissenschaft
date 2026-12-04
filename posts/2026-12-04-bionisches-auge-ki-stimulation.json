@@ -1,0 +1,51 @@
+{
+ "published": "2026-08-07",
+ "countries": [
+  "US",
+  "ES",
+  "CH"
+ ],
+ "institution": "UC Santa Barbara, ETH Zürich, Universidad Miguel Hernández",
+ "maturity": "clinical",
+ "source": {
+  "name": "Neuron",
+  "url": "https://doi.org/10.1016/j.neuron.2026.07.006"
+ },
+ "more": [
+  {
+   "name": "Pressemitteilung UC Santa Barbara",
+   "url": "https://news.ucsb.edu/2026/022739/deep-learning-refines-how-bionic-eyes-communicate-brain"
+  },
+  {
+   "name": "DOI 10.1016/j.neuron.2026.07.006",
+   "url": "https://doi.org/10.1016/j.neuron.2026.07.006"
+  }
+ ],
+ "de": {
+  "title": "KI hilft einem blinden Mann, mit einem Hirnimplantat gezielter Lichtpunkte zu sehen",
+  "summary": "Manche Blinde könnten in Zukunft mit einem „Auge“ sehen, das nicht im Auge sitzt, sondern direkt Strom an die Sehrinde im Hinterkopf abgibt. Das Problem: Jeder Mensch reagiert auf denselben Stromimpuls etwas anders, und die Lichtpunkte, die er dann wahrnimmt, sind schwer vorherzusagen. Forschende aus den USA, der Schweiz und Spanien haben deshalb ein lernfähiges Computerprogramm darauf trainiert, vorherzusagen, wie die Nervenzellen eines Menschen auf bestimmte Stromimpulse antworten, und daraus passende Impulse auszuwählen. Getestet wurde das bei einem 27-jährigen Mann, der nach einem Unfall erblindet war und vorübergehend ein Implantat mit 96 winzigen Elektroden in der Sehrinde trug. Die vom Programm ausgewählten Impulse erzeugten die gewünschte Hirnaktivität genauer als die Vergleichsverfahren und brauchten dafür weniger Strom.",
+  "why": "Das Ergebnis ist ein kleiner Schritt auf dem Weg zu Sehprothesen, die sich an jeden einzelnen Menschen anpassen lassen, statt für alle gleich zu funktionieren. Wer wieder richtig sehen kann, ist davon aber noch weit entfernt.",
+  "caveat": "Es war nur ein einziger Teilnehmer, und der Versuch war ein Machbarkeitstest. Der Mann nahm lediglich Lichtblitze und einfache Formen wahr, keine Bilder. Wie das Gehirn aus Strom Wahrnehmung macht, ist weiterhin nicht gut verstanden, und das Implantat sollte nur sechs Monate drin bleiben. Konkrete Genauigkeitszahlen nennt die Pressemitteilung nicht."
+ },
+ "en": {
+  "title": "AI helps a blind man see targeted points of light with a brain implant",
+  "summary": "In future, some blind people might see with a 'eye' that is not in the eye at all but sends electric current straight to the visual cortex at the back of the head. The problem: every person reacts a little differently to the same electrical pulse, and the points of light they then perceive are hard to predict. Researchers from the US, Switzerland and Spain therefore trained a learning computer program to predict how one person's nerve cells answer to certain pulses, and to pick suitable pulses from that. They tested it on a 27-year-old man who had lost his sight in an accident and temporarily wore an implant with 96 tiny electrodes in his visual cortex. The pulses chosen by the program produced the intended brain activity more accurately than the comparison methods and needed less current.",
+  "why": "The result is a small step towards visual prostheses that can be tuned to each individual rather than working the same for everyone. Restoring proper vision is still far away.",
+  "caveat": "There was only one participant, and the experiment was a feasibility test. The man perceived only flashes and simple shapes, not images. How the brain turns current into perception is still poorly understood, and the implant was meant to stay in for only six months. The press release gives no concrete accuracy figures."
+ },
+ "ru": {
+  "title": "ИИ помогает слепому мужчине видеть нужные точки света с помощью мозгового имплантата",
+  "summary": "В будущем некоторые слепые люди, возможно, смогут видеть с помощью «глаза», который находится не в глазу, а подаёт ток прямо в зрительную кору на затылке. Проблема в том, что каждый человек немного по-разному реагирует на один и тот же импульс, и точки света, которые он при этом видит, трудно предсказать. Поэтому исследователи из США, Швейцарии и Испании обучили самообучающуюся программу предсказывать, как нервные клетки конкретного человека отвечают на определённые импульсы, и подбирать подходящие. Проверили это на 27-летнем мужчине, ослепшем после несчастного случая и временно носившем имплантат с 96 крошечными электродами в зрительной коре. Выбранные программой импульсы вызывали нужную активность мозга точнее, чем методы сравнения, и требовали меньше тока.",
+  "why": "Это небольшой шаг к зрительным протезам, которые можно настроить под каждого человека, а не делать одинаковыми для всех. До настоящего зрения ещё далеко.",
+  "caveat": "Участник был всего один, а опыт был проверкой осуществимости. Мужчина видел лишь вспышки и простые формы, не изображения. Как мозг превращает ток в восприятие, по-прежнему плохо понятно, а имплантат предполагалось оставить лишь на шесть месяцев. Конкретных цифр точности пресс-релиз не приводит."
+ },
+ "image": {
+  "src": "https://news.ucsb.edu/sites/default/files/2026-08/bionic-eye-Beyeler.jpg",
+  "kind": "press",
+  "credit": "Bild: UC Santa Barbara",
+  "link": "https://news.ucsb.edu/2026/022739/deep-learning-refines-how-bionic-eyes-communicate-brain"
+ },
+ "id": "2026-12-04-bionisches-auge-ki-stimulation",
+ "date": "2026-12-04",
+ "category": "gesundheit"
+}

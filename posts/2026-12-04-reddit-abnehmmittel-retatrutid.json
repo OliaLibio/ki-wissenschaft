@@ -1,0 +1,45 @@
+{
+ "published": "2026-10-21",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Pennsylvania",
+ "maturity": "study",
+ "source": {
+  "name": "JAMA Network Open",
+  "url": "https://doi.org/10.1001/jamanetworkopen.2026.38929"
+ },
+ "more": [
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/10/261020085018.htm"
+  }
+ ],
+ "de": {
+  "title": "KI wertet Reddit-Beiträge aus: Wer ein nicht zugelassenes Abnehmmittel nimmt, berichtet über andere Beschwerden als in den Studien",
+  "summary": "Manche Menschen kaufen auf dem Schwarzmarkt Abnehmmittel, die noch nicht zugelassen sind, etwa den Wirkstoff Retatrutid. Über Nebenwirkungen weiß man dann nur, was in kleinen Studien steht. Forschende aus den USA haben deshalb mit Sprachprogrammen fast 150.000 Beiträge und Kommentare aus Diskussionsforen im Netz durchsucht, geschrieben von rund 40.000 Nutzerinnen und Nutzern. Etwa 14.000 davon gaben an, das Mittel zu nehmen. Die Programme zogen aus den Texten die genannten Beschwerden heraus und ordneten sie medizinischen Begriffen zu. Bei 7.823 Personen blieb mindestens eine Beschwerde übrig, die nicht einfach zur erwarteten Wirkung gehört, also nicht Gewichtsverlust oder weniger Appetit. Am häufigsten war gesteigerter Appetit, während in den Studien meist Übelkeit und Verdauungsprobleme im Vordergrund standen.",
+  "why": "Die Auswertung zeigt, wie man aus offenen Erfahrungsberichten Hinweise auf mögliche Nebenwirkungen sammeln kann. Sie ersetzt aber keinen Rat der Ärztin und ist keine Empfehlung, solche Mittel zu kaufen.",
+  "caveat": "Das sind Selbstauskünfte aus dem Netz. Ob die Leute überhaupt echten Wirkstoff genommen haben, ist unklar, denn Schwarzmarktware kann anders zusammengesetzt sein, und manche nehmen mehrere Mittel zugleich. Die Forschenden sehen die Ergebnisse nur als Ideen, die erst noch richtig geprüft werden müssen."
+ },
+ "en": {
+  "title": "AI reads Reddit posts: people taking an unapproved weight-loss drug report different complaints than in trials",
+  "summary": "Some people buy weight-loss drugs on the black market that are not yet approved, such as the substance retatrutide. About side effects, all that is known then comes from small trials. Researchers in the US therefore used language programs to comb through almost 150,000 posts and comments in online discussion forums, written by around 40,000 users. About 14,000 of them said they were taking the drug. The programs pulled the complaints out of the texts and matched them to medical terms. For 7,823 people at least one complaint remained that is not simply part of the expected effect, meaning not weight loss or reduced appetite. The most common was increased appetite, whereas in the trials nausea and digestive problems usually stood out.",
+  "why": "The analysis shows how open accounts of experience can be mined for hints of possible side effects. It does not replace a doctor's advice and is no recommendation to buy such drugs.",
+  "caveat": "These are self-reports from the internet. Whether people took genuine active substance at all is unclear, since black-market products can differ in composition, and some people take several drugs at once. The researchers see the findings only as ideas that still need proper testing."
+ },
+ "ru": {
+  "title": "ИИ читает посты на Reddit: те, кто принимает неодобренное средство для похудения, жалуются не на то, что в исследованиях",
+  "summary": "Некоторые люди покупают на чёрном рынке ещё не одобренные средства для похудения, например вещество ретатрутид. О побочных эффектах тогда известно лишь то, что есть в небольших исследованиях. Поэтому исследователи из США с помощью языковых программ просмотрели почти 150 000 постов и комментариев на интернет-форумах, написанных примерно 40 000 пользователей. Около 14 000 из них сообщили, что принимают это средство. Программы вытащили из текстов жалобы и сопоставили их с медицинскими терминами. У 7823 человек осталась хотя бы одна жалоба, которая не относится просто к ожидаемому действию, то есть не снижение веса или аппетита. Чаще всего это был повышенный аппетит, тогда как в исследованиях обычно выходили на первый план тошнота и проблемы с пищеварением.",
+  "why": "Анализ показывает, как из открытых рассказов можно собирать намёки на возможные побочные эффекты. Он не заменяет совет врача и не является рекомендацией покупать такие средства.",
+  "caveat": "Это самоотчёты из интернета. Принимали ли люди вообще настоящее вещество, неясно, ведь товар с чёрного рынка может отличаться по составу, а некоторые принимают несколько средств сразу. Исследователи считают результаты лишь гипотезами, которые ещё нужно проверить."
+ },
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/happy-young-woman-with-pink-donuts.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily / University of Pennsylvania",
+  "link": "https://www.sciencedaily.com/releases/2026/10/261020085018.htm"
+ },
+ "id": "2026-12-04-reddit-abnehmmittel-retatrutid",
+ "date": "2026-12-04",
+ "category": "gesundheit"
+}

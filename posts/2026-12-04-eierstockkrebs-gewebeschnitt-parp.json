@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-30",
+ "countries": [
+  "CA"
+ ],
+ "institution": "University of British Columbia, BC Cancer (Kanada)",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Communications",
+  "url": "https://www.nature.com/articles/s41467-026-79239-5"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41467-026-79239-5",
+   "url": "https://doi.org/10.1038/s41467-026-79239-5"
+  }
+ ],
+ "de": {
+  "title": "KI sagt aus gewöhnlichen Gewebeschnitten voraus, welche Eierstockkrebs-Patientinnen auf ein Krebsmittel ansprechen",
+  "summary": "Bei einer häufigen Form von Eierstockkrebs hat sich eine Medikamentengruppe bewährt, die Krebszellen daran hindert, ihre Erbgutschäden zu reparieren. Sie hilft aber nicht allen, und die bisherigen Tests, die vorab zeigen sollen, wem sie hilft, sind ungenau, teuer oder nicht überall verfügbar. Forschende aus Kanada haben deshalb ein KI-Programm darauf trainiert, nur aus den ohnehin angefertigten, eingefärbten Gewebeschnitten unter dem Mikroskop abzulesen, wie gut ein Tumor auf Behandlung anspricht. Weil es kaum große Datensätze mit genau diesem Medikament gibt, lernte das Programm zunächst an 519 Frauen, die die übliche Chemotherapie bekommen hatten, und wurde dann an zwei unabhängigen Gruppen mit zusammen 3.905 Frauen geprüft. Es teilte die Frauen in Gruppen mit besserer und schlechterer Überlebenschance ein. Bei 118 Frauen, die das Medikament tatsächlich bekamen, hing die Vorhersage des Programms ebenfalls mit Krankheitsverlauf und Überleben zusammen.",
+  "why": "Wenn sich das bestätigt, könnten Ärzte künftig schon mit Material, das ohnehin vorhanden ist, besser entscheiden, wer das Medikament bekommt. Das wäre besonders dort hilfreich, wo teure Gentests fehlen.",
+  "caveat": "Das Programm wurde mit Daten zur Chemotherapie trainiert und nur an einer vergleichsweise kleinen Gruppe von 118 Frauen mit dem eigentlichen Medikament geprüft. Es ist keine Zulassung und noch kein Test für die Praxis. Ob es Entscheidungen verbessert, müsste eine eigene Studie zeigen."
+ },
+ "en": {
+  "title": "AI predicts from ordinary tissue slides which ovarian cancer patients will respond to a cancer drug",
+  "summary": "For a common type of ovarian cancer, a group of drugs has proven useful that stops cancer cells from repairing damage to their genetic material. It does not help everyone, and the existing tests meant to show in advance who will benefit are inaccurate, expensive or not available everywhere. Researchers in Canada therefore trained an AI program to read, from the stained tissue slides that are made anyway, how well a tumour will respond to treatment. Because there are hardly any large datasets for exactly this drug, the program first learned from 519 women who had received the usual chemotherapy and was then tested on two independent groups totalling 3,905 women. It sorted the women into groups with better and worse chances of survival. In 118 women who actually received the drug, the program's prediction was likewise linked to the course of the disease and survival.",
+  "why": "If this holds up, doctors could one day decide better who gets the drug using material that already exists. That would be especially helpful where expensive genetic tests are missing.",
+  "caveat": "The program was trained on chemotherapy data and tested on the actual drug in only a fairly small group of 118 women. It is not an approved or practice-ready test. Whether it improves decisions would need its own study."
+ },
+ "ru": {
+  "title": "ИИ по обычным срезам тканей предсказывает, каким пациенткам с раком яичников поможет противораковый препарат",
+  "summary": "При распространённой форме рака яичников хорошо зарекомендовала себя группа препаратов, которая мешает раковым клеткам чинить повреждения в наследственном материале. Но помогает она не всем, а существующие тесты, которые должны заранее показать, кому, неточны, дороги или есть не везде. Поэтому исследователи из Канады обучили программу ИИ определять по окрашенным срезам тканей, которые и так делают, насколько хорошо опухоль отреагирует на лечение. Крупных наборов данных именно по этому препарату почти нет, поэтому программа сначала училась на 519 женщинах, получавших обычную химиотерапию, а затем её проверили на двух независимых группах, всего на 3905 женщинах. Она разделила женщин на группы с лучшими и худшими шансами на выживание. У 118 женщин, которые действительно получали препарат, предсказание программы также было связано с течением болезни и выживанием.",
+  "why": "Если это подтвердится, врачи смогут лучше решать, кому давать препарат, используя уже имеющийся материал. Это особенно полезно там, где нет дорогих генетических тестов.",
+  "caveat": "Программу обучали на данных о химиотерапии, а на самом препарате проверили лишь на сравнительно небольшой группе из 118 женщин. Это не одобренный и не готовый для практики тест. Улучшает ли он решения, должно показать отдельное исследование."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79239-5/MediaObjects/41467_2026_79239_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Communications",
+  "link": "https://www.nature.com/articles/s41467-026-79239-5"
+ },
+ "id": "2026-12-04-eierstockkrebs-gewebeschnitt-parp",
+ "date": "2026-12-04",
+ "category": "gesundheit"
+}
