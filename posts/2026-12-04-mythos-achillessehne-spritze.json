@@ -1,0 +1,50 @@
+{
+ "published": "2026-10-28",
+ "countries": [
+  "AU"
+ ],
+ "institution": "Monash University (Australien)",
+ "maturity": "clinical",
+ "source": {
+  "name": "The BMJ",
+  "url": "https://doi.org/10.1136/bmj-2026-100807"
+ },
+ "more": [
+  {
+   "name": "Europe PMC",
+   "url": "https://europepmc.org/article/MED/42951276"
+  }
+ ],
+ "de": {
+  "title": "Spritzen bei Achillessehnen-Schmerz helfen nach einem Jahr nicht besser als eine Schein-Spritze",
+  "myth": "Nur eine Klinik in Australien, überwiegend über soziale Medien gewonnene Teilnehmende. Wer spritzt, konnte nicht im Unklaren bleiben, und manche Unterschiede können Zufall sein. Es gab keine schweren Nebenwirkungen.",
+  "summary": "Eine große Spritze mit Flüssigkeit, mit oder ohne Kortison, löst langwierige Achillessehnen-Schmerzen besser als Übungen allein.",
+  "why": "192 Erwachsene mit langem Achillessehnenschmerz bekamen per Los entweder eine echte große Spritze mit Flüssigkeit und Betäubungsmittel, dazu mit oder ohne Kortison, oder nur eine Schein-Spritze. Alle machten das gleiche Übungsprogramm. Weder die Teilnehmenden noch die Auswertenden wussten, wer was bekommen hatte. Nach einem Jahr ging es allen ähnlich gut. Die Kortison-Spritze half nach sechs Wochen etwas, nach einem halben Jahr ging es dieser Gruppe aber schlechter als der Gruppe ohne Kortison. Die Ergebnisse stützen eine Routine-Spritze nicht.",
+  "caveat": "Wer lange Achillessehnenschmerz hat, sollte vor der Spritze mit der Ärztin klären, was sie langfristig bringt. Geduldiges Üben ist offenbar kein schlechter Ersatz."
+ },
+ "en": {
+  "title": "Injections for Achilles tendon pain do no better than a sham injection after a year",
+  "myth": "Only one clinic in Australia, with participants recruited mainly through social media. The person injecting could not be kept in the dark, and some differences may be chance. There were no serious side effects.",
+  "summary": "A large injection of fluid, with or without cortisone, relieves long-lasting Achilles tendon pain better than exercises alone.",
+  "why": "192 adults with long-standing Achilles tendon pain were randomly given either a real large injection of fluid and anaesthetic, with or without cortisone, or a sham injection. Everyone did the same exercise programme. Neither participants nor assessors knew who had received what. After a year, all were doing similarly well. The cortisone injection helped slightly after six weeks, but after half a year that group was doing worse than the group without cortisone. The results do not support a routine injection.",
+  "caveat": "If you have had Achilles pain for a long time, ask your doctor what an injection would bring in the long run before agreeing to one. Patient exercising seems no bad substitute."
+ },
+ "ru": {
+  "title": "Уколы при боли в ахилловом сухожилии через год не лучше ложного укола",
+  "myth": "Одна клиника в Австралии, участников в основном набирали через соцсети. Тот, кто делал укол, не мог не знать, что делает, а часть различий может быть случайной. Серьёзных побочных эффектов не было.",
+  "summary": "Большой укол с жидкостью, с кортизоном или без, лучше снимает длительную боль в ахилловом сухожилии, чем одни упражнения.",
+  "why": "192 взрослым с давней болью в ахилловом сухожилии по жребию делали либо настоящий большой укол с жидкостью и обезболивающим, с кортизоном или без, либо ложный укол. Все выполняли одну и ту же программу упражнений. Ни участники, ни оценивавшие не знали, кто что получил. Через год всем было примерно одинаково хорошо. Укол с кортизоном немного помог через шесть недель, но через полгода этой группе стало хуже, чем группе без кортизона. Результаты не поддерживают рутинное применение укола.",
+  "caveat": "Если у вас давно болит ахиллово сухожилие, перед уколом спросите врача, что он даст в долгой перспективе. Терпеливые упражнения, похоже, неплохая замена."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Achilles_Tendon_Tear.png/960px-Achilles_Tendon_Tear.png",
+  "kind": "photo",
+  "credit": "Grafik: BruceBlaus, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Achilles_Tendon_Tear.png"
+ },
+ "evidence": "rct",
+ "verdict": "busted",
+ "id": "2026-12-04-mythos-achillessehne-spritze",
+ "date": "2026-12-04",
+ "category": "mythen"
+}

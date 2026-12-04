@@ -1,0 +1,50 @@
+{
+ "published": "2026-09-22",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Duke-NUS Medical School (Singapur) u. a.",
+ "maturity": "review",
+ "source": {
+  "name": "Family Medicine and Community Health",
+  "url": "https://doi.org/10.1136/fmch-2026-003925"
+ },
+ "more": [
+  {
+   "name": "Europe PMC",
+   "url": "https://europepmc.org/article/MED/42773062"
+  }
+ ],
+ "de": {
+  "title": "Ultraverarbeitete Lebensmittel: Auswertung von 51 Studien mit fast 9 Millionen Menschen sieht höhere Krankheitsrisiken, aber keinen Beweis",
+  "myth": "Beobachtungsstudien können nicht beweisen, dass die Lebensmittel die Ursache sind: Wer viel davon isst, lebt oft auch anders. Gegessenes wurde per Fragebogen erfasst, was ungenau ist. Kinder und Jugendliche fehlen.",
+  "summary": "Wer viele ultraverarbeitete Lebensmittel isst, also stark industriell hergestellte Produkte wie Fertiggerichte, Süßigkeiten oder Softdrinks, hat ein höheres Risiko für Krankheiten.",
+  "why": "Forschende haben 51 Langzeit-Beobachtungsstudien ausgewertet, in denen zusammen 8,8 Millionen Erwachsene über 2 bis 32 Jahre begleitet wurden. Wer viel ultraverarbeitete Kost aß, hatte im Vergleich zu denen, die wenig aßen, ein um etwa ein Viertel höheres Risiko für Herz-Kreislauf-Ereignisse, ein um etwa ein Viertel höheres Risiko für Zuckerkrankheit und Stoffwechselstörungen, ein um 12 Prozent höheres für Krebs und ein um 18 Prozent höheres Sterberisiko insgesamt. Mit jeweils 100 Gramm mehr pro Tag stieg das Herzrisiko um 14 Prozent. Die Autoren schätzen die Beweislage als niedrig bis mäßig ein.",
+  "caveat": "Ein Hinweis, dass weniger Fertigprodukte langfristig sinnvoll sein können. Wie stark das wirklich an den Produkten liegt, ist damit nicht bewiesen."
+ },
+ "en": {
+  "title": "Ultra-processed foods: analysis of 51 studies with almost 9 million people sees higher disease risks, but no proof",
+  "myth": "Observational studies cannot prove that the foods are the cause: people who eat a lot of them often live differently in other ways too. Diet was recorded by questionnaire, which is imprecise. Children and teenagers are not included.",
+  "summary": "People who eat a lot of ultra-processed foods, meaning heavily industrially made products such as ready meals, sweets or soft drinks, have a higher risk of disease.",
+  "why": "Researchers pooled 51 long-term observational studies that together followed 8.8 million adults for 2 to 32 years. Those who ate a lot of ultra-processed food had, compared with those who ate little, about a quarter higher risk of cardiovascular events, about a quarter higher risk of diabetes and metabolic disorders, 12 percent higher for cancer and 18 percent higher risk of death overall. Each additional 100 grams a day raised heart risk by 14 percent. The authors rate the evidence as low to moderate.",
+  "caveat": "A hint that fewer ready-made products can make sense in the long run. How much of this is really due to the products themselves is not proven."
+ },
+ "ru": {
+  "title": "Ультрапереработанные продукты: анализ 51 исследования почти с 9 миллионами человек видит повышенные риски болезней, но не доказательство",
+  "myth": "Наблюдательные исследования не могут доказать, что причина в продуктах: те, кто их много ест, часто и живёт по-другому. Питание фиксировали по анкетам, что неточно. Детей и подростков в анализе нет.",
+  "summary": "У тех, кто много ест ультрапереработанных продуктов, то есть сильно промышленно изготовленных, таких как готовые блюда, сладости или газировка, выше риск болезней.",
+  "why": "Исследователи объединили 51 долгосрочное наблюдательное исследование, в которых 8,8 миллиона взрослых наблюдали от 2 до 32 лет. У тех, кто много ел ультрапереработанной пищи, по сравнению с теми, кто ел мало, риск сердечно-сосудистых событий был выше примерно на четверть, риск диабета и нарушений обмена веществ тоже примерно на четверть, риск рака выше на 12 процентов, общий риск смерти выше на 18 процентов. Каждые лишние 100 граммов в день повышали риск для сердца на 14 процентов. Авторы оценивают доказательства как низкие или умеренные.",
+  "caveat": "Намёк, что меньше готовых продуктов в долгой перспективе может иметь смысл. Насколько это зависит от самих продуктов, не доказано."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Grocery_store_shelves_of_junk_food.jpg/960px-Grocery_store_shelves_of_junk_food.jpg",
+  "kind": "photo",
+  "credit": "Foto: Cory Doctorow, CC BY-SA 2.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Grocery_store_shelves_of_junk_food.jpg"
+ },
+ "evidence": "meta",
+ "verdict": "partly",
+ "id": "2026-12-04-mythos-ultraverarbeitet-8-millionen",
+ "date": "2026-12-04",
+ "category": "mythen"
+}

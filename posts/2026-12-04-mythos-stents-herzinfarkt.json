@@ -1,0 +1,50 @@
+{
+ "published": "2026-11-07",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Colorado Anschutz Medical Campus (USA)",
+ "maturity": "study",
+ "source": {
+  "name": "JAMA",
+  "url": "https://doi.org/10.1001/jama.2026.23488"
+ },
+ "more": [
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm"
+  }
+ ],
+ "de": {
+  "title": "Stent bei stabiler Herzerkrankung: Kein Unterschied bei Herzinfarkt und Sterblichkeit, auch nach 15 Jahren",
+  "myth": "Es handelt sich um eine nachträgliche Auswertung einer alten Studie, nicht um einen neuen Versuch. Die Teilnehmer waren Veteranen, also Menschen mit höherem Risiko als in der ursprünglichen Gesamtgruppe. Herzinfarkte wurden aus Akten übernommen. Und Medikamente und Behandlung haben sich seit den 2000ern verändert. Die Zahlen stammen aus einer Zusammenfassung der Pressemitteilung, der Volltext war uns nicht zugänglich.",
+  "summary": "Ein Stent, das ist ein kleines Röhrchen, das eine verengte Herzkranzarterie offen hält, schützt Menschen mit stabiler Herzerkrankung vor einem späteren Herzinfarkt und verlängert ihr Leben.",
+  "why": "Stabile Herzerkrankung heißt: Die Gefäße sind verengt, es gibt aber keinen akuten Notfall. In den 2000er-Jahren wurden dafür fast 1.000 Veteranen in den USA per Los entweder mit Stent und Medikamenten oder nur mit Medikamenten behandelt. Forschende haben diese Gruppe jetzt anhand von Krankenakten im Median 15 Jahre, bei manchen bis zu 25 Jahre weiterverfolgt. Am Ende hatten in beiden Gruppen fast alle einen Herzinfarkt erlitten oder waren gestorben (93,3 Prozent mit Stent, 91 Prozent nur mit Medikamenten), ein statistisch bedeutsamer Unterschied bestand nicht. Ein Stent kann Beschwerden lindern, einen Herzinfarkt oder früheren Tod verhinderte er in dieser Auswertung aber nicht.",
+  "caveat": "Wenn du ein Stent bei einer stabilen Herzerkrankung erwägst, lohnt die Frage an den Arzt: Geht es um deine Beschwerden oder um das Risiko? Für akute Herzinfarkte gilt dieses Ergebnis ausdrücklich nicht, dort retten Stents Leben."
+ },
+ "en": {
+  "title": "Stent for stable heart disease: no difference in heart attacks and deaths, even after 15 years",
+  "myth": "This is a later analysis of an old trial, not a new experiment. The participants were veterans, so people at higher risk than the original overall group. Heart attacks were taken from records. And drugs and treatment have changed since the 2000s. The figures come from a summary of the press release; we could not view the full text.",
+  "summary": "A stent, a small tube that keeps a narrowed heart artery open, protects people with stable heart disease from a later heart attack and prolongs their life.",
+  "why": "Stable heart disease means the vessels are narrowed but there is no acute emergency. In the 2000s almost 1,000 US veterans were assigned by lot either to a stent plus medication or to medication alone. Researchers have now followed this group using medical records for a median of 15 years, some for up to 25 years. In the end, nearly everyone in both groups had suffered a heart attack or died (93.3 percent with a stent, 91 percent with medication alone), and there was no statistically meaningful difference. A stent can ease symptoms, but in this analysis it did not prevent heart attack or earlier death.",
+  "caveat": "If you are considering a stent for stable heart disease, it is worth asking your doctor: is it about your symptoms or about your risk? This result explicitly does not apply to acute heart attacks, where stents save lives."
+ },
+ "ru": {
+  "title": "Стент при стабильной болезни сердца: нет разницы по инфарктам и смертности даже через 15 лет",
+  "myth": "Это повторный анализ старого исследования, а не новый эксперимент. Участниками были ветераны, то есть люди с более высоким риском, чем в исходной группе. Инфаркты брали из записей. А лекарства и лечение с 2000-х изменились. Цифры взяты из краткого изложения пресс-релиза, полного текста мы не видели.",
+  "summary": "Стент, маленькая трубочка, удерживающая суженную артерию сердца открытой, защищает людей со стабильной болезнью сердца от последующего инфаркта и продлевает жизнь.",
+  "why": "Стабильная болезнь сердца означает: сосуды сужены, но острой угрозы нет. В 2000-х почти 1000 ветеранов в США по жребию лечили либо стентом и лекарствами, либо только лекарствами. Теперь исследователи по медицинским записям проследили эту группу в среднем 15 лет, некоторых до 25. В итоге почти у всех в обеих группах случился инфаркт или они умерли (93,3 процента со стентом, 91 процент только с лекарствами), статистически значимой разницы не было. Стент может облегчить симптомы, но предотвратить инфаркт или раннюю смерть в этом анализе не помог.",
+  "caveat": "Если вы думаете о стенте при стабильной болезни сердца, стоит спросить врача: речь о ваших симптомах или о риске? Для острого инфаркта этот результат прямо не действует: там стенты спасают жизнь."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Coronary_Angiography.jpg/960px-Coronary_Angiography.jpg",
+  "kind": "photo",
+  "credit": "Grafik: BruceBlaus, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Coronary_Angiography.jpg"
+ },
+ "evidence": "cohort",
+ "verdict": "busted",
+ "id": "2026-12-04-mythos-stents-herzinfarkt",
+ "date": "2026-12-04",
+ "category": "mythen"
+}
