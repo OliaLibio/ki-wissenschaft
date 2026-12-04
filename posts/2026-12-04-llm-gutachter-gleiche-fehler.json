@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-03",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschende (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2612.05742"
+ },
+ "more": [
+  {
+   "name": "arXiv 2612.05742",
+   "url": "https://arxiv.org/abs/2612.05742"
+  }
+ ],
+ "de": {
+  "title": "Acht KI-Gutachter zusammen urteilen nur so gut wie zwei bis drei Menschen, weil sie dieselben Fehler machen",
+  "summary": "Bevor Forschungsarbeiten veröffentlicht werden, lesen mehrere Fachleute sie gegen und suchen Schwächen. Das funktioniert, weil sie unabhängig voneinander urteilen und Unterschiedliches bemerken. Forschende haben geprüft, ob sich das auch mit Sprachprogrammen nachbauen lässt. Dafür ließen sie Gruppen von bis zu acht Programmen verschiedener Hersteller 1.404 Einreichungen für sechs Fachtagungen zur Künstlichen Intelligenz aus den Jahren 2021 bis 2025 beurteilen und verglichen die Urteile mit denen der echten Gutachter. Ein einzelnes Programm lag im Schnitt so nah an den Menschen wie ein Mensch an den anderen. Doch acht Programme zusammen urteilten nur so gut wie etwa zwei bis drei Menschen. Selbst zusammen übersahen sie 33 bis 47 Prozent der Schwächen, die menschliche Gutachter fanden, und ihre Irrtümer waren zwei- bis viermal so ähnlich wie die der Menschen. Sechs Gegenmittel, etwa unterschiedliche Programme zu mischen, brachten die Unabhängigkeit nicht zurück.",
+  "why": "KI-Gutachten können Hinweise auf Probleme liefern. Wer sie als Ersatz für menschliche Begutachtung ansieht, gewinnt wenig und verliert Vielfalt der Urteile.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Arbeiten stammen aus der KI-Forschung selbst, in anderen Fächern kann es anders sein. Bewertet wurde nach den damaligen menschlichen Urteilen, die selbst nicht immer richtig sind."
+ },
+ "en": {
+  "title": "Eight AI reviewers together judge only as well as two to three humans, because they make the same mistakes",
+  "summary": "Before research is published, several experts read it critically and look for weaknesses. This works because they judge independently of each other and notice different things. Researchers tested whether language programs can recreate that. They had groups of up to eight programs from different makers assess 1,404 submissions to six AI conferences from 2021 to 2025 and compared the verdicts with those of the real reviewers. A single program agreed with humans on average as closely as one human agreed with the others. But eight programs together judged only as well as about two to three humans. Even together they missed 33 to 47 percent of the weaknesses human reviewers found, and their errors were two to four times as similar as those of humans. Six remedies, such as mixing different programs, did not bring independence back.",
+  "why": "AI reviews can provide hints of problems. Anyone treating them as a replacement for human review gains little and loses diversity of judgement.",
+  "caveat": "It is a preprint that other experts have not yet reviewed. The papers come from AI research itself; other fields may differ. The scoring is against the human verdicts of the time, which are not always right either."
+ },
+ "ru": {
+  "title": "Восемь ИИ-рецензентов вместе судят не лучше двух-трёх людей, потому что допускают одни и те же ошибки",
+  "summary": "Прежде чем исследование опубликуют, его критически читают несколько специалистов и ищут слабые места. Это работает, потому что они судят независимо друг от друга и замечают разное. Исследователи проверили, можно ли воспроизвести это с помощью языковых программ. Группам из до восьми программ разных разработчиков дали оценить 1404 работы, поданные на шесть конференций по искусственному интеллекту в 2021–2025 годах, и сравнили оценки с оценками настоящих рецензентов. Отдельная программа совпадала с людьми в среднем так же близко, как один человек с остальными. Но восемь программ вместе судили не лучше примерно двух-трёх людей. Даже вместе они упускали от 33 до 47 процентов слабых мест, которые находили люди, а их ошибки были в два-четыре раза более схожими, чем у людей. Шесть средств, например смешивание разных программ, независимость не вернули.",
+  "why": "ИИ-рецензии могут подсказывать о проблемах. Кто считает их заменой рецензирования людьми, мало выигрывает и теряет разнообразие суждений.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверяли. Работы взяты из самой области ИИ, в других науках может быть иначе. Оценка идёт по тогдашним человеческим суждениям, которые тоже не всегда верны."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/ENEURO.0483-18.2019_page4_Accepted_Manuscript.jpg/960px-ENEURO.0483-18.2019_page4_Accepted_Manuscript.jpg",
+  "kind": "photo",
+  "credit": "Abbildung: eNeuro-Manuskriptseite, CC BY 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:ENEURO.0483-18.2019_page4_Accepted_Manuscript.jpg"
+ },
+ "id": "2026-12-04-llm-gutachter-gleiche-fehler",
+ "date": "2026-12-04",
+ "category": "grenzen"
+}

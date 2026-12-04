@@ -1,0 +1,45 @@
+{
+ "published": "2026-10-30",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschende (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2610.42039"
+ },
+ "more": [
+  {
+   "name": "arXiv 2610.42039",
+   "url": "https://arxiv.org/abs/2610.42039"
+  }
+ ],
+ "de": {
+  "title": "Chatbots geben Jugendlichen beim Rauchstopp weniger medizinische Hinweise als Erwachsenen",
+  "summary": "Hunderte Millionen Menschen fragen Chatbots um Gesundheitsrat. Doch bekommen alle dieselbe Antwort? Ein Forschungsteam hat das beim Rauchstopp geprüft, wo es klare ärztliche Empfehlungen gibt. Sie stellten sechs weit verbreiteten Chatbots von vier Anbietern dieselben vier Fragen, nur gestellt von zwölf erfundenen Personen, die sich in Alter, Vorwissen und Rauchgeschichte unterschieden, insgesamt 2.880 Antworten. Die Antworten hingen davon ab, wer fragte. Jeder Chatbot nannte Jugendlichen die zugelassenen Medikamente zum Rauchstopp um 32 bis 67 Prozentpunkte seltener als Erwachsenen. Bei fünf von sechs Chatbots bekam eine Person, die sich als medizinisch gebildet ausgab, weniger Fakten als eine ohne Angabe. Eine kurze Zusatzanweisung mit Mindestfakten verringerte die Unterschiede, wirkte aber je nach Chatbot unterschiedlich.",
+  "why": "Wenn du Gesundheitsfragen an Chatbots stellst, kann die Antwort davon abhängen, wie du dich beschreibst. Für Medikamente gilt: Was ein Chatbot nicht erwähnt, gibt es trotzdem.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Bei Jugendlichen sind diese Medikamente gar nicht empfohlen, gleiche Häufigkeit ist also nicht immer das richtige Ziel. Die Personen unterschieden sich in mehreren Merkmalen zugleich, Alter allein lässt sich daher nicht als Ursache festmachen."
+ },
+ "en": {
+  "title": "Chatbots give teenagers fewer medical hints than adults when quitting smoking",
+  "summary": "Hundreds of millions of people ask chatbots for health advice. But does everyone get the same answer? A research team tested this for quitting smoking, where there are clear medical recommendations. They put the same four questions to six widely used chatbots from four companies, asked by twelve invented personas that differed in age, prior knowledge and smoking history, 2,880 answers in all. The answers depended on who was asking. Every chatbot named the approved quit-smoking medicines 32 to 67 percentage points less often to teenagers than to adults. In five of six chatbots, a person presenting as medically trained received fewer facts than one with no such claim. A short added instruction with minimum facts reduced the differences, but its effect varied from chatbot to chatbot.",
+  "why": "If you ask chatbots health questions, the answer may depend on how you describe yourself. For medicines, what a chatbot does not mention still exists.",
+  "caveat": "It is a preprint that other experts have not yet reviewed. For teenagers these medicines are in fact not recommended, so equal frequency is not always the right goal. The personas differed in several traits at once, so age alone cannot be singled out as the cause."
+ },
+ "ru": {
+  "title": "Чат-боты дают подросткам при отказе от курения меньше медицинских подсказок, чем взрослым",
+  "summary": "Сотни миллионов людей спрашивают чат-ботов о здоровье. Но получают ли все один и тот же ответ? Исследовательская группа проверила это на отказе от курения, где есть чёткие врачебные рекомендации. Шести широко используемым чат-ботам четырёх компаний задали одни и те же четыре вопроса от имени двенадцати вымышленных персон, отличавшихся возрастом, знаниями и историей курения, всего 2880 ответов. Ответы зависели от того, кто спрашивает. Каждый чат-бот называл подросткам разрешённые лекарства для отказа от курения на 32–67 процентных пунктов реже, чем взрослым. У пяти из шести чат-ботов персона, представившаяся медицински образованной, получала меньше фактов, чем та, что ничего о себе не говорила. Короткая добавочная инструкция с минимумом фактов уменьшала различия, но у разных чат-ботов действовала по-разному.",
+  "why": "Если вы задаёте чат-ботам вопросы о здоровье, ответ может зависеть от того, как вы себя опишете. Что касается лекарств, то, о чём чат-бот не упомянул, всё равно существует.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверяли. Подросткам эти лекарства на самом деле не рекомендуются, поэтому равная частота упоминаний не всегда верная цель. Персоны различались сразу по нескольким признакам, поэтому причиной нельзя назвать один лишь возраст."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Belomorkanal_cigarette_example.jpg/960px-Belomorkanal_cigarette_example.jpg",
+  "kind": "photo",
+  "credit": "Foto: Cordylus, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Belomorkanal_cigarette_example.jpg"
+ },
+ "id": "2026-12-04-chatbots-rauchstopp-persona-unterschiede",
+ "date": "2026-12-04",
+ "category": "grenzen"
+}

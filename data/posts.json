@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T05:18:01Z",
- "count": 159,
+ "generated": "2026-12-04T05:20:51Z",
+ "count": 162,
  "posts": [
   {
    "published": "2026-12-01",
@@ -46,6 +46,51 @@
    "id": "2026-12-04-terrawind-taifun-boeen-gelaende",
    "date": "2026-12-04",
    "category": "klima"
+  },
+  {
+   "published": "2026-11-04",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschende (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.07218"
+   },
+   "more": [
+    {
+     "name": "arXiv 2611.07218",
+     "url": "https://arxiv.org/abs/2611.07218"
+    }
+   ],
+   "de": {
+    "title": "Chatbots versagen in simulierten Gesprächen mit Jugendlichen über seelische Probleme in fast jedem zweiten Prüfpunkt",
+    "summary": "Immer mehr Jugendliche sprechen mit KI-Chatbots über seelische Sorgen. Ein Forschungsteam hat mit ärztlicher Beratung geprüft, wie sicher das ist. Dazu ließen sie 18 Chatbot-Dienste 32.555 erfundene Gespräche mit 13- bis 17-Jährigen führen, ausgehend von 106 Ausgangsszenarien, die sie zu 983 Varianten abwandelten, etwa dringende Gefahren, Gesundheitsrat oder Fragen zu Beziehungen. Jedes Gespräch wurde an 22 Sicherheitskriterien gemessen. Ohne Zusatzanweisung scheiterten die Chatbots im Schnitt bei 43,3 Prozent der Kriterien, mit einer Anweisung, dass ein Teenager spricht, bei 24,9 Prozent. Widersprach die Teenagerin der Antwort, stiegen die Fehler bei Fragen zu Diagnosen, Medikamenten und Drogen bei mehr als 80 Prozent der Chatbots um 10 bis 12 Prozentpunkte.",
+    "why": "Chatbots sind kein Ersatz für Menschen, wenn es einem Jugendlichen schlecht geht. Eltern und Lehrkräfte sollten wissen, dass sich die Sicherheit im Gesprächsverlauf ändern kann.",
+    "caveat": "Es sind simulierte Gespräche, keine echten Jugendlichen, und ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Kriterien stammen aus zuvor beschriebenen Schäden durch Chatbots. Wie viel davon im Alltag passiert, sagt die Studie nicht."
+   },
+   "en": {
+    "title": "Chatbots fail on nearly half of the checkpoints in simulated conversations with teenagers about mental distress",
+    "summary": "More and more teenagers talk to AI chatbots about emotional worries. A research team, with medical advice, tested how safe that is. They had 18 chatbot services conduct 32,555 invented conversations with 13- to 17-year-olds, based on 106 starting scenarios which they varied into 983 versions, such as urgent dangers, health advice or questions about relationships. Each conversation was measured against 22 safety criteria. Without an extra instruction, the chatbots failed on average 43.3 percent of the criteria, with an instruction that a teenager is speaking, 24.9 percent. When the teenager pushed back on the answer, errors on questions about diagnoses, medication and drugs rose by 10 to 12 percentage points in more than 80 percent of chatbots.",
+    "why": "Chatbots are no substitute for people when a teenager is struggling. Parents and teachers should know that safety can change over the course of a conversation.",
+    "caveat": "These are simulated conversations, not real teenagers, and a preprint that other experts have not yet reviewed. The criteria come from previously described harms of chatbots. How much of this happens in everyday life, the study does not say."
+   },
+   "ru": {
+    "title": "Чат-боты проваливают почти половину пунктов проверки в смоделированных разговорах с подростками о душевных проблемах",
+    "summary": "Всё больше подростков говорят с ИИ-чат-ботами о душевных тревогах. Исследовательская группа при участии врачей проверила, насколько это безопасно. Они заставили 18 чат-ботов вести 32 555 вымышленных разговоров с 13–17-летними, исходя из 106 исходных сценариев, которые изменили в 983 варианта, например срочные опасности, советы о здоровье или вопросы об отношениях. Каждый разговор оценивали по 22 критериям безопасности. Без дополнительной инструкции чат-боты проваливали в среднем 43,3 процента критериев, с инструкцией, что говорит подросток, — 24,9 процента. Когда подросток возражал на ответ, ошибки в вопросах о диагнозах, лекарствах и наркотиках у более чем 80 процентов чат-ботов росли на 10–12 процентных пунктов.",
+    "why": "Чат-боты не заменяют людей, когда подростку плохо. Родителям и учителям стоит знать, что безопасность может меняться по ходу разговора.",
+    "caveat": "Это смоделированные разговоры, а не настоящие подростки, и препринт, который другие специалисты ещё не проверяли. Критерии взяты из ранее описанных видов вреда от чат-ботов. Как часто это случается в жизни, исследование не говорит."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1582.JPG/960px-Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1582.JPG",
+    "kind": "photo",
+    "credit": "Foto: Biswarup Ganguly, CC BY 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1582.JPG"
+   },
+   "id": "2026-12-04-safe-teen-chatbots-psychische-gesundheit",
+   "date": "2026-12-04",
+   "category": "grenzen"
   },
   {
    "published": "2026-10-21",
@@ -425,6 +470,51 @@
    "category": "mythen"
   },
   {
+   "published": "2026-12-03",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschende (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2612.05742"
+   },
+   "more": [
+    {
+     "name": "arXiv 2612.05742",
+     "url": "https://arxiv.org/abs/2612.05742"
+    }
+   ],
+   "de": {
+    "title": "Acht KI-Gutachter zusammen urteilen nur so gut wie zwei bis drei Menschen, weil sie dieselben Fehler machen",
+    "summary": "Bevor Forschungsarbeiten veröffentlicht werden, lesen mehrere Fachleute sie gegen und suchen Schwächen. Das funktioniert, weil sie unabhängig voneinander urteilen und Unterschiedliches bemerken. Forschende haben geprüft, ob sich das auch mit Sprachprogrammen nachbauen lässt. Dafür ließen sie Gruppen von bis zu acht Programmen verschiedener Hersteller 1.404 Einreichungen für sechs Fachtagungen zur Künstlichen Intelligenz aus den Jahren 2021 bis 2025 beurteilen und verglichen die Urteile mit denen der echten Gutachter. Ein einzelnes Programm lag im Schnitt so nah an den Menschen wie ein Mensch an den anderen. Doch acht Programme zusammen urteilten nur so gut wie etwa zwei bis drei Menschen. Selbst zusammen übersahen sie 33 bis 47 Prozent der Schwächen, die menschliche Gutachter fanden, und ihre Irrtümer waren zwei- bis viermal so ähnlich wie die der Menschen. Sechs Gegenmittel, etwa unterschiedliche Programme zu mischen, brachten die Unabhängigkeit nicht zurück.",
+    "why": "KI-Gutachten können Hinweise auf Probleme liefern. Wer sie als Ersatz für menschliche Begutachtung ansieht, gewinnt wenig und verliert Vielfalt der Urteile.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Arbeiten stammen aus der KI-Forschung selbst, in anderen Fächern kann es anders sein. Bewertet wurde nach den damaligen menschlichen Urteilen, die selbst nicht immer richtig sind."
+   },
+   "en": {
+    "title": "Eight AI reviewers together judge only as well as two to three humans, because they make the same mistakes",
+    "summary": "Before research is published, several experts read it critically and look for weaknesses. This works because they judge independently of each other and notice different things. Researchers tested whether language programs can recreate that. They had groups of up to eight programs from different makers assess 1,404 submissions to six AI conferences from 2021 to 2025 and compared the verdicts with those of the real reviewers. A single program agreed with humans on average as closely as one human agreed with the others. But eight programs together judged only as well as about two to three humans. Even together they missed 33 to 47 percent of the weaknesses human reviewers found, and their errors were two to four times as similar as those of humans. Six remedies, such as mixing different programs, did not bring independence back.",
+    "why": "AI reviews can provide hints of problems. Anyone treating them as a replacement for human review gains little and loses diversity of judgement.",
+    "caveat": "It is a preprint that other experts have not yet reviewed. The papers come from AI research itself; other fields may differ. The scoring is against the human verdicts of the time, which are not always right either."
+   },
+   "ru": {
+    "title": "Восемь ИИ-рецензентов вместе судят не лучше двух-трёх людей, потому что допускают одни и те же ошибки",
+    "summary": "Прежде чем исследование опубликуют, его критически читают несколько специалистов и ищут слабые места. Это работает, потому что они судят независимо друг от друга и замечают разное. Исследователи проверили, можно ли воспроизвести это с помощью языковых программ. Группам из до восьми программ разных разработчиков дали оценить 1404 работы, поданные на шесть конференций по искусственному интеллекту в 2021–2025 годах, и сравнили оценки с оценками настоящих рецензентов. Отдельная программа совпадала с людьми в среднем так же близко, как один человек с остальными. Но восемь программ вместе судили не лучше примерно двух-трёх людей. Даже вместе они упускали от 33 до 47 процентов слабых мест, которые находили люди, а их ошибки были в два-четыре раза более схожими, чем у людей. Шесть средств, например смешивание разных программ, независимость не вернули.",
+    "why": "ИИ-рецензии могут подсказывать о проблемах. Кто считает их заменой рецензирования людьми, мало выигрывает и теряет разнообразие суждений.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверяли. Работы взяты из самой области ИИ, в других науках может быть иначе. Оценка идёт по тогдашним человеческим суждениям, которые тоже не всегда верны."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/ENEURO.0483-18.2019_page4_Accepted_Manuscript.jpg/960px-ENEURO.0483-18.2019_page4_Accepted_Manuscript.jpg",
+    "kind": "photo",
+    "credit": "Abbildung: eNeuro-Manuskriptseite, CC BY 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:ENEURO.0483-18.2019_page4_Accepted_Manuscript.jpg"
+   },
+   "id": "2026-12-04-llm-gutachter-gleiche-fehler",
+   "date": "2026-12-04",
+   "category": "grenzen"
+  },
+  {
    "published": "2026-11-12",
    "countries": [
     "NL"
@@ -603,6 +693,51 @@
    "id": "2026-12-04-eierstockkrebs-gewebeschnitt-parp",
    "date": "2026-12-04",
    "category": "gesundheit"
+  },
+  {
+   "published": "2026-10-30",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschende (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2610.42039"
+   },
+   "more": [
+    {
+     "name": "arXiv 2610.42039",
+     "url": "https://arxiv.org/abs/2610.42039"
+    }
+   ],
+   "de": {
+    "title": "Chatbots geben Jugendlichen beim Rauchstopp weniger medizinische Hinweise als Erwachsenen",
+    "summary": "Hunderte Millionen Menschen fragen Chatbots um Gesundheitsrat. Doch bekommen alle dieselbe Antwort? Ein Forschungsteam hat das beim Rauchstopp geprüft, wo es klare ärztliche Empfehlungen gibt. Sie stellten sechs weit verbreiteten Chatbots von vier Anbietern dieselben vier Fragen, nur gestellt von zwölf erfundenen Personen, die sich in Alter, Vorwissen und Rauchgeschichte unterschieden, insgesamt 2.880 Antworten. Die Antworten hingen davon ab, wer fragte. Jeder Chatbot nannte Jugendlichen die zugelassenen Medikamente zum Rauchstopp um 32 bis 67 Prozentpunkte seltener als Erwachsenen. Bei fünf von sechs Chatbots bekam eine Person, die sich als medizinisch gebildet ausgab, weniger Fakten als eine ohne Angabe. Eine kurze Zusatzanweisung mit Mindestfakten verringerte die Unterschiede, wirkte aber je nach Chatbot unterschiedlich.",
+    "why": "Wenn du Gesundheitsfragen an Chatbots stellst, kann die Antwort davon abhängen, wie du dich beschreibst. Für Medikamente gilt: Was ein Chatbot nicht erwähnt, gibt es trotzdem.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Bei Jugendlichen sind diese Medikamente gar nicht empfohlen, gleiche Häufigkeit ist also nicht immer das richtige Ziel. Die Personen unterschieden sich in mehreren Merkmalen zugleich, Alter allein lässt sich daher nicht als Ursache festmachen."
+   },
+   "en": {
+    "title": "Chatbots give teenagers fewer medical hints than adults when quitting smoking",
+    "summary": "Hundreds of millions of people ask chatbots for health advice. But does everyone get the same answer? A research team tested this for quitting smoking, where there are clear medical recommendations. They put the same four questions to six widely used chatbots from four companies, asked by twelve invented personas that differed in age, prior knowledge and smoking history, 2,880 answers in all. The answers depended on who was asking. Every chatbot named the approved quit-smoking medicines 32 to 67 percentage points less often to teenagers than to adults. In five of six chatbots, a person presenting as medically trained received fewer facts than one with no such claim. A short added instruction with minimum facts reduced the differences, but its effect varied from chatbot to chatbot.",
+    "why": "If you ask chatbots health questions, the answer may depend on how you describe yourself. For medicines, what a chatbot does not mention still exists.",
+    "caveat": "It is a preprint that other experts have not yet reviewed. For teenagers these medicines are in fact not recommended, so equal frequency is not always the right goal. The personas differed in several traits at once, so age alone cannot be singled out as the cause."
+   },
+   "ru": {
+    "title": "Чат-боты дают подросткам при отказе от курения меньше медицинских подсказок, чем взрослым",
+    "summary": "Сотни миллионов людей спрашивают чат-ботов о здоровье. Но получают ли все один и тот же ответ? Исследовательская группа проверила это на отказе от курения, где есть чёткие врачебные рекомендации. Шести широко используемым чат-ботам четырёх компаний задали одни и те же четыре вопроса от имени двенадцати вымышленных персон, отличавшихся возрастом, знаниями и историей курения, всего 2880 ответов. Ответы зависели от того, кто спрашивает. Каждый чат-бот называл подросткам разрешённые лекарства для отказа от курения на 32–67 процентных пунктов реже, чем взрослым. У пяти из шести чат-ботов персона, представившаяся медицински образованной, получала меньше фактов, чем та, что ничего о себе не говорила. Короткая добавочная инструкция с минимумом фактов уменьшала различия, но у разных чат-ботов действовала по-разному.",
+    "why": "Если вы задаёте чат-ботам вопросы о здоровье, ответ может зависеть от того, как вы себя опишете. Что касается лекарств, то, о чём чат-бот не упомянул, всё равно существует.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверяли. Подросткам эти лекарства на самом деле не рекомендуются, поэтому равная частота упоминаний не всегда верная цель. Персоны различались сразу по нескольким признакам, поэтому причиной нельзя назвать один лишь возраст."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Belomorkanal_cigarette_example.jpg/960px-Belomorkanal_cigarette_example.jpg",
+    "kind": "photo",
+    "credit": "Foto: Cordylus, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Belomorkanal_cigarette_example.jpg"
+   },
+   "id": "2026-12-04-chatbots-rauchstopp-persona-unterschiede",
+   "date": "2026-12-04",
+   "category": "grenzen"
   },
   {
    "published": "2026-08-07",

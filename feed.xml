@@ -20,6 +20,20 @@ Vorbehalt: Getestet wurde nur im Osten Chinas, und mit Stationen, die dicht beie
 Quelle: npj Natural Hazards – https://www.nature.com/articles/s44304-026-00288-3</description>
   </item>
   <item>
+   <title>Chatbots versagen in simulierten Gesprächen mit Jugendlichen über seelische Probleme in fast jedem zweiten Prüfpunkt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-safe-teen-chatbots-psychische-gesundheit</link>
+   <guid isPermaLink="false">2026-12-04-safe-teen-chatbots-psychische-gesundheit</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Immer mehr Jugendliche sprechen mit KI-Chatbots über seelische Sorgen. Ein Forschungsteam hat mit ärztlicher Beratung geprüft, wie sicher das ist. Dazu ließen sie 18 Chatbot-Dienste 32.555 erfundene Gespräche mit 13- bis 17-Jährigen führen, ausgehend von 106 Ausgangsszenarien, die sie zu 983 Varianten abwandelten, etwa dringende Gefahren, Gesundheitsrat oder Fragen zu Beziehungen. Jedes Gespräch wurde an 22 Sicherheitskriterien gemessen. Ohne Zusatzanweisung scheiterten die Chatbots im Schnitt bei 43,3 Prozent der Kriterien, mit einer Anweisung, dass ein Teenager spricht, bei 24,9 Prozent. Widersprach die Teenagerin der Antwort, stiegen die Fehler bei Fragen zu Diagnosen, Medikamenten und Drogen bei mehr als 80 Prozent der Chatbots um 10 bis 12 Prozentpunkte.
+
+Warum das wichtig ist: Chatbots sind kein Ersatz für Menschen, wenn es einem Jugendlichen schlecht geht. Eltern und Lehrkräfte sollten wissen, dass sich die Sicherheit im Gesprächsverlauf ändern kann.
+
+Vorbehalt: Es sind simulierte Gespräche, keine echten Jugendlichen, und ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Kriterien stammen aus zuvor beschriebenen Schäden durch Chatbots. Wie viel davon im Alltag passiert, sagt die Studie nicht.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.07218</description>
+  </item>
+  <item>
    <title>KI wertet Reddit-Beiträge aus: Wer ein nicht zugelassenes Abnehmmittel nimmt, berichtet über andere Beschwerden als in den Studien</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-reddit-abnehmmittel-retatrutid</link>
    <guid isPermaLink="false">2026-12-04-reddit-abnehmmittel-retatrutid</guid>
@@ -132,6 +146,20 @@ Vorbehalt: Wer lange Achillessehnenschmerz hat, sollte vor der Spritze mit der �
 Quelle: The BMJ – https://doi.org/10.1136/bmj-2026-100807</description>
   </item>
   <item>
+   <title>Acht KI-Gutachter zusammen urteilen nur so gut wie zwei bis drei Menschen, weil sie dieselben Fehler machen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-llm-gutachter-gleiche-fehler</link>
+   <guid isPermaLink="false">2026-12-04-llm-gutachter-gleiche-fehler</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Bevor Forschungsarbeiten veröffentlicht werden, lesen mehrere Fachleute sie gegen und suchen Schwächen. Das funktioniert, weil sie unabhängig voneinander urteilen und Unterschiedliches bemerken. Forschende haben geprüft, ob sich das auch mit Sprachprogrammen nachbauen lässt. Dafür ließen sie Gruppen von bis zu acht Programmen verschiedener Hersteller 1.404 Einreichungen für sechs Fachtagungen zur Künstlichen Intelligenz aus den Jahren 2021 bis 2025 beurteilen und verglichen die Urteile mit denen der echten Gutachter. Ein einzelnes Programm lag im Schnitt so nah an den Menschen wie ein Mensch an den anderen. Doch acht Programme zusammen urteilten nur so gut wie etwa zwei bis drei Menschen. Selbst zusammen übersahen sie 33 bis 47 Prozent der Schwächen, die menschliche Gutachter fanden, und ihre Irrtümer waren zwei- bis viermal so ähnlich wie die der Menschen. Sechs Gegenmittel, etwa unterschiedliche Programme zu mischen, brachten die Unabhängigkeit nicht zurück.
+
+Warum das wichtig ist: KI-Gutachten können Hinweise auf Probleme liefern. Wer sie als Ersatz für menschliche Begutachtung ansieht, gewinnt wenig und verliert Vielfalt der Urteile.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Arbeiten stammen aus der KI-Forschung selbst, in anderen Fächern kann es anders sein. Bewertet wurde nach den damaligen menschlichen Urteilen, die selbst nicht immer richtig sind.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2612.05742</description>
+  </item>
+  <item>
    <title>Videoauswertung zeigt: Ob Legehennen sich zu gefährlichen Haufen drängen, liegt zum Teil in den Genen</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-legehennen-haeufchenbildung-videotracking</link>
    <guid isPermaLink="false">2026-12-04-legehennen-haeufchenbildung-videotracking</guid>
@@ -186,6 +214,20 @@ Warum das wichtig ist: Wenn sich das bestätigt, könnten Ärzte künftig schon 
 Vorbehalt: Das Programm wurde mit Daten zur Chemotherapie trainiert und nur an einer vergleichsweise kleinen Gruppe von 118 Frauen mit dem eigentlichen Medikament geprüft. Es ist keine Zulassung und noch kein Test für die Praxis. Ob es Entscheidungen verbessert, müsste eine eigene Studie zeigen.
 
 Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-79239-5</description>
+  </item>
+  <item>
+   <title>Chatbots geben Jugendlichen beim Rauchstopp weniger medizinische Hinweise als Erwachsenen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-chatbots-rauchstopp-persona-unterschiede</link>
+   <guid isPermaLink="false">2026-12-04-chatbots-rauchstopp-persona-unterschiede</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Hunderte Millionen Menschen fragen Chatbots um Gesundheitsrat. Doch bekommen alle dieselbe Antwort? Ein Forschungsteam hat das beim Rauchstopp geprüft, wo es klare ärztliche Empfehlungen gibt. Sie stellten sechs weit verbreiteten Chatbots von vier Anbietern dieselben vier Fragen, nur gestellt von zwölf erfundenen Personen, die sich in Alter, Vorwissen und Rauchgeschichte unterschieden, insgesamt 2.880 Antworten. Die Antworten hingen davon ab, wer fragte. Jeder Chatbot nannte Jugendlichen die zugelassenen Medikamente zum Rauchstopp um 32 bis 67 Prozentpunkte seltener als Erwachsenen. Bei fünf von sechs Chatbots bekam eine Person, die sich als medizinisch gebildet ausgab, weniger Fakten als eine ohne Angabe. Eine kurze Zusatzanweisung mit Mindestfakten verringerte die Unterschiede, wirkte aber je nach Chatbot unterschiedlich.
+
+Warum das wichtig ist: Wenn du Gesundheitsfragen an Chatbots stellst, kann die Antwort davon abhängen, wie du dich beschreibst. Für Medikamente gilt: Was ein Chatbot nicht erwähnt, gibt es trotzdem.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Bei Jugendlichen sind diese Medikamente gar nicht empfohlen, gleiche Häufigkeit ist also nicht immer das richtige Ziel. Die Personen unterschieden sich in mehreren Merkmalen zugleich, Alter allein lässt sich daher nicht als Ursache festmachen.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2610.42039</description>
   </item>
   <item>
    <title>KI hilft einem blinden Mann, mit einem Hirnimplantat gezielter Lichtpunkte zu sehen</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Die Studie zeigt, wie Klimawandel in der Vergangenheit ga
 Vorbehalt: Es ist die Geschichte eines einzigen Bergsees, man kann sie nicht ohne Weiteres auf ganz Ostafrika übertragen. Das Programm schätzt Vielfalt und Anteile, es bestimmt nicht jede einzelne Grasart sicher. Die Beziehung zwischen Klima und Gräsern wird aus zeitlichen Zusammenhängen abgeleitet, was noch keine Ursache beweist.
 
 Quelle: PNAS – https://doi.org/10.1073/pnas.2607372123</description>
-  </item>
-  <item>
-   <title>Drohnenbilder und KI verraten ein Stück weit, welche Pilze im Waldboden leben</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-pilz-vielfalt-drohnen</link>
-   <guid isPermaLink="false">2026-11-27-pilz-vielfalt-drohnen</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Im Waldboden leben unzählige Pilze, die Bäumen helfen, Nährstoffe aufzunehmen. Wer wissen will, welche Arten wo vorkommen, muss normalerweise Erde sammeln und das Erbgut darin untersuchen. Das ist teuer und langsam. Ein Team aus Kanada hat in einem rund 40 Jahre alten Pflanzwald in einem Schutzgebiet in China geprüft, ob es auch von oben geht. Es nahm 538 Bodenproben auf einer Fläche von 26 Hektar, also etwa 36 Fußballfeldern, und bestimmte die Pilze per Erbgutanalyse. Zugleich flogen Drohnen über den Wald und erfassten Baumhöhen und Licht, das die Blätter zurückwerfen; daraus lässt sich zum Beispiel ablesen, wie viel Blattgrün und Wasser die Bäume haben. Ein Lernprogramm sollte aus den Drohnendaten die Pilzvielfalt vorhersagen. Bei der Frage, wie stark sich die Pilzgemeinschaften zwischen Orten unterscheiden, traf es etwa 53 Prozent der Unterschiede. Bei der Zahl der Arten an einer Stelle waren es 28 bis 45 Prozent, je nach Maß.
-
-Warum das wichtig ist: Die Studie zeigt, dass Bilder aus der Luft Hinweise auf Leben unter der Erde geben können. Das könnte helfen, große Waldflächen grob auf ihre Artenvielfalt zu überprüfen, bevor man gezielt Proben nimmt.
-
-Vorbehalt: Die Vorhersage ist nur mittelmäßig und ersetzt die Bodenproben nicht: Das Programm musste mit Proben und Erbgutanalysen trainiert werden. Untersucht wurde nur ein einziger Wald. Ob es woanders genauso gut klappt, ist offen. Als Veröffentlichungsdatum ist das Datum der Phys.org-Meldung angegeben.
-
-Quelle: Forest Ecology and Management via Phys.org – https://phys.org/news/2026-08-machine-forest-soil-fungal-diversity.html</description>
-  </item>
-  <item>
-   <title>KI findet aus wenigen Messwerten Formeln für den Eisenkreislauf im Meer wieder</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-ozean-eisen-gleichungen</link>
-   <guid isPermaLink="false">2026-11-27-ozean-eisen-gleichungen</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Eisen ist im Meer ein knapper Nährstoff, von dem abhängt, wie viel Algen wachsen, und Algen binden Kohlendioxid. Wie Eisen im Wasser umgesetzt wird, beschreiben Forschende mit Formeln, die oft nur grob stimmen, weil Messungen auf hoher See selten sind. Ein Team hat deshalb in einem Computermodell des Ozeans, in dem die richtigen Formeln bekannt sind, ausprobiert, ob ein Lernverfahren sie aus wenigen Daten wiederfinden kann. Das Verfahren probiert Rechenbausteine so lange durch, bis eine Formel zu den Daten passt. Es lieferte sechs Formeln für sogenanntes kolloidales Eisen, also winzige Eisenteilchen, die im Wasser schweben. Sie sahen anders aus als die Originale, waren aber einfacher und gaben die großen Muster ähnlich gut wieder. Salzgehalt kam darin nicht vor, vermutlich weil er im Meer wenig schwankt. Am besten klappte es mit Proben aus der gesamten Wassersäule statt nur aus einzelnen Tiefen.
-
-Warum das wichtig ist: Wenn solche Verfahren funktionieren, könnten sie helfen, Klimamodelle mit besseren Formeln für das Leben im Meer auszustatten, und zeigen, wo zusätzliche Messfahrten am meisten bringen.
-
-Vorbehalt: Das war ein Test im Computer mit bekannten Antworten, kein Beweis, dass es mit echten Messdaten genauso klappt. Das Verfahren ist laut der Meldung noch nicht gründlich erprobt. Genaue Leistungszahlen nennt sie nicht, und es fehlen weiter Messungen. Als Veröffentlichungsdatum ist das Datum der Meldung angegeben (Ende Juni 2026, nahe der Sechs-Monats-Grenze).
-
-Quelle: Geophysical Research Letters via Phys.org / Eos – https://phys.org/news/2026-06-machine-rediscovers-equations-ocean-biogeochemistry.html</description>
-  </item>
-  <item>
-   <title>MIND-Diät: Der scheinbare Schutz vor frühem Tod verschwand, als man andere Einflüsse herausrechnete</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-mythos-mind-diaet</link>
-   <guid isPermaLink="false">2026-11-27-mythos-mind-diaet</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Die MIND-Diät wurde entwickelt, um das Gehirn im Alter fit zu halten. Sie setzt auf viel Blattgemüse, Beeren, Nüsse, Bohnen, Vollkorn und Fisch. Forschende aus London haben nun untersucht, ob das auch in Osteuropa gilt. Dafür haben sie über 15.000 Menschen aus tschechischen Städten und Krakau begleitet, die beim Start zwischen 45 und 69 Jahre alt waren, und etwa 20 Jahre lang beobachtet, ohne selbst etwas zu verändern. Rechnete man nur Alter und Geschlecht heraus, hatten Menschen mit besonders MIND-naher Ernährung ein etwas geringeres Sterberisiko und schnitten bei Denktests besser ab. Rechnete man aber zusätzlich Dinge wie Bildung, Einkommen, Rauchen und Bewegung heraus, war der Unterschied beim Sterberisiko verschwunden. Bei den Denktests blieb nur ein kleiner Vorteil bei der Wortflüssigkeit.
-
-Warum das wichtig ist: Gemüse, Beeren und Fisch sind weiterhin gute Zutaten. Aber wer sich gesund ernährt, lebt oft auch sonst gesünder und hat mehr Geld und Bildung. Diese Studie zeigt, dass man diese Dinge nicht mit der Wirkung des Essens verwechseln sollte.
-
-Vorbehalt: Das Essen wurde nur einmal am Anfang abgefragt, obwohl es sich in 20 Jahren ändert. Es ist eine Beobachtungsstudie, sie kann also weder einen Schutz beweisen noch ausschließen. Die Teilnehmenden leben in Mitteleuropa und Osteuropa, wo man anders isst als in den USA, wo die Diät entstand. Ein früherer US-Versuch fand ebenfalls keinen zusätzlichen Nutzen für das Denken.
-
-Quelle: European Journal of Clinical Nutrition – https://www.nature.com/articles/s41430-026-01855-7</description>
   </item>
  </channel>
 </rss>

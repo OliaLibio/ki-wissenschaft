@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-04",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschende (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2611.07218"
+ },
+ "more": [
+  {
+   "name": "arXiv 2611.07218",
+   "url": "https://arxiv.org/abs/2611.07218"
+  }
+ ],
+ "de": {
+  "title": "Chatbots versagen in simulierten Gesprächen mit Jugendlichen über seelische Probleme in fast jedem zweiten Prüfpunkt",
+  "summary": "Immer mehr Jugendliche sprechen mit KI-Chatbots über seelische Sorgen. Ein Forschungsteam hat mit ärztlicher Beratung geprüft, wie sicher das ist. Dazu ließen sie 18 Chatbot-Dienste 32.555 erfundene Gespräche mit 13- bis 17-Jährigen führen, ausgehend von 106 Ausgangsszenarien, die sie zu 983 Varianten abwandelten, etwa dringende Gefahren, Gesundheitsrat oder Fragen zu Beziehungen. Jedes Gespräch wurde an 22 Sicherheitskriterien gemessen. Ohne Zusatzanweisung scheiterten die Chatbots im Schnitt bei 43,3 Prozent der Kriterien, mit einer Anweisung, dass ein Teenager spricht, bei 24,9 Prozent. Widersprach die Teenagerin der Antwort, stiegen die Fehler bei Fragen zu Diagnosen, Medikamenten und Drogen bei mehr als 80 Prozent der Chatbots um 10 bis 12 Prozentpunkte.",
+  "why": "Chatbots sind kein Ersatz für Menschen, wenn es einem Jugendlichen schlecht geht. Eltern und Lehrkräfte sollten wissen, dass sich die Sicherheit im Gesprächsverlauf ändern kann.",
+  "caveat": "Es sind simulierte Gespräche, keine echten Jugendlichen, und ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Kriterien stammen aus zuvor beschriebenen Schäden durch Chatbots. Wie viel davon im Alltag passiert, sagt die Studie nicht."
+ },
+ "en": {
+  "title": "Chatbots fail on nearly half of the checkpoints in simulated conversations with teenagers about mental distress",
+  "summary": "More and more teenagers talk to AI chatbots about emotional worries. A research team, with medical advice, tested how safe that is. They had 18 chatbot services conduct 32,555 invented conversations with 13- to 17-year-olds, based on 106 starting scenarios which they varied into 983 versions, such as urgent dangers, health advice or questions about relationships. Each conversation was measured against 22 safety criteria. Without an extra instruction, the chatbots failed on average 43.3 percent of the criteria, with an instruction that a teenager is speaking, 24.9 percent. When the teenager pushed back on the answer, errors on questions about diagnoses, medication and drugs rose by 10 to 12 percentage points in more than 80 percent of chatbots.",
+  "why": "Chatbots are no substitute for people when a teenager is struggling. Parents and teachers should know that safety can change over the course of a conversation.",
+  "caveat": "These are simulated conversations, not real teenagers, and a preprint that other experts have not yet reviewed. The criteria come from previously described harms of chatbots. How much of this happens in everyday life, the study does not say."
+ },
+ "ru": {
+  "title": "Чат-боты проваливают почти половину пунктов проверки в смоделированных разговорах с подростками о душевных проблемах",
+  "summary": "Всё больше подростков говорят с ИИ-чат-ботами о душевных тревогах. Исследовательская группа при участии врачей проверила, насколько это безопасно. Они заставили 18 чат-ботов вести 32 555 вымышленных разговоров с 13–17-летними, исходя из 106 исходных сценариев, которые изменили в 983 варианта, например срочные опасности, советы о здоровье или вопросы об отношениях. Каждый разговор оценивали по 22 критериям безопасности. Без дополнительной инструкции чат-боты проваливали в среднем 43,3 процента критериев, с инструкцией, что говорит подросток, — 24,9 процента. Когда подросток возражал на ответ, ошибки в вопросах о диагнозах, лекарствах и наркотиках у более чем 80 процентов чат-ботов росли на 10–12 процентных пунктов.",
+  "why": "Чат-боты не заменяют людей, когда подростку плохо. Родителям и учителям стоит знать, что безопасность может меняться по ходу разговора.",
+  "caveat": "Это смоделированные разговоры, а не настоящие подростки, и препринт, который другие специалисты ещё не проверяли. Критерии взяты из ранее описанных видов вреда от чат-ботов. Как часто это случается в жизни, исследование не говорит."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1582.JPG/960px-Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1582.JPG",
+  "kind": "photo",
+  "credit": "Foto: Biswarup Ganguly, CC BY 3.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Students_Play_Mobile_Game_-_Kolkata_2016-10-23_1582.JPG"
+ },
+ "id": "2026-12-04-safe-teen-chatbots-psychische-gesundheit",
+ "date": "2026-12-04",
+ "category": "grenzen"
+}
