@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-12",
+ "countries": [
+  "NL"
+ ],
+ "institution": "Wageningen University & Research (Niederlande)",
+ "maturity": "study",
+ "source": {
+  "name": "Genetics Selection Evolution",
+  "url": "https://doi.org/10.1186/s12711-026-01109-x"
+ },
+ "more": [
+  {
+   "name": "Europe PMC",
+   "url": "https://europepmc.org/article/MED/43021091"
+  }
+ ],
+ "de": {
+  "title": "Videoauswertung zeigt: Ob Legehennen sich zu gefährlichen Haufen drängen, liegt zum Teil in den Genen",
+  "summary": "In großen Hühnerställen drängen sich Hennen manchmal dicht zu einem Haufen zusammen. Dabei können Tiere überhitzen, sich verletzen oder sogar erdrückt werden. Warum das passiert, ist kaum verstanden. Forschende aus den Niederlanden haben deshalb 1.441 Hennen mit kleinen, per Kamera lesbaren Markierungen versehen und neun Tage lang automatisch per Video verfolgen lassen, welches Tier bei welchem der 115 beobachteten Haufen mitmachte. Zusammen mit dem Erbgut der Tiere zeigte sich: Die Neigung zum Haufenbilden ist zu einem kleinen bis mittleren Teil erblich. Rechnerisch könnte es das Verhalten um etwa ein Fünftel bis zwei Fünftel verringern, wenn man in der Zucht gezielt gegen die 10 Prozent der Tiere mit der größten Neigung auswählt.",
+  "why": "Das ist ein Hinweis, dass sich Tierleid in Ställen auch durch Zucht verringern ließe, nicht nur durch Haltungsänderungen. Für Verbraucher ist das aber noch weit weg von Eierpackung oder Kaufentscheidung.",
+  "caveat": "Die Auswertung der Kameras folgte klaren Markierungen, es ist also eher klassische Bildverarbeitung als lernende KI. Untersucht wurde nur eine Zuchtlinie in einem Stall, die Erblichkeit ist niedrig, und die Vorhersage der Zuchterfolge ist eine Modellrechnung, kein Praxisergebnis."
+ },
+ "en": {
+  "title": "Video analysis shows: whether laying hens crowd into dangerous piles is partly in their genes",
+  "summary": "In large poultry houses, hens sometimes press together into a dense pile. Animals can overheat, get injured or even be smothered. Why this happens is poorly understood. Researchers in the Netherlands therefore fitted 1,441 hens with small markers readable by camera and had automatic video tracking show over nine days which bird joined which of the 115 observed piles. Combined with the birds' genetic data, it turned out that the tendency to pile is inherited to a small to moderate degree. By calculation, selecting in breeding against the 10 percent of birds with the greatest tendency could reduce the behaviour by roughly a fifth to two fifths.",
+  "why": "It is a hint that animal suffering in barns could also be reduced through breeding, not only by changing husbandry. For consumers, though, it is still far from the egg carton or a buying decision.",
+  "caveat": "The cameras followed clear markers, so this is more classical image processing than learning AI. Only one breeding line in one barn was studied, heritability is low, and the predicted breeding success is a model calculation, not a practical result."
+ },
+ "ru": {
+  "title": "Видеоанализ показывает: сбиваются ли куры-несушки в опасные кучи, отчасти зависит от генов",
+  "summary": "В больших птичниках куры иногда плотно сбиваются в кучу. При этом птицы могут перегреться, пораниться или даже задохнуться. Почему так происходит, плохо понятно. Поэтому исследователи из Нидерландов снабдили 1441 курицу маленькими метками, читаемыми камерой, и в течение девяти дней автоматически отслеживали по видео, какая птица участвовала в какой из 115 замеченных куч. Вместе с генетическими данными это показало: склонность сбиваться в кучу в небольшой или умеренной степени наследуется. По расчётам, отбор в разведении против 10 процентов птиц с наибольшей склонностью мог бы снизить такое поведение примерно на одну пятую–две пятых.",
+  "why": "Это намёк на то, что страдания животных в птичниках можно уменьшать и разведением, а не только изменением условий содержания. Но до яичной упаковки и решения о покупке для потребителя ещё далеко.",
+  "caveat": "Камеры следили за чёткими метками, так что это скорее классическая обработка изображений, чем обучающийся ИИ. Изучали одну линию в одном птичнике, наследуемость низкая, а прогноз успеха разведения — расчёт по модели, а не результат на практике."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs12711-026-01109-x/MediaObjects/12711_2026_1109_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Genetics Selection Evolution",
+  "link": "https://doi.org/10.1186/s12711-026-01109-x"
+ },
+ "id": "2026-12-04-legehennen-haeufchenbildung-videotracking",
+ "date": "2026-12-04",
+ "category": "tiere"
+}

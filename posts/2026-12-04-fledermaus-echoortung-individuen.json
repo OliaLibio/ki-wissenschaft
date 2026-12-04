@@ -1,0 +1,45 @@
+{
+ "published": "2026-06-04",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Forschende aus China",
+ "maturity": "lab",
+ "source": {
+  "name": "Zoological Research",
+  "url": "https://zoores.ac.cn/article/doi/10.24272/j.issn.2095-8137.2025.642"
+ },
+ "more": [
+  {
+   "name": "DOI 10.24272/j.issn.2095-8137.2025.642",
+   "url": "https://doi.org/10.24272/j.issn.2095-8137.2025.642"
+  }
+ ],
+ "de": {
+  "title": "KI kann einzelne Fledermäuse an ihren Ortungsrufen auseinanderhalten, wo ein klassisches Verfahren versagt",
+  "summary": "Fledermäuse orientieren sich im Dunkeln mit Rufen, deren Echo ihnen die Umgebung zeigt. Ob diese Rufe auch verraten, welches Tier gerade ruft, war bisher kaum zu sagen, weil sie sich schnell verändern und für unser Ohr gleich klingen. Forschende aus China haben im Labor 17.584 Rufe von 34 Großen Rundblattnasen aufgenommen, 19 der Tiere über drei Monate immer wieder. Ein lernfähiges Programm erkannte einzelne Tiere bei einem einzelnen Ruf im Schnitt in 84 Prozent der Fälle, bei einer ganzen Rufabfolge in 91 Prozent. Das klassische statistische Verfahren kam nur auf 39 und 47 Prozent. Die Rufe tragen also offenbar eine über Monate stabile Stimm-Signatur, und der zeitliche Rhythmus der Rufe trägt dazu bei.",
+  "why": "Das könnte es später erleichtern, Fledermäuse nur mit Mikrofonen zu zählen und zu verfolgen, ohne sie zu fangen.",
+  "caveat": "Die Aufnahmen entstanden unter Laborbedingungen, nicht in freier Natur, wo Geräusche, Entfernung und viele Tiere die Erkennung deutlich schwerer machen. Es ging um nur eine Art und 34 Tiere. Die Studie erschien als begutachteter Artikel; ob die Methode im Freiland trägt, ist offen."
+ },
+ "en": {
+  "title": "AI can tell individual bats apart by their echolocation calls where a classic method fails",
+  "summary": "Bats find their way in the dark with calls whose echo shows them their surroundings. Whether these calls also reveal which animal is calling was hard to say, because the calls change quickly and sound the same to our ears. Researchers in China recorded 17,584 calls from 34 great roundleaf bats in the lab, with 19 of the animals recorded repeatedly over three months. A learning program recognised individual animals from a single call in 84 percent of cases on average, and from a whole sequence of calls in 91 percent. The classic statistical method managed only 39 and 47 percent. The calls thus apparently carry a voice signature that stays stable over months, and the rhythm of the calls contributes to it.",
+  "why": "In future this could make it easier to count and follow bats with microphones alone, without catching them.",
+  "caveat": "The recordings were made under laboratory conditions, not in the wild, where noise, distance and many animals make recognition much harder. Only one species and 34 animals were involved. Whether the method holds up in the field is open."
+ },
+ "ru": {
+  "title": "ИИ различает отдельных летучих мышей по их эхолокационным крикам там, где классический метод не справляется",
+  "summary": "Летучие мыши ориентируются в темноте с помощью криков, эхо которых показывает им окружение. Выдают ли эти крики, какое именно животное кричит, было трудно сказать: они быстро меняются и для нашего слуха звучат одинаково. Исследователи из Китая записали в лаборатории 17 584 крика 34 больших листоносов, причём 19 животных записывали снова и снова в течение трёх месяцев. Самообучающаяся программа узнавала отдельное животное по одному крику в среднем в 84 процентах случаев, а по целой серии криков — в 91 проценте. Классический статистический метод давал лишь 39 и 47 процентов. Значит, у криков есть голосовая подпись, остающаяся стабильной месяцами, и ритм криков в этом участвует.",
+  "why": "В будущем это может облегчить подсчёт и наблюдение за летучими мышами только с помощью микрофонов, без отлова.",
+  "caveat": "Записи сделаны в лаборатории, а не в природе, где шум, расстояние и множество животных сильно усложняют распознавание. Речь о одном виде и 34 животных. Сработает ли метод в природе, неизвестно."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2022-01-04_Hipposideros_armiger_terasensis.jpg/960px-2022-01-04_Hipposideros_armiger_terasensis.jpg",
+  "kind": "photo",
+  "credit": "Foto: LiCheng Shih, CC BY 2.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:2022-01-04_Hipposideros_armiger_terasensis.jpg"
+ },
+ "id": "2026-12-04-fledermaus-echoortung-individuen",
+ "date": "2026-12-04",
+ "category": "tiere"
+}

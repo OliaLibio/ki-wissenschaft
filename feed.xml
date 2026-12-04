@@ -20,6 +20,48 @@ Vorbehalt: Das sind Selbstauskünfte aus dem Netz. Ob die Leute überhaupt echte
 Quelle: JAMA Network Open – https://doi.org/10.1001/jamanetworkopen.2026.38929</description>
   </item>
   <item>
+   <title>KI erkennt einzelne Waldsänger an ihrem Gesang und verfolgt sie über vier Jahre</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-ovenbird-einzelne-voegel-gesang</link>
+   <guid isPermaLink="false">2026-12-04-ovenbird-einzelne-voegel-gesang</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Ob es einer Vogelart gut geht, weiß man nur, wenn man einzelne Tiere über Jahre wiederfindet. Das ging bisher fast nur, indem man Vögel fängt, beringt und später wieder fängt, was aufwendig ist und die Tiere stört. Forschende aus den USA haben stattdessen Tonaufnahmen genutzt, die automatische Rekorder ohnehin im Wald machen. Ein lernfähiges Programm sollte aus dem Gesang des Ofenvogels, eines kleinen nordamerikanischen Waldvogels, heraushören, welches Männchen gerade singt. Bei Vögeln, die das Programm beim Lernen nie gehört hatte, lag es nach Angaben der Studie in 96 von 100 Fällen richtig. Damit verfolgten die Forschenden 405 singende Männchen an 126 Orten über vier Jahre und schätzten daraus, wie viele Vögel es gibt und wie viele von einem Jahr zum nächsten überleben.
+
+Warum das wichtig ist: Wenn das auch bei anderen Arten klappt, ließe sich der Zustand bedrohter Vogelbestände künftig mit Mikrofonen beobachten, ohne die Tiere einzufangen.
+
+Vorbehalt: Getestet wurde nur an einer Vogelart, bei der sich die Männchen im Gesang spürbar unterscheiden. Ob andere Arten ebenso eindeutige Stimmen haben, ist offen. Die Überlebensraten sind Schätzungen aus einem Modell, keine gezählten Werte.
+
+Quelle: Nature Methods – https://www.nature.com/articles/s41592-026-03303-7</description>
+  </item>
+  <item>
+   <title>Videoauswertung zeigt: Ob Legehennen sich zu gefährlichen Haufen drängen, liegt zum Teil in den Genen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-legehennen-haeufchenbildung-videotracking</link>
+   <guid isPermaLink="false">2026-12-04-legehennen-haeufchenbildung-videotracking</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>In großen Hühnerställen drängen sich Hennen manchmal dicht zu einem Haufen zusammen. Dabei können Tiere überhitzen, sich verletzen oder sogar erdrückt werden. Warum das passiert, ist kaum verstanden. Forschende aus den Niederlanden haben deshalb 1.441 Hennen mit kleinen, per Kamera lesbaren Markierungen versehen und neun Tage lang automatisch per Video verfolgen lassen, welches Tier bei welchem der 115 beobachteten Haufen mitmachte. Zusammen mit dem Erbgut der Tiere zeigte sich: Die Neigung zum Haufenbilden ist zu einem kleinen bis mittleren Teil erblich. Rechnerisch könnte es das Verhalten um etwa ein Fünftel bis zwei Fünftel verringern, wenn man in der Zucht gezielt gegen die 10 Prozent der Tiere mit der größten Neigung auswählt.
+
+Warum das wichtig ist: Das ist ein Hinweis, dass sich Tierleid in Ställen auch durch Zucht verringern ließe, nicht nur durch Haltungsänderungen. Für Verbraucher ist das aber noch weit weg von Eierpackung oder Kaufentscheidung.
+
+Vorbehalt: Die Auswertung der Kameras folgte klaren Markierungen, es ist also eher klassische Bildverarbeitung als lernende KI. Untersucht wurde nur eine Zuchtlinie in einem Stall, die Erblichkeit ist niedrig, und die Vorhersage der Zuchterfolge ist eine Modellrechnung, kein Praxisergebnis.
+
+Quelle: Genetics Selection Evolution – https://doi.org/10.1186/s12711-026-01109-x</description>
+  </item>
+  <item>
+   <title>KI kann einzelne Fledermäuse an ihren Ortungsrufen auseinanderhalten, wo ein klassisches Verfahren versagt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-fledermaus-echoortung-individuen</link>
+   <guid isPermaLink="false">2026-12-04-fledermaus-echoortung-individuen</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Fledermäuse orientieren sich im Dunkeln mit Rufen, deren Echo ihnen die Umgebung zeigt. Ob diese Rufe auch verraten, welches Tier gerade ruft, war bisher kaum zu sagen, weil sie sich schnell verändern und für unser Ohr gleich klingen. Forschende aus China haben im Labor 17.584 Rufe von 34 Großen Rundblattnasen aufgenommen, 19 der Tiere über drei Monate immer wieder. Ein lernfähiges Programm erkannte einzelne Tiere bei einem einzelnen Ruf im Schnitt in 84 Prozent der Fälle, bei einer ganzen Rufabfolge in 91 Prozent. Das klassische statistische Verfahren kam nur auf 39 und 47 Prozent. Die Rufe tragen also offenbar eine über Monate stabile Stimm-Signatur, und der zeitliche Rhythmus der Rufe trägt dazu bei.
+
+Warum das wichtig ist: Das könnte es später erleichtern, Fledermäuse nur mit Mikrofonen zu zählen und zu verfolgen, ohne sie zu fangen.
+
+Vorbehalt: Die Aufnahmen entstanden unter Laborbedingungen, nicht in freier Natur, wo Geräusche, Entfernung und viele Tiere die Erkennung deutlich schwerer machen. Es ging um nur eine Art und 34 Tiere. Die Studie erschien als begutachteter Artikel; ob die Methode im Freiland trägt, ist offen.
+
+Quelle: Zoological Research – https://zoores.ac.cn/article/doi/10.24272/j.issn.2095-8137.2025.642</description>
+  </item>
+  <item>
    <title>KI sagt aus gewöhnlichen Gewebeschnitten voraus, welche Eierstockkrebs-Patientinnen auf ein Krebsmittel ansprechen</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-eierstockkrebs-gewebeschnitt-parp</link>
    <guid isPermaLink="false">2026-12-04-eierstockkrebs-gewebeschnitt-parp</guid>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Wenn eine KI eine Rechnung mit sicherem Ton und sauberem 
 Vorbehalt: Das ist ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Getestet wurden Aufgaben aus der Erd- und Umweltforschung, nicht alle Wissenschaften. Die Modelle ändern sich schnell, neuere Versionen können anders abschneiden.
 
 Quelle: arXiv 2611.28669 – https://arxiv.org/abs/2611.28669</description>
-  </item>
-  <item>
-   <title>Je seltener ein Fachartikel zitiert wird, desto öfter erfindet die KI seine Autoren</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-erfundene-autoren-selten-zitiert</link>
-   <guid isPermaLink="false">2026-11-27-erfundene-autoren-selten-zitiert</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Fragt man eine KI, wer einen bestimmten Fachartikel geschrieben hat, antwortet sie oft selbstsicher, aber falsch. Forschende wollten wissen, wann das besonders häufig passiert. Sie legten drei führenden Sprachmodellen Fragen zu den Autorinnen und Autoren von 1,92 Millionen Fachartikeln aus acht Wissenschaftsgebieten vor und verglichen das mit der Zahl der Zitate, also wie oft andere Forschende den Artikel erwähnt haben. Das Muster war eindeutig: Bei kaum zitierten Artikeln lag die Quote erfundener Antworten über 98 Prozent, bei oft zitierten unter 37 Prozent. Die Analyse deutet darauf hin, dass dem Modell die Information oft nicht fehlt, sondern es sie beim Antworten nicht findet.
-
-Warum das wichtig ist: Je spezieller oder unbekannter ein Thema, desto weniger kann man einer KI-Antwort trauen, gerade bei Quellenangaben und Namen. Wer eine solche Angabe braucht, sollte sie in der Originalquelle nachschlagen.
-
-Vorbehalt: Das ist ein Vorabdruck, der laut Angabe auf der Seite für eine Fachkonferenz angenommen wurde. Getestet wurden nur drei Modelle und nur die Frage nach den Autoren. Einrichtungen der Forschenden nennt die Seite nicht.
-
-Quelle: arXiv 2611.23530 (EMNLP 2026) – https://arxiv.org/abs/2611.23530</description>
-  </item>
-  <item>
-   <title>KI sagt Wirbelstürme etwa einen Tag früher so genau voraus wie die besten bisherigen Wettermodelle</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-zyklon-ki-prognose</link>
-   <guid isPermaLink="false">2026-11-25-zyklon-ki-prognose</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Tropische Wirbelstürme sind schwer vorherzusagen: Wohin sie ziehen, wie stark sie werden und wie weit ihre Sturmwinde reichen, hängt von sehr vielen Faktoren ab. Ein Team von Google mit Fachleuten des US-Hurrikanzentrums, einer US-Universität und des britischen Wetterdienstes hat dafür eine KI trainiert. Sie lernte aus Wetterdaten der ganzen Welt und aus Aufzeichnungen früherer Wirbelstürme. Statt einer einzigen Vorhersage rechnet sie sehr viele mögliche Verläufe durch, bis zu 15 Tage voraus. Als die Forschenden sie an Stürmen der Jahre 2023 bis 2025 prüften, lag ihre Vorhersage von Zugbahn, Stärke und Größe im Schnitt einen Tag oder mehr vor den führenden Wettermodellen, das heißt: Was die anderen erst zwei Tage vorher gut trafen, traf sie schon drei Tage vorher. Überraschend: Die KI bekam nur recht grobe Wetterdaten und kam trotzdem auf gute Stärkevorhersagen.
-
-Warum das wichtig ist: Ein Tag mehr Vorwarnzeit kann bei einem Sturm entscheiden, ob eine Küstenregion rechtzeitig geräumt wird. Die Studie zeigt auch, dass für gute Sturmvorhersagen nicht immer die feinsten Daten nötig sind.
-
-Vorbehalt: Geprüft wurde an Stürmen der Vergangenheit; die Forschenden selbst sagen, dass sie noch nicht genau verstehen, warum grobe Daten ausreichen. Es handelt sich um eine Studie von Google selbst. Offizielle Warnungen kommen weiterhin von den staatlichen Wetterdiensten.
-
-Quelle: Nature – https://www.nature.com/articles/s41586-026-10953-2</description>
-  </item>
-  <item>
-   <title>KI und Satelliten zeigen: Tropen- und Nordwälder speichern seit etwa 2000 immer weniger Kohlenstoff</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-25-waldkohlenstoff-quelle-senke</link>
-   <guid isPermaLink="false">2026-11-25-waldkohlenstoff-quelle-senke</guid>
-   <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wälder nehmen Kohlenstoff aus der Luft auf und bremsen so die Erwärmung. Aber wie sich dieser Speicher über die Jahrzehnte entwickelt hat, war bisher unsicher, weil keine einzelne Satellitenmessung so weit zurückreicht. Ein Team aus Deutschland hat deshalb Daten vieler verschiedener Satelliten mit einem lernenden Computerprogramm verbunden, das auch angibt, wie sicher seine Schätzung ist. So entstand eine einheitliche Weltkarte des in Bäumen gespeicherten Kohlenstoffs für die Jahre 1988 bis 2021. Das Ergebnis: Die feuchten Tropenwälder und die nördlichen Nadelwälder haben sich seit Anfang der 2000er Jahre Schritt für Schritt von Kohlenstoffspeichern zu Kohlenstoffquellen entwickelt. Im brasilianischen Amazonasgebiet stammten die jährlichen Schwankungen der Verluste in den 1990ern zu einem Drittel aus unberührtem Wald, in den 2010ern schon zu gut drei Vierteln.
-
-Warum das wichtig ist: Wir rechnen oft damit, dass Wälder uns einen Teil der Abgase abnehmen. Die Studie zeigt, dass dieser Puffer in wichtigen Regionen schwächer wird, und liefert einen Maßstab, an dem man künftige Veränderungen messen kann.
-
-Vorbehalt: Die Karte ist grob, ein Feld misst etwa 25 mal 25 Kilometer, und sie beruht auf Schätzungen aus Satellitendaten, nicht auf Messungen jedes einzelnen Baumes. Sie endet im Jahr 2021.
-
-Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-76093-3</description>
   </item>
  </channel>
 </rss>

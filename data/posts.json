@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T05:07:12Z",
- "count": 146,
+ "generated": "2026-12-04T05:10:59Z",
+ "count": 149,
  "posts": [
   {
    "published": "2026-10-21",
@@ -46,6 +46,141 @@
    "id": "2026-12-04-reddit-abnehmmittel-retatrutid",
    "date": "2026-12-04",
    "category": "gesundheit"
+  },
+  {
+   "published": "2026-11-05",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of Pittsburgh (USA)",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Methods",
+    "url": "https://www.nature.com/articles/s41592-026-03303-7"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41592-026-03303-7",
+     "url": "https://doi.org/10.1038/s41592-026-03303-7"
+    }
+   ],
+   "de": {
+    "title": "KI erkennt einzelne Waldsänger an ihrem Gesang und verfolgt sie über vier Jahre",
+    "summary": "Ob es einer Vogelart gut geht, weiß man nur, wenn man einzelne Tiere über Jahre wiederfindet. Das ging bisher fast nur, indem man Vögel fängt, beringt und später wieder fängt, was aufwendig ist und die Tiere stört. Forschende aus den USA haben stattdessen Tonaufnahmen genutzt, die automatische Rekorder ohnehin im Wald machen. Ein lernfähiges Programm sollte aus dem Gesang des Ofenvogels, eines kleinen nordamerikanischen Waldvogels, heraushören, welches Männchen gerade singt. Bei Vögeln, die das Programm beim Lernen nie gehört hatte, lag es nach Angaben der Studie in 96 von 100 Fällen richtig. Damit verfolgten die Forschenden 405 singende Männchen an 126 Orten über vier Jahre und schätzten daraus, wie viele Vögel es gibt und wie viele von einem Jahr zum nächsten überleben.",
+    "why": "Wenn das auch bei anderen Arten klappt, ließe sich der Zustand bedrohter Vogelbestände künftig mit Mikrofonen beobachten, ohne die Tiere einzufangen.",
+    "caveat": "Getestet wurde nur an einer Vogelart, bei der sich die Männchen im Gesang spürbar unterscheiden. Ob andere Arten ebenso eindeutige Stimmen haben, ist offen. Die Überlebensraten sind Schätzungen aus einem Modell, keine gezählten Werte."
+   },
+   "en": {
+    "title": "AI recognises individual warblers by their song and tracks them over four years",
+    "summary": "To know whether a bird species is doing well, you have to find individual animals again over several years. Until now that was almost only possible by catching, ringing and re-catching birds, which is laborious and disturbs the animals. Researchers in the US instead used sound recordings that automatic recorders make in the forest anyway. A learning program was meant to hear from the song of the ovenbird, a small North American forest bird, which male is singing. For birds the program had never heard during training, it was right 96 times in 100, according to the study. With it the researchers followed 405 singing males at 126 locations over four years and estimated how many birds there are and how many survive from one year to the next.",
+    "why": "If this works for other species too, the state of endangered bird populations could be monitored with microphones in future, without catching the animals.",
+    "caveat": "It was tested on only one species, in which the males' songs differ noticeably. Whether other species have equally distinct voices is open. The survival rates are estimates from a model, not counted values."
+   },
+   "ru": {
+    "title": "ИИ узнаёт отдельных певчих птиц по песне и прослеживает их четыре года",
+    "summary": "Чтобы понять, хорошо ли живётся виду птиц, нужно годами находить одних и тех же особей. До сих пор это было почти возможно лишь так: ловить птиц, надевать кольца и ловить снова, что трудоёмко и беспокоит животных. Исследователи из США вместо этого использовали звукозаписи, которые автоматические рекордеры и так делают в лесу. Программа должна была по песне печного певуна, небольшой североамериканской лесной птицы, определять, какой именно самец поёт. На птицах, которых программа при обучении никогда не слышала, она, по данным исследования, угадывала в 96 случаях из 100. Так учёные проследили 405 поющих самцов в 126 местах на протяжении четырёх лет и оценили, сколько птиц живёт и сколько переживает год.",
+    "why": "Если это сработает и для других видов, состояние редких популяций птиц можно будет отслеживать микрофонами, не ловя животных.",
+    "caveat": "Проверка была только на одном виде, у которого песни самцов заметно различаются. Одинаково ли различимы голоса у других видов, неизвестно. Показатели выживания — оценки по модели, а не пересчитанные значения."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03303-7/MediaObjects/41592_2026_3303_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Methods",
+    "link": "https://www.nature.com/articles/s41592-026-03303-7"
+   },
+   "id": "2026-12-04-ovenbird-einzelne-voegel-gesang",
+   "date": "2026-12-04",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-11-12",
+   "countries": [
+    "NL"
+   ],
+   "institution": "Wageningen University & Research (Niederlande)",
+   "maturity": "study",
+   "source": {
+    "name": "Genetics Selection Evolution",
+    "url": "https://doi.org/10.1186/s12711-026-01109-x"
+   },
+   "more": [
+    {
+     "name": "Europe PMC",
+     "url": "https://europepmc.org/article/MED/43021091"
+    }
+   ],
+   "de": {
+    "title": "Videoauswertung zeigt: Ob Legehennen sich zu gefährlichen Haufen drängen, liegt zum Teil in den Genen",
+    "summary": "In großen Hühnerställen drängen sich Hennen manchmal dicht zu einem Haufen zusammen. Dabei können Tiere überhitzen, sich verletzen oder sogar erdrückt werden. Warum das passiert, ist kaum verstanden. Forschende aus den Niederlanden haben deshalb 1.441 Hennen mit kleinen, per Kamera lesbaren Markierungen versehen und neun Tage lang automatisch per Video verfolgen lassen, welches Tier bei welchem der 115 beobachteten Haufen mitmachte. Zusammen mit dem Erbgut der Tiere zeigte sich: Die Neigung zum Haufenbilden ist zu einem kleinen bis mittleren Teil erblich. Rechnerisch könnte es das Verhalten um etwa ein Fünftel bis zwei Fünftel verringern, wenn man in der Zucht gezielt gegen die 10 Prozent der Tiere mit der größten Neigung auswählt.",
+    "why": "Das ist ein Hinweis, dass sich Tierleid in Ställen auch durch Zucht verringern ließe, nicht nur durch Haltungsänderungen. Für Verbraucher ist das aber noch weit weg von Eierpackung oder Kaufentscheidung.",
+    "caveat": "Die Auswertung der Kameras folgte klaren Markierungen, es ist also eher klassische Bildverarbeitung als lernende KI. Untersucht wurde nur eine Zuchtlinie in einem Stall, die Erblichkeit ist niedrig, und die Vorhersage der Zuchterfolge ist eine Modellrechnung, kein Praxisergebnis."
+   },
+   "en": {
+    "title": "Video analysis shows: whether laying hens crowd into dangerous piles is partly in their genes",
+    "summary": "In large poultry houses, hens sometimes press together into a dense pile. Animals can overheat, get injured or even be smothered. Why this happens is poorly understood. Researchers in the Netherlands therefore fitted 1,441 hens with small markers readable by camera and had automatic video tracking show over nine days which bird joined which of the 115 observed piles. Combined with the birds' genetic data, it turned out that the tendency to pile is inherited to a small to moderate degree. By calculation, selecting in breeding against the 10 percent of birds with the greatest tendency could reduce the behaviour by roughly a fifth to two fifths.",
+    "why": "It is a hint that animal suffering in barns could also be reduced through breeding, not only by changing husbandry. For consumers, though, it is still far from the egg carton or a buying decision.",
+    "caveat": "The cameras followed clear markers, so this is more classical image processing than learning AI. Only one breeding line in one barn was studied, heritability is low, and the predicted breeding success is a model calculation, not a practical result."
+   },
+   "ru": {
+    "title": "Видеоанализ показывает: сбиваются ли куры-несушки в опасные кучи, отчасти зависит от генов",
+    "summary": "В больших птичниках куры иногда плотно сбиваются в кучу. При этом птицы могут перегреться, пораниться или даже задохнуться. Почему так происходит, плохо понятно. Поэтому исследователи из Нидерландов снабдили 1441 курицу маленькими метками, читаемыми камерой, и в течение девяти дней автоматически отслеживали по видео, какая птица участвовала в какой из 115 замеченных куч. Вместе с генетическими данными это показало: склонность сбиваться в кучу в небольшой или умеренной степени наследуется. По расчётам, отбор в разведении против 10 процентов птиц с наибольшей склонностью мог бы снизить такое поведение примерно на одну пятую–две пятых.",
+    "why": "Это намёк на то, что страдания животных в птичниках можно уменьшать и разведением, а не только изменением условий содержания. Но до яичной упаковки и решения о покупке для потребителя ещё далеко.",
+    "caveat": "Камеры следили за чёткими метками, так что это скорее классическая обработка изображений, чем обучающийся ИИ. Изучали одну линию в одном птичнике, наследуемость низкая, а прогноз успеха разведения — расчёт по модели, а не результат на практике."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1186%2Fs12711-026-01109-x/MediaObjects/12711_2026_1109_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Genetics Selection Evolution",
+    "link": "https://doi.org/10.1186/s12711-026-01109-x"
+   },
+   "id": "2026-12-04-legehennen-haeufchenbildung-videotracking",
+   "date": "2026-12-04",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-06-04",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Forschende aus China",
+   "maturity": "lab",
+   "source": {
+    "name": "Zoological Research",
+    "url": "https://zoores.ac.cn/article/doi/10.24272/j.issn.2095-8137.2025.642"
+   },
+   "more": [
+    {
+     "name": "DOI 10.24272/j.issn.2095-8137.2025.642",
+     "url": "https://doi.org/10.24272/j.issn.2095-8137.2025.642"
+    }
+   ],
+   "de": {
+    "title": "KI kann einzelne Fledermäuse an ihren Ortungsrufen auseinanderhalten, wo ein klassisches Verfahren versagt",
+    "summary": "Fledermäuse orientieren sich im Dunkeln mit Rufen, deren Echo ihnen die Umgebung zeigt. Ob diese Rufe auch verraten, welches Tier gerade ruft, war bisher kaum zu sagen, weil sie sich schnell verändern und für unser Ohr gleich klingen. Forschende aus China haben im Labor 17.584 Rufe von 34 Großen Rundblattnasen aufgenommen, 19 der Tiere über drei Monate immer wieder. Ein lernfähiges Programm erkannte einzelne Tiere bei einem einzelnen Ruf im Schnitt in 84 Prozent der Fälle, bei einer ganzen Rufabfolge in 91 Prozent. Das klassische statistische Verfahren kam nur auf 39 und 47 Prozent. Die Rufe tragen also offenbar eine über Monate stabile Stimm-Signatur, und der zeitliche Rhythmus der Rufe trägt dazu bei.",
+    "why": "Das könnte es später erleichtern, Fledermäuse nur mit Mikrofonen zu zählen und zu verfolgen, ohne sie zu fangen.",
+    "caveat": "Die Aufnahmen entstanden unter Laborbedingungen, nicht in freier Natur, wo Geräusche, Entfernung und viele Tiere die Erkennung deutlich schwerer machen. Es ging um nur eine Art und 34 Tiere. Die Studie erschien als begutachteter Artikel; ob die Methode im Freiland trägt, ist offen."
+   },
+   "en": {
+    "title": "AI can tell individual bats apart by their echolocation calls where a classic method fails",
+    "summary": "Bats find their way in the dark with calls whose echo shows them their surroundings. Whether these calls also reveal which animal is calling was hard to say, because the calls change quickly and sound the same to our ears. Researchers in China recorded 17,584 calls from 34 great roundleaf bats in the lab, with 19 of the animals recorded repeatedly over three months. A learning program recognised individual animals from a single call in 84 percent of cases on average, and from a whole sequence of calls in 91 percent. The classic statistical method managed only 39 and 47 percent. The calls thus apparently carry a voice signature that stays stable over months, and the rhythm of the calls contributes to it.",
+    "why": "In future this could make it easier to count and follow bats with microphones alone, without catching them.",
+    "caveat": "The recordings were made under laboratory conditions, not in the wild, where noise, distance and many animals make recognition much harder. Only one species and 34 animals were involved. Whether the method holds up in the field is open."
+   },
+   "ru": {
+    "title": "ИИ различает отдельных летучих мышей по их эхолокационным крикам там, где классический метод не справляется",
+    "summary": "Летучие мыши ориентируются в темноте с помощью криков, эхо которых показывает им окружение. Выдают ли эти крики, какое именно животное кричит, было трудно сказать: они быстро меняются и для нашего слуха звучат одинаково. Исследователи из Китая записали в лаборатории 17 584 крика 34 больших листоносов, причём 19 животных записывали снова и снова в течение трёх месяцев. Самообучающаяся программа узнавала отдельное животное по одному крику в среднем в 84 процентах случаев, а по целой серии криков — в 91 проценте. Классический статистический метод давал лишь 39 и 47 процентов. Значит, у криков есть голосовая подпись, остающаяся стабильной месяцами, и ритм криков в этом участвует.",
+    "why": "В будущем это может облегчить подсчёт и наблюдение за летучими мышами только с помощью микрофонов, без отлова.",
+    "caveat": "Записи сделаны в лаборатории, а не в природе, где шум, расстояние и множество животных сильно усложняют распознавание. Речь о одном виде и 34 животных. Сработает ли метод в природе, неизвестно."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2022-01-04_Hipposideros_armiger_terasensis.jpg/960px-2022-01-04_Hipposideros_armiger_terasensis.jpg",
+    "kind": "photo",
+    "credit": "Foto: LiCheng Shih, CC BY 2.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2022-01-04_Hipposideros_armiger_terasensis.jpg"
+   },
+   "id": "2026-12-04-fledermaus-echoortung-individuen",
+   "date": "2026-12-04",
+   "category": "tiere"
   },
   {
    "published": "2026-11-30",
