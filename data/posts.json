@@ -1,7 +1,52 @@
 {
- "generated": "2026-12-04T05:13:07Z",
- "count": 152,
+ "generated": "2026-12-04T05:14:55Z",
+ "count": 156,
  "posts": [
+  {
+   "published": "2026-12-01",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Shanghai Typhoon Institute, China Meteorological Administration",
+   "maturity": "study",
+   "source": {
+    "name": "npj Natural Hazards",
+    "url": "https://www.nature.com/articles/s44304-026-00288-3"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s44304-026-00288-3",
+     "url": "https://doi.org/10.1038/s44304-026-00288-3"
+    }
+   ],
+   "de": {
+    "title": "KI rechnet Taifun-Wind in Küstennähe auf 90 Meter genau aus, mit etwa einem Achtel des Fehlers der reinen Physik-Rechnung",
+    "summary": "Wenn ein Taifun auf Land trifft, ändert sich der Wind von Tal zu Hügel zu Küste stark, aber Messstationen stehen nur alle paar Kilometer. Für Warnungen und Windparks fehlt deshalb ein genaues Bild. Forschende aus China haben ein zweistufiges Programm gebaut: Zuerst rechnet ein physikalisches Modell grob das Windfeld des Sturms aus, dann verfeinert ein lernfähiges Programm es mit Wissen über das Gelände und den Messwerten benachbarter Stationen. Mit Daten von 49 Taifunen in Ostchina aus den Jahren 2008 bis 2024 rekonstruierte es den Wind in 90 Metern Auflösung. An Stationen, die es beim Lernen nie gesehen hatte, lag es bei der Windgeschwindigkeit im Schnitt 1,05 Meter pro Sekunde daneben, die reine Physik-Rechnung dagegen 8,06 und ein reines KI-Programm 2,95.",
+    "why": "Genauere Windkarten nach einem Sturm können helfen, Schäden schneller zu bewerten, Warnungen gezielter zu geben und Windkraftanlagen besser zu planen.",
+    "caveat": "Getestet wurde nur im Osten Chinas, und mit Stationen, die dicht beieinander lagen. Ob die Methode in dünn besiedelten oder anderen Gebieten ebenso gut funktioniert, ist offen. Die Windrichtung bleibt mit knapp 47 Grad Fehler deutlich ungenauer. Im Warndienst wird das Programm noch nicht eingesetzt."
+   },
+   "en": {
+    "title": "AI calculates typhoon winds near the coast to 90 metres, with about an eighth of the error of the pure physics calculation",
+    "summary": "When a typhoon hits land, the wind changes sharply from valley to hill to coast, but weather stations stand only every few kilometres. For warnings and wind farms, an accurate picture is therefore missing. Researchers in China built a two-step program: first a physical model roughly calculates the storm's wind field, then a learning program refines it using knowledge of the terrain and the readings of neighbouring stations. With data from 49 typhoons in eastern China from 2008 to 2024, it reconstructed the wind at 90-metre resolution. At stations it had never seen during learning, it was off by 1.05 metres per second on average for wind speed, compared with 8.06 for the pure physics calculation and 2.95 for a pure AI program.",
+    "why": "More accurate wind maps after a storm can help assess damage faster, target warnings better and plan wind turbines better.",
+    "caveat": "It was tested only in eastern China, with stations close together. Whether the method works as well in sparsely populated or other areas is open. Wind direction remains much less accurate, with an error of nearly 47 degrees. The program is not yet used in warning services."
+   },
+   "ru": {
+    "title": "ИИ рассчитывает ветер тайфуна у побережья с точностью до 90 метров, с ошибкой примерно в восемь раз меньше, чем у чистого физического расчёта",
+    "summary": "Когда тайфун выходит на сушу, ветер резко меняется от долины к холму и к берегу, но метеостанции стоят лишь через несколько километров. Поэтому для предупреждений и ветропарков не хватает точной картины. Исследователи из Китая построили двухступенчатую программу: сначала физическая модель грубо рассчитывает поле ветра шторма, затем обучающаяся программа уточняет его с учётом рельефа и показаний соседних станций. На данных 49 тайфунов в Восточном Китае за 2008–2024 годы она восстановила ветер с разрешением 90 метров. На станциях, которых она при обучении не видела, ошибка скорости ветра в среднем составила 1,05 метра в секунду против 8,06 у чистого физического расчёта и 2,95 у чистой программы ИИ.",
+    "why": "Более точные карты ветра после шторма помогают быстрее оценить ущерб, точнее предупреждать и лучше планировать ветряки.",
+    "caveat": "Проверяли только на востоке Китая и на близко стоящих станциях. Так же ли хорошо метод работает в малонаселённых или других районах, неизвестно. Направление ветра остаётся заметно менее точным: ошибка почти 47 градусов. В службах предупреждения программу пока не применяют."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44304-026-00288-3/MediaObjects/44304_2026_288_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Natural Hazards",
+    "link": "https://www.nature.com/articles/s44304-026-00288-3"
+   },
+   "id": "2026-12-04-terrawind-taifun-boeen-gelaende",
+   "date": "2026-12-04",
+   "category": "klima"
+  },
   {
    "published": "2026-10-21",
    "countries": [
@@ -48,6 +93,53 @@
    "category": "gesundheit"
   },
   {
+   "published": "2026-11-30",
+   "countries": [
+    "DE",
+    "CA",
+    "SE"
+   ],
+   "institution": "Universität Potsdam, Stockholm University",
+   "maturity": "study",
+   "source": {
+    "name": "Communications Earth & Environment",
+    "url": "https://www.nature.com/articles/s43247-026-04212-5"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s43247-026-04212-5",
+     "url": "https://doi.org/10.1038/s43247-026-04212-5"
+    }
+   ],
+   "de": {
+    "title": "Maschinelles Lernen schätzt: Auftauende Küsten der kanadischen Arktis setzen jährlich etwa 120 Kilo Quecksilber frei",
+    "summary": "Im gefrorenen Boden der Arktis lagert Quecksilber, ein Gift, das sich in Fischen anreichert. Wenn der Boden taut und das Meer die Küsten wegfrisst, kann es freikommen. Wie viel es ist, weiß kaum jemand, weil Messungen an diesen entlegenen Küsten selten sind. Forschende aus Deutschland und Schweden haben deshalb ein lernfähiges Programm mit Messwerten von wenigen Orten gefüttert, zusammen mit Angaben zur Bodenart und Bodenbedeckung, und es die Werte auf die ganze Küste der Yukon-Region in Nordwestkanada hochrechnen lassen. Heraus kam: In einem zwei Kilometer breiten Küstenstreifen stecken etwa 381.000 Kilogramm Quecksilber, und pro Jahr gelangen durch Erosion rund 120 Kilogramm ins Meer. Die Messwerte zum Meer deuten darauf hin, dass das Quecksilber nicht vor der Küste liegen bleibt, sondern weiter hinaus transportiert wird.",
+    "why": "Das zeigt, dass auftauende Arktisküsten nicht nur Treibhausgase, sondern auch Schadstoffe freisetzen können. Für Menschen, die dort Fisch essen, kann das später ein Thema werden.",
+    "caveat": "Das Programm erklärt nur etwa 44 bis 46 Prozent der Schwankungen der gemessenen Werte, und die Spanne der Schätzung ist groß (zwischen 267.000 und 503.000 Kilogramm). Es ist eine Hochrechnung für eine Küste, nicht für die ganze Arktis, und sagt noch nichts darüber, wie viel davon in der Nahrungskette ankommt."
+   },
+   "en": {
+    "title": "Machine learning estimates: thawing coasts of the Canadian Arctic release about 120 kilograms of mercury a year",
+    "summary": "Frozen ground in the Arctic stores mercury, a poison that builds up in fish. When the ground thaws and the sea eats away the coasts, it can be released. How much that is, hardly anyone knows, because measurements on these remote coasts are rare. Researchers in Germany and Sweden therefore fed a learning program with measurements from a few sites, together with information on soil type and land cover, and let it extrapolate to the whole coast of the Yukon region in north-western Canada. The result: a two-kilometre-wide coastal strip holds around 381,000 kilograms of mercury, and about 120 kilograms a year reach the sea through erosion. Measurements in the sea suggest that the mercury does not stay close to shore but is carried further out.",
+    "why": "It shows that thawing Arctic coasts release not only greenhouse gases but also pollutants. For people who eat fish from there, that may become an issue later.",
+    "caveat": "The program explains only about 44 to 46 percent of the variation in the measured values, and the range of the estimate is wide (between 267,000 and 503,000 kilograms). It is an extrapolation for one coast, not the whole Arctic, and says nothing yet about how much arrives in the food chain."
+   },
+   "ru": {
+    "title": "Машинное обучение оценивает: тающие берега канадской Арктики высвобождают около 120 килограммов ртути в год",
+    "summary": "В мёрзлой почве Арктики хранится ртуть, яд, накапливающийся в рыбе. Когда почва тает, а море подмывает берега, она может высвободиться. Сколько её, почти никто не знает, потому что измерений на этих далёких берегах мало. Поэтому исследователи из Германии и Швеции загрузили обучающуюся программу измерениями с нескольких мест, вместе с данными о типе почвы и растительности, и дали ей рассчитать значения для всего побережья региона Юкон на северо-западе Канады. Итог: в двухкилометровой прибрежной полосе около 381 000 килограммов ртути, и примерно 120 килограммов в год попадает в море из-за эрозии. Измерения в море указывают, что ртуть остаётся не у берега, а переносится дальше.",
+    "why": "Это показывает, что тающие арктические берега высвобождают не только парниковые газы, но и загрязняющие вещества. Для тех, кто ест тамошнюю рыбу, это может стать вопросом позже.",
+    "caveat": "Программа объясняет лишь 44–46 процентов колебаний измеренных значений, а диапазон оценки велик (от 267 000 до 503 000 килограммов). Это экстраполяция для одного побережья, а не для всей Арктики, и она пока ничего не говорит о том, сколько попадает в пищевую цепочку."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-026-04212-5/MediaObjects/43247_2026_4212_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Communications Earth & Environment",
+    "link": "https://www.nature.com/articles/s43247-026-04212-5"
+   },
+   "id": "2026-12-04-quecksilber-permafrost-kueste-ki",
+   "date": "2026-12-04",
+   "category": "klima"
+  },
+  {
    "published": "2026-11-05",
    "countries": [
     "US"
@@ -91,6 +183,51 @@
    "id": "2026-12-04-ovenbird-einzelne-voegel-gesang",
    "date": "2026-12-04",
    "category": "tiere"
+  },
+  {
+   "published": "2026-12-03",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of Chicago",
+   "maturity": "study",
+   "source": {
+    "name": "npj Climate and Atmospheric Science",
+    "url": "https://www.nature.com/articles/s41612-026-01620-4"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41612-026-01620-4",
+     "url": "https://doi.org/10.1038/s41612-026-01620-4"
+    }
+   ],
+   "de": {
+    "title": "KI-Klimamodell zeigt glaubwürdige Schwankungen, aber in langen Läufen schleicht sich ein Drift ein",
+    "summary": "Neue KI-Programme können das Wetter und sogar das Klima für Jahrzehnte nachrechnen und liefern dabei viele leicht unterschiedliche Läufe, um die natürliche Schwankung abzubilden. Ob die Unterschiede zwischen den Läufen wirklich Physik sind oder nur Zufall im Programm, ist damit aber nicht gesagt. Eine Studie aus den USA hat das beim Programm NeuralGCM an einem bekannten Muster des Sommermonsuns im Nordwestpazifik geprüft. Das Programm gab Aufbau und Stärke dieses Musters ähnlich gut wieder wie ein klassisches Klimamodell. Gleichzeitig entwickelte jeder einzelne Lauf aber einen Drift, bei dem sich die Luftmasse in einer Säule langsam verschiebt, mal in die eine, mal in die andere Richtung. Im Mittel über alle Läufe hebt sich das auf, in jedem einzelnen verfälscht es aber Schwankung und Dauer.",
+    "why": "Das ist ein Hinweis, mit KI-Klimaläufen sorgfältig umzugehen: Ein plausibles Ergebnis allein reicht nicht, man muss prüfen, ob die Physik stimmt.",
+    "caveat": "Es ist eine Prüfung an einem einzigen Muster und einem einzigen Programm, von einem einzelnen Autor. Wie ausgeprägt der Drift in anderen KI-Klimamodellen oder bei anderen Fragen ist, zeigt die Studie nicht. Sie sagt nichts über die Qualität der Wettervorhersage dieser Programme."
+   },
+   "en": {
+    "title": "AI climate model shows credible variability, but a drift creeps into long runs",
+    "summary": "New AI programs can simulate weather and even climate for decades and deliver many slightly different runs to represent natural variability. That does not tell us whether the differences between runs are really physics or just chance inside the program. A study in the US tested this for the NeuralGCM program on a well-known pattern of the summer monsoon in the northwest Pacific. The program reproduced the structure and strength of this pattern about as well as a classic climate model. At the same time, every single run developed a drift in which the air mass in a column slowly shifts, sometimes one way, sometimes the other. Averaged over all runs it cancels out, but in each individual run it distorts the variability and its persistence.",
+    "why": "It is a hint to handle AI climate runs carefully: a plausible result is not enough, you have to check whether the physics is right.",
+    "caveat": "It is a test on one pattern and one program, by a single author. How pronounced the drift is in other AI climate models or for other questions, the study does not show. It says nothing about the quality of these programs' weather forecasts."
+   },
+   "ru": {
+    "title": "Климатическая модель на ИИ показывает правдоподобные колебания, но в долгих расчётах появляется дрейф",
+    "summary": "Новые программы ИИ умеют рассчитывать погоду и даже климат на десятилетия, выдавая много слегка различающихся прогонов, чтобы отразить естественную изменчивость. Но это не говорит о том, физика ли различия между прогонами или просто случайность внутри программы. В исследовании из США это проверили для программы NeuralGCM на известном образце летнего муссона на северо-западе Тихого океана. Программа воспроизвела структуру и силу этого образца примерно так же хорошо, как классическая климатическая модель. При этом в каждом отдельном прогоне развивался дрейф: масса воздуха в столбе медленно смещается то в одну, то в другую сторону. В среднем по всем прогонам это взаимно уничтожается, но в каждом отдельном искажает колебания и их продолжительность.",
+    "why": "Это намёк на то, что с климатическими расчётами ИИ нужно обращаться осторожно: правдоподобного результата мало, нужно проверять, верна ли физика.",
+    "caveat": "Это проверка на одном образце и одной программе, выполненная одним автором. Насколько выражен дрейф в других климатических моделях ИИ или для других вопросов, исследование не показывает. Оно ничего не говорит о качестве прогнозов погоды этих программ."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01620-4/MediaObjects/41612_2026_1620_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+    "link": "https://www.nature.com/articles/s41612-026-01620-4"
+   },
+   "id": "2026-12-04-neuralgcm-klima-drift-ensemble",
+   "date": "2026-12-04",
+   "category": "klima"
   },
   {
    "published": "2026-09-22",
@@ -331,6 +468,51 @@
    "id": "2026-12-04-fledermaus-echoortung-individuen",
    "date": "2026-12-04",
    "category": "tiere"
+  },
+  {
+   "published": "2026-12-02",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Nanjing University of Information Science and Technology (China)",
+   "maturity": "study",
+   "source": {
+    "name": "npj Climate and Atmospheric Science",
+    "url": "https://www.nature.com/articles/s41612-026-01611-5"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41612-026-01611-5",
+     "url": "https://doi.org/10.1038/s41612-026-01611-5"
+    }
+   ],
+   "de": {
+    "title": "KI-Korrektur an Ozean-Modellen macht den Ausblick für El Niño bis 2100 etwas weniger streuend und schwächer",
+    "summary": "El Niño und La Niña, die Schwankungen der Meerestemperatur im tropischen Pazifik, beeinflussen das Wetter weltweit. Wie sie sich bei fortschreitender Erwärmung verändern, sagen die Klimamodelle aber sehr unterschiedlich voraus. Ein Grund ist, dass jedes Modell die Meerestemperatur systematisch ein Stück falsch berechnet. Gängige Korrekturen verwechseln dabei leicht natürliche Schwankungen mit Modellfehlern. Forschende aus China haben deshalb ein lernfähiges Bildprogramm an Ozeanmodellen trainiert, bei denen der Unterschied zu den Messungen eher ein echter Modellfehler ist, und es danach unverändert auf die großen Klimamodelle angewendet. Mit dieser Korrektur fiel die Stärke des El Niño am Ende des Jahrhunderts im Mittel aller Modelle bei hohem Ausstoß von Treibhausgasen mit 0,86 Grad geringer aus als ohne (1,20 Grad), und die Streuung zwischen den Modellen sank von 0,31 auf 0,24 Grad.",
+    "why": "Das ist ein Beitrag, die Unsicherheit bei der Frage zu verkleinern, wie sich Wetterextreme in einem wärmeren Klima verändern. Ein Grund zur Entwarnung ist es nicht.",
+    "caveat": "Das Ergebnis hängt davon ab, dass die Korrektur wirklich nur Modellfehler beseitigt. Das lässt sich für die Zukunft nicht prüfen. Es geht nur um die Schwankung der Meerestemperatur im Pazifik, nicht um die Folgen, etwa für Regen. Die Zahlen sind Mittelwerte aus Computermodellen, keine Vorhersage für ein einzelnes Jahr."
+   },
+   "en": {
+    "title": "An AI correction of ocean models makes the outlook for El Niño to 2100 slightly less scattered and weaker",
+    "summary": "El Niño and La Niña, the swings in sea temperature in the tropical Pacific, affect the weather worldwide. How they change as warming continues is predicted very differently by climate models, though. One reason is that every model computes the sea temperature somewhat wrongly in a systematic way. Common corrections easily mistake natural swings for model errors. Researchers in China therefore trained a learning image program on ocean models, where the difference from measurements is more likely a real model error, and then applied it unchanged to the big climate models. With this correction, the strength of El Niño at the end of the century in a high-emission scenario came out, as an average of all models, at 0.86 degrees compared with 1.20 degrees without it, and the spread between models fell from 0.31 to 0.24 degrees.",
+    "why": "It is a contribution to reducing the uncertainty over how weather extremes change in a warmer climate. It is no reason for all-clear.",
+    "caveat": "The result depends on the correction really removing only model errors. That cannot be checked for the future. It concerns only the swing in Pacific sea temperature, not the consequences such as rain. The figures are averages from computer models, not a forecast for any single year."
+   },
+   "ru": {
+    "title": "ИИ-коррекция океанических моделей делает прогноз Эль-Ниньо до 2100 года чуть менее разбросанным и более слабым",
+    "summary": "Эль-Ниньо и Ла-Нинья, колебания температуры моря в тропической части Тихого океана, влияют на погоду по всему миру. Но как они изменятся при дальнейшем потеплении, климатические модели предсказывают очень по-разному. Одна из причин в том, что каждая модель систематически немного неверно считает температуру моря. Обычные поправки легко принимают естественные колебания за ошибки модели. Поэтому исследователи из Китая обучили самообучающуюся программу обработки изображений на океанических моделях, где отличие от измерений скорее настоящая ошибка модели, а затем применили её без изменений к большим климатическим моделям. С такой коррекцией сила Эль-Ниньо в конце века при высоких выбросах оказалась в среднем по всем моделям 0,86 градуса против 1,20 без неё, а разброс между моделями снизился с 0,31 до 0,24 градуса.",
+    "why": "Это вклад в уменьшение неопределённости в вопросе, как изменятся экстремальные явления погоды в более тёплом климате. Поводом расслабиться он не является.",
+    "caveat": "Результат зависит от того, что коррекция действительно убирает только ошибки модели. Для будущего это проверить нельзя. Речь только о колебаниях температуры моря в Тихом океане, а не о последствиях, например для дождей. Цифры — средние по компьютерным моделям, а не прогноз на конкретный год."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01611-5/MediaObjects/41612_2026_1611_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+    "link": "https://www.nature.com/articles/s41612-026-01611-5"
+   },
+   "id": "2026-12-04-enso-ozeanmodell-bias-unet",
+   "date": "2026-12-04",
+   "category": "klima"
   },
   {
    "published": "2026-11-30",

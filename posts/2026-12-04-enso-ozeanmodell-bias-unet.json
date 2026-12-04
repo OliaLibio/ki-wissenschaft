@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-02",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Nanjing University of Information Science and Technology (China)",
+ "maturity": "study",
+ "source": {
+  "name": "npj Climate and Atmospheric Science",
+  "url": "https://www.nature.com/articles/s41612-026-01611-5"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41612-026-01611-5",
+   "url": "https://doi.org/10.1038/s41612-026-01611-5"
+  }
+ ],
+ "de": {
+  "title": "KI-Korrektur an Ozean-Modellen macht den Ausblick für El Niño bis 2100 etwas weniger streuend und schwächer",
+  "summary": "El Niño und La Niña, die Schwankungen der Meerestemperatur im tropischen Pazifik, beeinflussen das Wetter weltweit. Wie sie sich bei fortschreitender Erwärmung verändern, sagen die Klimamodelle aber sehr unterschiedlich voraus. Ein Grund ist, dass jedes Modell die Meerestemperatur systematisch ein Stück falsch berechnet. Gängige Korrekturen verwechseln dabei leicht natürliche Schwankungen mit Modellfehlern. Forschende aus China haben deshalb ein lernfähiges Bildprogramm an Ozeanmodellen trainiert, bei denen der Unterschied zu den Messungen eher ein echter Modellfehler ist, und es danach unverändert auf die großen Klimamodelle angewendet. Mit dieser Korrektur fiel die Stärke des El Niño am Ende des Jahrhunderts im Mittel aller Modelle bei hohem Ausstoß von Treibhausgasen mit 0,86 Grad geringer aus als ohne (1,20 Grad), und die Streuung zwischen den Modellen sank von 0,31 auf 0,24 Grad.",
+  "why": "Das ist ein Beitrag, die Unsicherheit bei der Frage zu verkleinern, wie sich Wetterextreme in einem wärmeren Klima verändern. Ein Grund zur Entwarnung ist es nicht.",
+  "caveat": "Das Ergebnis hängt davon ab, dass die Korrektur wirklich nur Modellfehler beseitigt. Das lässt sich für die Zukunft nicht prüfen. Es geht nur um die Schwankung der Meerestemperatur im Pazifik, nicht um die Folgen, etwa für Regen. Die Zahlen sind Mittelwerte aus Computermodellen, keine Vorhersage für ein einzelnes Jahr."
+ },
+ "en": {
+  "title": "An AI correction of ocean models makes the outlook for El Niño to 2100 slightly less scattered and weaker",
+  "summary": "El Niño and La Niña, the swings in sea temperature in the tropical Pacific, affect the weather worldwide. How they change as warming continues is predicted very differently by climate models, though. One reason is that every model computes the sea temperature somewhat wrongly in a systematic way. Common corrections easily mistake natural swings for model errors. Researchers in China therefore trained a learning image program on ocean models, where the difference from measurements is more likely a real model error, and then applied it unchanged to the big climate models. With this correction, the strength of El Niño at the end of the century in a high-emission scenario came out, as an average of all models, at 0.86 degrees compared with 1.20 degrees without it, and the spread between models fell from 0.31 to 0.24 degrees.",
+  "why": "It is a contribution to reducing the uncertainty over how weather extremes change in a warmer climate. It is no reason for all-clear.",
+  "caveat": "The result depends on the correction really removing only model errors. That cannot be checked for the future. It concerns only the swing in Pacific sea temperature, not the consequences such as rain. The figures are averages from computer models, not a forecast for any single year."
+ },
+ "ru": {
+  "title": "ИИ-коррекция океанических моделей делает прогноз Эль-Ниньо до 2100 года чуть менее разбросанным и более слабым",
+  "summary": "Эль-Ниньо и Ла-Нинья, колебания температуры моря в тропической части Тихого океана, влияют на погоду по всему миру. Но как они изменятся при дальнейшем потеплении, климатические модели предсказывают очень по-разному. Одна из причин в том, что каждая модель систематически немного неверно считает температуру моря. Обычные поправки легко принимают естественные колебания за ошибки модели. Поэтому исследователи из Китая обучили самообучающуюся программу обработки изображений на океанических моделях, где отличие от измерений скорее настоящая ошибка модели, а затем применили её без изменений к большим климатическим моделям. С такой коррекцией сила Эль-Ниньо в конце века при высоких выбросах оказалась в среднем по всем моделям 0,86 градуса против 1,20 без неё, а разброс между моделями снизился с 0,31 до 0,24 градуса.",
+  "why": "Это вклад в уменьшение неопределённости в вопросе, как изменятся экстремальные явления погоды в более тёплом климате. Поводом расслабиться он не является.",
+  "caveat": "Результат зависит от того, что коррекция действительно убирает только ошибки модели. Для будущего это проверить нельзя. Речь только о колебаниях температуры моря в Тихом океане, а не о последствиях, например для дождей. Цифры — средние по компьютерным моделям, а не прогноз на конкретный год."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01611-5/MediaObjects/41612_2026_1611_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+  "link": "https://www.nature.com/articles/s41612-026-01611-5"
+ },
+ "id": "2026-12-04-enso-ozeanmodell-bias-unet",
+ "date": "2026-12-04",
+ "category": "klima"
+}

@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-01",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Shanghai Typhoon Institute, China Meteorological Administration",
+ "maturity": "study",
+ "source": {
+  "name": "npj Natural Hazards",
+  "url": "https://www.nature.com/articles/s44304-026-00288-3"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s44304-026-00288-3",
+   "url": "https://doi.org/10.1038/s44304-026-00288-3"
+  }
+ ],
+ "de": {
+  "title": "KI rechnet Taifun-Wind in Küstennähe auf 90 Meter genau aus, mit etwa einem Achtel des Fehlers der reinen Physik-Rechnung",
+  "summary": "Wenn ein Taifun auf Land trifft, ändert sich der Wind von Tal zu Hügel zu Küste stark, aber Messstationen stehen nur alle paar Kilometer. Für Warnungen und Windparks fehlt deshalb ein genaues Bild. Forschende aus China haben ein zweistufiges Programm gebaut: Zuerst rechnet ein physikalisches Modell grob das Windfeld des Sturms aus, dann verfeinert ein lernfähiges Programm es mit Wissen über das Gelände und den Messwerten benachbarter Stationen. Mit Daten von 49 Taifunen in Ostchina aus den Jahren 2008 bis 2024 rekonstruierte es den Wind in 90 Metern Auflösung. An Stationen, die es beim Lernen nie gesehen hatte, lag es bei der Windgeschwindigkeit im Schnitt 1,05 Meter pro Sekunde daneben, die reine Physik-Rechnung dagegen 8,06 und ein reines KI-Programm 2,95.",
+  "why": "Genauere Windkarten nach einem Sturm können helfen, Schäden schneller zu bewerten, Warnungen gezielter zu geben und Windkraftanlagen besser zu planen.",
+  "caveat": "Getestet wurde nur im Osten Chinas, und mit Stationen, die dicht beieinander lagen. Ob die Methode in dünn besiedelten oder anderen Gebieten ebenso gut funktioniert, ist offen. Die Windrichtung bleibt mit knapp 47 Grad Fehler deutlich ungenauer. Im Warndienst wird das Programm noch nicht eingesetzt."
+ },
+ "en": {
+  "title": "AI calculates typhoon winds near the coast to 90 metres, with about an eighth of the error of the pure physics calculation",
+  "summary": "When a typhoon hits land, the wind changes sharply from valley to hill to coast, but weather stations stand only every few kilometres. For warnings and wind farms, an accurate picture is therefore missing. Researchers in China built a two-step program: first a physical model roughly calculates the storm's wind field, then a learning program refines it using knowledge of the terrain and the readings of neighbouring stations. With data from 49 typhoons in eastern China from 2008 to 2024, it reconstructed the wind at 90-metre resolution. At stations it had never seen during learning, it was off by 1.05 metres per second on average for wind speed, compared with 8.06 for the pure physics calculation and 2.95 for a pure AI program.",
+  "why": "More accurate wind maps after a storm can help assess damage faster, target warnings better and plan wind turbines better.",
+  "caveat": "It was tested only in eastern China, with stations close together. Whether the method works as well in sparsely populated or other areas is open. Wind direction remains much less accurate, with an error of nearly 47 degrees. The program is not yet used in warning services."
+ },
+ "ru": {
+  "title": "ИИ рассчитывает ветер тайфуна у побережья с точностью до 90 метров, с ошибкой примерно в восемь раз меньше, чем у чистого физического расчёта",
+  "summary": "Когда тайфун выходит на сушу, ветер резко меняется от долины к холму и к берегу, но метеостанции стоят лишь через несколько километров. Поэтому для предупреждений и ветропарков не хватает точной картины. Исследователи из Китая построили двухступенчатую программу: сначала физическая модель грубо рассчитывает поле ветра шторма, затем обучающаяся программа уточняет его с учётом рельефа и показаний соседних станций. На данных 49 тайфунов в Восточном Китае за 2008–2024 годы она восстановила ветер с разрешением 90 метров. На станциях, которых она при обучении не видела, ошибка скорости ветра в среднем составила 1,05 метра в секунду против 8,06 у чистого физического расчёта и 2,95 у чистой программы ИИ.",
+  "why": "Более точные карты ветра после шторма помогают быстрее оценить ущерб, точнее предупреждать и лучше планировать ветряки.",
+  "caveat": "Проверяли только на востоке Китая и на близко стоящих станциях. Так же ли хорошо метод работает в малонаселённых или других районах, неизвестно. Направление ветра остаётся заметно менее точным: ошибка почти 47 градусов. В службах предупреждения программу пока не применяют."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44304-026-00288-3/MediaObjects/44304_2026_288_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Natural Hazards",
+  "link": "https://www.nature.com/articles/s44304-026-00288-3"
+ },
+ "id": "2026-12-04-terrawind-taifun-boeen-gelaende",
+ "date": "2026-12-04",
+ "category": "klima"
+}

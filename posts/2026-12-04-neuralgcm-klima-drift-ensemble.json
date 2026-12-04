@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-03",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Chicago",
+ "maturity": "study",
+ "source": {
+  "name": "npj Climate and Atmospheric Science",
+  "url": "https://www.nature.com/articles/s41612-026-01620-4"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41612-026-01620-4",
+   "url": "https://doi.org/10.1038/s41612-026-01620-4"
+  }
+ ],
+ "de": {
+  "title": "KI-Klimamodell zeigt glaubwürdige Schwankungen, aber in langen Läufen schleicht sich ein Drift ein",
+  "summary": "Neue KI-Programme können das Wetter und sogar das Klima für Jahrzehnte nachrechnen und liefern dabei viele leicht unterschiedliche Läufe, um die natürliche Schwankung abzubilden. Ob die Unterschiede zwischen den Läufen wirklich Physik sind oder nur Zufall im Programm, ist damit aber nicht gesagt. Eine Studie aus den USA hat das beim Programm NeuralGCM an einem bekannten Muster des Sommermonsuns im Nordwestpazifik geprüft. Das Programm gab Aufbau und Stärke dieses Musters ähnlich gut wieder wie ein klassisches Klimamodell. Gleichzeitig entwickelte jeder einzelne Lauf aber einen Drift, bei dem sich die Luftmasse in einer Säule langsam verschiebt, mal in die eine, mal in die andere Richtung. Im Mittel über alle Läufe hebt sich das auf, in jedem einzelnen verfälscht es aber Schwankung und Dauer.",
+  "why": "Das ist ein Hinweis, mit KI-Klimaläufen sorgfältig umzugehen: Ein plausibles Ergebnis allein reicht nicht, man muss prüfen, ob die Physik stimmt.",
+  "caveat": "Es ist eine Prüfung an einem einzigen Muster und einem einzigen Programm, von einem einzelnen Autor. Wie ausgeprägt der Drift in anderen KI-Klimamodellen oder bei anderen Fragen ist, zeigt die Studie nicht. Sie sagt nichts über die Qualität der Wettervorhersage dieser Programme."
+ },
+ "en": {
+  "title": "AI climate model shows credible variability, but a drift creeps into long runs",
+  "summary": "New AI programs can simulate weather and even climate for decades and deliver many slightly different runs to represent natural variability. That does not tell us whether the differences between runs are really physics or just chance inside the program. A study in the US tested this for the NeuralGCM program on a well-known pattern of the summer monsoon in the northwest Pacific. The program reproduced the structure and strength of this pattern about as well as a classic climate model. At the same time, every single run developed a drift in which the air mass in a column slowly shifts, sometimes one way, sometimes the other. Averaged over all runs it cancels out, but in each individual run it distorts the variability and its persistence.",
+  "why": "It is a hint to handle AI climate runs carefully: a plausible result is not enough, you have to check whether the physics is right.",
+  "caveat": "It is a test on one pattern and one program, by a single author. How pronounced the drift is in other AI climate models or for other questions, the study does not show. It says nothing about the quality of these programs' weather forecasts."
+ },
+ "ru": {
+  "title": "Климатическая модель на ИИ показывает правдоподобные колебания, но в долгих расчётах появляется дрейф",
+  "summary": "Новые программы ИИ умеют рассчитывать погоду и даже климат на десятилетия, выдавая много слегка различающихся прогонов, чтобы отразить естественную изменчивость. Но это не говорит о том, физика ли различия между прогонами или просто случайность внутри программы. В исследовании из США это проверили для программы NeuralGCM на известном образце летнего муссона на северо-западе Тихого океана. Программа воспроизвела структуру и силу этого образца примерно так же хорошо, как классическая климатическая модель. При этом в каждом отдельном прогоне развивался дрейф: масса воздуха в столбе медленно смещается то в одну, то в другую сторону. В среднем по всем прогонам это взаимно уничтожается, но в каждом отдельном искажает колебания и их продолжительность.",
+  "why": "Это намёк на то, что с климатическими расчётами ИИ нужно обращаться осторожно: правдоподобного результата мало, нужно проверять, верна ли физика.",
+  "caveat": "Это проверка на одном образце и одной программе, выполненная одним автором. Насколько выражен дрейф в других климатических моделях ИИ или для других вопросов, исследование не показывает. Оно ничего не говорит о качестве прогнозов погоды этих программ."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01620-4/MediaObjects/41612_2026_1620_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+  "link": "https://www.nature.com/articles/s41612-026-01620-4"
+ },
+ "id": "2026-12-04-neuralgcm-klima-drift-ensemble",
+ "date": "2026-12-04",
+ "category": "klima"
+}

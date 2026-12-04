@@ -1,0 +1,47 @@
+{
+ "published": "2026-11-30",
+ "countries": [
+  "DE",
+  "CA",
+  "SE"
+ ],
+ "institution": "Universität Potsdam, Stockholm University",
+ "maturity": "study",
+ "source": {
+  "name": "Communications Earth & Environment",
+  "url": "https://www.nature.com/articles/s43247-026-04212-5"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s43247-026-04212-5",
+   "url": "https://doi.org/10.1038/s43247-026-04212-5"
+  }
+ ],
+ "de": {
+  "title": "Maschinelles Lernen schätzt: Auftauende Küsten der kanadischen Arktis setzen jährlich etwa 120 Kilo Quecksilber frei",
+  "summary": "Im gefrorenen Boden der Arktis lagert Quecksilber, ein Gift, das sich in Fischen anreichert. Wenn der Boden taut und das Meer die Küsten wegfrisst, kann es freikommen. Wie viel es ist, weiß kaum jemand, weil Messungen an diesen entlegenen Küsten selten sind. Forschende aus Deutschland und Schweden haben deshalb ein lernfähiges Programm mit Messwerten von wenigen Orten gefüttert, zusammen mit Angaben zur Bodenart und Bodenbedeckung, und es die Werte auf die ganze Küste der Yukon-Region in Nordwestkanada hochrechnen lassen. Heraus kam: In einem zwei Kilometer breiten Küstenstreifen stecken etwa 381.000 Kilogramm Quecksilber, und pro Jahr gelangen durch Erosion rund 120 Kilogramm ins Meer. Die Messwerte zum Meer deuten darauf hin, dass das Quecksilber nicht vor der Küste liegen bleibt, sondern weiter hinaus transportiert wird.",
+  "why": "Das zeigt, dass auftauende Arktisküsten nicht nur Treibhausgase, sondern auch Schadstoffe freisetzen können. Für Menschen, die dort Fisch essen, kann das später ein Thema werden.",
+  "caveat": "Das Programm erklärt nur etwa 44 bis 46 Prozent der Schwankungen der gemessenen Werte, und die Spanne der Schätzung ist groß (zwischen 267.000 und 503.000 Kilogramm). Es ist eine Hochrechnung für eine Küste, nicht für die ganze Arktis, und sagt noch nichts darüber, wie viel davon in der Nahrungskette ankommt."
+ },
+ "en": {
+  "title": "Machine learning estimates: thawing coasts of the Canadian Arctic release about 120 kilograms of mercury a year",
+  "summary": "Frozen ground in the Arctic stores mercury, a poison that builds up in fish. When the ground thaws and the sea eats away the coasts, it can be released. How much that is, hardly anyone knows, because measurements on these remote coasts are rare. Researchers in Germany and Sweden therefore fed a learning program with measurements from a few sites, together with information on soil type and land cover, and let it extrapolate to the whole coast of the Yukon region in north-western Canada. The result: a two-kilometre-wide coastal strip holds around 381,000 kilograms of mercury, and about 120 kilograms a year reach the sea through erosion. Measurements in the sea suggest that the mercury does not stay close to shore but is carried further out.",
+  "why": "It shows that thawing Arctic coasts release not only greenhouse gases but also pollutants. For people who eat fish from there, that may become an issue later.",
+  "caveat": "The program explains only about 44 to 46 percent of the variation in the measured values, and the range of the estimate is wide (between 267,000 and 503,000 kilograms). It is an extrapolation for one coast, not the whole Arctic, and says nothing yet about how much arrives in the food chain."
+ },
+ "ru": {
+  "title": "Машинное обучение оценивает: тающие берега канадской Арктики высвобождают около 120 килограммов ртути в год",
+  "summary": "В мёрзлой почве Арктики хранится ртуть, яд, накапливающийся в рыбе. Когда почва тает, а море подмывает берега, она может высвободиться. Сколько её, почти никто не знает, потому что измерений на этих далёких берегах мало. Поэтому исследователи из Германии и Швеции загрузили обучающуюся программу измерениями с нескольких мест, вместе с данными о типе почвы и растительности, и дали ей рассчитать значения для всего побережья региона Юкон на северо-западе Канады. Итог: в двухкилометровой прибрежной полосе около 381 000 килограммов ртути, и примерно 120 килограммов в год попадает в море из-за эрозии. Измерения в море указывают, что ртуть остаётся не у берега, а переносится дальше.",
+  "why": "Это показывает, что тающие арктические берега высвобождают не только парниковые газы, но и загрязняющие вещества. Для тех, кто ест тамошнюю рыбу, это может стать вопросом позже.",
+  "caveat": "Программа объясняет лишь 44–46 процентов колебаний измеренных значений, а диапазон оценки велик (от 267 000 до 503 000 килограммов). Это экстраполяция для одного побережья, а не для всей Арктики, и она пока ничего не говорит о том, сколько попадает в пищевую цепочку."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-026-04212-5/MediaObjects/43247_2026_4212_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Communications Earth & Environment",
+  "link": "https://www.nature.com/articles/s43247-026-04212-5"
+ },
+ "id": "2026-12-04-quecksilber-permafrost-kueste-ki",
+ "date": "2026-12-04",
+ "category": "klima"
+}
