@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T05:14:55Z",
- "count": 156,
+ "generated": "2026-12-04T05:18:01Z",
+ "count": 159,
  "posts": [
   {
    "published": "2026-12-01",
@@ -183,6 +183,51 @@
    "id": "2026-12-04-ovenbird-einzelne-voegel-gesang",
    "date": "2026-12-04",
    "category": "tiere"
+  },
+  {
+   "published": "2026-11-03",
+   "countries": [
+    "NO"
+   ],
+   "institution": "Forschende (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.04734"
+   },
+   "more": [
+    {
+     "name": "arXiv 2611.04734",
+     "url": "https://arxiv.org/abs/2611.04734"
+    }
+   ],
+   "de": {
+    "title": "KI-Puzzlelöser setzt zerfetzte Wikinger-Stoffreste fast doppelt so gut zusammen, wenn man ihn mit Textilbildern nachtrainiert",
+    "summary": "Im Osebergschiff, einem Wikinger-Grab aus dem Jahr 834, fanden Archäologen hunderte stark zerfallene Stoffstücke. Sie wieder zusammenzusetzen ist wie ein Puzzle ohne Vorlage. Ein Forschungsteam hat geprüft, ob Programme, die Bilderpuzzle lösen können, dabei helfen. Dafür bauten sie eine Sammlung von 18.644 Bildern historischer Stoffe aus dem frei zugänglichen Bestand eines großen Museums in New York und testeten drei bekannte Puzzle-Programme. Ergebnis: Programme, die nur mit gewöhnlichen Bildern trainiert wurden, scheitern an Stoffen. Wurde das beste von ihnen mit Stoffbildern nachtrainiert, löste es 85,89 Prozent der Stoff-Puzzles. Bei 45 stark zerfallenen echten Oseberg-Stücken stieg die Trefferquote durch das Nachtrainieren von gut einem Viertel (26,67 Prozent) auf knapp zwei Drittel (64,44 Prozent).",
+    "why": "Zeigt, dass Computerverfahren Archäologen zeitraubende Puzzlearbeit erleichtern können, wenn sie auf das Material zugeschnitten werden. Ein fertig rekonstruierter Wikinger-Wandteppich ist es aber noch nicht.",
+    "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Nur 45 Fragmente wurden getestet, und bewertet wurde, ob die Anordnung stimmt, nicht, ob das Ergebnis das echte Original wiedergibt. Die Trainingsbilder zeigen Museumsstoffe, keine Wikingerzeit."
+   },
+   "en": {
+    "title": "AI puzzle solver assembles shredded Viking textile remains almost twice as well when retrained on textile images",
+    "summary": "In the Oseberg ship, a Viking burial from the year 834, archaeologists found hundreds of badly decayed pieces of cloth. Putting them back together is like a puzzle with no picture on the box. A research team tested whether programs that can solve picture puzzles can help. They built a collection of 18,644 images of historical textiles from the openly accessible holdings of a large museum in New York and tested three well-known puzzle programs. Result: programs trained only on ordinary images fail on textiles. When the best of them was retrained on textile images, it solved 85.89 percent of the textile puzzles. With 45 heavily decayed real Oseberg pieces, retraining raised the success rate from a little over a quarter (26.67 percent) to almost two thirds (64.44 percent).",
+    "why": "It shows that computer methods can ease archaeologists' time-consuming puzzle work if they are tailored to the material. It is not yet a finished reconstruction of a Viking tapestry, though.",
+    "caveat": "This is a preprint that other experts have not yet reviewed. Only 45 fragments were tested, and what was scored was whether the arrangement is correct, not whether the result matches the true original. The training images show museum textiles, not Viking-age ones."
+   },
+   "ru": {
+    "title": "ИИ-решатель пазлов собирает истлевшие остатки викингской ткани почти вдвое лучше, если дообучить его на изображениях тканей",
+    "summary": "В Осебергском корабле, погребении викингов 834 года, археологи нашли сотни сильно разрушенных кусков ткани. Собрать их заново — как пазл без картинки на коробке. Исследовательская группа проверила, помогут ли программы, умеющие решать пазлы по изображениям. Для этого они составили коллекцию из 18 644 изображений исторических тканей из свободно доступного собрания крупного музея в Нью-Йорке и проверили три известные программы. Итог: программы, обученные только на обычных изображениях, на тканях не справляются. Когда лучшую из них дообучили на изображениях тканей, она решила 85,89 процента пазлов с тканями. На 45 сильно разрушенных настоящих осебергских фрагментах дообучение подняло долю успеха с чуть больше четверти (26,67 процента) почти до двух третей (64,44 процента).",
+    "why": "Это показывает, что компьютерные методы могут облегчить археологам трудоёмкую работу с пазлами, если подогнать их под материал. Но готовой реконструкции викингского гобелена пока нет.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверяли. Протестировали только 45 фрагментов, и оценивали, верно ли расположение, а не совпадает ли результат с настоящим оригиналом. Обучающие изображения показывают музейные ткани, а не ткани эпохи викингов."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2029_b_2_oseberg_tekstilfunn.jpg/960px-2029_b_2_oseberg_tekstilfunn.jpg",
+    "kind": "photo",
+    "credit": "Foto: Eirik I. Johnsen / Kulturhistorisk museum, CC BY-SA 2.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2029_b_2_oseberg_tekstilfunn.jpg"
+   },
+   "id": "2026-12-04-oseberg-textilien-puzzle-ki",
+   "date": "2026-12-04",
+   "category": "archaeologie"
   },
   {
    "published": "2026-12-03",
@@ -609,6 +654,96 @@
    "id": "2026-12-04-bionisches-auge-ki-stimulation",
    "date": "2026-12-04",
    "category": "gesundheit"
+  },
+  {
+   "published": "2026-11-05",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschende (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.08091"
+   },
+   "more": [
+    {
+     "name": "arXiv 2611.08091",
+     "url": "https://arxiv.org/abs/2611.08091"
+    }
+   ],
+   "de": {
+    "title": "Mittelalterliche arabische Wissenschaftshandschriften bleiben für Bild-Sprach-KI schwer lesbar",
+    "summary": "Im Mittelalter wurden auf Arabisch bedeutende wissenschaftliche Bücher geschrieben, viele davon liegen bis heute nur als Handschrift vor. Um sie schneller lesbar zu machen, sollen Computerprogramme sie abtippen. Das ist schwierig: Die Buchstaben sind verbunden, Zeichen über und unter den Buchstaben fehlen oder variieren, und es gibt kaum Trainingsmaterial. Ein Forschungsteam hat deshalb zuerst Regeln aufgestellt, wie solche Handschriften zu transkribieren sind, und danach eine erste Sammlung ATHAAR mit von Hand abgetippten Seiten angelegt. Sie enthält mehrere Abschriften desselben Textes, verschiedene Schreibstile und auch Zahlen. Mit modernen Programmen, die Bild und Sprache verbinden, testeten sie dann, wie gut diese von einer Schrift, einem Kapitel oder einem Buch auf ein anderes übertragen können. Die Programme taten sich mit den Besonderheiten dieser Texte erkennbar schwer.",
+    "why": "Ein ehrlicher Zwischenstand: Die Sammlung hilft künftigen Programmen, besser zu werden. Alte arabische Wissenschaftsbücher lassen sich heute trotzdem noch nicht zuverlässig automatisch lesen.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Zusammenfassung nennt keine Prozentzahlen, deshalb können wir nicht sagen, wie schlecht die Programme genau sind. Und die Sammlung ist noch klein im Vergleich zu den vielen erhaltenen Handschriften."
+   },
+   "en": {
+    "title": "Medieval Arabic science manuscripts remain hard to read for image-language AI",
+    "summary": "In the Middle Ages, important scientific books were written in Arabic, many of them surviving only as manuscripts to this day. To make them readable faster, computer programs are meant to transcribe them. That is difficult: the letters are joined, marks above and below the letters are missing or vary, and there is hardly any training material. A research team therefore first drew up rules for how to transcribe such manuscripts, and then created a first collection, ATHAAR, of hand-transcribed pages. It contains several copies of the same text, different writing styles and also numbers. With modern programs that link image and language, they then tested how well these can transfer from one script, chapter or book to another. The programs clearly struggled with the particularities of these texts.",
+    "why": "An honest interim report: the collection helps future programs get better. Old Arabic science books still cannot be read automatically in a reliable way today.",
+    "caveat": "It is a preprint that other experts have not yet reviewed. The summary gives no percentages, so we cannot say exactly how poor the programs are. And the collection is still small compared with the many surviving manuscripts."
+   },
+   "ru": {
+    "title": "Средневековые арабские научные рукописи по-прежнему трудно читаются ИИ, работающим с изображениями и языком",
+    "summary": "В Средние века на арабском писали важные научные книги, многие из которых сохранились до сих пор только в рукописях. Чтобы сделать их читаемыми быстрее, компьютерные программы должны их расшифровывать. Это трудно: буквы соединены, значки над буквами и под ними отсутствуют или различаются, а обучающего материала почти нет. Поэтому исследовательская группа сначала составила правила транскрибирования таких рукописей, а затем создала первую коллекцию ATHAAR из страниц, набранных вручную. В ней несколько списков одного и того же текста, разные стили письма и числа. Затем на современных программах, связывающих изображение и язык, проверили, насколько хорошо они переносятся с одного письма, главы или книги на другие. С особенностями этих текстов программы заметно справлялись с трудом.",
+    "why": "Честный промежуточный итог: коллекция поможет будущим программам стать лучше. Старые арабские научные книги пока всё равно нельзя надёжно читать автоматически.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверяли. В аннотации нет процентов, поэтому мы не можем точно сказать, насколько плохи программы. А коллекция пока мала по сравнению с множеством сохранившихся рукописей."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lunar_phases_al-Biruni.jpg/960px-Lunar_phases_al-Biruni.jpg",
+    "kind": "photo",
+    "credit": "Abbildung: Al-Biruni, gemeinfrei, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Lunar_phases_al-Biruni.jpg"
+   },
+   "id": "2026-12-04-athaar-arabische-handschriften-erkennung",
+   "date": "2026-12-04",
+   "category": "archaeologie"
+  },
+  {
+   "published": "2026-12-02",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Shandong Sport University, Nishan World Center for Confucian Studies (China)",
+   "maturity": "study",
+   "source": {
+    "name": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-026-82915-7"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41598-026-82915-7",
+     "url": "https://doi.org/10.1038/s41598-026-82915-7"
+    }
+   ],
+   "de": {
+    "title": "Neue KI-Methode markiert archäologische Spuren in Luftbildern und Laserscans, auch wenn nur grobe Hinweise vorliegen",
+    "summary": "Alte Mauern, Gräben und Wege verraten sich aus der Luft manchmal durch Pflanzenwuchs, Bodenfärbung oder winzige Geländeunebenheiten. Damit ein Computerprogramm sie automatisch findet, muss man ihm normalerweise Bilder zeigen, in denen jemand jedes Pixel einzeln markiert hat. Das ist sehr aufwendig und selbst nur eine Deutung. Eine chinesische Forschungsgruppe hat deshalb ein Verfahren entwickelt, das mit groben Hinweisen auskommt: Etiketten für ganze Bilder, einzelne Punkte, ungefähre Rahmen oder spärliche Spuren. Es berechnet daraus eine Karte, wie wahrscheinlich an welcher Stelle Archäologisches liegt. An vier bekannten Datensätzen aus Kambodscha, Mexiko, den Niederlanden und England deckte sich die Karte zu 57 bis 67 Prozent mit den von Fachleuten eingezeichneten Strukturen. Zusätzlich zeigt sie, wie sicher sie sich ist, damit man Grabungen gezielter planen kann.",
+    "why": "Solche Verfahren könnten helfen, große bewaldete oder bewachsene Landschaften schneller nach Spuren abzusuchen. Gegraben wird am Ende aber weiter von Menschen.",
+    "caveat": "Die Autoren betonen selbst: Verglichen wurde nur mit den von Fachleuten gezeichneten Karten, nicht mit tatsächlichen Funden im Boden. Eine Übereinstimmung von 57 bis 67 Prozent heißt, dass vieles noch falsch oder unentdeckt bleibt. Und auch die Vergleichskarten sind menschliche Deutungen."
+   },
+   "en": {
+    "title": "New AI method marks archaeological traces in aerial photos and laser scans even when only rough hints exist",
+    "summary": "Ancient walls, ditches and paths sometimes betray themselves from the air through plant growth, soil colour or tiny bumps in the terrain. For a computer program to find them automatically, it normally has to be shown images in which someone has marked every pixel one by one. That is very laborious and is itself only an interpretation. A Chinese research group has therefore developed a method that gets by with rough hints: labels for whole images, single points, approximate boxes or sparse traces. From these it computes a map of how likely it is that something archaeological lies at each spot. On four known datasets from Cambodia, Mexico, the Netherlands and England, the map overlapped 57 to 67 percent with the structures drawn by experts. It also shows how sure it is, so that excavations can be planned more specifically.",
+    "why": "Such methods could help search large wooded or overgrown landscapes for traces faster. In the end, though, people still do the digging.",
+    "caveat": "The authors stress it themselves: the comparison was only with maps drawn by experts, not with actual finds in the ground. An overlap of 57 to 67 percent means much is still wrong or undiscovered. And the reference maps are also human interpretations."
+   },
+   "ru": {
+    "title": "Новый метод ИИ отмечает археологические следы на аэрофотоснимках и лазерных сканах, даже когда есть лишь грубые подсказки",
+    "summary": "Древние стены, рвы и дороги иногда выдают себя с воздуха по росту растений, цвету почвы или крошечным неровностям рельефа. Чтобы компьютерная программа находила их автоматически, ей обычно нужно показывать изображения, где кто-то отметил каждый пиксель отдельно. Это очень трудоёмко и само по себе лишь толкование. Поэтому китайская исследовательская группа разработала метод, обходящийся грубыми подсказками: метками для целых изображений, отдельными точками, приблизительными рамками или скудными следами. Из них он вычисляет карту вероятности того, что в данном месте есть что-то археологическое. На четырёх известных наборах данных из Камбоджи, Мексики, Нидерландов и Англии карта совпадала на 57–67 процентов со структурами, нарисованными экспертами. Она также показывает, насколько уверена, чтобы раскопки можно было планировать точнее.",
+    "why": "Такие методы могли бы помочь быстрее обследовать большие лесистые или заросшие местности. Но копать в итоге по-прежнему будут люди.",
+    "caveat": "Авторы сами подчёркивают: сравнивали только с картами, нарисованными экспертами, а не с реальными находками в земле. Совпадение 57–67 процентов означает, что многое остаётся неверным или необнаруженным. А эталонные карты тоже человеческие толкования."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-82915-7/MediaObjects/41598_2026_82915_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Scientific Reports",
+    "link": "https://www.nature.com/articles/s41598-026-82915-7"
+   },
+   "id": "2026-12-04-aeft-luftbild-lidar-archaeologie",
+   "date": "2026-12-04",
+   "category": "archaeologie"
   },
   {
    "published": "2026-11-26",

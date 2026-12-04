@@ -62,6 +62,20 @@ Vorbehalt: Getestet wurde nur an einer Vogelart, bei der sich die Männchen im G
 Quelle: Nature Methods – https://www.nature.com/articles/s41592-026-03303-7</description>
   </item>
   <item>
+   <title>KI-Puzzlelöser setzt zerfetzte Wikinger-Stoffreste fast doppelt so gut zusammen, wenn man ihn mit Textilbildern nachtrainiert</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-oseberg-textilien-puzzle-ki</link>
+   <guid isPermaLink="false">2026-12-04-oseberg-textilien-puzzle-ki</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Im Osebergschiff, einem Wikinger-Grab aus dem Jahr 834, fanden Archäologen hunderte stark zerfallene Stoffstücke. Sie wieder zusammenzusetzen ist wie ein Puzzle ohne Vorlage. Ein Forschungsteam hat geprüft, ob Programme, die Bilderpuzzle lösen können, dabei helfen. Dafür bauten sie eine Sammlung von 18.644 Bildern historischer Stoffe aus dem frei zugänglichen Bestand eines großen Museums in New York und testeten drei bekannte Puzzle-Programme. Ergebnis: Programme, die nur mit gewöhnlichen Bildern trainiert wurden, scheitern an Stoffen. Wurde das beste von ihnen mit Stoffbildern nachtrainiert, löste es 85,89 Prozent der Stoff-Puzzles. Bei 45 stark zerfallenen echten Oseberg-Stücken stieg die Trefferquote durch das Nachtrainieren von gut einem Viertel (26,67 Prozent) auf knapp zwei Drittel (64,44 Prozent).
+
+Warum das wichtig ist: Zeigt, dass Computerverfahren Archäologen zeitraubende Puzzlearbeit erleichtern können, wenn sie auf das Material zugeschnitten werden. Ein fertig rekonstruierter Wikinger-Wandteppich ist es aber noch nicht.
+
+Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Nur 45 Fragmente wurden getestet, und bewertet wurde, ob die Anordnung stimmt, nicht, ob das Ergebnis das echte Original wiedergibt. Die Trainingsbilder zeigen Museumsstoffe, keine Wikingerzeit.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.04734</description>
+  </item>
+  <item>
    <title>KI-Klimamodell zeigt glaubwürdige Schwankungen, aber in langen Läufen schleicht sich ein Drift ein</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-neuralgcm-klima-drift-ensemble</link>
    <guid isPermaLink="false">2026-12-04-neuralgcm-klima-drift-ensemble</guid>
@@ -186,6 +200,34 @@ Warum das wichtig ist: Das Ergebnis ist ein kleiner Schritt auf dem Weg zu Sehpr
 Vorbehalt: Es war nur ein einziger Teilnehmer, und der Versuch war ein Machbarkeitstest. Der Mann nahm lediglich Lichtblitze und einfache Formen wahr, keine Bilder. Wie das Gehirn aus Strom Wahrnehmung macht, ist weiterhin nicht gut verstanden, und das Implantat sollte nur sechs Monate drin bleiben. Konkrete Genauigkeitszahlen nennt die Pressemitteilung nicht.
 
 Quelle: Neuron – https://doi.org/10.1016/j.neuron.2026.07.006</description>
+  </item>
+  <item>
+   <title>Mittelalterliche arabische Wissenschaftshandschriften bleiben für Bild-Sprach-KI schwer lesbar</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-athaar-arabische-handschriften-erkennung</link>
+   <guid isPermaLink="false">2026-12-04-athaar-arabische-handschriften-erkennung</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Im Mittelalter wurden auf Arabisch bedeutende wissenschaftliche Bücher geschrieben, viele davon liegen bis heute nur als Handschrift vor. Um sie schneller lesbar zu machen, sollen Computerprogramme sie abtippen. Das ist schwierig: Die Buchstaben sind verbunden, Zeichen über und unter den Buchstaben fehlen oder variieren, und es gibt kaum Trainingsmaterial. Ein Forschungsteam hat deshalb zuerst Regeln aufgestellt, wie solche Handschriften zu transkribieren sind, und danach eine erste Sammlung ATHAAR mit von Hand abgetippten Seiten angelegt. Sie enthält mehrere Abschriften desselben Textes, verschiedene Schreibstile und auch Zahlen. Mit modernen Programmen, die Bild und Sprache verbinden, testeten sie dann, wie gut diese von einer Schrift, einem Kapitel oder einem Buch auf ein anderes übertragen können. Die Programme taten sich mit den Besonderheiten dieser Texte erkennbar schwer.
+
+Warum das wichtig ist: Ein ehrlicher Zwischenstand: Die Sammlung hilft künftigen Programmen, besser zu werden. Alte arabische Wissenschaftsbücher lassen sich heute trotzdem noch nicht zuverlässig automatisch lesen.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Zusammenfassung nennt keine Prozentzahlen, deshalb können wir nicht sagen, wie schlecht die Programme genau sind. Und die Sammlung ist noch klein im Vergleich zu den vielen erhaltenen Handschriften.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.08091</description>
+  </item>
+  <item>
+   <title>Neue KI-Methode markiert archäologische Spuren in Luftbildern und Laserscans, auch wenn nur grobe Hinweise vorliegen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-aeft-luftbild-lidar-archaeologie</link>
+   <guid isPermaLink="false">2026-12-04-aeft-luftbild-lidar-archaeologie</guid>
+   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Alte Mauern, Gräben und Wege verraten sich aus der Luft manchmal durch Pflanzenwuchs, Bodenfärbung oder winzige Geländeunebenheiten. Damit ein Computerprogramm sie automatisch findet, muss man ihm normalerweise Bilder zeigen, in denen jemand jedes Pixel einzeln markiert hat. Das ist sehr aufwendig und selbst nur eine Deutung. Eine chinesische Forschungsgruppe hat deshalb ein Verfahren entwickelt, das mit groben Hinweisen auskommt: Etiketten für ganze Bilder, einzelne Punkte, ungefähre Rahmen oder spärliche Spuren. Es berechnet daraus eine Karte, wie wahrscheinlich an welcher Stelle Archäologisches liegt. An vier bekannten Datensätzen aus Kambodscha, Mexiko, den Niederlanden und England deckte sich die Karte zu 57 bis 67 Prozent mit den von Fachleuten eingezeichneten Strukturen. Zusätzlich zeigt sie, wie sicher sie sich ist, damit man Grabungen gezielter planen kann.
+
+Warum das wichtig ist: Solche Verfahren könnten helfen, große bewaldete oder bewachsene Landschaften schneller nach Spuren abzusuchen. Gegraben wird am Ende aber weiter von Menschen.
+
+Vorbehalt: Die Autoren betonen selbst: Verglichen wurde nur mit den von Fachleuten gezeichneten Karten, nicht mit tatsächlichen Funden im Boden. Eine Übereinstimmung von 57 bis 67 Prozent heißt, dass vieles noch falsch oder unentdeckt bleibt. Und auch die Vergleichskarten sind menschliche Deutungen.
+
+Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-82915-7</description>
   </item>
   <item>
    <title>KI mit eingebautem Physikwissen sagt die Stärke von Taifunen für ein bis zwei Tage besser voraus als offizielle Vorhersagen</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Gemüse, Beeren und Fisch sind weiterhin gute Zutaten. Ab
 Vorbehalt: Das Essen wurde nur einmal am Anfang abgefragt, obwohl es sich in 20 Jahren ändert. Es ist eine Beobachtungsstudie, sie kann also weder einen Schutz beweisen noch ausschließen. Die Teilnehmenden leben in Mitteleuropa und Osteuropa, wo man anders isst als in den USA, wo die Diät entstand. Ein früherer US-Versuch fand ebenfalls keinen zusätzlichen Nutzen für das Denken.
 
 Quelle: European Journal of Clinical Nutrition – https://www.nature.com/articles/s41430-026-01855-7</description>
-  </item>
-  <item>
-   <title>Mehr Eiweiß ist nicht für alle besser: Wer kaum Sport treibt, braucht oft weniger</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-mythos-mehr-protein</link>
-   <guid isPermaLink="false">2026-11-27-mythos-mehr-protein</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Eiweißreiche Produkte füllen die Supermarktregale, von Müsli bis Kaffee. Forschende aus den USA haben für eine Übersichtsarbeit mehr als 350 Studien zu der Frage durchgesehen, wie sich weniger Eiweiß auf das Altern auswirkt. Bei Fliegen und Nagetieren lebten Tiere mit weniger Eiweiß im Futter länger, auch wenn sie gleich viele Kalorien bekamen. In ersten Versuchen mit Menschen nahmen Teilnehmende, die weniger Eiweiß aßen, an Gewicht und Körperfett ab und hatten bessere Nüchternblutzuckerwerte. Zugleich betonen die Autoren, dass Eiweiß für Muskeln und für aktive Menschen klar nützlich ist, und dass ältere Menschen mit Training Muskeln damit besser erhalten. Ihre Sorge gilt vor allem Menschen, die wenig Sport treiben und mehr Eiweiß essen, als sie brauchen.
-
-Warum das wichtig ist: Du musst nicht jedes Produkt mit Eiweiß-Aufschrift kaufen. Wer viel trainiert, ältere Menschen und Schwangere dürfen eher mehr brauchen. Wer sitzend lebt, braucht vermutlich weniger, als Werbung suggeriert.
-
-Vorbehalt: Es ist eine Übersichtsarbeit, kein neuer Versuch. Ein großer Teil der Belege stammt von Fliegen und Nagetieren, ob weniger Eiweiß Menschen länger leben lässt, ist offen. Andere Studien zeigen Vorteile höherer Eiweißmengen für Gewichtsverlust und Muskeln. Die offizielle US-Empfehlung wurde in diesem Jahr sogar erhöht.
-
-Quelle: Cell Press Blue via ScienceDaily – https://sciencedaily.com/releases/2026/08/260801042811.htm</description>
-  </item>
-  <item>
-   <title>Gesättigte Fette: Die Belege für Herzschäden sind uneinheitlicher als gedacht</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-mythos-gesaettigte-fette</link>
-   <guid isPermaLink="false">2026-11-27-mythos-gesaettigte-fette</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Seit Jahrzehnten raten Ernährungsempfehlungen, gesättigte Fette zu begrenzen, also die festen Fette in Butter, Käse, Sahne und Fleisch. Ein internationales Team hat nun nicht selbst Menschen untersucht, sondern 32 frühere Zusammenfassungen von Studien durchgesehen, die zwischen 2001 und 2025 erschienen sind. Darin ging es darum, ob wer mehr gesättigte Fette isst, häufiger Herzinfarkte, Schlaganfälle oder einen frühen Tod erleidet. In den meisten dieser Zusammenfassungen fand sich kein klarer Zusammenhang. Nur zwei sahen einen schädlichen Effekt, drei sogar einen günstigen, und zwar für Schlaganfälle in ostasiatischen Bevölkerungen. Auffällig war aber: Ersetzte man gesättigte Fette durch pflanzliche Öle mit mehrfach ungesättigten Fettsäuren, etwa Sonnenblumen- oder Rapsöl, sah es in Beobachtungsstudien und in gut gemachten kurzen Versuchen eher günstig fürs Herz aus.
-
-Warum das wichtig ist: Butter ist kein Gift, aber auch kein Gesundheitsmittel. Mehr als das einzelne Fett scheint zu zählen, wie dein Essen insgesamt aussieht und wodurch du Fett ersetzt. Pflanzenöle statt Butter sind nach heutiger Beleglage eine sichere Wahl.
-
-Vorbehalt: Es ist eine erzählende Zusammenfassung bereits vorhandener Studien, keine neue Untersuchung, und viele dieser Studien sind reine Beobachtung, die Ursache und Wirkung nicht trennen kann. Zwei Zusammenfassungen auf Basis von Versuchen sahen mehr Herzerkrankungen, aber keine höhere Sterblichkeit. Die Arbeit ändert die offiziellen Empfehlungen nicht, und hohe Cholesterinwerte im Blut bleiben ein anerkanntes Risiko.
-
-Quelle: Advances in Nutrition (Fachzeitschrift) – https://doi.org/10.1016/j.advnut.2026.100746</description>
-  </item>
-  <item>
-   <title>Computermodell könnte helfen, Kindern mit Hirntumor schonendere Bestrahlung zu ersparen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-kinderhirntumor-strahlendosis</link>
-   <guid isPermaLink="false">2026-11-27-kinderhirntumor-strahlendosis</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Kinder mit bestimmten Hirntumoren, etwa dem Medulloblastom, werden nach der Operation oft an Kopf und Rückenmark bestrahlt. Das hilft gegen den Krebs, kann aber das wachsende Gehirn schädigen. Forschende aus den USA haben ein Computermodell entwickelt, das aus den chemischen Markierungen am Erbgut des Tumors, der sogenannten DNA-Methylierung, vorhersagt, wie die Krankheit bei einem einzelnen Kind wahrscheinlich verläuft. Sie prüften es an mehreren großen Gruppen früher behandelter Kinder. Danach käme für mehr als die Hälfte der Kinder mit durchschnittlichem Risiko womöglich eine niedrigere Strahlendosis in Frage; in den Daten fand sich für die niedriger dosierte Gruppe kein deutlich schlechteres Überleben.
-
-Warum das wichtig ist: Es zeigt, wie Computermodelle künftig helfen könnten, Behandlungen genauer auf jedes Kind zuzuschneiden und Spätfolgen zu verringern. Für heutige Behandlungen ändert sich dadurch noch nichts.
-
-Vorbehalt: Die Pressemitteilung nennt keine genauen Zahlen zu den Kindern. Es ist eine Auswertung früherer Daten, keine Studie, in der Kinder tatsächlich niedriger bestrahlt wurden. Kein deutlicher Nachteil in den Daten heißt nicht, dass sicher kein Nachteil besteht. Zuerst braucht es klinische Studien.
-
-Quelle: Nature Genetics via EurekAlert (Dana-Farber) – https://www.eurekalert.org/news-releases/1150309</description>
   </item>
  </channel>
 </rss>

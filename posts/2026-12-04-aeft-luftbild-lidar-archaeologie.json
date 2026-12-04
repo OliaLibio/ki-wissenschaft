@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-02",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Shandong Sport University, Nishan World Center for Confucian Studies (China)",
+ "maturity": "study",
+ "source": {
+  "name": "Scientific Reports",
+  "url": "https://www.nature.com/articles/s41598-026-82915-7"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41598-026-82915-7",
+   "url": "https://doi.org/10.1038/s41598-026-82915-7"
+  }
+ ],
+ "de": {
+  "title": "Neue KI-Methode markiert archäologische Spuren in Luftbildern und Laserscans, auch wenn nur grobe Hinweise vorliegen",
+  "summary": "Alte Mauern, Gräben und Wege verraten sich aus der Luft manchmal durch Pflanzenwuchs, Bodenfärbung oder winzige Geländeunebenheiten. Damit ein Computerprogramm sie automatisch findet, muss man ihm normalerweise Bilder zeigen, in denen jemand jedes Pixel einzeln markiert hat. Das ist sehr aufwendig und selbst nur eine Deutung. Eine chinesische Forschungsgruppe hat deshalb ein Verfahren entwickelt, das mit groben Hinweisen auskommt: Etiketten für ganze Bilder, einzelne Punkte, ungefähre Rahmen oder spärliche Spuren. Es berechnet daraus eine Karte, wie wahrscheinlich an welcher Stelle Archäologisches liegt. An vier bekannten Datensätzen aus Kambodscha, Mexiko, den Niederlanden und England deckte sich die Karte zu 57 bis 67 Prozent mit den von Fachleuten eingezeichneten Strukturen. Zusätzlich zeigt sie, wie sicher sie sich ist, damit man Grabungen gezielter planen kann.",
+  "why": "Solche Verfahren könnten helfen, große bewaldete oder bewachsene Landschaften schneller nach Spuren abzusuchen. Gegraben wird am Ende aber weiter von Menschen.",
+  "caveat": "Die Autoren betonen selbst: Verglichen wurde nur mit den von Fachleuten gezeichneten Karten, nicht mit tatsächlichen Funden im Boden. Eine Übereinstimmung von 57 bis 67 Prozent heißt, dass vieles noch falsch oder unentdeckt bleibt. Und auch die Vergleichskarten sind menschliche Deutungen."
+ },
+ "en": {
+  "title": "New AI method marks archaeological traces in aerial photos and laser scans even when only rough hints exist",
+  "summary": "Ancient walls, ditches and paths sometimes betray themselves from the air through plant growth, soil colour or tiny bumps in the terrain. For a computer program to find them automatically, it normally has to be shown images in which someone has marked every pixel one by one. That is very laborious and is itself only an interpretation. A Chinese research group has therefore developed a method that gets by with rough hints: labels for whole images, single points, approximate boxes or sparse traces. From these it computes a map of how likely it is that something archaeological lies at each spot. On four known datasets from Cambodia, Mexico, the Netherlands and England, the map overlapped 57 to 67 percent with the structures drawn by experts. It also shows how sure it is, so that excavations can be planned more specifically.",
+  "why": "Such methods could help search large wooded or overgrown landscapes for traces faster. In the end, though, people still do the digging.",
+  "caveat": "The authors stress it themselves: the comparison was only with maps drawn by experts, not with actual finds in the ground. An overlap of 57 to 67 percent means much is still wrong or undiscovered. And the reference maps are also human interpretations."
+ },
+ "ru": {
+  "title": "Новый метод ИИ отмечает археологические следы на аэрофотоснимках и лазерных сканах, даже когда есть лишь грубые подсказки",
+  "summary": "Древние стены, рвы и дороги иногда выдают себя с воздуха по росту растений, цвету почвы или крошечным неровностям рельефа. Чтобы компьютерная программа находила их автоматически, ей обычно нужно показывать изображения, где кто-то отметил каждый пиксель отдельно. Это очень трудоёмко и само по себе лишь толкование. Поэтому китайская исследовательская группа разработала метод, обходящийся грубыми подсказками: метками для целых изображений, отдельными точками, приблизительными рамками или скудными следами. Из них он вычисляет карту вероятности того, что в данном месте есть что-то археологическое. На четырёх известных наборах данных из Камбоджи, Мексики, Нидерландов и Англии карта совпадала на 57–67 процентов со структурами, нарисованными экспертами. Она также показывает, насколько уверена, чтобы раскопки можно было планировать точнее.",
+  "why": "Такие методы могли бы помочь быстрее обследовать большие лесистые или заросшие местности. Но копать в итоге по-прежнему будут люди.",
+  "caveat": "Авторы сами подчёркивают: сравнивали только с картами, нарисованными экспертами, а не с реальными находками в земле. Совпадение 57–67 процентов означает, что многое остаётся неверным или необнаруженным. А эталонные карты тоже человеческие толкования."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-82915-7/MediaObjects/41598_2026_82915_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Scientific Reports",
+  "link": "https://www.nature.com/articles/s41598-026-82915-7"
+ },
+ "id": "2026-12-04-aeft-luftbild-lidar-archaeologie",
+ "date": "2026-12-04",
+ "category": "archaeologie"
+}

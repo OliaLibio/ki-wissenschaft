@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-03",
+ "countries": [
+  "NO"
+ ],
+ "institution": "Forschende (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2611.04734"
+ },
+ "more": [
+  {
+   "name": "arXiv 2611.04734",
+   "url": "https://arxiv.org/abs/2611.04734"
+  }
+ ],
+ "de": {
+  "title": "KI-Puzzlelöser setzt zerfetzte Wikinger-Stoffreste fast doppelt so gut zusammen, wenn man ihn mit Textilbildern nachtrainiert",
+  "summary": "Im Osebergschiff, einem Wikinger-Grab aus dem Jahr 834, fanden Archäologen hunderte stark zerfallene Stoffstücke. Sie wieder zusammenzusetzen ist wie ein Puzzle ohne Vorlage. Ein Forschungsteam hat geprüft, ob Programme, die Bilderpuzzle lösen können, dabei helfen. Dafür bauten sie eine Sammlung von 18.644 Bildern historischer Stoffe aus dem frei zugänglichen Bestand eines großen Museums in New York und testeten drei bekannte Puzzle-Programme. Ergebnis: Programme, die nur mit gewöhnlichen Bildern trainiert wurden, scheitern an Stoffen. Wurde das beste von ihnen mit Stoffbildern nachtrainiert, löste es 85,89 Prozent der Stoff-Puzzles. Bei 45 stark zerfallenen echten Oseberg-Stücken stieg die Trefferquote durch das Nachtrainieren von gut einem Viertel (26,67 Prozent) auf knapp zwei Drittel (64,44 Prozent).",
+  "why": "Zeigt, dass Computerverfahren Archäologen zeitraubende Puzzlearbeit erleichtern können, wenn sie auf das Material zugeschnitten werden. Ein fertig rekonstruierter Wikinger-Wandteppich ist es aber noch nicht.",
+  "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Nur 45 Fragmente wurden getestet, und bewertet wurde, ob die Anordnung stimmt, nicht, ob das Ergebnis das echte Original wiedergibt. Die Trainingsbilder zeigen Museumsstoffe, keine Wikingerzeit."
+ },
+ "en": {
+  "title": "AI puzzle solver assembles shredded Viking textile remains almost twice as well when retrained on textile images",
+  "summary": "In the Oseberg ship, a Viking burial from the year 834, archaeologists found hundreds of badly decayed pieces of cloth. Putting them back together is like a puzzle with no picture on the box. A research team tested whether programs that can solve picture puzzles can help. They built a collection of 18,644 images of historical textiles from the openly accessible holdings of a large museum in New York and tested three well-known puzzle programs. Result: programs trained only on ordinary images fail on textiles. When the best of them was retrained on textile images, it solved 85.89 percent of the textile puzzles. With 45 heavily decayed real Oseberg pieces, retraining raised the success rate from a little over a quarter (26.67 percent) to almost two thirds (64.44 percent).",
+  "why": "It shows that computer methods can ease archaeologists' time-consuming puzzle work if they are tailored to the material. It is not yet a finished reconstruction of a Viking tapestry, though.",
+  "caveat": "This is a preprint that other experts have not yet reviewed. Only 45 fragments were tested, and what was scored was whether the arrangement is correct, not whether the result matches the true original. The training images show museum textiles, not Viking-age ones."
+ },
+ "ru": {
+  "title": "ИИ-решатель пазлов собирает истлевшие остатки викингской ткани почти вдвое лучше, если дообучить его на изображениях тканей",
+  "summary": "В Осебергском корабле, погребении викингов 834 года, археологи нашли сотни сильно разрушенных кусков ткани. Собрать их заново — как пазл без картинки на коробке. Исследовательская группа проверила, помогут ли программы, умеющие решать пазлы по изображениям. Для этого они составили коллекцию из 18 644 изображений исторических тканей из свободно доступного собрания крупного музея в Нью-Йорке и проверили три известные программы. Итог: программы, обученные только на обычных изображениях, на тканях не справляются. Когда лучшую из них дообучили на изображениях тканей, она решила 85,89 процента пазлов с тканями. На 45 сильно разрушенных настоящих осебергских фрагментах дообучение подняло долю успеха с чуть больше четверти (26,67 процента) почти до двух третей (64,44 процента).",
+  "why": "Это показывает, что компьютерные методы могут облегчить археологам трудоёмкую работу с пазлами, если подогнать их под материал. Но готовой реконструкции викингского гобелена пока нет.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверяли. Протестировали только 45 фрагментов, и оценивали, верно ли расположение, а не совпадает ли результат с настоящим оригиналом. Обучающие изображения показывают музейные ткани, а не ткани эпохи викингов."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2029_b_2_oseberg_tekstilfunn.jpg/960px-2029_b_2_oseberg_tekstilfunn.jpg",
+  "kind": "photo",
+  "credit": "Foto: Eirik I. Johnsen / Kulturhistorisk museum, CC BY-SA 2.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:2029_b_2_oseberg_tekstilfunn.jpg"
+ },
+ "id": "2026-12-04-oseberg-textilien-puzzle-ki",
+ "date": "2026-12-04",
+ "category": "archaeologie"
+}

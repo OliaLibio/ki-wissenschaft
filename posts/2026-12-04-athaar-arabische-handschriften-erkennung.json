@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-05",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschende (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2611.08091"
+ },
+ "more": [
+  {
+   "name": "arXiv 2611.08091",
+   "url": "https://arxiv.org/abs/2611.08091"
+  }
+ ],
+ "de": {
+  "title": "Mittelalterliche arabische Wissenschaftshandschriften bleiben für Bild-Sprach-KI schwer lesbar",
+  "summary": "Im Mittelalter wurden auf Arabisch bedeutende wissenschaftliche Bücher geschrieben, viele davon liegen bis heute nur als Handschrift vor. Um sie schneller lesbar zu machen, sollen Computerprogramme sie abtippen. Das ist schwierig: Die Buchstaben sind verbunden, Zeichen über und unter den Buchstaben fehlen oder variieren, und es gibt kaum Trainingsmaterial. Ein Forschungsteam hat deshalb zuerst Regeln aufgestellt, wie solche Handschriften zu transkribieren sind, und danach eine erste Sammlung ATHAAR mit von Hand abgetippten Seiten angelegt. Sie enthält mehrere Abschriften desselben Textes, verschiedene Schreibstile und auch Zahlen. Mit modernen Programmen, die Bild und Sprache verbinden, testeten sie dann, wie gut diese von einer Schrift, einem Kapitel oder einem Buch auf ein anderes übertragen können. Die Programme taten sich mit den Besonderheiten dieser Texte erkennbar schwer.",
+  "why": "Ein ehrlicher Zwischenstand: Die Sammlung hilft künftigen Programmen, besser zu werden. Alte arabische Wissenschaftsbücher lassen sich heute trotzdem noch nicht zuverlässig automatisch lesen.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Zusammenfassung nennt keine Prozentzahlen, deshalb können wir nicht sagen, wie schlecht die Programme genau sind. Und die Sammlung ist noch klein im Vergleich zu den vielen erhaltenen Handschriften."
+ },
+ "en": {
+  "title": "Medieval Arabic science manuscripts remain hard to read for image-language AI",
+  "summary": "In the Middle Ages, important scientific books were written in Arabic, many of them surviving only as manuscripts to this day. To make them readable faster, computer programs are meant to transcribe them. That is difficult: the letters are joined, marks above and below the letters are missing or vary, and there is hardly any training material. A research team therefore first drew up rules for how to transcribe such manuscripts, and then created a first collection, ATHAAR, of hand-transcribed pages. It contains several copies of the same text, different writing styles and also numbers. With modern programs that link image and language, they then tested how well these can transfer from one script, chapter or book to another. The programs clearly struggled with the particularities of these texts.",
+  "why": "An honest interim report: the collection helps future programs get better. Old Arabic science books still cannot be read automatically in a reliable way today.",
+  "caveat": "It is a preprint that other experts have not yet reviewed. The summary gives no percentages, so we cannot say exactly how poor the programs are. And the collection is still small compared with the many surviving manuscripts."
+ },
+ "ru": {
+  "title": "Средневековые арабские научные рукописи по-прежнему трудно читаются ИИ, работающим с изображениями и языком",
+  "summary": "В Средние века на арабском писали важные научные книги, многие из которых сохранились до сих пор только в рукописях. Чтобы сделать их читаемыми быстрее, компьютерные программы должны их расшифровывать. Это трудно: буквы соединены, значки над буквами и под ними отсутствуют или различаются, а обучающего материала почти нет. Поэтому исследовательская группа сначала составила правила транскрибирования таких рукописей, а затем создала первую коллекцию ATHAAR из страниц, набранных вручную. В ней несколько списков одного и того же текста, разные стили письма и числа. Затем на современных программах, связывающих изображение и язык, проверили, насколько хорошо они переносятся с одного письма, главы или книги на другие. С особенностями этих текстов программы заметно справлялись с трудом.",
+  "why": "Честный промежуточный итог: коллекция поможет будущим программам стать лучше. Старые арабские научные книги пока всё равно нельзя надёжно читать автоматически.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверяли. В аннотации нет процентов, поэтому мы не можем точно сказать, насколько плохи программы. А коллекция пока мала по сравнению с множеством сохранившихся рукописей."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lunar_phases_al-Biruni.jpg/960px-Lunar_phases_al-Biruni.jpg",
+  "kind": "photo",
+  "credit": "Abbildung: Al-Biruni, gemeinfrei, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Lunar_phases_al-Biruni.jpg"
+ },
+ "id": "2026-12-04-athaar-arabische-handschriften-erkennung",
+ "date": "2026-12-04",
+ "category": "archaeologie"
+}
