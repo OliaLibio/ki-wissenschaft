@@ -1,0 +1,40 @@
+{
+ "published": "2026-10-15",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Preprint auf arXiv (Physik-Forschungsaufgaben)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2610.21767"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Agenten lösen Physikaufgaben ordentlich, bringen eine Untersuchung aber nur selten sauber zu Ende",
+  "summary": "Kann ein KI-Programm nicht nur Teilaufgaben lösen, sondern eine ganze physikalische Untersuchung selbstständig planen und mit belastbaren Belegen abschließen? Ein Forschungsteam stellte dafür 50 von Fachleuten geprüfte Aufgaben aus der Laserphysik zusammen. Das Programm bekam nur das Ziel und einige Rahmenbedingungen, musste die Untersuchung selbst entwerfen und eigene Belege erzeugen. Sieben führende Sprachmodelle wurden getestet, jedes dreimal. Bewertet wurde zum einen die Qualität einzelner Schritte, zum anderen, ob die Frage am Ende wirklich beantwortet war. Das beste Modell erreichte bei den einzelnen Schritten 6,29 von 10 Punkten, schaffte den vollständigen Abschluss aber nur in rund einem Drittel der Versuche. Selbst bei Versuchen mit sehr guten Einzelnoten fehlte in gut jedem dritten Fall der saubere Abschluss. Typische Fehler: selbst erzeugte Ergebnisse falsch gedeutet und Grenzen, bis zu denen die Physik überhaupt gilt, nicht geklärt.",
+  "why": "Eine KI kann viele richtige Einzelschritte machen und trotzdem am Ende eine Schlussfolgerung liefern, die nicht trägt. Für die Frage, wie weit KI Forschung allein erledigen kann, ist das Zu-Ende-Denken die eigentliche Hürde.",
+  "caveat": "Es sind nur 50 Aufgaben aus einem engen Teilgebiet der Physik, und der Vorabdruck ist noch nicht von anderen Fachleuten begutachtet. Wie die Bewertung genau abläuft, konnte ich nur aus der Zusammenfassung ablesen."
+ },
+ "en": {
+  "title": "AI agents solve physics tasks decently, but rarely finish an investigation cleanly",
+  "summary": "Can an AI program not only solve sub-tasks, but plan a whole physics investigation by itself and wrap it up with solid evidence? A research team put together 50 expert-checked tasks from laser physics. The program was given only the goal and some constraints, and had to design the investigation and produce its own evidence. Seven leading language models were tested, each three times. The team scored the quality of individual steps and whether the question was really answered in the end. The best model reached 6.29 out of 10 on individual steps, but achieved a full, well-supported conclusion in only about a third of its attempts. Even among attempts with very good step scores, a clean conclusion was missing in more than one case in three. Typical errors: misreading results the program had generated itself, and not clarifying the limits within which the physics applies.",
+  "why": "An AI can make many correct individual steps and still end with a conclusion that does not hold. For the question of how far AI can do research on its own, finishing the thought is the real hurdle.",
+  "caveat": "There are only 50 tasks from a narrow corner of physics, and the preprint has not yet been reviewed by other experts. I could read how the scoring works only from the summary."
+ },
+ "ru": {
+  "title": "ИИ-агенты неплохо решают задачи по физике, но редко доводят исследование до чистого конца",
+  "summary": "Может ли ИИ-программа не просто решать отдельные задачи, а сама спланировать целое физическое исследование и завершить его надёжными доказательствами? Исследователи собрали для этого 50 проверенных специалистами задач из лазерной физики. Программе давали только цель и некоторые условия, а исследование и доказательства она должна была создать сама. Проверили семь ведущих языковых моделей, каждую по три раза. Оценивали качество отдельных шагов и то, получен ли в итоге настоящий ответ на вопрос. Лучшая модель набрала по отдельным шагам 6,29 из 10, но полноценно закончила исследование лишь примерно в трети попыток. Даже среди попыток с очень хорошими оценками за шаги чистого завершения не было больше чем в каждом третьем случае. Типичные ошибки: неверное толкование собственных результатов и невыясненные границы, в которых физика вообще применима.",
+  "why": "ИИ может сделать много верных отдельных шагов и всё равно прийти к выводу, который не выдерживает проверки. Для вопроса, насколько ИИ способен вести исследования сам, главное препятствие — довести мысль до конца.",
+  "caveat": "Задач всего 50, и все из узкой области физики; препринт ещё не оценили другие специалисты. Как именно устроена оценка, я смог понять только из аннотации."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Laboratory_of_Dust_Plasma_Diagnostics.jpg/960px-Laboratory_of_Dust_Plasma_Diagnostics.jpg",
+  "kind": "photo",
+  "credit": "Foto: Stanislav Liubauskas, CC BY 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Dust_Plasma_Diagnostics.jpg"
+ },
+ "id": "2026-12-07-ki-agenten-physik-abschluss",
+ "date": "2026-12-07",
+ "category": "grenzen"
+}

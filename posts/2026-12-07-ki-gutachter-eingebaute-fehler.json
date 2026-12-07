@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-12",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Preprint auf arXiv (Astrophysik und maschinelles Lernen)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2611.17052"
+ },
+ "more": [],
+ "de": {
+  "title": "Wie gut finden KI-Gutachter versteckte Fehler? Je nach Programm um bis zu 50 Prozentpunkte unterschiedlich",
+  "summary": "Wenn KI-Programme Forschungsarbeiten prüfen sollen, wüsste man gern, wie viele Fehler sie wirklich entdecken. Ein Forschungsteam hat das getestet, indem es in 30 echte, frei zugängliche Fachartikel absichtlich Fehler einbaute: falsche Rechnungen, falsche Zahlen, falsche Literaturangaben und allgemeine Denkfehler, mal grob und mal unauffällig, insgesamt 357. Zwölf Prüfsysteme sollten sie finden, darunter einzelne Sprachmodelle, ein Programm mit Rechenwerkzeugen und mehrere öffentlich nutzbare KI-Gutachter. Am stärksten hing das Ergebnis von der Wahl des Sprachmodells ab: Bei gleicher Aufgabe lagen drei führende Modelle in der Trefferquote um rund 50 Prozentpunkte auseinander. Zusätzliche Werkzeuge halfen nur dort, wo sie dem Modell etwas gaben, das ihm fehlte, etwa Rechenprüfung. Bei den meisten Systemen waren falsche Alarme bei unveränderten Artikeln selten, aber sie kamen vor.",
+  "why": "„Eine KI hat die Arbeit geprüft“ sagt allein noch wenig. Entscheidend ist, welches Programm es war und ob jemand nachgemessen hat, wie viele Fehler es übersieht.",
+  "caveat": "Es sind nur 15 Artikel aus der Astrophysik und 15 aus dem maschinellen Lernen. Die Fehler wurden künstlich eingebaut und sind vielleicht nicht so wie echte. Der Vorabdruck ist noch nicht von Fachleuten begutachtet, und neuere Modellversionen können anders abschneiden."
+ },
+ "en": {
+  "title": "How well do AI reviewers find hidden errors? Up to 50 percentage points apart, depending on the program",
+  "summary": "When AI programs are asked to check research papers, we would like to know how many errors they really catch. A research team tested this by deliberately planting errors in 30 real, openly available papers: wrong calculations, wrong numbers, wrong references and general reasoning slips, some blatant and some subtle, 357 in total. Twelve checking systems were asked to find them, including single language models, a program with calculation tools and several publicly available AI reviewers. The result depended most on which language model was used: on the same task, three leading models differed in their hit rate by around 50 percentage points. Extra tools only helped where they gave the model something it lacked, such as checking maths. For most systems, false alarms on untouched papers were rare, but they did occur.",
+  "why": "“An AI checked the paper” says little by itself. What matters is which program it was and whether anyone measured how many errors it misses.",
+  "caveat": "There are only 15 papers from astrophysics and 15 from machine learning. The errors were planted artificially and may differ from real ones. The preprint has not yet been peer-reviewed, and newer model versions may perform differently."
+ },
+ "ru": {
+  "title": "Как ИИ-рецензенты находят спрятанные ошибки? Разница до 50 процентных пунктов в зависимости от программы",
+  "summary": "Если ИИ-программам поручают проверять научные статьи, хочется знать, сколько ошибок они реально замечают. Исследователи проверили это так: в 30 настоящих открытых статей они намеренно вставили ошибки — неверные расчёты, неверные числа, неверные ссылки на литературу и общие логические промахи, где-то грубые, где-то незаметные, всего 357. Двенадцать систем должны были их найти: отдельные языковые модели, программа со средствами для вычислений и несколько общедоступных ИИ-рецензентов. Сильнее всего результат зависел от выбора языковой модели: при одной и той же задаче три ведущие модели различались по доле найденных ошибок примерно на 50 процентных пунктов. Дополнительные инструменты помогали только там, где давали модели то, чего ей не хватало, например проверку математики. У большинства систем ложные тревоги на нетронутых статьях были редкими, но случались.",
+  "why": "Фраза «статью проверил ИИ» сама по себе мало что говорит. Важно, какая это была программа и измерил ли кто-нибудь, сколько ошибок она пропускает.",
+  "caveat": "Статей всего по 15 из астрофизики и из машинного обучения. Ошибки вставлены искусственно и могут отличаться от настоящих. Препринт ещё не прошёл рецензирование, а новые версии моделей могут работать иначе."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Passport_documents_desk_%28Unsplash%29.jpg/960px-Passport_documents_desk_%28Unsplash%29.jpg",
+  "kind": "photo",
+  "credit": "Foto: Alex Robert, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Passport_documents_desk_(Unsplash).jpg"
+ },
+ "id": "2026-12-07-ki-gutachter-eingebaute-fehler",
+ "date": "2026-12-07",
+ "category": "grenzen"
+}

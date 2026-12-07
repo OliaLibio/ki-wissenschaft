@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-23",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Preprint auf arXiv (ICLR-2027-Einreichungen als Testmaterial)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2611.30410"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Gutachter bewerten Arbeiten schlechter, wenn dabei steht, dass eine KI alles gemacht hat",
+  "summary": "Immer mehr Fachzeitschriften und Konferenzen lassen Forschungsarbeiten auch von KI-Programmen begutachten. Gleichzeitig müssen Autorinnen und Autoren oft angeben, wo sie selbst KI benutzt haben. Eine Forschungsgruppe wollte wissen, ob diese Angabe das Urteil der KI-Gutachter verändert. Dafür nahmen sie 150 eingereichte Arbeiten einer großen KI-Konferenz und tauschten nur einen einzigen Absatz aus: die Erklärung zur KI-Nutzung. Mal stand dort „keine KI benutzt“, mal „KI half beim Schreiben“ oder „beim Programmieren“, mal „ein KI-Forschungsagent hat die Experimente gemacht“ und mal „die KI ist die Autorin“. Sechs KI-Gutachter schrieben so über 23.000 Bewertungen. Ergebnis: Alle sechs gaben schlechtere Noten, wenn die Erklärung sagte, die KI habe die ganze Arbeit erledigt. Wenn die KI nur beim Schreiben oder Programmieren geholfen hatte, änderte sich nichts Messbares.",
+  "why": "Wo KI-Gutachter mitentscheiden, kann ein einzelner Satz im Text die Note beeinflussen, ohne dass sich an der Forschung irgendetwas ändert. Für Leserinnen heißt das: Wenn von „automatischer Begutachtung“ die Rede ist, lohnt die Frage, ob die Urteile wirklich nur von der Qualität abhängen.",
+  "caveat": "Es ist ein vorläufiger Vorabdruck, den noch niemand unabhängig geprüft hat. Die Erklärungen waren nachgebaut, nicht von echten Autoren geschrieben, und getestet wurden nur KI-Gutachter. Ob am Ende wirklich andere Arbeiten angenommen würden, hängt von weiteren Faktoren ab, die die Forschenden selbst offenlassen."
+ },
+ "en": {
+  "title": "AI reviewers rate papers lower when a note says an AI did all the work",
+  "summary": "More and more journals and conferences let AI programs help review research papers. At the same time, authors are often asked to state where they used AI themselves. A research group wanted to know whether that statement changes the verdict of AI reviewers. They took 150 papers submitted to a major AI conference and swapped out just one paragraph: the AI-use statement. Sometimes it said “no AI used”, sometimes “AI helped with writing” or “with coding”, sometimes “an AI research agent ran the experiments”, and sometimes “the AI is the author”. Six AI reviewers wrote more than 23,000 reviews this way. Result: all six gave lower scores when the statement said the AI had done the whole job. When AI had only helped with writing or coding, nothing measurable changed.",
+  "why": "Where AI reviewers have a say, a single sentence can sway the score without anything changing in the research itself. If you hear about “automated peer review”, it is worth asking whether verdicts really depend only on quality.",
+  "caveat": "This is an early preprint that nobody has independently checked yet. The statements were constructed, not written by real authors, and only AI reviewers were tested. Whether different papers would really be accepted depends on further factors that the researchers themselves leave open."
+ },
+ "ru": {
+  "title": "ИИ-рецензенты ставят работам оценки ниже, если в пометке сказано, что всё сделал ИИ",
+  "summary": "Всё чаще научные журналы и конференции поручают рецензирование статей и ИИ-программам. При этом авторов обычно просят указать, где они сами использовали ИИ. Группа исследователей захотела узнать, меняет ли такая пометка мнение ИИ-рецензентов. Они взяли 150 работ, поданных на крупную конференцию по ИИ, и заменили в них лишь один абзац — заявление об использовании ИИ. Где-то было написано «ИИ не использовался», где-то «ИИ помогал писать текст» или «программировать», где-то «ИИ-агент провёл эксперименты», а где-то «автор — сам ИИ». Шесть ИИ-рецензентов написали так более 23 000 отзывов. Результат: все шесть ставили более низкие оценки, когда в заявлении говорилось, что ИИ сделал всю работу. Если ИИ лишь помогал с текстом или кодом, заметной разницы не было.",
+  "why": "Там, где решают ИИ-рецензенты, одна фраза может повлиять на оценку, хотя сама наука не изменилась. Услышав про «автоматическое рецензирование», стоит спросить: зависят ли оценки действительно только от качества?",
+  "caveat": "Это ранний препринт, который ещё никто независимо не проверил. Заявления были составлены искусственно, а не написаны настоящими авторами, и тестировались только ИИ-рецензенты. Повлияет ли это на то, какие работы примут, зависит от других факторов, которые сами авторы оставляют открытыми."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Older_man_holds_a_crumpled_paper_while_reviewing_documents_at_a_desk.jpg/960px-Older_man_holds_a_crumpled_paper_while_reviewing_documents_at_a_desk.jpg",
+  "kind": "photo",
+  "credit": "Foto: Shixart1985, CC BY 2.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Older_man_holds_a_crumpled_paper_while_reviewing_documents_at_a_desk.jpg"
+ },
+ "id": "2026-12-07-ki-gutachter-ki-offenlegung",
+ "date": "2026-12-07",
+ "category": "grenzen"
+}
