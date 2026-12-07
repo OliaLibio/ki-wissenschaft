@@ -1,0 +1,50 @@
+{
+ "published": "2026-08-18",
+ "countries": [
+  "FI"
+ ],
+ "institution": "Universität Turku (Finnland)",
+ "maturity": "study",
+ "source": {
+  "name": "Occupational and Environmental Medicine (BMJ Group)",
+  "url": "https://doi.org/10.1136/oemed-2025-110766"
+ },
+ "more": [
+  {
+   "name": "EurekAlert, Pressemitteilung",
+   "url": "https://www.eurekalert.org/news-releases/1140139"
+  }
+ ],
+ "evidence": "cohort",
+ "verdict": "open",
+ "de": {
+  "title": "Neun Stunden Schlaf oder mehr: Wer über 50 so lange schläft, arbeitet im Schnitt kürzer",
+  "myth": "Je länger man schläft, desto gesünder und leistungsfähiger ist man.",
+  "summary": "Dass zu wenig Schlaf krank macht, ist bekannt. Aber ist sehr viel Schlaf automatisch gut? Forschende aus Finnland haben die Daten von rund 76.000 Menschen ausgewertet, die über viele Jahre befragt worden waren, und die Schlafdauer mit den späteren Arbeitsjahren verglichen. Sie haben die Menschen nur beobachtet und nichts verändert. Wer ab 50 regelmäßig neun Stunden oder länger schlief, kam bis zum Alter von 68 auf etwa neun Monate weniger Arbeitszeit als Menschen mit 7 bis 8,5 Stunden Schlaf, in der kleineren der beiden Gruppen sogar auf gut zweieinhalb Jahre weniger. Auch stark gestörter Schlaf hing mit rund acht Monaten kürzerer Berufstätigkeit zusammen.",
+  "why": "Viel Schlaf ist kein Gütesiegel. Wer dauerhaft neun Stunden und mehr braucht oder schlecht schläft, sollte das als mögliches Zeichen für eine Erkrankung oder Belastung ernst nehmen und ärztlich ansehen lassen, statt sich mit ‚Ich schlafe halt viel‘ zu beruhigen.",
+  "caveat": "Das ist nur ein Zusammenhang. Es ist gut möglich, dass Krankheiten oder seelische Belastung gleichzeitig zu langem Schlaf und zu früherem Berufsende führen, nicht der Schlaf selbst. Solche Faktoren wurden nicht vollständig erfasst, auch nicht Schichtarbeit. Die Schlafdauer beruhte auf Selbstauskunft."
+ },
+ "en": {
+  "title": "Nine hours of sleep or more: people over 50 who sleep this long work fewer years on average",
+  "myth": "The longer you sleep, the healthier and more capable you are.",
+  "summary": "We know that too little sleep makes people ill. But is a lot of sleep automatically good? Researchers in Finland analysed data from around 76,000 people who had been surveyed over many years and compared how long they slept with how many years they later worked. They only observed people and changed nothing. People who regularly slept nine hours or more from age 50 on worked about nine months less by age 68 than people sleeping 7 to 8.5 hours; in the smaller of the two groups the gap was a good two and a half years. Severely disturbed sleep was also linked to about eight months less working time.",
+  "why": "A lot of sleep is not a seal of quality. If you constantly need nine hours or more, or sleep badly, take it as a possible sign of illness or strain and have it checked, rather than reassuring yourself with 'I just sleep a lot'.",
+  "caveat": "This is only an association. It is quite possible that illness or mental strain causes both long sleep and an earlier end to working life, rather than the sleep itself. Such factors were not fully recorded, nor was shift work. Sleep duration was self-reported."
+ },
+ "ru": {
+  "title": "Девять часов сна и больше: кто после 50 лет столько спит, в среднем работает меньше",
+  "myth": "Чем дольше спишь, тем здоровее и работоспособнее.",
+  "summary": "Известно, что недосып вредит здоровью. Но хорошо ли, когда спишь очень много? Исследователи из Финляндии проанализировали данные примерно 76 000 человек, которых много лет опрашивали, и сопоставили продолжительность сна с тем, сколько лет они потом работали. Они только наблюдали и ничего не меняли. Тот, кто после 50 лет регулярно спал девять часов и больше, к 68 годам отработал примерно на девять месяцев меньше, чем люди, спавшие 7–8,5 часа; в меньшей из двух групп разрыв составил почти два с половиной года. Сильно нарушенный сон тоже был связан с примерно восемью месяцами меньшей трудовой жизни.",
+  "why": "Много сна — не знак качества. Если вам постоянно нужно девять часов и больше или вы плохо спите, воспринимайте это как возможный признак болезни или перегрузки и покажитесь врачу, а не успокаивайте себя словами «я просто люблю поспать».",
+  "caveat": "Это лишь связь. Вполне возможно, что болезнь или психическая нагрузка одновременно приводят и к долгому сну, и к раннему окончанию работы, а не сам сон. Такие факторы учтены не полностью, как и сменная работа. Продолжительность сна определяли по словам самих людей."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Human_sleeping_on_a_bed_with_a_dog.jpg/960px-Human_sleeping_on_a_bed_with_a_dog.jpg",
+  "kind": "photo",
+  "credit": "Foto: Edralis, CC BY-SA 3.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Human_sleeping_on_a_bed_with_a_dog.jpg"
+ },
+ "id": "2026-12-07-mythos-viel-schlaf-arbeitsleben",
+ "date": "2026-12-07",
+ "category": "mythen"
+}

@@ -1,0 +1,54 @@
+{
+ "published": "2026-11-09",
+ "countries": [
+  "AU"
+ ],
+ "institution": "University of Western Australia (Australien)",
+ "maturity": "clinical",
+ "source": {
+  "name": "Nature Medicine",
+  "url": "https://doi.org/10.1038/s41591-026-04752-5"
+ },
+ "more": [
+  {
+   "name": "Pressemitteilung University of Western Australia",
+   "url": "https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm"
+  }
+ ],
+ "evidence": "rct",
+ "verdict": "partly",
+ "de": {
+  "title": "Abnehmspritze und Muskeln: Krafttraining bremste den Muskelverlust, stoppte ihn aber nicht",
+  "myth": "Wer mit einer Abnehmspritze stark abnimmt, verliert zwangsläufig viel Muskelmasse, und Krafttraining ändert daran nichts.",
+  "summary": "Spritzen wie Tirzepatid helfen vielen Menschen mit starkem Übergewicht beim Abnehmen. Weil dabei nicht nur Fett, sondern auch Muskeln schwinden, stellt sich die Frage, ob man dagegen etwas tun kann. Forschende aus Australien haben 120 Menschen zwischen 50 und 70 Jahren 40 Wochen lang begleitet, die alle diese Spritze bekamen. Per Los wurde die Hälfte in eine Gruppe eingeteilt, die dreimal pro Woche Krafttraining machte; die andere Hälfte trainierte nicht. Beide Gruppen nahmen fast gleich viel ab, jeweils gut 22 Kilogramm. In der Trainingsgruppe ging aber etwa ein Viertel weniger Muskel- und sonstige Magermasse verloren, und ihre Kraft stieg um rund 10 Prozent, während sie bei den anderen um etwa 10 Prozent sank.",
+  "why": "Wer eine solche Spritze nimmt oder darüber nachdenkt, kann dem Muskelverlust mit regelmäßigem Krafttraining spürbar entgegenwirken, und das Training behindert das Abnehmen offenbar nicht. Das Ziel ist, mehr Fett und weniger Muskeln zu verlieren.",
+  "caveat": "Ganz verhindert hat das Training den Muskelverlust nicht, er war nur kleiner. Ob es dadurch seltener zu Stürzen oder Knochenbrüchen kommt, wurde nicht untersucht. Die Gruppe war klein, es gab keine Menschen mit Diabetes, und bei Herz-Kreislauf-Werten zeigte das Training keinen klaren Zusatznutzen. Der Hersteller lieferte das Medikament kostenlos, hatte aber laut den Forschenden keinen Einfluss auf die Studie."
+ },
+ "en": {
+  "title": "Weight-loss jabs and muscle: strength training slowed muscle loss but did not stop it",
+  "myth": "If you lose a lot of weight with a weight-loss injection, you inevitably lose a lot of muscle, and strength training makes no difference.",
+  "summary": "Injections such as tirzepatide help many people with severe overweight to lose weight. But they lose not only fat but also muscle, so the question is whether anything can be done about it. Researchers in Australia followed 120 people aged 50 to 70 for 40 weeks, all of whom received the injection. By lot, half were assigned to strength training three times a week; the other half did not train. Both groups lost almost the same amount, a little over 22 kilograms each. But the training group lost about a quarter less lean mass (muscle and other non-fat tissue), and their strength rose by about 10 percent, while it fell by about 10 percent in the others.",
+  "why": "If you take such an injection or are thinking about it, regular strength training can noticeably counter muscle loss, and it does not seem to get in the way of losing weight. The aim is to lose more fat and less muscle.",
+  "caveat": "Training did not prevent muscle loss completely; it only made it smaller. Whether this means fewer falls or fractures was not tested. The group was small, nobody had diabetes, and the training showed no clear extra benefit for heart and circulation measures. The manufacturer supplied the drug free of charge but, according to the researchers, had no say in the study."
+ },
+ "ru": {
+  "title": "Уколы для похудения и мышцы: силовые тренировки замедлили потерю мышц, но не остановили её",
+  "myth": "Кто сильно худеет на уколах для похудения, неизбежно теряет много мышц, а силовые тренировки ничего не меняют.",
+  "summary": "Уколы вроде тирзепатида помогают многим людям с сильным лишним весом худеть. Но уходит не только жир, но и мышцы, поэтому возникает вопрос, можно ли этому противодействовать. Исследователи из Австралии 40 недель наблюдали за 120 людьми в возрасте от 50 до 70 лет, все получали такой укол. По жребию половину отправили на силовые тренировки три раза в неделю, другая половина не тренировалась. Обе группы похудели почти одинаково, чуть больше чем на 22 килограмма. Но в группе с тренировками потеряно примерно на четверть меньше безжировой массы (мышц и другой ткани без жира), а сила выросла примерно на 10 процентов, тогда как у остальных упала примерно на 10 процентов.",
+  "why": "Если вы принимаете такой препарат или думаете об этом, регулярные силовые тренировки заметно сдерживают потерю мышц и, судя по всему, не мешают худеть. Цель — терять больше жира и меньше мышц.",
+  "caveat": "Полностью потерю мышц тренировки не предотвратили, она лишь стала меньше. Приводит ли это к меньшему числу падений и переломов, не проверяли. Группа была небольшой, диабета ни у кого не было, а для показателей сердца и сосудов явной дополнительной пользы не нашли. Производитель бесплатно поставил препарат, но, по словам исследователей, на исследование не влиял."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04752-5/MediaObjects/41591_2026_4752_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Medicine",
+  "link": "https://doi.org/10.1038/s41591-026-04752-5"
+ },
+ "id": "2026-12-07-mythos-abnehmspritze-muskeln",
+ "date": "2026-12-07",
+ "category": "mythen"
+}

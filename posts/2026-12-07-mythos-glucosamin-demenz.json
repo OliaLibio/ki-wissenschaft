@@ -1,0 +1,50 @@
+{
+ "published": "2026-06-09",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Florida (USA)",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Metabolism",
+  "url": "https://doi.org/10.1038/s42255-026-01538-4"
+ },
+ "more": [
+  {
+   "name": "ScienceDaily",
+   "url": "https://sciencedaily.com/releases/2026/09/260927033754.htm"
+  }
+ ],
+ "evidence": "cohort",
+ "verdict": "open",
+ "de": {
+  "title": "Glucosamin-Tabletten fürs Gelenk: Bei Gedächtnisschwäche möglicher Hinweis auf schnelleren Abbau, aber nicht bewiesen",
+  "myth": "Glucosamin ist ein harmloses Nahrungsergänzungsmittel für die Gelenke, das man bedenkenlos nehmen kann.",
+  "summary": "Glucosamin schlucken viele Menschen zur Gelenkpflege, ohne sich Gedanken über das Gehirn zu machen. Forschende aus den USA wollten wissen, ob es dort etwas bewirkt. Sie werteten Krankenakten von knapp 4.650 Menschen aus, die entweder an Demenz erkrankt waren oder eine leichte Gedächtnisschwäche hatten, und fanden bei etwa jedem Zwölften Hinweise auf Glucosamin-Einnahme. Von den Menschen mit leichter Gedächtnisschwäche entwickelten Glucosamin-Nutzer mit rund 25 Prozent höherer Wahrscheinlichkeit eine Demenz. Zusätzlich zeigten Mäuse unter Glucosamin schlechtere soziale Erinnerung, und im Gehirn von Alzheimer-Patienten fanden sich mehr Zuckeranhängsel an Eiweißen.",
+  "why": "Kein Grund zur Panik, aber auch kein Beleg für ‚völlig harmlos‘. Wer schon Gedächtnisprobleme hat und Glucosamin nimmt, kann das beim nächsten Arztbesuch ansprechen. Absetzen sollte man es nicht auf eigene Faust; die Forschenden raten nicht dazu.",
+  "caveat": "Das ist ein Zusammenhang aus Krankenakten, kein Beweis. Menschen, die Glucosamin nehmen, unterscheiden sich vielleicht in anderen Dingen, etwa Gelenkschmerzen oder Bewegungsmangel. Die Einnahme wurde nur in den Akten vermerkt, nicht gemessen. Die Ergebnisse sind vorläufig, und eine kontrollierte Studie am Menschen steht aus. Frühere Untersuchungen kamen zu unterschiedlichen Ergebnissen."
+ },
+ "en": {
+  "title": "Glucosamine joint pills: a possible hint of faster decline in people with memory problems, but not proven",
+  "myth": "Glucosamine is a harmless joint supplement that you can take without a second thought.",
+  "summary": "Many people take glucosamine for their joints without thinking about the brain. Researchers in the US wanted to know whether it does anything there. They analysed medical records of almost 4,650 people who either had dementia or mild memory impairment, and found that around one in twelve had used glucosamine. Among people with mild memory impairment, glucosamine users were about 25 percent more likely to go on to develop dementia. In addition, mice given glucosamine showed worse social memory, and the brains of Alzheimer's patients had more sugar tags attached to proteins.",
+  "why": "No reason to panic, but no proof of 'completely harmless' either. If you already have memory problems and take glucosamine, you can raise it at your next doctor's visit. You should not stop on your own; the researchers do not advise that.",
+  "caveat": "This is an association from medical records, not proof. People who take glucosamine may differ in other ways, such as joint pain or lack of exercise. Use was only noted in the records, not measured. The results are preliminary, and a controlled trial in people is still missing. Earlier studies reached mixed conclusions."
+ },
+ "ru": {
+  "title": "Глюкозамин для суставов: при проблемах с памятью возможный признак более быстрого ухудшения, но не доказано",
+  "myth": "Глюкозамин — безвредная добавка для суставов, которую можно принимать без раздумий.",
+  "summary": "Многие принимают глюкозамин для суставов и не думают о мозге. Исследователи из США хотели выяснить, влияет ли он на него. Они проанализировали медицинские карты почти 4650 человек с деменцией или лёгким нарушением памяти и нашли, что примерно каждый двенадцатый принимал глюкозамин. Среди людей с лёгким нарушением памяти у принимавших глюкозамин вероятность развития деменции была примерно на 25 процентов выше. Кроме того, у мышей, получавших глюкозамин, ухудшилась социальная память, а в мозге людей с болезнью Альцгеймера на белках оказалось больше «сахарных меток».",
+  "why": "Паниковать не стоит, но и «совершенно безвредно» это не доказано. Если у вас уже есть проблемы с памятью и вы принимаете глюкозамин, обсудите это с врачом. Самостоятельно бросать не нужно; исследователи этого не советуют.",
+  "caveat": "Это связь, найденная в медицинских картах, а не доказательство. Люди, принимающие глюкозамин, могут отличаться по другим признакам, например по болям в суставах или малоподвижности. Приём лишь отмечен в картах, не измерен. Результаты предварительные, контролируемого исследования на людях ещё нет. Прежние исследования дали разные результаты."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Glucosamine_1_p.jpg/960px-Glucosamine_1_p.jpg",
+  "kind": "photo",
+  "credit": "Foto: Annalisa.scafidi, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Glucosamine_1_p.jpg"
+ },
+ "id": "2026-12-07-mythos-glucosamin-demenz",
+ "date": "2026-12-07",
+ "category": "mythen"
+}
