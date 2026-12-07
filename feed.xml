@@ -6,6 +6,132 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>Wetter-KI lernt im Betrieb dazu, damit sie im sich wandelnden Klima nicht veraltet</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-wettermodell-anpassung-klimawandel</link>
+   <guid isPermaLink="false">2026-12-07-wettermodell-anpassung-klimawandel</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>KI-Wettermodelle lernen aus Wetterdaten der Vergangenheit. Aber das Klima verändert sich, und heutiges Wetter passt immer weniger zu dem, was das Modell kennt. Man könnte es regelmäßig komplett neu trainieren, das ist aber sehr aufwendig. Die Autorinnen und Autoren schlagen stattdessen vor, das Modell im laufenden Betrieb nur ein wenig nachzukorrigieren: Es merkt sich, wo es immer wieder danebenliegt, und gleicht das aus. Zum Test ließen sie ein großes bekanntes Wettermodell über 54 Jahre Wetterdaten laufen, ausgehend von den Daten der 1960er-Jahre. Je weiter sich das Wetter von früher entfernte, desto mehr half die Korrektur. Über alle getesteten Größen und Vorhersagezeiten bis drei Tage sank der durchschnittliche Fehler um etwa sieben Prozent gegenüber der besten verglichenen Anpassungsmethode.
+
+Warum das wichtig ist: Wetterdienste setzen zunehmend KI ein. Wenn sich solche Modelle billig an ein wärmeres Klima anpassen lassen, bleiben Vorhersagen länger verlässlich.
+
+Vorbehalt: Vorabdruck ohne Begutachtung. Getestet wurde nur ein einziges Modell, nur mit Vorhersagen bis drei Tage, und mit nachgestellten statt in der Zukunft erlebten Veränderungen. Sieben Prozent weniger Fehler sind ein Fortschritt, aber keine Wende.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.27605</description>
+  </item>
+  <item>
+   <title>KI verfolgt rund 100 Tierarten in Videos und zeichnet jedes Tier Bild für Bild nach</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-sa-fari-100-arten-video</link>
+   <guid isPermaLink="false">2026-12-07-sa-fari-100-arten-video</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wer wilde Tiere schützen will, muss wissen, wo sie sind und wie viele es gibt. Dafür werden riesige Mengen Videos aufgenommen, die kaum jemand ansehen kann. Ein Team der Universität Bristol hat gemeinsam mit einer Naturschutz-Organisation ein System gebaut, das Tiere im Video erkennt, benennt und von Bild zu Bild verfolgt. Dabei umrandet es jedes Tier genau, wie mit einem Stift. Als Lernmaterial dient eine frei herunterladbare Sammlung von mehr als 11.000 Wildtier-Videos mit rund 100 Arten. Die Arbeit wurde auf einer großen Fachtagung für Computersehen vorgestellt.
+
+Warum das wichtig ist: Solche Werkzeuge könnten künftig helfen, Tierbestände aus Kamera- und Drohnenvideos schneller auszuzählen. Weil die Daten frei verfügbar sind, können auch andere Gruppen darauf aufbauen.
+
+Vorbehalt: In der Pressemitteilung stehen keine Trefferquoten, wie zuverlässig das System ist, bleibt also offen. Es handelt sich um einen Fachtagungsbeitrag und um eine Grundlage für weitere Forschung, nicht um ein fertiges Naturschutz-Werkzeug.
+
+Quelle: University of Bristol – https://www.bristol.ac.uk/news/2026/june/how-bristol-researchers-are-using-visual-ai-to-improve-wildlife-conservation.html</description>
+  </item>
+  <item>
+   <title>KI macht grobe Klimarechnungen scharf genug, um Hitzewellen in Paris zu zeigen, die es noch nie gab</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-paris-hitzewellen-downscaling</link>
+   <guid isPermaLink="false">2026-12-07-paris-hitzewellen-downscaling</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Klimamodelle rechnen oft mit sehr groben Karten, auf denen eine ganze Großstadt nur ein Kästchen ist. Feinere Rechnungen würden die Computer für Jahrzehnte beschäftigen. Besonders schwer ist das bei Hitzewellen, wie es sie noch nie gab: Solche Fälle sind selten, man müsste also sehr viele Simulationen laufen lassen, um sie zu erwischen. Ein Forschungsteam hat deshalb eine KI trainiert, die aus groben Rechnungen feine Wetterbilder erzeugt. Zuerst zeigten sie, dass die von der KI erzeugten Hitzewellen über Paris physikalisch plausibel aussehen. Dann nutzten sie die KI, um besonders extreme Fälle aus groben Klimarechnungen nachträglich zu verfeinern. So lassen sich auch seltene Extremereignisse mit Stadtdetails betrachten.
+
+Warum das wichtig ist: Wie heiß es in einer Stadt im schlimmsten Fall werden kann, ist wichtig für Krankenhäuser, Stromnetze und Stadtplanung. Solche Verfahren könnten künftig helfen, sich auf Hitze vorzubereiten, die es bisher nicht gab.
+
+Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Gezeigt wurde es nur für Hitzewellen über Paris. Ob die KI wirklich Hitze erzeugt, die kein Modell je gesehen hat, lässt sich schwer überprüfen, und im Kurztext der Studie stehen keine Genauigkeitszahlen.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.15284</description>
+  </item>
+  <item>
+   <title>KI-Gutachter bewerten Arbeiten schlechter, wenn dabei steht, dass eine KI alles gemacht hat</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-ki-gutachter-ki-offenlegung</link>
+   <guid isPermaLink="false">2026-12-07-ki-gutachter-ki-offenlegung</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Immer mehr Fachzeitschriften und Konferenzen lassen Forschungsarbeiten auch von KI-Programmen begutachten. Gleichzeitig müssen Autorinnen und Autoren oft angeben, wo sie selbst KI benutzt haben. Eine Forschungsgruppe wollte wissen, ob diese Angabe das Urteil der KI-Gutachter verändert. Dafür nahmen sie 150 eingereichte Arbeiten einer großen KI-Konferenz und tauschten nur einen einzigen Absatz aus: die Erklärung zur KI-Nutzung. Mal stand dort „keine KI benutzt“, mal „KI half beim Schreiben“ oder „beim Programmieren“, mal „ein KI-Forschungsagent hat die Experimente gemacht“ und mal „die KI ist die Autorin“. Sechs KI-Gutachter schrieben so über 23.000 Bewertungen. Ergebnis: Alle sechs gaben schlechtere Noten, wenn die Erklärung sagte, die KI habe die ganze Arbeit erledigt. Wenn die KI nur beim Schreiben oder Programmieren geholfen hatte, änderte sich nichts Messbares.
+
+Warum das wichtig ist: Wo KI-Gutachter mitentscheiden, kann ein einzelner Satz im Text die Note beeinflussen, ohne dass sich an der Forschung irgendetwas ändert. Für Leserinnen heißt das: Wenn von „automatischer Begutachtung“ die Rede ist, lohnt die Frage, ob die Urteile wirklich nur von der Qualität abhängen.
+
+Vorbehalt: Es ist ein vorläufiger Vorabdruck, den noch niemand unabhängig geprüft hat. Die Erklärungen waren nachgebaut, nicht von echten Autoren geschrieben, und getestet wurden nur KI-Gutachter. Ob am Ende wirklich andere Arbeiten angenommen würden, hängt von weiteren Faktoren ab, die die Forschenden selbst offenlassen.
+
+Quelle: arXiv – https://arxiv.org/abs/2611.30410</description>
+  </item>
+  <item>
+   <title>Wie gut finden KI-Gutachter versteckte Fehler? Je nach Programm um bis zu 50 Prozentpunkte unterschiedlich</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-ki-gutachter-eingebaute-fehler</link>
+   <guid isPermaLink="false">2026-12-07-ki-gutachter-eingebaute-fehler</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Wenn KI-Programme Forschungsarbeiten prüfen sollen, wüsste man gern, wie viele Fehler sie wirklich entdecken. Ein Forschungsteam hat das getestet, indem es in 30 echte, frei zugängliche Fachartikel absichtlich Fehler einbaute: falsche Rechnungen, falsche Zahlen, falsche Literaturangaben und allgemeine Denkfehler, mal grob und mal unauffällig, insgesamt 357. Zwölf Prüfsysteme sollten sie finden, darunter einzelne Sprachmodelle, ein Programm mit Rechenwerkzeugen und mehrere öffentlich nutzbare KI-Gutachter. Am stärksten hing das Ergebnis von der Wahl des Sprachmodells ab: Bei gleicher Aufgabe lagen drei führende Modelle in der Trefferquote um rund 50 Prozentpunkte auseinander. Zusätzliche Werkzeuge halfen nur dort, wo sie dem Modell etwas gaben, das ihm fehlte, etwa Rechenprüfung. Bei den meisten Systemen waren falsche Alarme bei unveränderten Artikeln selten, aber sie kamen vor.
+
+Warum das wichtig ist: „Eine KI hat die Arbeit geprüft“ sagt allein noch wenig. Entscheidend ist, welches Programm es war und ob jemand nachgemessen hat, wie viele Fehler es übersieht.
+
+Vorbehalt: Es sind nur 15 Artikel aus der Astrophysik und 15 aus dem maschinellen Lernen. Die Fehler wurden künstlich eingebaut und sind vielleicht nicht so wie echte. Der Vorabdruck ist noch nicht von Fachleuten begutachtet, und neuere Modellversionen können anders abschneiden.
+
+Quelle: arXiv – https://arxiv.org/abs/2611.17052</description>
+  </item>
+  <item>
+   <title>KI-Agenten lösen Physikaufgaben ordentlich, bringen eine Untersuchung aber nur selten sauber zu Ende</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-ki-agenten-physik-abschluss</link>
+   <guid isPermaLink="false">2026-12-07-ki-agenten-physik-abschluss</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Kann ein KI-Programm nicht nur Teilaufgaben lösen, sondern eine ganze physikalische Untersuchung selbstständig planen und mit belastbaren Belegen abschließen? Ein Forschungsteam stellte dafür 50 von Fachleuten geprüfte Aufgaben aus der Laserphysik zusammen. Das Programm bekam nur das Ziel und einige Rahmenbedingungen, musste die Untersuchung selbst entwerfen und eigene Belege erzeugen. Sieben führende Sprachmodelle wurden getestet, jedes dreimal. Bewertet wurde zum einen die Qualität einzelner Schritte, zum anderen, ob die Frage am Ende wirklich beantwortet war. Das beste Modell erreichte bei den einzelnen Schritten 6,29 von 10 Punkten, schaffte den vollständigen Abschluss aber nur in rund einem Drittel der Versuche. Selbst bei Versuchen mit sehr guten Einzelnoten fehlte in gut jedem dritten Fall der saubere Abschluss. Typische Fehler: selbst erzeugte Ergebnisse falsch gedeutet und Grenzen, bis zu denen die Physik überhaupt gilt, nicht geklärt.
+
+Warum das wichtig ist: Eine KI kann viele richtige Einzelschritte machen und trotzdem am Ende eine Schlussfolgerung liefern, die nicht trägt. Für die Frage, wie weit KI Forschung allein erledigen kann, ist das Zu-Ende-Denken die eigentliche Hürde.
+
+Vorbehalt: Es sind nur 50 Aufgaben aus einem engen Teilgebiet der Physik, und der Vorabdruck ist noch nicht von anderen Fachleuten begutachtet. Wie die Bewertung genau abläuft, konnte ich nur aus der Zusammenfassung ablesen.
+
+Quelle: arXiv – https://arxiv.org/abs/2610.21767</description>
+  </item>
+  <item>
+   <title>Aborigine-Ranger lassen KI ihre Kamerafallen-Fotos vorsortieren: Aus sechs Monaten Arbeit wurden zwei</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-indigene-ranger-kamerafallen-ki</link>
+   <guid isPermaLink="false">2026-12-07-indigene-ranger-kamerafallen-ki</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Im Warddeken-Schutzgebiet im Norden Australiens betreuen Rangerinnen und Ranger der dortigen Aborigine-Gemeinschaften ein Tierbeobachtungs-Programm. Sie stellen Kameras auf, die sich bei Bewegung einschalten, und bekommen dabei Hunderttausende Fotos. Früher musste jedes Bild von Hand angesehen werden. Nach Absprache mit der Gemeinschaft setzte das Team eine frei verfügbare KI ein, die erkennt, auf welchen Bildern überhaupt ein Tier zu sehen ist. Von gut 925.000 Bildern blieben so nur rund 172.000 zur Prüfung übrig, etwa vier Fünftel weniger. Die Auswertung dauerte statt sechs nur noch zwei Monate. Die gewonnene Zeit steckten die Ranger in das Bestimmen der Arten, in die Dokumentation ihrer Sprache und in Berichte und Workshops.
+
+Warum das wichtig ist: Die Studie zeigt, dass KI im Naturschutz nicht nur Zeit spart, sondern auch so eingesetzt werden kann, dass die Menschen vor Ort die Kontrolle über ihre Daten behalten.
+
+Vorbehalt: Es handelt sich um das Beispiel eines einzigen Programms, und die Veröffentlichung ist vor allem ein Erfahrungsbericht. Die Zahlen stammen aus der Pressemitteilung der Universität; die Fachzeitschrift selbst konnte ich nicht einsehen. Menschen müssen die Ergebnisse weiterhin prüfen.
+
+Quelle: Charles Darwin University – https://www.cdu.edu.au/cdu-uni-news/all-editions/2026-10/rangers-reimagine-ai-wildlife-monitoring</description>
+  </item>
+  <item>
+   <title>KI-Nachbau eines Superrechner-Klimamodells ist über 300-mal billiger und trifft Extremregen gut, bei Wirbelstürmen nur grob</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-hiro-ace-extremwetter-emulator</link>
+   <guid isPermaLink="false">2026-12-07-hiro-ace-extremwetter-emulator</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Um zu verstehen, wie stark Wirbelstürme und Starkregen werden können, rechnet man Modelle mit sehr feinen Karten von drei Kilometern. Das kostet riesige Rechenzeit, deshalb gibt es kaum viele Läufe. Ein Team hat nun eine KI gebaut, die dieses Modell nachahmt. Sie rechnet zuerst grob und verfeinert das Ergebnis dann in einem zweiten Schritt auf drei Kilometer. Sie ist mehr als 300-mal billiger als das Vorbild. Besonders achteten die Forschenden darauf, dass auch die seltenen, heftigen Fälle stimmen. Bei Regen und Wind passt die KI sehr gut zum Vorbild, selbst bei extrem seltenen Ereignissen. Bei der Stärke von Wirbelstürmen stimmt sie nur grob.
+
+Warum das wichtig ist: Mit solchen billigen Nachbauten lassen sich sehr viele Sturm-Szenarien durchspielen. Das kann helfen, Risiken von Extremwetter besser einzuschätzen.
+
+Vorbehalt: Vorabdruck ohne Begutachtung. Verglichen wird mit dem Vorbild-Modell, nicht mit echten Messungen: Fehler des Vorbilds erbt die KI. Bei Wirbelstürmen, also gerade dem Fall, der interessiert, gelingt der Nachbau nur grob.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2610.17693</description>
+  </item>
+  <item>
+   <title>Belugawale auf Drohnenfotos zählen: KI lernt mit fünf- bis zehnmal weniger von Hand markierten Bildern</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-beluga-drohnenbilder-wenig-labels</link>
+   <guid isPermaLink="false">2026-12-07-beluga-drohnenbilder-wenig-labels</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Um zu wissen, wie es Belugawalen in der Arktis geht, fotografieren Forschende sie aus der Luft. Doch jemand muss auf Tausenden Bildern jedes Tier von Hand einzeichnen und angeben, ob es ein Erwachsener oder ein Kalb ist, damit eine KI daraus lernen kann. Das kostet viel Zeit. Ein Team aus den USA und Kanada hat deshalb getestet, ob die KI auch mit sehr wenigen markierten Bildern auskommt, wenn sie zusätzlich viele unmarkierte Bilder ansehen darf. Grundlage waren 7.655 Drohnenfotos von Belugas. Es zeigte sich: Mit nur 34 markierten Bildern, das ist rund ein Prozent, fand das beste Verfahren etwa ein Fünftel besser Wale als das beste klassische Verfahren. Bei Kälbern war der Vorsprung noch größer. Für ähnliche Ergebnisse brauchte man ungefähr fünf- bis zehnmal weniger von Hand markierte Bilder.
+
+Warum das wichtig ist: Wale zu zählen und Mütter mit Kälbern zu erkennen, zeigt, ob eine Population wächst oder schrumpft. Wenn Forschende dafür weniger Zeit mit Markieren verbringen, bleibt mehr für den Schutz der Tiere.
+
+Vorbehalt: Alles beruht auf einem einzigen Bildbestand. Die Einsparung an Zeit und Geld ist nur eine Erwartung und wurde nicht gemessen. Ob das auch bei anderen Tieren, Lichtverhältnissen und Gewässern klappt, ist offen.
+
+Quelle: EurekAlert / Florida Atlantic University – https://www.eurekalert.org/news-releases/1152511</description>
+  </item>
+  <item>
    <title>KI rechnet Taifun-Wind in Küstennähe auf 90 Meter genau aus, mit etwa einem Achtel des Fehlers der reinen Physik-Rechnung</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-terrawind-taifun-boeen-gelaende</link>
    <guid isPermaLink="false">2026-12-04-terrawind-taifun-boeen-gelaende</guid>
@@ -718,132 +844,6 @@ Warum das wichtig ist: Die Studie zeigt, wie sich aus bekannten Funden ein Bild 
 Vorbehalt: Das Modell kennt nur Orte, die schon gefunden wurden. Wo Forschende bisher viel gesucht haben, sieht es deshalb mehr Fundstätten, und Festungen sind besser bekannt als Siedlungen. Auch hat sich die Landschaft seit damals verändert. Die Autoren nennen all das selbst als Grenzen. Das Ergebnis sind Wahrscheinlichkeiten für Suchgebiete, keine bewiesenen neuen Funde.
 
 Quelle: Scientific Reports – https://doi.org/10.1038/s41598-026-63767-7</description>
-  </item>
-  <item>
-   <title>Gebärmutterhalskrebs-Vorsorge: KI-gestützter Abstrich plus HPV-Test findet am meisten, mit wenigen unnötigen Überweisungen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-gebaermutterhals-abstrich-ki-wuhan</link>
-   <guid isPermaLink="false">2026-11-30-gebaermutterhals-abstrich-ki-wuhan</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Zur Vorsorge gegen Gebärmutterhalskrebs gibt es zwei Wege. Beim Abstrich wird untersucht, ob Zellen des Gebärmutterhalses auffällig aussehen, und neuerdings übernimmt eine KI einen Teil dieser Arbeit. Beim HPV-Test sucht man nach Viren, die den Krebs auslösen können. In der chinesischen Stadt Wuhan wurden gut 284.000 Frauen mit beiden Verfahren untersucht. Die Forschenden verglichen dann neun Kombinationen und fragten, wie viele echte Krebsvorstufen jede findet und wie viele Frauen sie zur Spiegelung des Gebärmutterhalses überweist. Der KI-Abstrich allein fand etwa 84 von 100 Vorstufen, der HPV-Test allein etwa 95. Beide zusammen erreichten gut 96 von 100, bei einer Überweisungsquote von knapp vier von 100 Frauen. Das ist deutlich weniger als beim HPV-Test allein, der gut neun von 100 Frauen weiterschickte.
-
-Warum das wichtig ist: Wo es zu wenige geschulte Fachleute für Abstriche gibt, könnte KI helfen, ohne dass dafür mehr Frauen unnötig zur Nachuntersuchung müssen. Wer zur Vorsorge geht, sollte sich davon nicht abhalten lassen, denn der Test selbst bleibt wichtig.
-
-Vorbehalt: Die Frauen wurden nicht über Jahre begleitet, und nicht alle bekamen eine Gewebeprobe; die Forschenden mussten das statistisch ausgleichen. Die Daten stammen aus einer einzigen chinesischen Stadt, und ob sich das auf andere Länder übertragen lässt, ist offen.
-
-Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-78739-8</description>
-  </item>
-  <item>
-   <title>Computer vergleicht die Form von 243 japanischen Riesenkrügen und zeigt: Sie wurden im Lauf der Zeit immer einheitlicher</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-edo-kruege-formen-ki</link>
-   <guid isPermaLink="false">2026-11-30-edo-kruege-formen-ki</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>In Japan wurden in der Edo-Zeit, also zwischen 1603 und 1868, große Steinzeugkrüge hergestellt. Man bewahrte darin Wasser, Sojasoße und sogar Dünger auf, manche dienten aber auch als Gefäße für Bestattungen. Bisher vermutete man nur, dass diese Krüge mit der Zeit immer gleichförmiger wurden, etwa weil die Töpfereien größer wurden und mehr Menschen und Händler beliefern mussten. Ein Forscher aus Japan wollte das erstmals nachmessen. Er nahm die Umrisse von 243 Krügen aus Töpferei- und Grabfundstellen im Südwesten des Landes und ließ den Computer die Form jedes Umrisses in Zahlen fassen. Ein lernendes Programm, das aus Beispielen Muster erkennt (ein sogenannter Random Forest), sortierte die Krüge anschließend in Zeitabschnitte, auch solche, deren Alter nicht sicher bekannt war. Das Ergebnis: Krüge aus dem frühen 17. Jahrhundert sahen noch sehr verschieden aus, im 18. Jahrhundert wurden sie deutlich einheitlicher. Außerdem unterschieden sich Krüge aus Töpfereien von denen aus Gräbern: Die aus den Töpfereien hatten breite Schultern und einen ausgestellten Rand, die aus den Gräbern waren höher, schmaler und geschlossener.
-
-Warum das wichtig ist: Alltagsgegenstände wie Vorratskrüge erzählen oft mehr über das Leben früherer Menschen als Prunkstücke. Die Studie zeigt, dass sich solche Veränderungen nicht nur erahnen, sondern messen lassen, und dass ein Computer dabei helfen kann, undatierte Scherben und Gefäße grob einzuordnen.
-
-Vorbehalt: Es sind nur Krüge aus zwei Regionen im Südwesten Japans, und der Autor nennt seine Arbeit selbst eine erste, erkundende Studie. Die Verbindung zu großen historischen Ereignissen, etwa dem damaligen Handelsverbot Chinas für Schiffe, ist eine Deutung, kein Beweis. In der Pressemitteilung steht nicht, wie oft das Programm die Zeitabschnitte richtig getroffen hat.
-
-Quelle: Open Archaeology – https://doi.org/10.1515/opar-2025-0083</description>
-  </item>
-  <item>
-   <title>Neues KI-Verfahren rechnet Kohlenstoff im Boden mehr als 50-mal schneller aus als bisherige Methoden</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-bodenkohlenstoff-binn</link>
-   <guid isPermaLink="false">2026-11-30-bodenkohlenstoff-binn</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Im Boden steckt etwa drei Viertel des Kohlenstoffs, der an Land gespeichert ist, und wie schnell Pflanzenreste dort zersetzt werden, entscheidet mit, wie viel davon als Klimagas entweicht. Wie schnell das geht, kann man aber nicht direkt messen, sondern muss es aus Bodenproben und Umweltdaten rückwärts errechnen. Das ist bisher sehr rechenaufwendig. Forschende aus den USA haben ein Programm gebaut, das Wissen über die Abläufe im Boden fest einbaut und zugleich wie eine KI aus Daten lernt. Sie testeten es an fast 26.000 Bodenprofilen aus den gesamten USA. Die Werte, die das Programm für sechs Teilabläufe, etwa den Abbau von Pflanzenresten, herausfand, stimmten gut mit denen einer bewährten, aber viel langsameren Methode überein. Dabei war es mehr als 50-mal schneller.
-
-Warum das wichtig ist: Boden ist ein riesiger Kohlenstoffspeicher, und vielerorts wird überlegt, ihn durch andere Landwirtschaft noch zu vergrößern. Dafür muss man verstehen, was im Boden vor sich geht. Ein schnelleres Werkzeug erlaubt, mehr Szenarien durchzuspielen und Landkarten genauer zu machen.
-
-Vorbehalt: Die Forschenden sprechen selbst von einem ersten Machbarkeitsnachweis. Genauer als die bisherigen Methoden ist das Programm nicht, sondern nur schneller. Getestet wurde es nur mit Daten aus den USA, und ob es wie erhofft auch für andere Abläufe wie Bodenatmung oder Waldwachstum taugt, ist noch nicht gezeigt. Die Zahlen stammen aus der Studie und der Pressemeldung von Phys.org.
-
-Quelle: Geoscientific Model Development via Phys.org – https://phys.org/news/2026-07-soil-carbon-effectively-efficient-ai.html</description>
-  </item>
-  <item>
-   <title>KI zählt Antilopen auf Flugzeugfotos und macht rund ein Fünftel weniger Zählfehler als ein gängiges Vergleichsprogramm</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-antilopen-luftzaehlung</link>
-   <guid isPermaLink="false">2026-11-30-antilopen-luftzaehlung</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Große Tierherden in Afrika werden oft aus kleinen Flugzeugen gezählt. Ein Mensch schaut aus dem Fenster, ein weiterer fotografiert, und später muss jemand auf Tausenden Bildern Tiere zählen. Das ist mühsam und fehleranfällig, auch weil sich aufeinanderfolgende Fotos überlappen und dieselben Tiere zweimal auftauchen. Ein internationales Team hat deshalb ein System aus drei Teilen gebaut. Der erste erkennt die Stäbe an den Flugzeugstreben, die den Streifen markieren, in dem gezählt wird. Der zweite findet heraus, welche Bildteile sich überlappen, und zwar ohne GPS-Daten. Der dritte erkennt und zählt die Tiere. Getestet wurde das System mit Flugzeugfotos von vier Antilopenarten aus dem Gebiet der großen Nil-Wanderung im Südsudan. Verglichen mit einem verbreiteten Erkennungsprogramm für Bilder (YOLO11) lag der durchschnittliche Zählfehler um etwa 21 Prozent niedriger.
-
-Warum das wichtig ist: Viele Schutzgebiete brauchen verlässliche Tierzahlen, haben aber wenig Personal. Wenn KI die Bildauswertung übernimmt, kann dieselbe Zählung schneller und einheitlicher ausgewertet werden.
-
-Vorbehalt: Das ist ein Vorabdruck ohne unabhängige Begutachtung. Getestet wurden nur vier Arten in einem einzigen Gebiet und nur gegen ein einziges Vergleichsprogramm. Wie gut das System in Wäldern, bei anderen Tieren oder anderer Kamera-Technik funktioniert, zeigt die Arbeit nicht.
-
-Quelle: arXiv – https://arxiv.org/abs/2610.17067</description>
-  </item>
-  <item>
-   <title>Unabhängiger Test: Googles KI-Wirbelsturmmodell schlägt das US-Modell, unterschätzt aber die stärksten Stürme</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-albany-hurrikan-test</link>
-   <guid isPermaLink="false">2026-11-30-albany-hurrikan-test</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wenn ein Unternehmen sagt, sein Wettermodell sei besonders gut, will man wissen, ob andere das bestätigen. Forschende einer US-Universität haben deshalb Googles KI-Modell für Wirbelstürme selbst überprüft. Sie verglichen seine Vorhersagen mit dem, was in 385 Stürmen weltweit zwischen Juni 2022 und Mai 2026 wirklich passierte, und stellten sie neben die offiziellen Vorhersagen der Wetterdienste und andere gängige Programme. Ergebnis: Bei der Sturmstärke war die KI für jede Vorhersage von einem bis zu fünf Tagen im Voraus genauer als das beste Computermodell der US-Wetterbehörde. Ab dem zweiten Tag war sie so gut wie die menschlichen Vorhersagenden. Auch bei plötzlichen, starken Verstärkungen eines Sturms gab sie weniger Fehlalarme als ein führendes Spezialwerkzeug.
-
-Warum das wichtig ist: Stürme werden schon heute auch mit KI vorhergesagt, und es ist wichtig, dass unabhängige Fachleute prüfen, wie gut das wirklich klappt. Für Menschen in Sturmgebieten zählt vor allem, dass Warnungen früh und verlässlich kommen.
-
-Vorbehalt: Die KI unterschätzt die Höchststärke von Stürmen, und zwar umso mehr, je weiter die Vorhersage in die Zukunft reicht. Gerade die gefährlichsten Stürme erwischt sie also nicht gut. Im östlichen Nordpazifik vor der amerikanischen Westküste war sie am schwächsten, im Nordatlantik am besten. Ihre Spannbreite möglicher Verläufe war oft zu eng, sodass die Wirklichkeit häufig daneben lag. Eine neuere Modellversion wurde nicht getestet. Als Datum ist das der Pressemeldung angegeben; das Online-Datum der Studie ließ sich nicht prüfen.
-
-Quelle: Geophysical Research Letters via Phys.org – https://phys.org/news/2026-11-google-ai-hurricane.html</description>
-  </item>
-  <item>
-   <title>KI findet auf Fotos Produkte von Elefanten, Schuppentieren und Tigern, liegt aber nicht immer richtig</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-wildtierhandel-app-bilder</link>
-   <guid isPermaLink="false">2026-11-27-wildtierhandel-app-bilder</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Der illegale Handel mit Teilen bedrohter Tiere findet zunehmend im Internet statt, wo Behörden unmöglich jedes Angebotsfoto selbst prüfen können. Ein Team aus Finnland hat deshalb ein Bilderkennungsprogramm trainiert, das Produkte von Elefanten (etwa Elfenbein), Schuppentieren und Tigern erkennt. Als Lernmaterial dienten fast 40.000 Fotos aus Online-Märkten, von beschlagnahmter Ware und aus Kontrollen, darunter auch viele ähnlich aussehende, aber erlaubte Dinge wie Schnitzereien aus anderem Material. Das beste Programm lag insgesamt in etwa 84 von 100 Fällen richtig. Bei Schuppentier-Produkten waren es rund 94, bei Tiger-Produkten rund 90, bei Elefanten-Produkten aber nur etwa 71 von 100. Das Team baute das Programm außerdem in eine Handy-App ein, die bei einem unabhängigen Test etwa 91 von 100 Bildern richtig einordnete.
-
-Warum das wichtig ist: Solche Programme können Ermittlern helfen, aus Tausenden Angeboten die verdächtigen herauszusuchen. Entscheiden, ob etwas illegal ist, sollen aber weiterhin Fachleute.
-
-Vorbehalt: Die App ist ein Forschungsprototyp. Bei Elefanten-Produkten liegt das Programm in fast jedem dritten Fall falsch, und nur drei Tierarten werden abgedeckt. Es kann Verdächtiges nur markieren, keine rechtliche Entscheidung treffen. Die 91 Prozent stammen aus einem kleineren Test und sagen nicht, wie gut die App im echten Alltag arbeitet.
-
-Quelle: Conservation Biology via EurekAlert – https://www.eurekalert.org/news-releases/1153406</description>
-  </item>
-  <item>
-   <title>KI vermisst Skelette von über 2.000 Singvogelarten: Der Körperbau veränderte sich in plötzlichen Schüben</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-singvoegel-koerperbau-schuebe</link>
-   <guid isPermaLink="false">2026-11-27-singvoegel-koerperbau-schuebe</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Singvögel, zu denen Drosseln, Finken oder Meisen gehören, sind mit über der Hälfte aller Vogelarten die größte Vogelgruppe. Wie sie zu so vielen verschiedenen Formen kamen, war lange unklar: langsam und gleichmäßig, oder eher in Sprüngen? Ein Team aus den USA hat dafür ein Programm entwickelt, das Skelette in Museumssammlungen fotografiert und per KI vermisst, in etwa 45 Sekunden pro Stück. So kamen über 170.000 Messungen von mehr als 2.000 Arten zusammen. Mit ihnen rechneten die Forschenden etwa 50 Millionen Jahre Körperbau-Entwicklung nach. Ergebnis: Der Körperbau änderte sich nicht gleichmäßig, sondern in seltenen, kurzen Schüben, meist dort, wo große Artengruppen entstanden. Diese Schübe fielen zeitlich mit Phasen schwankenden Klimas zusammen.
-
-Warum das wichtig ist: Die Studie zeigt, dass Veränderungen in der Natur oft nicht in kleinen Schritten, sondern in Sprüngen passieren, und dass wechselhaftes Klima die Entstehung neuer Formen anstoßen kann. Außerdem zeigt sie, wie KI jahrzehntealte Museumssammlungen für Forschung nutzbar macht.
-
-Vorbehalt: Dass Schübe und schwankendes Klima zeitlich zusammenfallen, beweist nicht, dass das Klima sie ausgelöst hat. Die Entwicklung vor Millionen Jahren wird nur aus heutigen Arten und Messungen rückwärts berechnet. Außerdem erschien die Studie vor vier Monaten, sie liegt also im Sechs-Monats-Zeitraum, aber nicht im aktuellsten.
-
-Quelle: Nature Ecology &amp; Evolution – https://www.nature.com/articles/s41559-026-03110-5</description>
-  </item>
-  <item>
-   <title>KI vermisst eine antike Wüstenstadt Stein für Stein und findet eine bisher unbekannte ältere Stadtgrenze</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-shivta-bausteine-ki</link>
-   <guid isPermaLink="false">2026-11-27-shivta-bausteine-ki</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Wer verstehen will, wie eine antike Stadt gewachsen ist, schaut normalerweise auf Grundrisse und einzelne Gebäude. Forschende aus Israel und den USA haben sich stattdessen jeden einzelnen Baustein vorgenommen. Sie untersuchten Shivta, eine Siedlung aus der Spätantike mitten in der Negev-Wüste. Dafür fotografierten sie die Ruinen mit einer Drohne von oben und machten Nahaufnahmen von noch stehenden Mauern. Ein Computerprogramm, das aus Beispielbildern gelernt hat, Steine zu erkennen, markierte danach etwa 235.000 Steine auf dem Boden und etwa 12.000 Steine in 604 Mauern und maß ihre Größe und Form sowie die Art, wie sie aufgeschichtet sind. Das Ergebnis: Besonders große, gleichmäßig geformte Steine fanden sich rund um die Kirchen und an Teilen des Siedlungsrands. Aus dem Muster der Mauerqualität ergab sich außerdem eine bisher nicht bekannte frühere Stadtgrenze, und es sprach dafür, dass die Siedlung von einem Kern im Süden aus nach außen gewachsen ist. In der Hauptwachstumsphase baute man offenbar mit größeren und regelmäßigeren Steinen.
-
-Warum das wichtig ist: Die Studie zeigt, wie KI eine mühsame Handarbeit ersetzen kann, die Archäologen sonst nur an einzelnen Häusern leisten: Aus Millionen kleiner Beobachtungen wird ein Bild davon, wie eine ganze Stadt Stück für Stück entstand. Das hilft, auch Orte zu verstehen, die man nicht mehr ausgraben kann oder darf.
-
-Vorbehalt: Es ist eine einzelne Siedlung, und die Deutung, dass die Mauerqualität etwas über das Wachstum verrät, ist eine Schlussfolgerung aus Mustern, kein Beweis. Die Forschenden selbst sprechen von Hinweisen und davon, dass die Methode erst an weiteren Stätten ihre Tauglichkeit zeigen muss. Eine Grabung vor Ort müsste die neu entdeckte ältere Grenze bestätigen.
-
-Quelle: PNAS – https://doi.org/10.1073/pnas.2628851123</description>
-  </item>
-  <item>
-   <title>KI unterscheidet uralte Gras-Pollen und zeigt, wie die Eiszeit die Graslandschaft am Mount Kenya ausdünnte</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-27-pollen-ki-ostafrika-gras</link>
-   <guid isPermaLink="false">2026-11-27-pollen-ki-ostafrika-gras</guid>
-   <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Gräser sind eine der wichtigsten Pflanzengruppen der Erde, aber ihre Geschichte ist schwer zu lesen. Der Blütenstaub fast aller Grasarten sieht unter dem normalen Mikroskop praktisch gleich aus, deshalb konnte man bisher kaum sagen, welche Gräser vor Jahrtausenden wuchsen. Ein internationales Forschungsteam unter Beteiligung von Forschenden aus den USA hat nun Bilder aus einem Mikroskop mit extrem hoher Auflösung mit einem lernfähigen Bildprogramm kombiniert. Das Programm lernte zuerst an Blütenstaub heutiger Gräser, feine Formunterschiede zu erkennen, und nahm dann auch Blütenstaub ohne bekannte Zuordnung dazu. Danach werteten die Forschenden damit Blütenstaub aus einer rund 25.000 Jahre alten Ablagerung am Grund eines Sees am Mount Kenya aus. Sie schätzten, wie vielfältig die Gräser waren und ob es eher Gräser mit dem einen oder dem anderen Weg der Photosynthese waren, also dem Weg, mit dem Pflanzen Licht in Energie umwandeln. Ergebnis: Zwischen etwa 21.500 und 16.000 Jahren vor heute, in der kältesten Phase der letzten Eiszeit, nahm die Zahl der Grasarten dort deutlich ab. Danach ging der Anteil der wärmeliebenden Gräser mit steigender Temperatur und weniger Bränden allmählich zurück.
-
-Warum das wichtig ist: Die Studie zeigt, wie Klimawandel in der Vergangenheit ganze Pflanzengemeinschaften verändert hat, und liefert eine neue Methode, um das aus winzigen Pollenkörnern herauszulesen. Das hilft, besser einzuschätzen, wie empfindlich Graslandschaften auf Temperatur, Kohlendioxid und Feuer reagieren.
-
-Vorbehalt: Es ist die Geschichte eines einzigen Bergsees, man kann sie nicht ohne Weiteres auf ganz Ostafrika übertragen. Das Programm schätzt Vielfalt und Anteile, es bestimmt nicht jede einzelne Grasart sicher. Die Beziehung zwischen Klima und Gräsern wird aus zeitlichen Zusammenhängen abgeleitet, was noch keine Ursache beweist.
-
-Quelle: PNAS – https://doi.org/10.1073/pnas.2607372123</description>
   </item>
  </channel>
 </rss>

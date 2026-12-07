@@ -1,7 +1,383 @@
 {
- "generated": "2026-12-04T05:20:51Z",
- "count": 162,
+ "generated": "2026-12-07T05:07:47Z",
+ "count": 171,
  "posts": [
+  {
+   "published": "2026-11-20",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Vorabdruck (arXiv)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.27605"
+   },
+   "more": [],
+   "de": {
+    "title": "Wetter-KI lernt im Betrieb dazu, damit sie im sich wandelnden Klima nicht veraltet",
+    "summary": "KI-Wettermodelle lernen aus Wetterdaten der Vergangenheit. Aber das Klima verändert sich, und heutiges Wetter passt immer weniger zu dem, was das Modell kennt. Man könnte es regelmäßig komplett neu trainieren, das ist aber sehr aufwendig. Die Autorinnen und Autoren schlagen stattdessen vor, das Modell im laufenden Betrieb nur ein wenig nachzukorrigieren: Es merkt sich, wo es immer wieder danebenliegt, und gleicht das aus. Zum Test ließen sie ein großes bekanntes Wettermodell über 54 Jahre Wetterdaten laufen, ausgehend von den Daten der 1960er-Jahre. Je weiter sich das Wetter von früher entfernte, desto mehr half die Korrektur. Über alle getesteten Größen und Vorhersagezeiten bis drei Tage sank der durchschnittliche Fehler um etwa sieben Prozent gegenüber der besten verglichenen Anpassungsmethode.",
+    "why": "Wetterdienste setzen zunehmend KI ein. Wenn sich solche Modelle billig an ein wärmeres Klima anpassen lassen, bleiben Vorhersagen länger verlässlich.",
+    "caveat": "Vorabdruck ohne Begutachtung. Getestet wurde nur ein einziges Modell, nur mit Vorhersagen bis drei Tage, und mit nachgestellten statt in der Zukunft erlebten Veränderungen. Sieben Prozent weniger Fehler sind ein Fortschritt, aber keine Wende."
+   },
+   "en": {
+    "title": "Weather AI keeps learning on the job so it doesn't go out of date in a changing climate",
+    "summary": "AI weather models learn from past weather data. But the climate keeps changing, and today's weather fits less and less with what the model knows. You could retrain it completely from time to time, but that is very costly. The authors instead propose small corrections while the model is running: it remembers where it keeps being wrong and compensates. To test this, they ran a large, well-known weather model across 54 years of weather data, starting from data of the 1960s. The further the weather drifted from the past, the more the correction helped. Across all tested variables and forecast times up to three days, the average error fell by about seven percent compared with the best competing adaptation method.",
+    "why": "Weather services increasingly use AI. If such models can be adapted cheaply to a warmer climate, forecasts stay reliable for longer.",
+    "caveat": "A preprint without peer review. Only one model was tested, only with forecasts up to three days, and with replayed rather than future changes. Seven percent less error is progress, not a turning point."
+   },
+   "ru": {
+    "title": "Погодный ИИ дообучается в работе, чтобы не устареть при меняющемся климате",
+    "summary": "ИИ-модели погоды учатся на данных прошлого. Но климат меняется, и сегодняшняя погода всё меньше похожа на то, что знает модель. Можно время от времени полностью переобучать её, но это очень дорого. Авторы предлагают вместо этого понемногу поправлять модель прямо в работе: она запоминает, где постоянно ошибается, и компенсирует это. Для проверки они прогнали известную большую модель через 54 года данных, начав с данных 1960-х. Чем дальше погода уходила от прошлого, тем больше помогала поправка. По всем проверенным величинам и срокам до трёх суток средняя ошибка снизилась примерно на семь процентов по сравнению с лучшим из сравниваемых методов адаптации.",
+    "why": "Метеослужбы всё чаще применяют ИИ. Если такие модели можно дёшево подстраивать под более тёплый климат, прогнозы дольше останутся надёжными.",
+    "caveat": "Препринт без рецензирования. Проверена только одна модель и только прогнозы до трёх суток, на воспроизведённых, а не будущих изменениях. Семь процентов — это прогресс, но не перелом."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2611.27605v1/online_weather_adaptation_framework.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2611.27605"
+   },
+   "id": "2026-12-07-wettermodell-anpassung-klimawandel",
+   "date": "2026-12-07",
+   "category": "klima"
+  },
+  {
+   "published": "2026-06-08",
+   "countries": [
+    "GB"
+   ],
+   "institution": "University of Bristol (Großbritannien)",
+   "maturity": "lab",
+   "source": {
+    "name": "University of Bristol",
+    "url": "https://www.bristol.ac.uk/news/2026/june/how-bristol-researchers-are-using-visual-ai-to-improve-wildlife-conservation.html"
+   },
+   "more": [
+    {
+     "name": "CVPR 2026 (Konferenzbeitrag)",
+     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wasmuht_The_SA-FARI_Dataset_Segment_Anything_in_Footage_of_Animals_for_CVPR_2026_paper.pdf"
+    }
+   ],
+   "de": {
+    "title": "KI verfolgt rund 100 Tierarten in Videos und zeichnet jedes Tier Bild für Bild nach",
+    "summary": "Wer wilde Tiere schützen will, muss wissen, wo sie sind und wie viele es gibt. Dafür werden riesige Mengen Videos aufgenommen, die kaum jemand ansehen kann. Ein Team der Universität Bristol hat gemeinsam mit einer Naturschutz-Organisation ein System gebaut, das Tiere im Video erkennt, benennt und von Bild zu Bild verfolgt. Dabei umrandet es jedes Tier genau, wie mit einem Stift. Als Lernmaterial dient eine frei herunterladbare Sammlung von mehr als 11.000 Wildtier-Videos mit rund 100 Arten. Die Arbeit wurde auf einer großen Fachtagung für Computersehen vorgestellt.",
+    "why": "Solche Werkzeuge könnten künftig helfen, Tierbestände aus Kamera- und Drohnenvideos schneller auszuzählen. Weil die Daten frei verfügbar sind, können auch andere Gruppen darauf aufbauen.",
+    "caveat": "In der Pressemitteilung stehen keine Trefferquoten, wie zuverlässig das System ist, bleibt also offen. Es handelt sich um einen Fachtagungsbeitrag und um eine Grundlage für weitere Forschung, nicht um ein fertiges Naturschutz-Werkzeug."
+   },
+   "en": {
+    "title": "AI follows around 100 animal species in videos and traces each animal frame by frame",
+    "summary": "Protecting wild animals means knowing where they are and how many there are. For that, huge amounts of video are recorded that hardly anyone can watch. A team at the University of Bristol, together with a conservation organisation, has built a system that recognises animals in video, names them and follows them from frame to frame. It outlines each animal precisely, as if with a pen. As learning material it uses a freely downloadable collection of more than 11,000 wildlife videos covering about 100 species. The work was presented at a major computer vision conference.",
+    "why": "Tools like this could help count animal populations from camera and drone videos more quickly. Because the data is freely available, other groups can build on it.",
+    "caveat": "The press release gives no accuracy figures, so how reliable the system is remains open. It is a conference paper and a basis for further research, not a finished conservation tool."
+   },
+   "ru": {
+    "title": "ИИ следит примерно за 100 видами животных на видео и обводит каждое животное кадр за кадром",
+    "summary": "Чтобы защищать диких животных, нужно знать, где они и сколько их. Для этого снимают огромное количество видео, которое почти некому смотреть. Группа Бристольского университета вместе с природоохранной организацией создала систему, которая узнаёт животных на видео, называет их и прослеживает от кадра к кадру. Она точно обводит каждое животное, как карандашом. Учится она на свободно скачиваемой коллекции из более чем 11 000 видео с дикими животными примерно 100 видов. Работу представили на крупной конференции по компьютерному зрению.",
+    "why": "Такие инструменты могли бы помочь быстрее подсчитывать животных по видео с камер и дронов. Поскольку данные открыты, на них могут опираться и другие группы.",
+    "caveat": "В пресс-релизе нет показателей точности, поэтому надёжность системы остаётся неясной. Это доклад на конференции и основа для дальнейших исследований, а не готовый инструмент охраны природы."
+   },
+   "image": {
+    "src": "https://www.bristol.ac.uk/media-library/sites/news/2026/june/SA-FARI%20-%20article%201.png",
+    "kind": "press",
+    "credit": "Bild: University of Bristol",
+    "link": "https://www.bristol.ac.uk/news/2026/june/how-bristol-researchers-are-using-visual-ai-to-improve-wildlife-conservation.html"
+   },
+   "id": "2026-12-07-sa-fari-100-arten-video",
+   "date": "2026-12-07",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-11-11",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Vorabdruck (arXiv)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.15284"
+   },
+   "more": [],
+   "de": {
+    "title": "KI macht grobe Klimarechnungen scharf genug, um Hitzewellen in Paris zu zeigen, die es noch nie gab",
+    "summary": "Klimamodelle rechnen oft mit sehr groben Karten, auf denen eine ganze Großstadt nur ein Kästchen ist. Feinere Rechnungen würden die Computer für Jahrzehnte beschäftigen. Besonders schwer ist das bei Hitzewellen, wie es sie noch nie gab: Solche Fälle sind selten, man müsste also sehr viele Simulationen laufen lassen, um sie zu erwischen. Ein Forschungsteam hat deshalb eine KI trainiert, die aus groben Rechnungen feine Wetterbilder erzeugt. Zuerst zeigten sie, dass die von der KI erzeugten Hitzewellen über Paris physikalisch plausibel aussehen. Dann nutzten sie die KI, um besonders extreme Fälle aus groben Klimarechnungen nachträglich zu verfeinern. So lassen sich auch seltene Extremereignisse mit Stadtdetails betrachten.",
+    "why": "Wie heiß es in einer Stadt im schlimmsten Fall werden kann, ist wichtig für Krankenhäuser, Stromnetze und Stadtplanung. Solche Verfahren könnten künftig helfen, sich auf Hitze vorzubereiten, die es bisher nicht gab.",
+    "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Gezeigt wurde es nur für Hitzewellen über Paris. Ob die KI wirklich Hitze erzeugt, die kein Modell je gesehen hat, lässt sich schwer überprüfen, und im Kurztext der Studie stehen keine Genauigkeitszahlen."
+   },
+   "en": {
+    "title": "AI sharpens coarse climate runs enough to show Paris heatwaves that have never happened",
+    "summary": "Climate models often run on very coarse maps, where an entire city is a single square. Finer runs would keep computers busy for decades. This is hardest for unprecedented heatwaves: such cases are rare, so you would need a huge number of simulations to catch one. A research team therefore trained an AI that turns coarse model output into fine-grained weather maps. First they showed that the AI-generated heatwaves over Paris look physically plausible. Then they used it to sharpen especially extreme cases picked out of coarse climate runs after the fact. That makes it possible to look at rare extremes with city-scale detail.",
+    "why": "How hot a city could get in the worst case matters for hospitals, power grids and urban planning. Methods like this could help communities prepare for heat that has not occurred yet.",
+    "caveat": "This is a preprint that other experts have not yet reviewed. It was shown only for heatwaves over Paris. Whether the AI truly produces heat no model has ever seen is hard to verify, and the abstract gives no accuracy figures."
+   },
+   "ru": {
+    "title": "ИИ делает грубые климатические расчёты достаточно чёткими, чтобы показать парижскую жару, которой ещё не было",
+    "summary": "Климатические модели часто считают на очень грубых картах, где целый город — один квадрат. Более точные расчёты занимали бы компьютеры на десятилетия. Особенно трудно с волнами жары, каких ещё не бывало: такие случаи редки, и чтобы поймать их, нужно очень много симуляций. Поэтому исследовательская команда обучила ИИ, который превращает грубые расчёты в детальные карты погоды. Сначала они показали, что созданные ИИ волны жары над Парижем выглядят физически правдоподобно. Затем с его помощью задним числом уточнили самые экстремальные случаи из грубых климатических расчётов. Так редкие экстремальные события можно рассматривать с городской детализацией.",
+    "why": "Насколько жарко может стать в городе в худшем случае — важно для больниц, электросетей и городского планирования. Такие методы могут помочь подготовиться к жаре, которой ещё не было.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. Показано только для волн жары над Парижем. Проверить, создаёт ли ИИ действительно жару, невиданную ни одной моделью, трудно, а в аннотации нет цифр точности."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2611.15284v1/event_rank_1.png",
+    "kind": "figure",
+    "credit": "Abbildung aus der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2611.15284"
+   },
+   "id": "2026-12-07-paris-hitzewellen-downscaling",
+   "date": "2026-12-07",
+   "category": "klima"
+  },
+  {
+   "published": "2026-11-23",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Preprint auf arXiv (ICLR-2027-Einreichungen als Testmaterial)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.30410"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Gutachter bewerten Arbeiten schlechter, wenn dabei steht, dass eine KI alles gemacht hat",
+    "summary": "Immer mehr Fachzeitschriften und Konferenzen lassen Forschungsarbeiten auch von KI-Programmen begutachten. Gleichzeitig müssen Autorinnen und Autoren oft angeben, wo sie selbst KI benutzt haben. Eine Forschungsgruppe wollte wissen, ob diese Angabe das Urteil der KI-Gutachter verändert. Dafür nahmen sie 150 eingereichte Arbeiten einer großen KI-Konferenz und tauschten nur einen einzigen Absatz aus: die Erklärung zur KI-Nutzung. Mal stand dort „keine KI benutzt“, mal „KI half beim Schreiben“ oder „beim Programmieren“, mal „ein KI-Forschungsagent hat die Experimente gemacht“ und mal „die KI ist die Autorin“. Sechs KI-Gutachter schrieben so über 23.000 Bewertungen. Ergebnis: Alle sechs gaben schlechtere Noten, wenn die Erklärung sagte, die KI habe die ganze Arbeit erledigt. Wenn die KI nur beim Schreiben oder Programmieren geholfen hatte, änderte sich nichts Messbares.",
+    "why": "Wo KI-Gutachter mitentscheiden, kann ein einzelner Satz im Text die Note beeinflussen, ohne dass sich an der Forschung irgendetwas ändert. Für Leserinnen heißt das: Wenn von „automatischer Begutachtung“ die Rede ist, lohnt die Frage, ob die Urteile wirklich nur von der Qualität abhängen.",
+    "caveat": "Es ist ein vorläufiger Vorabdruck, den noch niemand unabhängig geprüft hat. Die Erklärungen waren nachgebaut, nicht von echten Autoren geschrieben, und getestet wurden nur KI-Gutachter. Ob am Ende wirklich andere Arbeiten angenommen würden, hängt von weiteren Faktoren ab, die die Forschenden selbst offenlassen."
+   },
+   "en": {
+    "title": "AI reviewers rate papers lower when a note says an AI did all the work",
+    "summary": "More and more journals and conferences let AI programs help review research papers. At the same time, authors are often asked to state where they used AI themselves. A research group wanted to know whether that statement changes the verdict of AI reviewers. They took 150 papers submitted to a major AI conference and swapped out just one paragraph: the AI-use statement. Sometimes it said “no AI used”, sometimes “AI helped with writing” or “with coding”, sometimes “an AI research agent ran the experiments”, and sometimes “the AI is the author”. Six AI reviewers wrote more than 23,000 reviews this way. Result: all six gave lower scores when the statement said the AI had done the whole job. When AI had only helped with writing or coding, nothing measurable changed.",
+    "why": "Where AI reviewers have a say, a single sentence can sway the score without anything changing in the research itself. If you hear about “automated peer review”, it is worth asking whether verdicts really depend only on quality.",
+    "caveat": "This is an early preprint that nobody has independently checked yet. The statements were constructed, not written by real authors, and only AI reviewers were tested. Whether different papers would really be accepted depends on further factors that the researchers themselves leave open."
+   },
+   "ru": {
+    "title": "ИИ-рецензенты ставят работам оценки ниже, если в пометке сказано, что всё сделал ИИ",
+    "summary": "Всё чаще научные журналы и конференции поручают рецензирование статей и ИИ-программам. При этом авторов обычно просят указать, где они сами использовали ИИ. Группа исследователей захотела узнать, меняет ли такая пометка мнение ИИ-рецензентов. Они взяли 150 работ, поданных на крупную конференцию по ИИ, и заменили в них лишь один абзац — заявление об использовании ИИ. Где-то было написано «ИИ не использовался», где-то «ИИ помогал писать текст» или «программировать», где-то «ИИ-агент провёл эксперименты», а где-то «автор — сам ИИ». Шесть ИИ-рецензентов написали так более 23 000 отзывов. Результат: все шесть ставили более низкие оценки, когда в заявлении говорилось, что ИИ сделал всю работу. Если ИИ лишь помогал с текстом или кодом, заметной разницы не было.",
+    "why": "Там, где решают ИИ-рецензенты, одна фраза может повлиять на оценку, хотя сама наука не изменилась. Услышав про «автоматическое рецензирование», стоит спросить: зависят ли оценки действительно только от качества?",
+    "caveat": "Это ранний препринт, который ещё никто независимо не проверил. Заявления были составлены искусственно, а не написаны настоящими авторами, и тестировались только ИИ-рецензенты. Повлияет ли это на то, какие работы примут, зависит от других факторов, которые сами авторы оставляют открытыми."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Older_man_holds_a_crumpled_paper_while_reviewing_documents_at_a_desk.jpg/960px-Older_man_holds_a_crumpled_paper_while_reviewing_documents_at_a_desk.jpg",
+    "kind": "photo",
+    "credit": "Foto: Shixart1985, CC BY 2.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Older_man_holds_a_crumpled_paper_while_reviewing_documents_at_a_desk.jpg"
+   },
+   "id": "2026-12-07-ki-gutachter-ki-offenlegung",
+   "date": "2026-12-07",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-11-12",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Preprint auf arXiv (Astrophysik und maschinelles Lernen)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.17052"
+   },
+   "more": [],
+   "de": {
+    "title": "Wie gut finden KI-Gutachter versteckte Fehler? Je nach Programm um bis zu 50 Prozentpunkte unterschiedlich",
+    "summary": "Wenn KI-Programme Forschungsarbeiten prüfen sollen, wüsste man gern, wie viele Fehler sie wirklich entdecken. Ein Forschungsteam hat das getestet, indem es in 30 echte, frei zugängliche Fachartikel absichtlich Fehler einbaute: falsche Rechnungen, falsche Zahlen, falsche Literaturangaben und allgemeine Denkfehler, mal grob und mal unauffällig, insgesamt 357. Zwölf Prüfsysteme sollten sie finden, darunter einzelne Sprachmodelle, ein Programm mit Rechenwerkzeugen und mehrere öffentlich nutzbare KI-Gutachter. Am stärksten hing das Ergebnis von der Wahl des Sprachmodells ab: Bei gleicher Aufgabe lagen drei führende Modelle in der Trefferquote um rund 50 Prozentpunkte auseinander. Zusätzliche Werkzeuge halfen nur dort, wo sie dem Modell etwas gaben, das ihm fehlte, etwa Rechenprüfung. Bei den meisten Systemen waren falsche Alarme bei unveränderten Artikeln selten, aber sie kamen vor.",
+    "why": "„Eine KI hat die Arbeit geprüft“ sagt allein noch wenig. Entscheidend ist, welches Programm es war und ob jemand nachgemessen hat, wie viele Fehler es übersieht.",
+    "caveat": "Es sind nur 15 Artikel aus der Astrophysik und 15 aus dem maschinellen Lernen. Die Fehler wurden künstlich eingebaut und sind vielleicht nicht so wie echte. Der Vorabdruck ist noch nicht von Fachleuten begutachtet, und neuere Modellversionen können anders abschneiden."
+   },
+   "en": {
+    "title": "How well do AI reviewers find hidden errors? Up to 50 percentage points apart, depending on the program",
+    "summary": "When AI programs are asked to check research papers, we would like to know how many errors they really catch. A research team tested this by deliberately planting errors in 30 real, openly available papers: wrong calculations, wrong numbers, wrong references and general reasoning slips, some blatant and some subtle, 357 in total. Twelve checking systems were asked to find them, including single language models, a program with calculation tools and several publicly available AI reviewers. The result depended most on which language model was used: on the same task, three leading models differed in their hit rate by around 50 percentage points. Extra tools only helped where they gave the model something it lacked, such as checking maths. For most systems, false alarms on untouched papers were rare, but they did occur.",
+    "why": "“An AI checked the paper” says little by itself. What matters is which program it was and whether anyone measured how many errors it misses.",
+    "caveat": "There are only 15 papers from astrophysics and 15 from machine learning. The errors were planted artificially and may differ from real ones. The preprint has not yet been peer-reviewed, and newer model versions may perform differently."
+   },
+   "ru": {
+    "title": "Как ИИ-рецензенты находят спрятанные ошибки? Разница до 50 процентных пунктов в зависимости от программы",
+    "summary": "Если ИИ-программам поручают проверять научные статьи, хочется знать, сколько ошибок они реально замечают. Исследователи проверили это так: в 30 настоящих открытых статей они намеренно вставили ошибки — неверные расчёты, неверные числа, неверные ссылки на литературу и общие логические промахи, где-то грубые, где-то незаметные, всего 357. Двенадцать систем должны были их найти: отдельные языковые модели, программа со средствами для вычислений и несколько общедоступных ИИ-рецензентов. Сильнее всего результат зависел от выбора языковой модели: при одной и той же задаче три ведущие модели различались по доле найденных ошибок примерно на 50 процентных пунктов. Дополнительные инструменты помогали только там, где давали модели то, чего ей не хватало, например проверку математики. У большинства систем ложные тревоги на нетронутых статьях были редкими, но случались.",
+    "why": "Фраза «статью проверил ИИ» сама по себе мало что говорит. Важно, какая это была программа и измерил ли кто-нибудь, сколько ошибок она пропускает.",
+    "caveat": "Статей всего по 15 из астрофизики и из машинного обучения. Ошибки вставлены искусственно и могут отличаться от настоящих. Препринт ещё не прошёл рецензирование, а новые версии моделей могут работать иначе."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Passport_documents_desk_%28Unsplash%29.jpg/960px-Passport_documents_desk_%28Unsplash%29.jpg",
+    "kind": "photo",
+    "credit": "Foto: Alex Robert, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Passport_documents_desk_(Unsplash).jpg"
+   },
+   "id": "2026-12-07-ki-gutachter-eingebaute-fehler",
+   "date": "2026-12-07",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-10-15",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Preprint auf arXiv (Physik-Forschungsaufgaben)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2610.21767"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Agenten lösen Physikaufgaben ordentlich, bringen eine Untersuchung aber nur selten sauber zu Ende",
+    "summary": "Kann ein KI-Programm nicht nur Teilaufgaben lösen, sondern eine ganze physikalische Untersuchung selbstständig planen und mit belastbaren Belegen abschließen? Ein Forschungsteam stellte dafür 50 von Fachleuten geprüfte Aufgaben aus der Laserphysik zusammen. Das Programm bekam nur das Ziel und einige Rahmenbedingungen, musste die Untersuchung selbst entwerfen und eigene Belege erzeugen. Sieben führende Sprachmodelle wurden getestet, jedes dreimal. Bewertet wurde zum einen die Qualität einzelner Schritte, zum anderen, ob die Frage am Ende wirklich beantwortet war. Das beste Modell erreichte bei den einzelnen Schritten 6,29 von 10 Punkten, schaffte den vollständigen Abschluss aber nur in rund einem Drittel der Versuche. Selbst bei Versuchen mit sehr guten Einzelnoten fehlte in gut jedem dritten Fall der saubere Abschluss. Typische Fehler: selbst erzeugte Ergebnisse falsch gedeutet und Grenzen, bis zu denen die Physik überhaupt gilt, nicht geklärt.",
+    "why": "Eine KI kann viele richtige Einzelschritte machen und trotzdem am Ende eine Schlussfolgerung liefern, die nicht trägt. Für die Frage, wie weit KI Forschung allein erledigen kann, ist das Zu-Ende-Denken die eigentliche Hürde.",
+    "caveat": "Es sind nur 50 Aufgaben aus einem engen Teilgebiet der Physik, und der Vorabdruck ist noch nicht von anderen Fachleuten begutachtet. Wie die Bewertung genau abläuft, konnte ich nur aus der Zusammenfassung ablesen."
+   },
+   "en": {
+    "title": "AI agents solve physics tasks decently, but rarely finish an investigation cleanly",
+    "summary": "Can an AI program not only solve sub-tasks, but plan a whole physics investigation by itself and wrap it up with solid evidence? A research team put together 50 expert-checked tasks from laser physics. The program was given only the goal and some constraints, and had to design the investigation and produce its own evidence. Seven leading language models were tested, each three times. The team scored the quality of individual steps and whether the question was really answered in the end. The best model reached 6.29 out of 10 on individual steps, but achieved a full, well-supported conclusion in only about a third of its attempts. Even among attempts with very good step scores, a clean conclusion was missing in more than one case in three. Typical errors: misreading results the program had generated itself, and not clarifying the limits within which the physics applies.",
+    "why": "An AI can make many correct individual steps and still end with a conclusion that does not hold. For the question of how far AI can do research on its own, finishing the thought is the real hurdle.",
+    "caveat": "There are only 50 tasks from a narrow corner of physics, and the preprint has not yet been reviewed by other experts. I could read how the scoring works only from the summary."
+   },
+   "ru": {
+    "title": "ИИ-агенты неплохо решают задачи по физике, но редко доводят исследование до чистого конца",
+    "summary": "Может ли ИИ-программа не просто решать отдельные задачи, а сама спланировать целое физическое исследование и завершить его надёжными доказательствами? Исследователи собрали для этого 50 проверенных специалистами задач из лазерной физики. Программе давали только цель и некоторые условия, а исследование и доказательства она должна была создать сама. Проверили семь ведущих языковых моделей, каждую по три раза. Оценивали качество отдельных шагов и то, получен ли в итоге настоящий ответ на вопрос. Лучшая модель набрала по отдельным шагам 6,29 из 10, но полноценно закончила исследование лишь примерно в трети попыток. Даже среди попыток с очень хорошими оценками за шаги чистого завершения не было больше чем в каждом третьем случае. Типичные ошибки: неверное толкование собственных результатов и невыясненные границы, в которых физика вообще применима.",
+    "why": "ИИ может сделать много верных отдельных шагов и всё равно прийти к выводу, который не выдерживает проверки. Для вопроса, насколько ИИ способен вести исследования сам, главное препятствие — довести мысль до конца.",
+    "caveat": "Задач всего 50, и все из узкой области физики; препринт ещё не оценили другие специалисты. Как именно устроена оценка, я смог понять только из аннотации."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Laboratory_of_Dust_Plasma_Diagnostics.jpg/960px-Laboratory_of_Dust_Plasma_Diagnostics.jpg",
+    "kind": "photo",
+    "credit": "Foto: Stanislav Liubauskas, CC BY 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Dust_Plasma_Diagnostics.jpg"
+   },
+   "id": "2026-12-07-ki-agenten-physik-abschluss",
+   "date": "2026-12-07",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-06-08",
+   "countries": [
+    "AU"
+   ],
+   "institution": "Charles Darwin University, CSIRO und Warddeken Land Management (Australien)",
+   "maturity": "deployed",
+   "source": {
+    "name": "Charles Darwin University",
+    "url": "https://www.cdu.edu.au/cdu-uni-news/all-editions/2026-10/rangers-reimagine-ai-wildlife-monitoring"
+   },
+   "more": [
+    {
+     "name": "Conservation Science and Practice",
+     "url": "https://doi.org/10.1111/csp2.70331"
+    }
+   ],
+   "de": {
+    "title": "Aborigine-Ranger lassen KI ihre Kamerafallen-Fotos vorsortieren: Aus sechs Monaten Arbeit wurden zwei",
+    "summary": "Im Warddeken-Schutzgebiet im Norden Australiens betreuen Rangerinnen und Ranger der dortigen Aborigine-Gemeinschaften ein Tierbeobachtungs-Programm. Sie stellen Kameras auf, die sich bei Bewegung einschalten, und bekommen dabei Hunderttausende Fotos. Früher musste jedes Bild von Hand angesehen werden. Nach Absprache mit der Gemeinschaft setzte das Team eine frei verfügbare KI ein, die erkennt, auf welchen Bildern überhaupt ein Tier zu sehen ist. Von gut 925.000 Bildern blieben so nur rund 172.000 zur Prüfung übrig, etwa vier Fünftel weniger. Die Auswertung dauerte statt sechs nur noch zwei Monate. Die gewonnene Zeit steckten die Ranger in das Bestimmen der Arten, in die Dokumentation ihrer Sprache und in Berichte und Workshops.",
+    "why": "Die Studie zeigt, dass KI im Naturschutz nicht nur Zeit spart, sondern auch so eingesetzt werden kann, dass die Menschen vor Ort die Kontrolle über ihre Daten behalten.",
+    "caveat": "Es handelt sich um das Beispiel eines einzigen Programms, und die Veröffentlichung ist vor allem ein Erfahrungsbericht. Die Zahlen stammen aus der Pressemitteilung der Universität; die Fachzeitschrift selbst konnte ich nicht einsehen. Menschen müssen die Ergebnisse weiterhin prüfen."
+   },
+   "en": {
+    "title": "Aboriginal rangers let AI pre-sort their camera-trap photos: six months of work became two",
+    "summary": "In the Warddeken protected area in northern Australia, rangers from the local Aboriginal communities run a wildlife monitoring programme. They set up cameras that switch on when something moves, and collect hundreds of thousands of photos. In the past, every picture had to be looked at by hand. After agreeing with the community, the team used a freely available AI that recognises which pictures show an animal at all. Out of about 925,000 images, only around 172,000 were left to check, roughly four fifths fewer. The analysis took two months instead of six. The rangers put the time saved into identifying species, documenting their language, and writing reports and running workshops.",
+    "why": "The study shows that AI in conservation can do more than save time: it can be used in a way that lets the local people keep control of their data.",
+    "caveat": "This is the example of a single programme, and the paper is mainly a report of experience. The numbers come from the university's press release; I could not access the journal itself. People still have to check the results."
+   },
+   "ru": {
+    "title": "Рейнджеры-аборигены доверили ИИ предварительную сортировку снимков фотоловушек: шесть месяцев работы превратились в два",
+    "summary": "В заповеднике Варддекен на севере Австралии рейнджеры из местных общин аборигенов ведут программу наблюдения за животными. Они ставят камеры, которые включаются при движении, и получают сотни тысяч снимков. Раньше каждый снимок приходилось смотреть вручную. По договорённости с общиной команда применила общедоступный ИИ, который определяет, есть ли на снимке вообще животное. Из примерно 925 000 снимков на проверку осталось около 172 000, примерно на четыре пятых меньше. Обработка заняла два месяца вместо шести. Сэкономленное время рейнджеры потратили на определение видов, запись своего языка, отчёты и семинары.",
+    "why": "Исследование показывает, что ИИ в охране природы не только экономит время, но и может применяться так, чтобы местные жители сохраняли контроль над своими данными.",
+    "caveat": "Это пример одной программы, а статья в основном рассказывает об опыте. Цифры взяты из пресс-релиза университета; сам журнал мне посмотреть не удалось. Результаты по-прежнему должны проверять люди."
+   },
+   "image": {
+    "src": "https://www.cdu.edu.au/files/2026-10/black%20footed%20tree%20rat.jpg",
+    "kind": "press",
+    "credit": "Bild: Charles Darwin University",
+    "link": "https://www.cdu.edu.au/cdu-uni-news/all-editions/2026-10/rangers-reimagine-ai-wildlife-monitoring"
+   },
+   "id": "2026-12-07-indigene-ranger-kamerafallen-ki",
+   "date": "2026-12-07",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-10-13",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Vorabdruck (arXiv)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2610.17693"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Nachbau eines Superrechner-Klimamodells ist über 300-mal billiger und trifft Extremregen gut, bei Wirbelstürmen nur grob",
+    "summary": "Um zu verstehen, wie stark Wirbelstürme und Starkregen werden können, rechnet man Modelle mit sehr feinen Karten von drei Kilometern. Das kostet riesige Rechenzeit, deshalb gibt es kaum viele Läufe. Ein Team hat nun eine KI gebaut, die dieses Modell nachahmt. Sie rechnet zuerst grob und verfeinert das Ergebnis dann in einem zweiten Schritt auf drei Kilometer. Sie ist mehr als 300-mal billiger als das Vorbild. Besonders achteten die Forschenden darauf, dass auch die seltenen, heftigen Fälle stimmen. Bei Regen und Wind passt die KI sehr gut zum Vorbild, selbst bei extrem seltenen Ereignissen. Bei der Stärke von Wirbelstürmen stimmt sie nur grob.",
+    "why": "Mit solchen billigen Nachbauten lassen sich sehr viele Sturm-Szenarien durchspielen. Das kann helfen, Risiken von Extremwetter besser einzuschätzen.",
+    "caveat": "Vorabdruck ohne Begutachtung. Verglichen wird mit dem Vorbild-Modell, nicht mit echten Messungen: Fehler des Vorbilds erbt die KI. Bei Wirbelstürmen, also gerade dem Fall, der interessiert, gelingt der Nachbau nur grob."
+   },
+   "en": {
+    "title": "AI copy of a supercomputer climate model is over 300 times cheaper and handles extreme rain well, but cyclones only roughly",
+    "summary": "To understand how strong cyclones and heavy rain can get, scientists run models on very fine three-kilometre maps. That takes huge amounts of computing, so only a few runs exist. A team has now built an AI that imitates such a model. It first computes a coarse picture and then sharpens it to three kilometres in a second step. It is more than 300 times cheaper than the original. The researchers paid special attention to getting the rare, violent cases right. For rain and wind, the AI matches the original very well, even for extremely rare events. For the strength of cyclones, it matches only roughly.",
+    "why": "Cheap copies like this make it possible to play through very many storm scenarios. That can help assess extreme-weather risks better.",
+    "caveat": "A preprint without peer review. It is compared with the original model, not with real measurements, so the AI inherits the original's errors. For cyclones, the very case people care about, the copy is only rough."
+   },
+   "ru": {
+    "title": "ИИ-копия климатической модели для суперкомпьютера в 300 раз дешевле и хорошо воспроизводит сильные ливни, ураганы — лишь грубо",
+    "summary": "Чтобы понять, насколько сильными могут быть циклоны и ливни, модели считают на очень детальных картах с шагом три километра. Это требует огромных вычислений, поэтому прогонов мало. Команда создала ИИ, который имитирует такую модель. Сначала он считает грубую картину, а затем уточняет её до трёх километров. Он более чем в 300 раз дешевле оригинала. Исследователи особенно следили, чтобы правильно получались и редкие, самые сильные случаи. Для дождя и ветра ИИ очень хорошо совпадает с оригиналом, даже для крайне редких событий. По силе циклонов совпадение лишь грубое.",
+    "why": "Такие дешёвые копии позволяют проиграть очень много сценариев штормов. Это помогает лучше оценивать риски экстремальной погоды.",
+    "caveat": "Препринт без рецензирования. Сравнение идёт с исходной моделью, а не с реальными измерениями: ИИ наследует её ошибки. Для циклонов, самого интересного случая, копия лишь грубая."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2610.17693v1/figures/perfect_pred_Phl_tc.png",
+    "kind": "figure",
+    "credit": "Abbildung aus der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2610.17693"
+   },
+   "id": "2026-12-07-hiro-ace-extremwetter-emulator",
+   "date": "2026-12-07",
+   "category": "klima"
+  },
+  {
+   "published": "2026-09-03",
+   "countries": [
+    "US",
+    "CA"
+   ],
+   "institution": "Florida Atlantic University (USA) mit Fisheries and Oceans Canada und University of Manitoba",
+   "maturity": "study",
+   "source": {
+    "name": "EurekAlert / Florida Atlantic University",
+    "url": "https://www.eurekalert.org/news-releases/1152511"
+   },
+   "more": [
+    {
+     "name": "Frontiers in Marine Science",
+     "url": "https://doi.org/10.3389/fmars.2026.1913328"
+    }
+   ],
+   "de": {
+    "title": "Belugawale auf Drohnenfotos zählen: KI lernt mit fünf- bis zehnmal weniger von Hand markierten Bildern",
+    "summary": "Um zu wissen, wie es Belugawalen in der Arktis geht, fotografieren Forschende sie aus der Luft. Doch jemand muss auf Tausenden Bildern jedes Tier von Hand einzeichnen und angeben, ob es ein Erwachsener oder ein Kalb ist, damit eine KI daraus lernen kann. Das kostet viel Zeit. Ein Team aus den USA und Kanada hat deshalb getestet, ob die KI auch mit sehr wenigen markierten Bildern auskommt, wenn sie zusätzlich viele unmarkierte Bilder ansehen darf. Grundlage waren 7.655 Drohnenfotos von Belugas. Es zeigte sich: Mit nur 34 markierten Bildern, das ist rund ein Prozent, fand das beste Verfahren etwa ein Fünftel besser Wale als das beste klassische Verfahren. Bei Kälbern war der Vorsprung noch größer. Für ähnliche Ergebnisse brauchte man ungefähr fünf- bis zehnmal weniger von Hand markierte Bilder.",
+    "why": "Wale zu zählen und Mütter mit Kälbern zu erkennen, zeigt, ob eine Population wächst oder schrumpft. Wenn Forschende dafür weniger Zeit mit Markieren verbringen, bleibt mehr für den Schutz der Tiere.",
+    "caveat": "Alles beruht auf einem einzigen Bildbestand. Die Einsparung an Zeit und Geld ist nur eine Erwartung und wurde nicht gemessen. Ob das auch bei anderen Tieren, Lichtverhältnissen und Gewässern klappt, ist offen."
+   },
+   "en": {
+    "title": "Counting beluga whales in drone photos: AI learns from five to ten times fewer hand-marked images",
+    "summary": "To learn how Arctic beluga whales are doing, researchers photograph them from the air. But someone must outline every animal by hand on thousands of pictures and note whether it is an adult or a calf, so that an AI can learn from them. That takes a lot of time. A team from the USA and Canada tested whether the AI can manage with very few marked pictures if it is also allowed to look at many unmarked ones. They used 7,655 drone photos of belugas. With only 34 marked images, about one percent, the best method found roughly a fifth more whales than the best conventional method. For calves the gain was even larger. To get similar results, about five to ten times fewer hand-marked images were needed.",
+    "why": "Counting whales and spotting mothers with calves shows whether a population is growing or shrinking. If researchers spend less time marking images, more time is left for protecting the animals.",
+    "caveat": "Everything rests on a single image collection. The savings in time and money are an expectation and were not measured. Whether this works for other animals, light conditions and waters is open."
+   },
+   "ru": {
+    "title": "Белух на снимках с дронов считает ИИ, которому нужно в пять–десять раз меньше размеченных вручную кадров",
+    "summary": "Чтобы понять, как живётся арктическим белухам, исследователи фотографируют их с воздуха. Но кто-то должен на тысячах снимков вручную обвести каждое животное и отметить, взрослое оно или детёныш, чтобы ИИ мог на этом учиться. Это занимает много времени. Группа из США и Канады проверила, справится ли ИИ с очень малым числом размеченных снимков, если ему дополнительно показать много неразмеченных. Взяли 7 655 снимков белух с дронов. Всего по 34 размеченным снимкам, это около одного процента, лучший метод находил примерно на пятую часть больше китов, чем лучший обычный метод. Для детёнышей выигрыш был ещё больше. Для похожих результатов требовалось примерно в пять–десять раз меньше размеченных вручную снимков.",
+    "why": "Подсчёт китов и поиск матерей с детёнышами показывает, растёт популяция или сокращается. Если на разметку уходит меньше времени, больше его остаётся на защиту животных.",
+    "caveat": "Всё основано на одном наборе снимков. Экономия времени и денег лишь ожидание, её не измеряли. Сработает ли это для других животных, освещения и водоёмов, неизвестно."
+   },
+   "image": {
+    "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/25752e6f-37aa-4b7c-8656-01e3c0ba3c32/Rendition/low-res/Content/Public",
+    "kind": "press",
+    "credit": "Bild: Greg O'Corry-Crowe und Cortney Watt, Arctic Whale Research Program, FAU/DFO (via EurekAlert)",
+    "link": "https://www.eurekalert.org/news-releases/1152511"
+   },
+   "id": "2026-12-07-beluga-drohnenbilder-wenig-labels",
+   "date": "2026-12-07",
+   "category": "tiere"
+  },
   {
    "published": "2026-12-01",
    "countries": [
