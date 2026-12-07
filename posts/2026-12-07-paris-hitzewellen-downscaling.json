@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-11",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck (arXiv)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2611.15284"
+ },
+ "more": [],
+ "de": {
+  "title": "KI macht grobe Klimarechnungen scharf genug, um Hitzewellen in Paris zu zeigen, die es noch nie gab",
+  "summary": "Klimamodelle rechnen oft mit sehr groben Karten, auf denen eine ganze Großstadt nur ein Kästchen ist. Feinere Rechnungen würden die Computer für Jahrzehnte beschäftigen. Besonders schwer ist das bei Hitzewellen, wie es sie noch nie gab: Solche Fälle sind selten, man müsste also sehr viele Simulationen laufen lassen, um sie zu erwischen. Ein Forschungsteam hat deshalb eine KI trainiert, die aus groben Rechnungen feine Wetterbilder erzeugt. Zuerst zeigten sie, dass die von der KI erzeugten Hitzewellen über Paris physikalisch plausibel aussehen. Dann nutzten sie die KI, um besonders extreme Fälle aus groben Klimarechnungen nachträglich zu verfeinern. So lassen sich auch seltene Extremereignisse mit Stadtdetails betrachten.",
+  "why": "Wie heiß es in einer Stadt im schlimmsten Fall werden kann, ist wichtig für Krankenhäuser, Stromnetze und Stadtplanung. Solche Verfahren könnten künftig helfen, sich auf Hitze vorzubereiten, die es bisher nicht gab.",
+  "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Gezeigt wurde es nur für Hitzewellen über Paris. Ob die KI wirklich Hitze erzeugt, die kein Modell je gesehen hat, lässt sich schwer überprüfen, und im Kurztext der Studie stehen keine Genauigkeitszahlen."
+ },
+ "en": {
+  "title": "AI sharpens coarse climate runs enough to show Paris heatwaves that have never happened",
+  "summary": "Climate models often run on very coarse maps, where an entire city is a single square. Finer runs would keep computers busy for decades. This is hardest for unprecedented heatwaves: such cases are rare, so you would need a huge number of simulations to catch one. A research team therefore trained an AI that turns coarse model output into fine-grained weather maps. First they showed that the AI-generated heatwaves over Paris look physically plausible. Then they used it to sharpen especially extreme cases picked out of coarse climate runs after the fact. That makes it possible to look at rare extremes with city-scale detail.",
+  "why": "How hot a city could get in the worst case matters for hospitals, power grids and urban planning. Methods like this could help communities prepare for heat that has not occurred yet.",
+  "caveat": "This is a preprint that other experts have not yet reviewed. It was shown only for heatwaves over Paris. Whether the AI truly produces heat no model has ever seen is hard to verify, and the abstract gives no accuracy figures."
+ },
+ "ru": {
+  "title": "ИИ делает грубые климатические расчёты достаточно чёткими, чтобы показать парижскую жару, которой ещё не было",
+  "summary": "Климатические модели часто считают на очень грубых картах, где целый город — один квадрат. Более точные расчёты занимали бы компьютеры на десятилетия. Особенно трудно с волнами жары, каких ещё не бывало: такие случаи редки, и чтобы поймать их, нужно очень много симуляций. Поэтому исследовательская команда обучила ИИ, который превращает грубые расчёты в детальные карты погоды. Сначала они показали, что созданные ИИ волны жары над Парижем выглядят физически правдоподобно. Затем с его помощью задним числом уточнили самые экстремальные случаи из грубых климатических расчётов. Так редкие экстремальные события можно рассматривать с городской детализацией.",
+  "why": "Насколько жарко может стать в городе в худшем случае — важно для больниц, электросетей и городского планирования. Такие методы могут помочь подготовиться к жаре, которой ещё не было.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Показано только для волн жары над Парижем. Проверить, создаёт ли ИИ действительно жару, невиданную ни одной моделью, трудно, а в аннотации нет цифр точности."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2611.15284v1/event_rank_1.png",
+  "kind": "figure",
+  "credit": "Abbildung aus der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2611.15284"
+ },
+ "id": "2026-12-07-paris-hitzewellen-downscaling",
+ "date": "2026-12-07",
+ "category": "klima"
+}

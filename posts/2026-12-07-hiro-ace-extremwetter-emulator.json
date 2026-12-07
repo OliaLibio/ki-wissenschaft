@@ -1,0 +1,40 @@
+{
+ "published": "2026-10-13",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck (arXiv)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2610.17693"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Nachbau eines Superrechner-Klimamodells ist über 300-mal billiger und trifft Extremregen gut, bei Wirbelstürmen nur grob",
+  "summary": "Um zu verstehen, wie stark Wirbelstürme und Starkregen werden können, rechnet man Modelle mit sehr feinen Karten von drei Kilometern. Das kostet riesige Rechenzeit, deshalb gibt es kaum viele Läufe. Ein Team hat nun eine KI gebaut, die dieses Modell nachahmt. Sie rechnet zuerst grob und verfeinert das Ergebnis dann in einem zweiten Schritt auf drei Kilometer. Sie ist mehr als 300-mal billiger als das Vorbild. Besonders achteten die Forschenden darauf, dass auch die seltenen, heftigen Fälle stimmen. Bei Regen und Wind passt die KI sehr gut zum Vorbild, selbst bei extrem seltenen Ereignissen. Bei der Stärke von Wirbelstürmen stimmt sie nur grob.",
+  "why": "Mit solchen billigen Nachbauten lassen sich sehr viele Sturm-Szenarien durchspielen. Das kann helfen, Risiken von Extremwetter besser einzuschätzen.",
+  "caveat": "Vorabdruck ohne Begutachtung. Verglichen wird mit dem Vorbild-Modell, nicht mit echten Messungen: Fehler des Vorbilds erbt die KI. Bei Wirbelstürmen, also gerade dem Fall, der interessiert, gelingt der Nachbau nur grob."
+ },
+ "en": {
+  "title": "AI copy of a supercomputer climate model is over 300 times cheaper and handles extreme rain well, but cyclones only roughly",
+  "summary": "To understand how strong cyclones and heavy rain can get, scientists run models on very fine three-kilometre maps. That takes huge amounts of computing, so only a few runs exist. A team has now built an AI that imitates such a model. It first computes a coarse picture and then sharpens it to three kilometres in a second step. It is more than 300 times cheaper than the original. The researchers paid special attention to getting the rare, violent cases right. For rain and wind, the AI matches the original very well, even for extremely rare events. For the strength of cyclones, it matches only roughly.",
+  "why": "Cheap copies like this make it possible to play through very many storm scenarios. That can help assess extreme-weather risks better.",
+  "caveat": "A preprint without peer review. It is compared with the original model, not with real measurements, so the AI inherits the original's errors. For cyclones, the very case people care about, the copy is only rough."
+ },
+ "ru": {
+  "title": "ИИ-копия климатической модели для суперкомпьютера в 300 раз дешевле и хорошо воспроизводит сильные ливни, ураганы — лишь грубо",
+  "summary": "Чтобы понять, насколько сильными могут быть циклоны и ливни, модели считают на очень детальных картах с шагом три километра. Это требует огромных вычислений, поэтому прогонов мало. Команда создала ИИ, который имитирует такую модель. Сначала он считает грубую картину, а затем уточняет её до трёх километров. Он более чем в 300 раз дешевле оригинала. Исследователи особенно следили, чтобы правильно получались и редкие, самые сильные случаи. Для дождя и ветра ИИ очень хорошо совпадает с оригиналом, даже для крайне редких событий. По силе циклонов совпадение лишь грубое.",
+  "why": "Такие дешёвые копии позволяют проиграть очень много сценариев штормов. Это помогает лучше оценивать риски экстремальной погоды.",
+  "caveat": "Препринт без рецензирования. Сравнение идёт с исходной моделью, а не с реальными измерениями: ИИ наследует её ошибки. Для циклонов, самого интересного случая, копия лишь грубая."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2610.17693v1/figures/perfect_pred_Phl_tc.png",
+  "kind": "figure",
+  "credit": "Abbildung aus der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2610.17693"
+ },
+ "id": "2026-12-07-hiro-ace-extremwetter-emulator",
+ "date": "2026-12-07",
+ "category": "klima"
+}

@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-20",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck (arXiv)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2611.27605"
+ },
+ "more": [],
+ "de": {
+  "title": "Wetter-KI lernt im Betrieb dazu, damit sie im sich wandelnden Klima nicht veraltet",
+  "summary": "KI-Wettermodelle lernen aus Wetterdaten der Vergangenheit. Aber das Klima verändert sich, und heutiges Wetter passt immer weniger zu dem, was das Modell kennt. Man könnte es regelmäßig komplett neu trainieren, das ist aber sehr aufwendig. Die Autorinnen und Autoren schlagen stattdessen vor, das Modell im laufenden Betrieb nur ein wenig nachzukorrigieren: Es merkt sich, wo es immer wieder danebenliegt, und gleicht das aus. Zum Test ließen sie ein großes bekanntes Wettermodell über 54 Jahre Wetterdaten laufen, ausgehend von den Daten der 1960er-Jahre. Je weiter sich das Wetter von früher entfernte, desto mehr half die Korrektur. Über alle getesteten Größen und Vorhersagezeiten bis drei Tage sank der durchschnittliche Fehler um etwa sieben Prozent gegenüber der besten verglichenen Anpassungsmethode.",
+  "why": "Wetterdienste setzen zunehmend KI ein. Wenn sich solche Modelle billig an ein wärmeres Klima anpassen lassen, bleiben Vorhersagen länger verlässlich.",
+  "caveat": "Vorabdruck ohne Begutachtung. Getestet wurde nur ein einziges Modell, nur mit Vorhersagen bis drei Tage, und mit nachgestellten statt in der Zukunft erlebten Veränderungen. Sieben Prozent weniger Fehler sind ein Fortschritt, aber keine Wende."
+ },
+ "en": {
+  "title": "Weather AI keeps learning on the job so it doesn't go out of date in a changing climate",
+  "summary": "AI weather models learn from past weather data. But the climate keeps changing, and today's weather fits less and less with what the model knows. You could retrain it completely from time to time, but that is very costly. The authors instead propose small corrections while the model is running: it remembers where it keeps being wrong and compensates. To test this, they ran a large, well-known weather model across 54 years of weather data, starting from data of the 1960s. The further the weather drifted from the past, the more the correction helped. Across all tested variables and forecast times up to three days, the average error fell by about seven percent compared with the best competing adaptation method.",
+  "why": "Weather services increasingly use AI. If such models can be adapted cheaply to a warmer climate, forecasts stay reliable for longer.",
+  "caveat": "A preprint without peer review. Only one model was tested, only with forecasts up to three days, and with replayed rather than future changes. Seven percent less error is progress, not a turning point."
+ },
+ "ru": {
+  "title": "Погодный ИИ дообучается в работе, чтобы не устареть при меняющемся климате",
+  "summary": "ИИ-модели погоды учатся на данных прошлого. Но климат меняется, и сегодняшняя погода всё меньше похожа на то, что знает модель. Можно время от времени полностью переобучать её, но это очень дорого. Авторы предлагают вместо этого понемногу поправлять модель прямо в работе: она запоминает, где постоянно ошибается, и компенсирует это. Для проверки они прогнали известную большую модель через 54 года данных, начав с данных 1960-х. Чем дальше погода уходила от прошлого, тем больше помогала поправка. По всем проверенным величинам и срокам до трёх суток средняя ошибка снизилась примерно на семь процентов по сравнению с лучшим из сравниваемых методов адаптации.",
+  "why": "Метеослужбы всё чаще применяют ИИ. Если такие модели можно дёшево подстраивать под более тёплый климат, прогнозы дольше останутся надёжными.",
+  "caveat": "Препринт без рецензирования. Проверена только одна модель и только прогнозы до трёх суток, на воспроизведённых, а не будущих изменениях. Семь процентов — это прогресс, но не перелом."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2611.27605v1/online_weather_adaptation_framework.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2611.27605"
+ },
+ "id": "2026-12-07-wettermodell-anpassung-klimawandel",
+ "date": "2026-12-07",
+ "category": "klima"
+}
