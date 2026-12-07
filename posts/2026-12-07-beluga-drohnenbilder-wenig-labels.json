@@ -1,0 +1,46 @@
+{
+ "published": "2026-09-03",
+ "countries": [
+  "US",
+  "CA"
+ ],
+ "institution": "Florida Atlantic University (USA) mit Fisheries and Oceans Canada und University of Manitoba",
+ "maturity": "study",
+ "source": {
+  "name": "EurekAlert / Florida Atlantic University",
+  "url": "https://www.eurekalert.org/news-releases/1152511"
+ },
+ "more": [
+  {
+   "name": "Frontiers in Marine Science",
+   "url": "https://doi.org/10.3389/fmars.2026.1913328"
+  }
+ ],
+ "de": {
+  "title": "Belugawale auf Drohnenfotos zählen: KI lernt mit fünf- bis zehnmal weniger von Hand markierten Bildern",
+  "summary": "Um zu wissen, wie es Belugawalen in der Arktis geht, fotografieren Forschende sie aus der Luft. Doch jemand muss auf Tausenden Bildern jedes Tier von Hand einzeichnen und angeben, ob es ein Erwachsener oder ein Kalb ist, damit eine KI daraus lernen kann. Das kostet viel Zeit. Ein Team aus den USA und Kanada hat deshalb getestet, ob die KI auch mit sehr wenigen markierten Bildern auskommt, wenn sie zusätzlich viele unmarkierte Bilder ansehen darf. Grundlage waren 7.655 Drohnenfotos von Belugas. Es zeigte sich: Mit nur 34 markierten Bildern, das ist rund ein Prozent, fand das beste Verfahren etwa ein Fünftel besser Wale als das beste klassische Verfahren. Bei Kälbern war der Vorsprung noch größer. Für ähnliche Ergebnisse brauchte man ungefähr fünf- bis zehnmal weniger von Hand markierte Bilder.",
+  "why": "Wale zu zählen und Mütter mit Kälbern zu erkennen, zeigt, ob eine Population wächst oder schrumpft. Wenn Forschende dafür weniger Zeit mit Markieren verbringen, bleibt mehr für den Schutz der Tiere.",
+  "caveat": "Alles beruht auf einem einzigen Bildbestand. Die Einsparung an Zeit und Geld ist nur eine Erwartung und wurde nicht gemessen. Ob das auch bei anderen Tieren, Lichtverhältnissen und Gewässern klappt, ist offen."
+ },
+ "en": {
+  "title": "Counting beluga whales in drone photos: AI learns from five to ten times fewer hand-marked images",
+  "summary": "To learn how Arctic beluga whales are doing, researchers photograph them from the air. But someone must outline every animal by hand on thousands of pictures and note whether it is an adult or a calf, so that an AI can learn from them. That takes a lot of time. A team from the USA and Canada tested whether the AI can manage with very few marked pictures if it is also allowed to look at many unmarked ones. They used 7,655 drone photos of belugas. With only 34 marked images, about one percent, the best method found roughly a fifth more whales than the best conventional method. For calves the gain was even larger. To get similar results, about five to ten times fewer hand-marked images were needed.",
+  "why": "Counting whales and spotting mothers with calves shows whether a population is growing or shrinking. If researchers spend less time marking images, more time is left for protecting the animals.",
+  "caveat": "Everything rests on a single image collection. The savings in time and money are an expectation and were not measured. Whether this works for other animals, light conditions and waters is open."
+ },
+ "ru": {
+  "title": "Белух на снимках с дронов считает ИИ, которому нужно в пять–десять раз меньше размеченных вручную кадров",
+  "summary": "Чтобы понять, как живётся арктическим белухам, исследователи фотографируют их с воздуха. Но кто-то должен на тысячах снимков вручную обвести каждое животное и отметить, взрослое оно или детёныш, чтобы ИИ мог на этом учиться. Это занимает много времени. Группа из США и Канады проверила, справится ли ИИ с очень малым числом размеченных снимков, если ему дополнительно показать много неразмеченных. Взяли 7 655 снимков белух с дронов. Всего по 34 размеченным снимкам, это около одного процента, лучший метод находил примерно на пятую часть больше китов, чем лучший обычный метод. Для детёнышей выигрыш был ещё больше. Для похожих результатов требовалось примерно в пять–десять раз меньше размеченных вручную снимков.",
+  "why": "Подсчёт китов и поиск матерей с детёнышами показывает, растёт популяция или сокращается. Если на разметку уходит меньше времени, больше его остаётся на защиту животных.",
+  "caveat": "Всё основано на одном наборе снимков. Экономия времени и денег лишь ожидание, её не измеряли. Сработает ли это для других животных, освещения и водоёмов, неизвестно."
+ },
+ "image": {
+  "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/25752e6f-37aa-4b7c-8656-01e3c0ba3c32/Rendition/low-res/Content/Public",
+  "kind": "press",
+  "credit": "Bild: Greg O'Corry-Crowe und Cortney Watt, Arctic Whale Research Program, FAU/DFO (via EurekAlert)",
+  "link": "https://www.eurekalert.org/news-releases/1152511"
+ },
+ "id": "2026-12-07-beluga-drohnenbilder-wenig-labels",
+ "date": "2026-12-07",
+ "category": "tiere"
+}

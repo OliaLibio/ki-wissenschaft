@@ -1,0 +1,45 @@
+{
+ "published": "2026-06-08",
+ "countries": [
+  "AU"
+ ],
+ "institution": "Charles Darwin University, CSIRO und Warddeken Land Management (Australien)",
+ "maturity": "deployed",
+ "source": {
+  "name": "Charles Darwin University",
+  "url": "https://www.cdu.edu.au/cdu-uni-news/all-editions/2026-10/rangers-reimagine-ai-wildlife-monitoring"
+ },
+ "more": [
+  {
+   "name": "Conservation Science and Practice",
+   "url": "https://doi.org/10.1111/csp2.70331"
+  }
+ ],
+ "de": {
+  "title": "Aborigine-Ranger lassen KI ihre Kamerafallen-Fotos vorsortieren: Aus sechs Monaten Arbeit wurden zwei",
+  "summary": "Im Warddeken-Schutzgebiet im Norden Australiens betreuen Rangerinnen und Ranger der dortigen Aborigine-Gemeinschaften ein Tierbeobachtungs-Programm. Sie stellen Kameras auf, die sich bei Bewegung einschalten, und bekommen dabei Hunderttausende Fotos. Früher musste jedes Bild von Hand angesehen werden. Nach Absprache mit der Gemeinschaft setzte das Team eine frei verfügbare KI ein, die erkennt, auf welchen Bildern überhaupt ein Tier zu sehen ist. Von gut 925.000 Bildern blieben so nur rund 172.000 zur Prüfung übrig, etwa vier Fünftel weniger. Die Auswertung dauerte statt sechs nur noch zwei Monate. Die gewonnene Zeit steckten die Ranger in das Bestimmen der Arten, in die Dokumentation ihrer Sprache und in Berichte und Workshops.",
+  "why": "Die Studie zeigt, dass KI im Naturschutz nicht nur Zeit spart, sondern auch so eingesetzt werden kann, dass die Menschen vor Ort die Kontrolle über ihre Daten behalten.",
+  "caveat": "Es handelt sich um das Beispiel eines einzigen Programms, und die Veröffentlichung ist vor allem ein Erfahrungsbericht. Die Zahlen stammen aus der Pressemitteilung der Universität; die Fachzeitschrift selbst konnte ich nicht einsehen. Menschen müssen die Ergebnisse weiterhin prüfen."
+ },
+ "en": {
+  "title": "Aboriginal rangers let AI pre-sort their camera-trap photos: six months of work became two",
+  "summary": "In the Warddeken protected area in northern Australia, rangers from the local Aboriginal communities run a wildlife monitoring programme. They set up cameras that switch on when something moves, and collect hundreds of thousands of photos. In the past, every picture had to be looked at by hand. After agreeing with the community, the team used a freely available AI that recognises which pictures show an animal at all. Out of about 925,000 images, only around 172,000 were left to check, roughly four fifths fewer. The analysis took two months instead of six. The rangers put the time saved into identifying species, documenting their language, and writing reports and running workshops.",
+  "why": "The study shows that AI in conservation can do more than save time: it can be used in a way that lets the local people keep control of their data.",
+  "caveat": "This is the example of a single programme, and the paper is mainly a report of experience. The numbers come from the university's press release; I could not access the journal itself. People still have to check the results."
+ },
+ "ru": {
+  "title": "Рейнджеры-аборигены доверили ИИ предварительную сортировку снимков фотоловушек: шесть месяцев работы превратились в два",
+  "summary": "В заповеднике Варддекен на севере Австралии рейнджеры из местных общин аборигенов ведут программу наблюдения за животными. Они ставят камеры, которые включаются при движении, и получают сотни тысяч снимков. Раньше каждый снимок приходилось смотреть вручную. По договорённости с общиной команда применила общедоступный ИИ, который определяет, есть ли на снимке вообще животное. Из примерно 925 000 снимков на проверку осталось около 172 000, примерно на четыре пятых меньше. Обработка заняла два месяца вместо шести. Сэкономленное время рейнджеры потратили на определение видов, запись своего языка, отчёты и семинары.",
+  "why": "Исследование показывает, что ИИ в охране природы не только экономит время, но и может применяться так, чтобы местные жители сохраняли контроль над своими данными.",
+  "caveat": "Это пример одной программы, а статья в основном рассказывает об опыте. Цифры взяты из пресс-релиза университета; сам журнал мне посмотреть не удалось. Результаты по-прежнему должны проверять люди."
+ },
+ "image": {
+  "src": "https://www.cdu.edu.au/files/2026-10/black%20footed%20tree%20rat.jpg",
+  "kind": "press",
+  "credit": "Bild: Charles Darwin University",
+  "link": "https://www.cdu.edu.au/cdu-uni-news/all-editions/2026-10/rangers-reimagine-ai-wildlife-monitoring"
+ },
+ "id": "2026-12-07-indigene-ranger-kamerafallen-ki",
+ "date": "2026-12-07",
+ "category": "tiere"
+}

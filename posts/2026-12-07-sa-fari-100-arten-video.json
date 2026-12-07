@@ -1,0 +1,45 @@
+{
+ "published": "2026-06-08",
+ "countries": [
+  "GB"
+ ],
+ "institution": "University of Bristol (Großbritannien)",
+ "maturity": "lab",
+ "source": {
+  "name": "University of Bristol",
+  "url": "https://www.bristol.ac.uk/news/2026/june/how-bristol-researchers-are-using-visual-ai-to-improve-wildlife-conservation.html"
+ },
+ "more": [
+  {
+   "name": "CVPR 2026 (Konferenzbeitrag)",
+   "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wasmuht_The_SA-FARI_Dataset_Segment_Anything_in_Footage_of_Animals_for_CVPR_2026_paper.pdf"
+  }
+ ],
+ "de": {
+  "title": "KI verfolgt rund 100 Tierarten in Videos und zeichnet jedes Tier Bild für Bild nach",
+  "summary": "Wer wilde Tiere schützen will, muss wissen, wo sie sind und wie viele es gibt. Dafür werden riesige Mengen Videos aufgenommen, die kaum jemand ansehen kann. Ein Team der Universität Bristol hat gemeinsam mit einer Naturschutz-Organisation ein System gebaut, das Tiere im Video erkennt, benennt und von Bild zu Bild verfolgt. Dabei umrandet es jedes Tier genau, wie mit einem Stift. Als Lernmaterial dient eine frei herunterladbare Sammlung von mehr als 11.000 Wildtier-Videos mit rund 100 Arten. Die Arbeit wurde auf einer großen Fachtagung für Computersehen vorgestellt.",
+  "why": "Solche Werkzeuge könnten künftig helfen, Tierbestände aus Kamera- und Drohnenvideos schneller auszuzählen. Weil die Daten frei verfügbar sind, können auch andere Gruppen darauf aufbauen.",
+  "caveat": "In der Pressemitteilung stehen keine Trefferquoten, wie zuverlässig das System ist, bleibt also offen. Es handelt sich um einen Fachtagungsbeitrag und um eine Grundlage für weitere Forschung, nicht um ein fertiges Naturschutz-Werkzeug."
+ },
+ "en": {
+  "title": "AI follows around 100 animal species in videos and traces each animal frame by frame",
+  "summary": "Protecting wild animals means knowing where they are and how many there are. For that, huge amounts of video are recorded that hardly anyone can watch. A team at the University of Bristol, together with a conservation organisation, has built a system that recognises animals in video, names them and follows them from frame to frame. It outlines each animal precisely, as if with a pen. As learning material it uses a freely downloadable collection of more than 11,000 wildlife videos covering about 100 species. The work was presented at a major computer vision conference.",
+  "why": "Tools like this could help count animal populations from camera and drone videos more quickly. Because the data is freely available, other groups can build on it.",
+  "caveat": "The press release gives no accuracy figures, so how reliable the system is remains open. It is a conference paper and a basis for further research, not a finished conservation tool."
+ },
+ "ru": {
+  "title": "ИИ следит примерно за 100 видами животных на видео и обводит каждое животное кадр за кадром",
+  "summary": "Чтобы защищать диких животных, нужно знать, где они и сколько их. Для этого снимают огромное количество видео, которое почти некому смотреть. Группа Бристольского университета вместе с природоохранной организацией создала систему, которая узнаёт животных на видео, называет их и прослеживает от кадра к кадру. Она точно обводит каждое животное, как карандашом. Учится она на свободно скачиваемой коллекции из более чем 11 000 видео с дикими животными примерно 100 видов. Работу представили на крупной конференции по компьютерному зрению.",
+  "why": "Такие инструменты могли бы помочь быстрее подсчитывать животных по видео с камер и дронов. Поскольку данные открыты, на них могут опираться и другие группы.",
+  "caveat": "В пресс-релизе нет показателей точности, поэтому надёжность системы остаётся неясной. Это доклад на конференции и основа для дальнейших исследований, а не готовый инструмент охраны природы."
+ },
+ "image": {
+  "src": "https://www.bristol.ac.uk/media-library/sites/news/2026/june/SA-FARI%20-%20article%201.png",
+  "kind": "press",
+  "credit": "Bild: University of Bristol",
+  "link": "https://www.bristol.ac.uk/news/2026/june/how-bristol-researchers-are-using-visual-ai-to-improve-wildlife-conservation.html"
+ },
+ "id": "2026-12-07-sa-fari-100-arten-video",
+ "date": "2026-12-07",
+ "category": "tiere"
+}
