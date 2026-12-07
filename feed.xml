@@ -20,6 +20,20 @@ Vorbehalt: Vorabdruck ohne Begutachtung. Getestet wurde nur ein einziges Modell,
 Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.27605</description>
   </item>
   <item>
+   <title>KI umrandet Schiffswracks auf körnigen Sonarbildern, aber nur etwa jeder zweite Treffer stimmt gut</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-sonar-schiffswracks-erkennen</link>
+   <guid isPermaLink="false">2026-12-07-sonar-schiffswracks-erkennen</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Wer Schiffswracks am Meeresgrund sucht, fährt oft mit einem Sonar darüber, das Schall seitlich aussendet und daraus ein Bild vom Boden macht. In trübem Wasser sind diese Bilder körnig, und Felsen sehen leicht aus wie Wrackteile. Forschende aus China haben ein Programm entwickelt, das auf solchen Bildern die Umrisse von Wracks markiert. Eingebaut sind feste Kantenfilter für bestimmte Richtungen, denn Schiffe haben meist gerade Linien. Getestet wurde an einer öffentlichen Sammlung echter Sonarbilder gegen sieben bekannte Programme. Das neue Programm schnitt am besten ab, ist klein und schnell genug für Unterwasser-Roboter. Allerdings deckten sich seine Umrisse nur zu gut einem Drittel mit den echten, und die Trefferquote lag bei gut der Hälfte.
+
+Warum das wichtig ist: Meeresböden sind riesig, und Wracks sind Zeugnisse der Geschichte. Ein Programm, das Kandidaten vorsortiert, könnte Tauchgänge und Zeit sparen.
+
+Vorbehalt: Die Werte sind noch niedrig. Stark reflektierende Felsen werden manchmal für Wracks gehalten, und mit Sand bedeckte oder zerfallene Wracks werden übersehen. Das Programm ist nicht veröffentlicht, andere können es also nicht testen. Die Studie erschien vor etwas mehr als sechs Monaten.
+
+Quelle: Sensors (MDPI) – https://doi.org/10.3390/s26113483</description>
+  </item>
+  <item>
    <title>KI verfolgt rund 100 Tierarten in Videos und zeichnet jedes Tier Bild für Bild nach</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-sa-fari-100-arten-video</link>
    <guid isPermaLink="false">2026-12-07-sa-fari-100-arten-video</guid>
@@ -46,6 +60,104 @@ Warum das wichtig ist: Wie heiß es in einer Stadt im schlimmsten Fall werden ka
 Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Gezeigt wurde es nur für Hitzewellen über Paris. Ob die KI wirklich Hitze erzeugt, die kein Modell je gesehen hat, lässt sich schwer überprüfen, und im Kurztext der Studie stehen keine Genauigkeitszahlen.
 
 Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.15284</description>
+  </item>
+  <item>
+   <title>KI füllt beschädigte Schriftzeichen auf 3.000 Jahre alten Orakelknochen auf, getestet an wenigen Bildern</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-orakelknochen-bruchstuecke-ergaenzen</link>
+   <guid isPermaLink="false">2026-12-07-orakelknochen-bruchstuecke-ergaenzen</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Die ältesten chinesischen Schriftzeichen wurden vor rund 3.000 Jahren in Knochen und Schildkrötenpanzer geritzt. Viele davon sind heute angebrochen oder verwittert, sodass man sie schlecht lesen kann. Forschende aus China haben ein Computerprogramm gebaut, das solche Lücken in den Zeichen auffüllen soll. Es lernt dabei im Wechselspiel zweier Teile: Der eine malt fehlende Striche nach, der andere prüft, ob das Ergebnis echt aussieht. Außerdem schaut es sich ähnliche, unbeschädigte Zeichen als Vorbild an. Getestet wurde mit nur 100 Fotos, aus denen durch Drehen und Verändern 2.000 Bilder gemacht wurden. Das Programm traf nach Angaben des Teams bei rund 98 von 100 Zeichen die richtige Ergänzung und erkannte danach etwa 90 bis 95 Prozent der Zeichen richtig, je besser das Foto war.
+
+Warum das wichtig ist: Wenn Computer helfen, zerbrochene Schriftzeichen lesbar zu machen, können Fachleute mehr alte Knochen schneller auswerten. So könnte mehr über das Leben im alten China ans Licht kommen.
+
+Vorbehalt: Die Grundlage waren nur 100 Fotos aus derselben Sammlung. Wie gut das Programm bei fremden Knochen oder anderem Schaden arbeitet, wurde nicht geprüft. Ob die Ergänzungen wirklich dem Original entsprechen, kann niemand sicher sagen.
+
+Quelle: Discover Artificial Intelligence – https://doi.org/10.1007/s44163-026-02773-0</description>
+  </item>
+  <item>
+   <title>KI findet Nierenkrebs auf CT-Bildern ohne Kontrastmittel, übersieht aber kleine Auffälligkeiten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-nierenkrebs-ct-screening-radar</link>
+   <guid isPermaLink="false">2026-12-07-nierenkrebs-ct-screening-radar</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Nierenkrebs bleibt oft lange unbemerkt, weil er kaum Beschwerden macht. Als Vorsorge für Risikogruppen kommt eine Computertomografie in Frage, also ein Röntgenbild in Schichten. Viel aussagekräftiger ist sie, wenn den Patienten vorher ein Kontrastmittel gespritzt wird, das die Gefäße hervorhebt. Das belastet aber die Nieren und kostet Zeit und Geld. Forschende aus Cambridge haben deshalb eine KI trainiert, die Nierenkrebs auch auf Aufnahmen ohne Kontrastmittel erkennt. Zum Lernen dienten ihr 1.300 Paare von Aufnahmen mit und ohne Kontrastmittel vom selben Menschen. Getestet wurde sie an fast 4.000 Teilnehmenden einer britischen Vorsorgestudie. Alle 13 bestätigten Nierenkrebs-Fälle markierte die KI. Dazu fand sie eine 2,3 Zentimeter große Raumforderung, die in der Studie zunächst übersehen worden war.
+
+Warum das wichtig ist: Wenn solche Programme einmal zuverlässig arbeiten, könnte man bei Menschen mit höherem Risiko mit einer einfachen Aufnahme beginnen und nur bei Verdacht weitere Untersuchungen machen. Das würde Strahlung, Wartezeit und Kosten sparen. Nach Simulationen der Forschenden etwa 29 Prozent weniger Strahlung und 44 Prozent weniger Kosten.
+
+Vorbehalt: Nur 13 Krebsfälle sind eine kleine Zahl. Von den acht Auffälligkeiten, die weiter abgeklärt werden mussten, fand die KI nur vier; die übersehenen waren alle höchstens 18 Millimeter groß. Die Einsparungen stammen aus Computersimulationen, nicht aus einer echten Anwendung. Vor dem Alltagseinsatz sind weitere Prüfungen nötig.
+
+Quelle: EurekAlert (Pressemitteilung Universität Cambridge) – https://www.eurekalert.org/news-releases/1153831</description>
+  </item>
+  <item>
+   <title>Neun Stunden Schlaf oder mehr: Wer über 50 so lange schläft, arbeitet im Schnitt kürzer</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-mythos-viel-schlaf-arbeitsleben</link>
+   <guid isPermaLink="false">2026-12-07-mythos-viel-schlaf-arbeitsleben</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Dass zu wenig Schlaf krank macht, ist bekannt. Aber ist sehr viel Schlaf automatisch gut? Forschende aus Finnland haben die Daten von rund 76.000 Menschen ausgewertet, die über viele Jahre befragt worden waren, und die Schlafdauer mit den späteren Arbeitsjahren verglichen. Sie haben die Menschen nur beobachtet und nichts verändert. Wer ab 50 regelmäßig neun Stunden oder länger schlief, kam bis zum Alter von 68 auf etwa neun Monate weniger Arbeitszeit als Menschen mit 7 bis 8,5 Stunden Schlaf, in der kleineren der beiden Gruppen sogar auf gut zweieinhalb Jahre weniger. Auch stark gestörter Schlaf hing mit rund acht Monaten kürzerer Berufstätigkeit zusammen.
+
+Warum das wichtig ist: Viel Schlaf ist kein Gütesiegel. Wer dauerhaft neun Stunden und mehr braucht oder schlecht schläft, sollte das als mögliches Zeichen für eine Erkrankung oder Belastung ernst nehmen und ärztlich ansehen lassen, statt sich mit ‚Ich schlafe halt viel‘ zu beruhigen.
+
+Vorbehalt: Das ist nur ein Zusammenhang. Es ist gut möglich, dass Krankheiten oder seelische Belastung gleichzeitig zu langem Schlaf und zu früherem Berufsende führen, nicht der Schlaf selbst. Solche Faktoren wurden nicht vollständig erfasst, auch nicht Schichtarbeit. Die Schlafdauer beruhte auf Selbstauskunft.
+
+Quelle: Occupational and Environmental Medicine (BMJ Group) – https://doi.org/10.1136/oemed-2025-110766</description>
+  </item>
+  <item>
+   <title>Glucosamin-Tabletten fürs Gelenk: Bei Gedächtnisschwäche möglicher Hinweis auf schnelleren Abbau, aber nicht bewiesen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-mythos-glucosamin-demenz</link>
+   <guid isPermaLink="false">2026-12-07-mythos-glucosamin-demenz</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Glucosamin schlucken viele Menschen zur Gelenkpflege, ohne sich Gedanken über das Gehirn zu machen. Forschende aus den USA wollten wissen, ob es dort etwas bewirkt. Sie werteten Krankenakten von knapp 4.650 Menschen aus, die entweder an Demenz erkrankt waren oder eine leichte Gedächtnisschwäche hatten, und fanden bei etwa jedem Zwölften Hinweise auf Glucosamin-Einnahme. Von den Menschen mit leichter Gedächtnisschwäche entwickelten Glucosamin-Nutzer mit rund 25 Prozent höherer Wahrscheinlichkeit eine Demenz. Zusätzlich zeigten Mäuse unter Glucosamin schlechtere soziale Erinnerung, und im Gehirn von Alzheimer-Patienten fanden sich mehr Zuckeranhängsel an Eiweißen.
+
+Warum das wichtig ist: Kein Grund zur Panik, aber auch kein Beleg für ‚völlig harmlos‘. Wer schon Gedächtnisprobleme hat und Glucosamin nimmt, kann das beim nächsten Arztbesuch ansprechen. Absetzen sollte man es nicht auf eigene Faust; die Forschenden raten nicht dazu.
+
+Vorbehalt: Das ist ein Zusammenhang aus Krankenakten, kein Beweis. Menschen, die Glucosamin nehmen, unterscheiden sich vielleicht in anderen Dingen, etwa Gelenkschmerzen oder Bewegungsmangel. Die Einnahme wurde nur in den Akten vermerkt, nicht gemessen. Die Ergebnisse sind vorläufig, und eine kontrollierte Studie am Menschen steht aus. Frühere Untersuchungen kamen zu unterschiedlichen Ergebnissen.
+
+Quelle: Nature Metabolism – https://doi.org/10.1038/s42255-026-01538-4</description>
+  </item>
+  <item>
+   <title>Abnehmspritze und Muskeln: Krafttraining bremste den Muskelverlust, stoppte ihn aber nicht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-mythos-abnehmspritze-muskeln</link>
+   <guid isPermaLink="false">2026-12-07-mythos-abnehmspritze-muskeln</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Spritzen wie Tirzepatid helfen vielen Menschen mit starkem Übergewicht beim Abnehmen. Weil dabei nicht nur Fett, sondern auch Muskeln schwinden, stellt sich die Frage, ob man dagegen etwas tun kann. Forschende aus Australien haben 120 Menschen zwischen 50 und 70 Jahren 40 Wochen lang begleitet, die alle diese Spritze bekamen. Per Los wurde die Hälfte in eine Gruppe eingeteilt, die dreimal pro Woche Krafttraining machte; die andere Hälfte trainierte nicht. Beide Gruppen nahmen fast gleich viel ab, jeweils gut 22 Kilogramm. In der Trainingsgruppe ging aber etwa ein Viertel weniger Muskel- und sonstige Magermasse verloren, und ihre Kraft stieg um rund 10 Prozent, während sie bei den anderen um etwa 10 Prozent sank.
+
+Warum das wichtig ist: Wer eine solche Spritze nimmt oder darüber nachdenkt, kann dem Muskelverlust mit regelmäßigem Krafttraining spürbar entgegenwirken, und das Training behindert das Abnehmen offenbar nicht. Das Ziel ist, mehr Fett und weniger Muskeln zu verlieren.
+
+Vorbehalt: Ganz verhindert hat das Training den Muskelverlust nicht, er war nur kleiner. Ob es dadurch seltener zu Stürzen oder Knochenbrüchen kommt, wurde nicht untersucht. Die Gruppe war klein, es gab keine Menschen mit Diabetes, und bei Herz-Kreislauf-Werten zeigte das Training keinen klaren Zusatznutzen. Der Hersteller lieferte das Medikament kostenlos, hatte aber laut den Forschenden keinen Einfluss auf die Studie.
+
+Quelle: Nature Medicine – https://doi.org/10.1038/s41591-026-04752-5</description>
+  </item>
+  <item>
+   <title>Die beste Medizin-KI beim Diagnostizieren ist nicht automatisch die beste Hilfe bei der Behandlung</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-medizin-ki-test-stufen-diagnose-entscheidung</link>
+   <guid isPermaLink="false">2026-12-07-medizin-ki-test-stufen-diagnose-entscheidung</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Wenn von Medizin-KI die Rede ist, heißt es oft: Sie stellt Diagnosen so gut wie Ärzte. Aber Ärztinnen und Ärzte müssen mehr können, als eine Krankheit zu erkennen: Sie müssen entscheiden, was als Nächstes passiert. Forschende aus Hongkong, China und Kanada haben deshalb fünf Stufen ärztlichen Denkens definiert, vom Wissen über das Einordnen von Befunden und das Diagnostizieren bis zu individuellen Entscheidungen und dem Begleiten eines sich verändernden Krankheitsverlaufs. Auf jeder Stufe stellten sie 1.000 Aufgaben, insgesamt 5.000. Damit prüften sie 18 große Sprachmodelle, also KI-Programme, die Texte verstehen und schreiben. Ergebnis: Speziell auf Medizin trainierte Programme waren bei der ersten Diagnose besser. Allgemeine Programme schnitten bei den Stufen mit Entscheidungshilfe und Gesprächen im Mittel besser ab. Beide Gruppen taten sich schwer, vorherzusagen, wie lange ein Patient im Krankenhaus bleibt.
+
+Warum das wichtig ist: Eine KI, die in einem Diagnose-Test glänzt, ist nicht automatisch für alles in der Klinik geeignet. Die Forschenden schlagen vor, Programme mit unterschiedlichen Stärken zu kombinieren, statt auf ein einziges Allzweck-Programm zu setzen.
+
+Vorbehalt: Es ist ein Test mit vorbereiteten Aufgaben, kein Einsatz bei echten Patienten. In der Pressemitteilung stehen keine genauen Punktwerte, ob die Ergebnisse auf vielfältige, unvollständige Alltagsfälle übertragbar sind, ist offen. Die Programme erfinden zudem manchmal Angaben.
+
+Quelle: EurekAlert (Pressemitteilung, Machine Intelligence Research) – https://www.eurekalert.org/news-releases/1154620</description>
+  </item>
+  <item>
+   <title>KI lernt an künstlich erzeugten Bodenspuren, wo im Wald Spuren alter Anlagen liegen, aber es gibt viele Fehlalarme</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-lidar-ki-mit-kuenstlichen-vorbildern</link>
+   <guid isPermaLink="false">2026-12-07-lidar-ki-mit-kuenstlichen-vorbildern</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Um Spuren früherer Menschen in einem Wald zu finden, fliegt man mit Laserscannern darüber und erhält eine Höhenkarte des Bodens, in der kleine Hügel und Mulden sichtbar werden. Ein Computerprogramm soll diese Karten durchsuchen. Das Problem: Es braucht viele Beispiele zum Lernen, aber von seltenen Anlagen gibt es nur wenige. Forschende aus den USA haben deshalb am Computer künstliche Anlagen erzeugt und in echte Geländekarten aus einem Wald in Louisiana eingebaut. Damit lernte das Programm, nach rund einem Dutzend ungewöhnlicher Erdbauwerke zu suchen. Es fand alle zwölf bekannten und elf weitere Stellen, die einen Blick wert sind, lieferte aber auch viele Fehlalarme, vor allem natürliche Geländeformen.
+
+Warum das wichtig ist: Wenn künstliche Beispiele genügen, lassen sich auch seltene Fundstellen mit KI suchen, ohne jahrelang Beispiele zu sammeln.
+
+Vorbehalt: Vor Ort zeigte sich, dass die Bauwerke vermutlich einen anderen Zweck hatten als gedacht. Die Treffer müssen immer zu Fuß geprüft werden. Die Studie ist von April, also gut sieben Monate alt.
+
+Quelle: Advances in Archaeological Practice – https://doi.org/10.1017/aap.2025.10130</description>
   </item>
   <item>
    <title>KI-Gutachter bewerten Arbeiten schlechter, wenn dabei steht, dass eine KI alles gemacht hat</title>
@@ -116,6 +228,20 @@ Warum das wichtig ist: Mit solchen billigen Nachbauten lassen sich sehr viele St
 Vorbehalt: Vorabdruck ohne Begutachtung. Verglichen wird mit dem Vorbild-Modell, nicht mit echten Messungen: Fehler des Vorbilds erbt die KI. Bei Wirbelstürmen, also gerade dem Fall, der interessiert, gelingt der Nachbau nur grob.
 
 Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2610.17693</description>
+  </item>
+  <item>
+   <title>Blutdruckmessung und Fitnessarmband könnten per KI eine Blutdruckkrise bis zu drei Tage vorher anzeigen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-blutdruckkrise-armband-ki-72-stunden</link>
+   <guid isPermaLink="false">2026-12-07-blutdruckkrise-armband-ki-72-stunden</guid>
+   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Bei manchen Menschen mit Bluthochdruck schießen die Werte plötzlich in gefährliche Höhen. Man nennt das eine Blutdruckkrise, sie kann Herz, Gehirn und Nieren schädigen. Forschende haben nun über ein Jahr lang 4.190 Erwachsene mit starkem Bluthochdruck in Pakistan begleitet. Die Teilnehmenden trugen eine tragbare Blutdruck-Manschette, die Tag und Nacht mehrfach maß, und ein Fitnessarmband für den Puls. Eine KI wertete 47 Merkmale dieser Daten aus und gab Alarm, wenn in den nächsten 72 Stunden eine Krise drohte. Als Warnzeichen fielen besonders auf: der Blutdruck sank nachts nicht wie sonst ab, oder er stieg nach dem Aufwachen um mehr als 35 Punkte. Bekam der Arzt einen Alarm und passte binnen 24 Stunden die Medikamente an, gab es laut den Forschenden etwa 61 Prozent weniger Krisen und 45 Prozent weniger Notaufnahme-Besuche.
+
+Warum das wichtig ist: Die Idee: Statt erst zu reagieren, wenn der Blutdruck schon entgleist ist, könnte man gefährdete Menschen früh anrufen und die Behandlung anpassen. Heute ist das noch Forschung, kein Angebot für zu Hause.
+
+Vorbehalt: Das ist ein vorläufiger Kongress-Beitrag, noch nicht von unabhängigen Fachleuten begutachtet. Alle Teilnehmenden kamen aus einem einzigen Krankenhaus in Pakistan. Von den Alarmen traf nur etwa jeder dritte tatsächlich zu, es gab also viele Fehlalarme. Ob der Rückgang der Krisen wirklich am Alarm lag, ist ohne Vergleichsgruppe unsicher.
+
+Quelle: American Heart Association (Pressemitteilung, Kongress-Abstract) – https://newsroom.heart.org/news/wearable-devices-+-ai-analysis-may-predict-high-blood-pressure-crisis-up-to-3-days-early</description>
   </item>
   <item>
    <title>Belugawale auf Drohnenfotos zählen: KI lernt mit fünf- bis zehnmal weniger von Hand markierten Bildern</title>
@@ -718,132 +844,6 @@ Warum das wichtig ist: Ein solcher Fragebogen könnte in der Hausarztpraxis helf
 Vorbehalt: Getestet wurde, ob Menschen schon als Parkinson-Patienten bekannt waren, nicht, ob die KI Betroffene Jahre vor der Diagnose findet. Die Teilnehmenden an diesen Studien sind keine Querschnitt der Bevölkerung. Es gibt falschen Alarm und übersehene Fälle, und viele Antworten, etwa zu Schlaf oder Angst, treffen auch auf andere Leiden zu.
 
 Quelle: Nature Aging via Rensselaer Polytechnic Institute – https://news.rpi.edu/2026/11/04/rpi-team-builds-ai-model-more-effective-early-parkinsons-screening</description>
-  </item>
-  <item>
-   <title>KI schätzt aus Befunden von Bauchspeicheldrüsen-Zysten, wer später Krebs bekommt, deutlich besser als die bisherigen Leitlinien</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-pankreaszysten-risiko</link>
-   <guid isPermaLink="false">2026-11-30-pankreaszysten-risiko</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Viele Menschen haben kleine mit Flüssigkeit gefüllte Hohlräume in der Bauchspeicheldrüse, sogenannte Zysten. Meist sind sie harmlos, manche sind aber Vorstufen von Bauchspeicheldrüsenkrebs. Ärzte müssen also abwägen, wen sie engmaschig kontrollieren und wen sie in Ruhe lassen können, und die gängigen Regeln dafür sind kompliziert und nicht besonders treffsicher. Forschende aus den USA haben ein Computerprogramm darauf trainiert, die Texte der Befunde aus CT- und MRT-Untersuchungen (Schichtbildern des Körpers) zusammen mit weiteren Patientendaten zu lesen. Dafür nutzten sie Daten von knapp 8.700 Patientinnen und Patienten aus 13 Jahren, von denen etwa jeder Sechzigste später tatsächlich Krebs bekam. Das Programm sagte das Krebsrisiko für die nächsten ein bis fünf Jahre deutlich besser voraus als die bisherigen Leitlinien. Bei Untersuchungen im letzten Jahr vor der Krebsdiagnose erkannte es in 82 von 100 Fällen ein Risiko, die Radiologen in der Praxis in gut 51 von 100.
-
-Warum das wichtig ist: Wer eine Zyste an der Bauchspeicheldrüse hat, wird oft über Jahre kontrolliert. Solche Programme könnten künftig helfen, die Kontrollen gezielter auf die Menschen zu richten, die sie wirklich brauchen. Für dich ändert sich heute noch nichts.
-
-Vorbehalt: Die Forschenden haben nur rückblickend alte Daten aus einem Krankenhausverbund ausgewertet. Ob das Programm in anderen Kliniken genauso gut funktioniert und ob Patienten dadurch bessere Behandlungen bekommen, wurde nicht geprüft. Weil Krebs in dieser Gruppe selten ist, ist ein Teil der Warnungen zwangsläufig falscher Alarm.
-
-Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03441-4</description>
-  </item>
-  <item>
-   <title>Demenz: Wer bei der Diagnose übergewichtig war, lebte danach im Schnitt länger, aber das ist kein Rat zum Zunehmen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-mythos-uebergewicht-demenz</link>
-   <guid isPermaLink="false">2026-11-30-mythos-uebergewicht-demenz</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Bei den meisten Krankheiten gilt: Mehr Gewicht ist schlechter. Forschende aus den USA wollten wissen, ob das auch nach einer Demenz-Diagnose stimmt. Sie nutzten die Daten einer großen US-Langzeitbefragung älterer Menschen und schauten sich gut 4.500 Personen an, die zu Beginn noch keine Demenz hatten, sie aber später bekamen. Dann verglichen sie, wie lange diese Menschen nach der Diagnose lebten, je nach Gewicht zum Zeitpunkt der Diagnose. Wer normalgewichtig war, starb im Schnitt eher als Übergewichtige. Bei leichter Fettleibigkeit war das Sterberisiko etwa 27 Prozent niedriger, bei Übergewicht etwa 16 Prozent. Die Forschenden prüften, ob ein früherer Gewichtsverlust oder andere Verzerrungen das erklären, fanden dafür aber keine ausreichenden Hinweise.
-
-Warum das wichtig ist: Das Gewicht bei der Diagnose kann ein Hinweis auf den weiteren Verlauf sein, und Ernährung sollte in der Demenzpflege ernst genommen werden. Ein Grund, mit Demenz zuzunehmen, ist es nicht.
-
-Vorbehalt: Es war eine Beobachtungsstudie, sie zeigt also nur einen Zusammenhang, keine Ursache. Warum es so ist, wissen die Forschenden nicht, vermuten aber, dass Reserven helfen, die Krankheit besser zu verkraften. Die Studie sagt nichts darüber, ob Zunehmen hilft, und die Autoren raten ausdrücklich nicht dazu. Sie betrifft nur Menschen, die schon an Demenz erkrankt sind.
-
-Quelle: Journal of Alzheimer&#x27;s Disease – https://doi.org/10.1177/13872877261491694</description>
-  </item>
-  <item>
-   <title>Multitasking: Frauen sind nicht besser, nur beim Mitreden schneiden Männer schlechter ab</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-mythos-multitasking-frauen</link>
-   <guid isPermaLink="false">2026-11-30-mythos-multitasking-frauen</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Dass Frauen mehrere Dinge gleichzeitig besser im Griff haben, hört man oft. Forschende aus Großbritannien haben das mit einem Alltagstest geprüft: 41 Männer und 37 Frauen sollten gleichzeitig fünf Aufgaben erledigen, zum Beispiel einem Küchenrezept folgen, Telefonnummern heraussuchen, Zahlen und Buchstaben zuordnen, bei einer Diashow auf bestimmte Wörter achten und alle 20 Sekunden eine Frage beantworten, die ihnen im Gespräch gestellt wurde. Bei vier der fünf Aufgaben schnitten beide Geschlechter ähnlich ab. Nur bei den Gesprächsfragen gab es einen Unterschied: Männer ließen sie mehr als doppelt so oft unbeantwortet. In einem zweiten Teil sahen 160 Personen Videos der Testrunden, ohne etwas über das Ergebnis zu wissen. Sie hielten die Frauen für beherrschter und besser, und dieser Eindruck kam vor allem vom Gespräch. Das könnte erklären, warum sich das Klischee so hartnäckig hält.
-
-Warum das wichtig ist: Wenn jemand beim Multitasking „besser wirkt“, muss er nicht besser sein. Wer nebenbei auch noch freundlich antwortet, wirkt souveräner, auch wenn die übrige Arbeit gleich gut läuft.
-
-Vorbehalt: Es war eine einzelne Studie mit gut 70 Teilnehmenden im Labor, das ist nicht der ganze Alltag. Warum Männer die Gesprächsfragen öfter übergingen, haben die Forschenden nicht untersucht. Dass Frauen allgemein besser im Multitasking seien, bestätigt sich aber nicht.
-
-Quelle: Psychological Research – https://link.springer.com/article/10.1007/s00426-026-02279-5</description>
-  </item>
-  <item>
-   <title>Knochen und Training: Nur kräftiges, intensives Training erhöhte ein Knochen-Aufbausignal, Gehen und Krafttraining nicht</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-mythos-knochen-training</link>
-   <guid isPermaLink="false">2026-11-30-mythos-knochen-training</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Man hört oft, dass Bewegung die Knochen stärkt, und Spazierengehen oder Krafttraining gelten als sichere Tipps. Forschende aus Ungarn haben deshalb alle passenden Versuche zusammengetragen, in denen Teilnehmende per Los zu Trainingsprogrammen eingeteilt wurden. Am Ende standen 24 Studien mit zusammen 1.238 gesunden Erwachsenen. Gemessen wurde nicht die Knochendichte, sondern ein Stoff im Blut, der anzeigt, dass der Körper gerade neuen Knochen aufbaut. Bei Ausdauertraining, also zum Beispiel Gehen oder lockerem Joggen, bei Krafttraining und bei gemischtem Training änderte sich dieser Wert im Mittel nicht erkennbar. Nur bei besonders intensivem Training stieg er deutlich an. Die Knochendichte selbst veränderte sich in keiner der Trainingsarten spürbar.
-
-Warum das wichtig ist: Bewegung bleibt wichtig für Herz, Muskeln und Gleichgewicht. Für die Knochen ist offenbar die Wucht der Belastung entscheidend, etwa Sprünge, schnelle Richtungswechsel oder Ballspiele. Wer Knochenprobleme hat, sollte intensives Training vorher mit der Ärztin besprechen.
-
-Vorbehalt: Gemessen wurde nur ein Blutwert, nicht ob Knochen tatsächlich dichter werden oder seltener brechen. Die Sicherheit der Aussage für das intensive Training wird von den Forschenden als mittel bis gering eingestuft. Untersucht wurden gesunde Erwachsene, nicht Menschen mit Osteoporose. Aufhören mit Gehen oder Krafttraining ist daraus nicht abzuleiten.
-
-Quelle: Sports Medicine - Open – https://doi.org/10.1186/s40798-026-00986-2</description>
-  </item>
-  <item>
-   <title>Beim Nachrechnen von Studien schlagen Menschen die KI: Ohne menschliche Kontrolle gelang nur gut ein Drittel</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-ki-nachrechnen-teams</link>
-   <guid isPermaLink="false">2026-11-30-ki-nachrechnen-teams</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Wissenschaftliche Ergebnisse gelten erst dann als verlässlich, wenn jemand anderes sie mit denselben Daten nachrechnen kann und dasselbe herauskommt. Das ist mühsam, und deshalb hoffen viele, dass KI-Programme diese Kontrolle übernehmen. Ein Forschungsteam hat das ausprobiert: 288 Personen wurden per Los auf 103 Teams verteilt. Die einen arbeiteten ohne KI, die anderen hatten ChatGPT als Helfer an der Seite, und in der dritten Gruppe erledigte ChatGPT den größten Teil der Arbeit. Alle sollten Ergebnisse aus Studien der Sozialwissenschaften nachrechnen und Fehler im zugehörigen Programmcode aufspüren. Die Teams ohne KI und die mit KI als Helfer schafften es fast gleich oft, die Ergebnisse zu bestätigen (94 und 91 Prozent), doch die Teams ohne KI fanden deutlich mehr schwere Fehler im Code. Die Teams, in denen die KI führte, bestätigten nur 37 Prozent der Ergebnisse, fanden weniger Fehler, schlugen schwächere Gegenproben vor und brauchten länger.
-
-Warum das wichtig ist: Wenn KI-Programme wissenschaftliche Arbeit prüfen sollen, ersetzt das die erfahrene menschliche Kontrolle bisher nicht. Als Zuarbeit schadet sie kaum, nützt in diesem Test aber auch nicht, und überlassen sollte man ihr die Prüfung nicht.
-
-Vorbehalt: Getestet wurden Studien aus den Sozialwissenschaften und eine bestimmte Version von ChatGPT; andere Fachgebiete oder neuere Programme können anders abschneiden. Die Autoren halten KI für Fälle denkbar, in denen eine menschliche Prüfung zu teuer wäre, etwa als grobe Vorauswahl.
-
-Quelle: PNAS 123, e2524747123 – https://doi.org/10.1073/pnas.2524747123</description>
-  </item>
-  <item>
-   <title>KI-Programme als Literaturrecherche-Helfer: Sie finden viel, bewerten aber oft zu großzügig und zu oberflächlich</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-ki-literaturrecherche-oberflaechlich</link>
-   <guid isPermaLink="false">2026-11-30-ki-literaturrecherche-oberflaechlich</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Bevor Forschende etwas Neues untersuchen, lesen sie, was es schon dazu gibt, und fassen es in einem Überblicksartikel zusammen. Das dauert Monate, deshalb setzen manche dafür KI-Programme ein. Ein Forschungsteam hat sechs solcher Programme an einem Überblicksartikel getestet, den es bereits gab: Er behandelt eine bestimmte Wetterlage und stützt sich auf 102 Fachartikel. Beim Suchen fanden fünf Programme zusammen 57 dieser Artikel, das beste allein 42. Mit Zugang zu einer Universitätsbibliothek stiegen zwei Programme auf 82 und 79 Treffer. Beim Lesen erkannten drei Programme zwar alle 18 Artikel, die sich wirklich mit dem Thema befassen, hielten aber 40 bis 79 Prozent der 84 Artikel für wichtig, in denen es nur nebenbei vorkam. Zwei Fachleute, die nicht wussten, welches Programm geschrieben hatte, fanden die Zusammenfassungen weitgehend richtig, aber flach, mit Behauptungen ohne Beleg, fehlerhaften Zitaten und einer zu großen Einigkeit der Forschung.
-
-Warum das wichtig ist: KI kann beim Suchen und Sortieren von Fachliteratur Zeit sparen. Was sie als „gesichert“ oder „wichtig“ darstellt, sollte man aber selbst nachlesen, vor allem, wenn von einer breiten Einigkeit die Rede ist.
-
-Vorbehalt: Es ist ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Der Test beruht auf einem einzigen Thema aus der Wetterforschung und sechs Programmen, die sich ständig weiterentwickeln.
-
-Quelle: arXiv 2611.05459 – https://arxiv.org/abs/2611.05459</description>
-  </item>
-  <item>
-   <title>KI-Forschungsagenten liegen oft richtig, ohne die Daten zu brauchen: Gerade 41 Prozent folgten wirklich den Belegen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-ki-forscher-ohne-daten</link>
-   <guid isPermaLink="false">2026-11-30-ki-forscher-ohne-daten</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>KI-Programme sollen inzwischen selbst Messdaten auswerten, etwa aus der Zellforschung. Getestet werden sie meist so: Sie bekommen eine Frage und Daten, und man prüft nur, ob die Antwort stimmt. Ein Forschungsteam fragte, ob die richtige Antwort wirklich aus den Daten kommt. Es veränderte dafür die Daten jeder Frage: Der Beleg blieb erhalten, wurde entfernt oder ins Gegenteil verkehrt. Ein Programm gilt dann nur als zuverlässig, wenn es bei fehlendem Beleg zögert und einem umgekehrten Beleg folgt. Bei 18 Fragen aus der Einzelzellforschung erreichten die getesteten Claude-Programme 95 Prozent richtige Antworten. Doch 83 Prozent der Antworten stimmten auch ganz ohne Daten, weil das Programm das Ergebnis schon aus dem Lehrbuchwissen kannte. Rechnet man nur Antworten, die den Daten folgen, blieben 41 Prozent übrig.
-
-Warum das wichtig ist: Eine hohe Trefferquote beweist nicht, dass eine KI die Daten wirklich ausgewertet hat. Wenn sie erwartbare Ergebnisse liefert, könnte sie auch nur raten, was im Lehrbuch steht. Bei Neuem wäre das ein Problem.
-
-Vorbehalt: Es ist ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Getestet wurden wenige Aufgaben, 18 aus der Einzelzellforschung und vier künstliche Aufgaben, und fünf Sprachmodelle. Aussagen über andere Fachgebiete sind nicht möglich.
-
-Quelle: arXiv 2610.04915 – https://arxiv.org/abs/2610.04915</description>
-  </item>
-  <item>
-   <title>Wenn Freiwillige sich uneins sind, lernt die Tierfoto-KI sogar besser: Test mit Fotos aus Kamerafallen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-kamerafallen-unsichere-labels</link>
-   <guid isPermaLink="false">2026-11-30-kamerafallen-unsichere-labels</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Naturschützer stellen Kamerafallen auf, die bei Bewegung Fotos von Wildtieren machen. Damit eine KI diese Millionen Bilder sortieren kann, muss sie erst an Beispielen lernen, auf denen ein Mensch vermerkt hat, welches Tier zu sehen ist. Oft stammen diese Angaben von freiwilligen Helfern im Internet. Bei schwierigen Bildern, etwa unscharf, nachts oder halb verdeckt, sind sich die Freiwilligen aber nicht immer einig. Üblich ist, solche Bilder auszusortieren oder nur eine eindeutige Mehrheitsmeinung zu behalten. Ein Team aus Schottland und den USA hat nachgeprüft, was passiert, wenn man die uneinigen Fälle ganz bewusst mit ins Training nimmt. Sie nutzten zwei frei zugängliche Fotosammlungen, zu denen sowohl Angaben von Freiwilligen als auch von Fachleuten vorlagen. Ergebnis: Die KI erkannte die Tiere insgesamt besser, vor allem auf Bildern, die schon für Menschen schwierig waren. Die Forschenden empfehlen deshalb, etwas Uneinigkeit im Training zuzulassen und eine KI zu nehmen, die vorher auf allgemeinen Alltagsfotos vorgeübt wurde.
-
-Warum das wichtig ist: Wer Wildtiere zählt, spart viel Handarbeit, wenn KI die Fotos vorsortiert. Die Studie zeigt, dass man dafür nicht unbedingt perfekt geprüfte Daten braucht, sondern auch mit den ehrlichen Zweifeln der Freiwilligen gut lernen kann.
-
-Vorbehalt: Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Es wurden nur zwei Fotosammlungen untersucht. Auf Fotos aus einem anderen Gebiet wurde die KI nicht besser, und seltene Tierarten schnitten schlechter ab, wenn es von anderen Arten viel mehr Bilder gab.
-
-Quelle: arXiv – https://arxiv.org/abs/2608.30789</description>
-  </item>
-  <item>
-   <title>Wo bauten die Goguryeo ihre Festungen? Ein Rechenmodell findet die Lagemuster von 187 Fundstätten in Nordostchina</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-goguryeo-fundstaetten-modell</link>
-   <guid isPermaLink="false">2026-11-30-goguryeo-fundstaetten-modell</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Das Reich Goguryeo bestand vor rund 1.500 bis 2.000 Jahren im Nordosten des heutigen China und in Korea. Von ihm sind Festungen, Gräber und Siedlungen erhalten. Forschende aus China wollten verstehen, nach welchen Regeln die Menschen damals ihre Plätze gewählt haben. Sie trugen die Lage von 187 bekannten Fundstätten zusammen (73 Festungen, 89 Gräber und 25 Siedlungen) und werteten sie mit Kartenprogrammen und Statistik aus. Dazu kam ein Rechenmodell, das aus den bekannten Fundorten lernt, welche Landschaft typisch für sie ist, etwa wie hoch das Gelände liegt und wie weit ein Fluss entfernt ist. Die Fundstätten lagen nicht gleichmäßig verteilt, sondern gehäuft in Flusstälern und Gebirgspässen. Am meisten halfen dem Modell Höhe, Entfernung zum Fluss und die Eignung des Bodens für Ackerbau. Festungen standen eher hoch, an steilen Hängen und mit weitem Blick, Siedlungen dagegen näher an Flüssen und an gutem Ackerland. Das Modell zeigt außerdem Gegenden, die sich bei künftigen Suchen lohnen könnten.
-
-Warum das wichtig ist: Die Studie zeigt, wie sich aus bekannten Funden ein Bild davon ergeben kann, wie Menschen vor Jahrhunderten Landschaft genutzt haben: Verteidigung auf den Höhen, Felder und Wasser in den Tälern. Für den Denkmalschutz kann so ein Modell Hinweise geben, wo noch unentdeckte Stätten liegen könnten.
-
-Vorbehalt: Das Modell kennt nur Orte, die schon gefunden wurden. Wo Forschende bisher viel gesucht haben, sieht es deshalb mehr Fundstätten, und Festungen sind besser bekannt als Siedlungen. Auch hat sich die Landschaft seit damals verändert. Die Autoren nennen all das selbst als Grenzen. Das Ergebnis sind Wahrscheinlichkeiten für Suchgebiete, keine bewiesenen neuen Funde.
-
-Quelle: Scientific Reports – https://doi.org/10.1038/s41598-026-63767-7</description>
   </item>
  </channel>
 </rss>

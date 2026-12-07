@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T05:07:47Z",
- "count": 171,
+ "generated": "2026-12-07T05:08:58Z",
+ "count": 180,
  "posts": [
   {
    "published": "2026-11-20",
@@ -41,6 +41,51 @@
    "id": "2026-12-07-wettermodell-anpassung-klimawandel",
    "date": "2026-12-07",
    "category": "klima"
+  },
+  {
+   "published": "2026-06-01",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Harbin Institute of Technology (China)",
+   "maturity": "lab",
+   "source": {
+    "name": "Sensors (MDPI)",
+    "url": "https://doi.org/10.3390/s26113483"
+   },
+   "more": [
+    {
+     "name": "Arkeonews",
+     "url": "https://arkeonews.net/ai-powered-detection-of-shipwrecks-in-murky-sonar-images/"
+    }
+   ],
+   "de": {
+    "title": "KI umrandet Schiffswracks auf körnigen Sonarbildern, aber nur etwa jeder zweite Treffer stimmt gut",
+    "summary": "Wer Schiffswracks am Meeresgrund sucht, fährt oft mit einem Sonar darüber, das Schall seitlich aussendet und daraus ein Bild vom Boden macht. In trübem Wasser sind diese Bilder körnig, und Felsen sehen leicht aus wie Wrackteile. Forschende aus China haben ein Programm entwickelt, das auf solchen Bildern die Umrisse von Wracks markiert. Eingebaut sind feste Kantenfilter für bestimmte Richtungen, denn Schiffe haben meist gerade Linien. Getestet wurde an einer öffentlichen Sammlung echter Sonarbilder gegen sieben bekannte Programme. Das neue Programm schnitt am besten ab, ist klein und schnell genug für Unterwasser-Roboter. Allerdings deckten sich seine Umrisse nur zu gut einem Drittel mit den echten, und die Trefferquote lag bei gut der Hälfte.",
+    "why": "Meeresböden sind riesig, und Wracks sind Zeugnisse der Geschichte. Ein Programm, das Kandidaten vorsortiert, könnte Tauchgänge und Zeit sparen.",
+    "caveat": "Die Werte sind noch niedrig. Stark reflektierende Felsen werden manchmal für Wracks gehalten, und mit Sand bedeckte oder zerfallene Wracks werden übersehen. Das Programm ist nicht veröffentlicht, andere können es also nicht testen. Die Studie erschien vor etwas mehr als sechs Monaten."
+   },
+   "en": {
+    "title": "AI outlines shipwrecks in grainy sonar images, but only about every second hit is a good match",
+    "summary": "To find shipwrecks on the seabed, boats often tow a sonar that sends sound sideways and builds a picture of the bottom. In murky water these pictures are grainy, and rocks easily look like wreckage. Researchers in China built a program that marks the outlines of wrecks on such images. It has fixed edge filters for certain directions built in, because ships mostly have straight lines. It was tested on a public collection of real sonar images against seven well-known programs. The new one did best, and is small and fast enough for underwater robots. Still, its outlines overlapped the true ones by only a bit more than a third, and its hit rate was a little over half.",
+    "why": "Seabeds are vast, and wrecks are witnesses of history. A program that pre-sorts candidates could save dives and time.",
+    "caveat": "The scores are still low. Highly reflective rocks are sometimes taken for wrecks, and wrecks covered in sand or broken up are missed. The program has not been released, so others cannot test it. The study appeared a little over six months ago."
+   },
+   "ru": {
+    "title": "ИИ обводит затонувшие корабли на зернистых снимках гидролокатора, но хорошо совпадает лишь примерно половина",
+    "summary": "Чтобы найти затонувшие корабли, суда часто буксируют гидролокатор, который посылает звук в сторону и строит картину дна. В мутной воде такие снимки зернистые, а скалы легко принять за обломки. Исследователи из Китая создали программу, которая отмечает контуры кораблей на таких снимках. В неё встроены фиксированные фильтры границ для заданных направлений, ведь у кораблей обычно прямые линии. Её проверили на открытой коллекции настоящих снимков и сравнили с семью известными программами. Новая справилась лучше всех, она мала и достаточно быстра для подводных роботов. Однако её контуры совпали с настоящими лишь чуть больше чем на треть, а доля попаданий была немногим выше половины.",
+    "why": "Морское дно огромно, а затонувшие корабли — свидетели истории. Программа, заранее отбирающая кандидатов, может сэкономить погружения и время.",
+    "caveat": "Показатели пока невысоки. Сильно отражающие скалы иногда принимают за корабли, а засыпанные песком или разрушенные корабли пропускают. Программа не опубликована, проверить её другие не могут. Исследование вышло чуть более полугода назад."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/USRC_Bear_wreck_sidescan_sonar_image_North_Atlantic_16_September_2019.png/960px-USRC_Bear_wreck_sidescan_sonar_image_North_Atlantic_16_September_2019.png",
+    "kind": "photo",
+    "credit": "Bild: NOAA/US-Küstenwache, gemeinfrei, Wikimedia Commons (Beispiel eines Seitensicht-Sonarbilds, nicht aus der Studie)",
+    "link": "https://commons.wikimedia.org/wiki/File:USRC_Bear_wreck_sidescan_sonar_image_North_Atlantic_16_September_2019.png"
+   },
+   "id": "2026-12-07-sonar-schiffswracks-erkennen",
+   "date": "2026-12-07",
+   "category": "archaeologie"
   },
   {
    "published": "2026-06-08",
@@ -126,6 +171,342 @@
    "id": "2026-12-07-paris-hitzewellen-downscaling",
    "date": "2026-12-07",
    "category": "klima"
+  },
+  {
+   "published": "2026-12-02",
+   "countries": [
+    "US"
+   ],
+   "institution": "Luoyang Institute of Science and Technology (China)",
+   "maturity": "lab",
+   "source": {
+    "name": "Discover Artificial Intelligence",
+    "url": "https://doi.org/10.1007/s44163-026-02773-0"
+   },
+   "more": [
+    {
+     "name": "Arkeonews",
+     "url": "https://arkeonews.net/ai-restores-damaged-oracle-bone-inscriptions-with-98-accuracy-in-tests/"
+    }
+   ],
+   "de": {
+    "title": "KI füllt beschädigte Schriftzeichen auf 3.000 Jahre alten Orakelknochen auf, getestet an wenigen Bildern",
+    "summary": "Die ältesten chinesischen Schriftzeichen wurden vor rund 3.000 Jahren in Knochen und Schildkrötenpanzer geritzt. Viele davon sind heute angebrochen oder verwittert, sodass man sie schlecht lesen kann. Forschende aus China haben ein Computerprogramm gebaut, das solche Lücken in den Zeichen auffüllen soll. Es lernt dabei im Wechselspiel zweier Teile: Der eine malt fehlende Striche nach, der andere prüft, ob das Ergebnis echt aussieht. Außerdem schaut es sich ähnliche, unbeschädigte Zeichen als Vorbild an. Getestet wurde mit nur 100 Fotos, aus denen durch Drehen und Verändern 2.000 Bilder gemacht wurden. Das Programm traf nach Angaben des Teams bei rund 98 von 100 Zeichen die richtige Ergänzung und erkannte danach etwa 90 bis 95 Prozent der Zeichen richtig, je besser das Foto war.",
+    "why": "Wenn Computer helfen, zerbrochene Schriftzeichen lesbar zu machen, können Fachleute mehr alte Knochen schneller auswerten. So könnte mehr über das Leben im alten China ans Licht kommen.",
+    "caveat": "Die Grundlage waren nur 100 Fotos aus derselben Sammlung. Wie gut das Programm bei fremden Knochen oder anderem Schaden arbeitet, wurde nicht geprüft. Ob die Ergänzungen wirklich dem Original entsprechen, kann niemand sicher sagen."
+   },
+   "en": {
+    "title": "AI fills in damaged characters on 3,000-year-old oracle bones, tested on only a few images",
+    "summary": "The oldest Chinese characters were carved into bones and turtle shells about 3,000 years ago. Many are now cracked or worn away and hard to read. Researchers in China built a computer program meant to fill such gaps. It works with two parts that push each other: one paints in missing strokes, the other checks whether the result looks real. It also looks at similar, undamaged characters as a model. The test used just 100 photos, which were rotated and altered to make 2,000 images. According to the team, the program picked the right fill-in for about 98 of 100 characters and then recognised roughly 90 to 95 percent of characters correctly, depending on photo quality.",
+    "why": "If computers help make broken characters readable, experts can work through more old bones faster. That could bring more about life in ancient China to light.",
+    "caveat": "The basis was only 100 photos from one collection. How well the program works on unfamiliar bones or other kinds of damage was not tested. Nobody can say for sure whether the fill-ins match the original."
+   },
+   "ru": {
+    "title": "ИИ дорисовывает повреждённые знаки на 3000-летних гадательных костях, но проверен лишь на немногих снимках",
+    "summary": "Древнейшие китайские знаки около 3000 лет назад вырезали на костях и панцирях черепах. Многие из них сегодня расколоты или стёрлись, и прочесть их трудно. Исследователи из Китая создали программу, которая должна заполнять такие пробелы. Она работает из двух частей, которые «подстёгивают» друг друга: одна дорисовывает недостающие штрихи, другая проверяет, выглядит ли результат правдоподобно. Кроме того, программа смотрит на похожие целые знаки как на образец. Для проверки взяли всего 100 снимков и превратили их поворотами и изменениями в 2000 изображений. По данным команды, программа выбирала верное дополнение примерно у 98 из 100 знаков, а затем узнавала около 90–95 процентов знаков, в зависимости от качества снимка.",
+    "why": "Если компьютер помогает сделать сломанные знаки читаемыми, специалисты смогут быстрее разбирать больше костей. Так можно узнать больше о жизни в древнем Китае.",
+    "caveat": "Основой были только 100 снимков из одной коллекции. Как программа справится с чужими костями или другими повреждениями, не проверяли. Совпадают ли дополнения с оригиналом, никто не знает наверняка."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Oracle_bone_from_the_Couling-Chalfant_collection.jpg/960px-Oracle_bone_from_the_Couling-Chalfant_collection.jpg",
+    "kind": "photo",
+    "credit": "Foto: Couling-Chalfant-Sammlung, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Oracle_bone_from_the_Couling-Chalfant_collection.jpg"
+   },
+   "id": "2026-12-07-orakelknochen-bruchstuecke-ergaenzen",
+   "date": "2026-12-07",
+   "category": "archaeologie"
+  },
+  {
+   "published": "2026-12-04",
+   "countries": [
+    "GB"
+   ],
+   "institution": "University of Cambridge (Großbritannien)",
+   "maturity": "study",
+   "source": {
+    "name": "EurekAlert (Pressemitteilung Universität Cambridge)",
+    "url": "https://www.eurekalert.org/news-releases/1153831"
+   },
+   "more": [
+    {
+     "name": "Nature Health",
+     "url": "https://doi.org/10.1038/s44360-026-00223-w"
+    }
+   ],
+   "de": {
+    "title": "KI findet Nierenkrebs auf CT-Bildern ohne Kontrastmittel, übersieht aber kleine Auffälligkeiten",
+    "summary": "Nierenkrebs bleibt oft lange unbemerkt, weil er kaum Beschwerden macht. Als Vorsorge für Risikogruppen kommt eine Computertomografie in Frage, also ein Röntgenbild in Schichten. Viel aussagekräftiger ist sie, wenn den Patienten vorher ein Kontrastmittel gespritzt wird, das die Gefäße hervorhebt. Das belastet aber die Nieren und kostet Zeit und Geld. Forschende aus Cambridge haben deshalb eine KI trainiert, die Nierenkrebs auch auf Aufnahmen ohne Kontrastmittel erkennt. Zum Lernen dienten ihr 1.300 Paare von Aufnahmen mit und ohne Kontrastmittel vom selben Menschen. Getestet wurde sie an fast 4.000 Teilnehmenden einer britischen Vorsorgestudie. Alle 13 bestätigten Nierenkrebs-Fälle markierte die KI. Dazu fand sie eine 2,3 Zentimeter große Raumforderung, die in der Studie zunächst übersehen worden war.",
+    "why": "Wenn solche Programme einmal zuverlässig arbeiten, könnte man bei Menschen mit höherem Risiko mit einer einfachen Aufnahme beginnen und nur bei Verdacht weitere Untersuchungen machen. Das würde Strahlung, Wartezeit und Kosten sparen. Nach Simulationen der Forschenden etwa 29 Prozent weniger Strahlung und 44 Prozent weniger Kosten.",
+    "caveat": "Nur 13 Krebsfälle sind eine kleine Zahl. Von den acht Auffälligkeiten, die weiter abgeklärt werden mussten, fand die KI nur vier; die übersehenen waren alle höchstens 18 Millimeter groß. Die Einsparungen stammen aus Computersimulationen, nicht aus einer echten Anwendung. Vor dem Alltagseinsatz sind weitere Prüfungen nötig."
+   },
+   "en": {
+    "title": "AI finds kidney cancer on CT scans without contrast dye, but misses small findings",
+    "summary": "Kidney cancer often goes unnoticed for a long time because it causes few symptoms. A CT scan, an X-ray picture taken in slices, could be used to screen people at higher risk. It is much more informative when a contrast dye is injected first to highlight the blood vessels, but that strains the kidneys and costs time and money. Researchers in Cambridge therefore trained an AI to spot kidney cancer on scans taken without contrast. It learned from 1,300 pairs of scans, with and without dye, from the same people. They tested it on almost 4,000 participants of a British screening trial. The AI flagged all 13 confirmed kidney cancers, and it also found a 2.3 centimetre mass that the trial had initially missed.",
+    "why": "If such tools prove reliable, people at higher risk could start with a simple scan and get further tests only when something looks suspicious. That would save radiation, waiting time and money. In the researchers' simulations, about 29 percent less radiation and 44 percent lower costs.",
+    "caveat": "13 cancers is a small number. Of the eight findings that needed follow-up, the AI caught only four, and the missed ones were all 18 millimetres or smaller. The savings come from computer simulations, not from real-world use. More testing is needed before everyday use."
+   },
+   "ru": {
+    "title": "ИИ находит рак почки на КТ без контраста, но пропускает мелкие изменения",
+    "summary": "Рак почки долго остаётся незамеченным, потому что почти не вызывает жалоб. Для проверки людей из группы риска можно использовать компьютерную томографию — рентгеновский снимок слоями. Она намного информативнее, если заранее ввести контрастное вещество, подсвечивающее сосуды, но оно нагружает почки, требует времени и денег. Поэтому исследователи из Кембриджа обучили ИИ находить рак почки на снимках без контраста. Он учился на 1300 парах снимков одних и тех же людей — с контрастом и без. Проверили его почти на 4000 участниках британского скринингового исследования. ИИ отметил все 13 подтверждённых случаев рака почки и нашёл образование размером 2,3 сантиметра, которое в исследовании сначала пропустили.",
+    "why": "Если такие программы окажутся надёжными, людям из группы риска можно будет начинать с простого снимка, а дальнейшие обследования назначать только при подозрении. Это сэкономит облучение, время и деньги: по расчётам исследователей, около 29 процентов облучения и 44 процента затрат.",
+    "caveat": "13 случаев рака — это мало. Из восьми находок, требовавших дальнейшего наблюдения, ИИ нашёл только четыре, а пропущенные были не больше 18 миллиметров. Экономия получена в компьютерных симуляциях, а не в реальной практике. Перед повседневным применением нужны новые проверки."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44360-026-00223-w/MediaObjects/44360_2026_223_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Health",
+    "link": "https://doi.org/10.1038/s44360-026-00223-w"
+   },
+   "id": "2026-12-07-nierenkrebs-ct-screening-radar",
+   "date": "2026-12-07",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-08-18",
+   "countries": [
+    "FI"
+   ],
+   "institution": "Universität Turku (Finnland)",
+   "maturity": "study",
+   "source": {
+    "name": "Occupational and Environmental Medicine (BMJ Group)",
+    "url": "https://doi.org/10.1136/oemed-2025-110766"
+   },
+   "more": [
+    {
+     "name": "EurekAlert, Pressemitteilung",
+     "url": "https://www.eurekalert.org/news-releases/1140139"
+    }
+   ],
+   "evidence": "cohort",
+   "verdict": "open",
+   "de": {
+    "title": "Neun Stunden Schlaf oder mehr: Wer über 50 so lange schläft, arbeitet im Schnitt kürzer",
+    "myth": "Je länger man schläft, desto gesünder und leistungsfähiger ist man.",
+    "summary": "Dass zu wenig Schlaf krank macht, ist bekannt. Aber ist sehr viel Schlaf automatisch gut? Forschende aus Finnland haben die Daten von rund 76.000 Menschen ausgewertet, die über viele Jahre befragt worden waren, und die Schlafdauer mit den späteren Arbeitsjahren verglichen. Sie haben die Menschen nur beobachtet und nichts verändert. Wer ab 50 regelmäßig neun Stunden oder länger schlief, kam bis zum Alter von 68 auf etwa neun Monate weniger Arbeitszeit als Menschen mit 7 bis 8,5 Stunden Schlaf, in der kleineren der beiden Gruppen sogar auf gut zweieinhalb Jahre weniger. Auch stark gestörter Schlaf hing mit rund acht Monaten kürzerer Berufstätigkeit zusammen.",
+    "why": "Viel Schlaf ist kein Gütesiegel. Wer dauerhaft neun Stunden und mehr braucht oder schlecht schläft, sollte das als mögliches Zeichen für eine Erkrankung oder Belastung ernst nehmen und ärztlich ansehen lassen, statt sich mit ‚Ich schlafe halt viel‘ zu beruhigen.",
+    "caveat": "Das ist nur ein Zusammenhang. Es ist gut möglich, dass Krankheiten oder seelische Belastung gleichzeitig zu langem Schlaf und zu früherem Berufsende führen, nicht der Schlaf selbst. Solche Faktoren wurden nicht vollständig erfasst, auch nicht Schichtarbeit. Die Schlafdauer beruhte auf Selbstauskunft."
+   },
+   "en": {
+    "title": "Nine hours of sleep or more: people over 50 who sleep this long work fewer years on average",
+    "myth": "The longer you sleep, the healthier and more capable you are.",
+    "summary": "We know that too little sleep makes people ill. But is a lot of sleep automatically good? Researchers in Finland analysed data from around 76,000 people who had been surveyed over many years and compared how long they slept with how many years they later worked. They only observed people and changed nothing. People who regularly slept nine hours or more from age 50 on worked about nine months less by age 68 than people sleeping 7 to 8.5 hours; in the smaller of the two groups the gap was a good two and a half years. Severely disturbed sleep was also linked to about eight months less working time.",
+    "why": "A lot of sleep is not a seal of quality. If you constantly need nine hours or more, or sleep badly, take it as a possible sign of illness or strain and have it checked, rather than reassuring yourself with 'I just sleep a lot'.",
+    "caveat": "This is only an association. It is quite possible that illness or mental strain causes both long sleep and an earlier end to working life, rather than the sleep itself. Such factors were not fully recorded, nor was shift work. Sleep duration was self-reported."
+   },
+   "ru": {
+    "title": "Девять часов сна и больше: кто после 50 лет столько спит, в среднем работает меньше",
+    "myth": "Чем дольше спишь, тем здоровее и работоспособнее.",
+    "summary": "Известно, что недосып вредит здоровью. Но хорошо ли, когда спишь очень много? Исследователи из Финляндии проанализировали данные примерно 76 000 человек, которых много лет опрашивали, и сопоставили продолжительность сна с тем, сколько лет они потом работали. Они только наблюдали и ничего не меняли. Тот, кто после 50 лет регулярно спал девять часов и больше, к 68 годам отработал примерно на девять месяцев меньше, чем люди, спавшие 7–8,5 часа; в меньшей из двух групп разрыв составил почти два с половиной года. Сильно нарушенный сон тоже был связан с примерно восемью месяцами меньшей трудовой жизни.",
+    "why": "Много сна — не знак качества. Если вам постоянно нужно девять часов и больше или вы плохо спите, воспринимайте это как возможный признак болезни или перегрузки и покажитесь врачу, а не успокаивайте себя словами «я просто люблю поспать».",
+    "caveat": "Это лишь связь. Вполне возможно, что болезнь или психическая нагрузка одновременно приводят и к долгому сну, и к раннему окончанию работы, а не сам сон. Такие факторы учтены не полностью, как и сменная работа. Продолжительность сна определяли по словам самих людей."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Human_sleeping_on_a_bed_with_a_dog.jpg/960px-Human_sleeping_on_a_bed_with_a_dog.jpg",
+    "kind": "photo",
+    "credit": "Foto: Edralis, CC BY-SA 3.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Human_sleeping_on_a_bed_with_a_dog.jpg"
+   },
+   "id": "2026-12-07-mythos-viel-schlaf-arbeitsleben",
+   "date": "2026-12-07",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-06-09",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of Florida (USA)",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Metabolism",
+    "url": "https://doi.org/10.1038/s42255-026-01538-4"
+   },
+   "more": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://sciencedaily.com/releases/2026/09/260927033754.htm"
+    }
+   ],
+   "evidence": "cohort",
+   "verdict": "open",
+   "de": {
+    "title": "Glucosamin-Tabletten fürs Gelenk: Bei Gedächtnisschwäche möglicher Hinweis auf schnelleren Abbau, aber nicht bewiesen",
+    "myth": "Glucosamin ist ein harmloses Nahrungsergänzungsmittel für die Gelenke, das man bedenkenlos nehmen kann.",
+    "summary": "Glucosamin schlucken viele Menschen zur Gelenkpflege, ohne sich Gedanken über das Gehirn zu machen. Forschende aus den USA wollten wissen, ob es dort etwas bewirkt. Sie werteten Krankenakten von knapp 4.650 Menschen aus, die entweder an Demenz erkrankt waren oder eine leichte Gedächtnisschwäche hatten, und fanden bei etwa jedem Zwölften Hinweise auf Glucosamin-Einnahme. Von den Menschen mit leichter Gedächtnisschwäche entwickelten Glucosamin-Nutzer mit rund 25 Prozent höherer Wahrscheinlichkeit eine Demenz. Zusätzlich zeigten Mäuse unter Glucosamin schlechtere soziale Erinnerung, und im Gehirn von Alzheimer-Patienten fanden sich mehr Zuckeranhängsel an Eiweißen.",
+    "why": "Kein Grund zur Panik, aber auch kein Beleg für ‚völlig harmlos‘. Wer schon Gedächtnisprobleme hat und Glucosamin nimmt, kann das beim nächsten Arztbesuch ansprechen. Absetzen sollte man es nicht auf eigene Faust; die Forschenden raten nicht dazu.",
+    "caveat": "Das ist ein Zusammenhang aus Krankenakten, kein Beweis. Menschen, die Glucosamin nehmen, unterscheiden sich vielleicht in anderen Dingen, etwa Gelenkschmerzen oder Bewegungsmangel. Die Einnahme wurde nur in den Akten vermerkt, nicht gemessen. Die Ergebnisse sind vorläufig, und eine kontrollierte Studie am Menschen steht aus. Frühere Untersuchungen kamen zu unterschiedlichen Ergebnissen."
+   },
+   "en": {
+    "title": "Glucosamine joint pills: a possible hint of faster decline in people with memory problems, but not proven",
+    "myth": "Glucosamine is a harmless joint supplement that you can take without a second thought.",
+    "summary": "Many people take glucosamine for their joints without thinking about the brain. Researchers in the US wanted to know whether it does anything there. They analysed medical records of almost 4,650 people who either had dementia or mild memory impairment, and found that around one in twelve had used glucosamine. Among people with mild memory impairment, glucosamine users were about 25 percent more likely to go on to develop dementia. In addition, mice given glucosamine showed worse social memory, and the brains of Alzheimer's patients had more sugar tags attached to proteins.",
+    "why": "No reason to panic, but no proof of 'completely harmless' either. If you already have memory problems and take glucosamine, you can raise it at your next doctor's visit. You should not stop on your own; the researchers do not advise that.",
+    "caveat": "This is an association from medical records, not proof. People who take glucosamine may differ in other ways, such as joint pain or lack of exercise. Use was only noted in the records, not measured. The results are preliminary, and a controlled trial in people is still missing. Earlier studies reached mixed conclusions."
+   },
+   "ru": {
+    "title": "Глюкозамин для суставов: при проблемах с памятью возможный признак более быстрого ухудшения, но не доказано",
+    "myth": "Глюкозамин — безвредная добавка для суставов, которую можно принимать без раздумий.",
+    "summary": "Многие принимают глюкозамин для суставов и не думают о мозге. Исследователи из США хотели выяснить, влияет ли он на него. Они проанализировали медицинские карты почти 4650 человек с деменцией или лёгким нарушением памяти и нашли, что примерно каждый двенадцатый принимал глюкозамин. Среди людей с лёгким нарушением памяти у принимавших глюкозамин вероятность развития деменции была примерно на 25 процентов выше. Кроме того, у мышей, получавших глюкозамин, ухудшилась социальная память, а в мозге людей с болезнью Альцгеймера на белках оказалось больше «сахарных меток».",
+    "why": "Паниковать не стоит, но и «совершенно безвредно» это не доказано. Если у вас уже есть проблемы с памятью и вы принимаете глюкозамин, обсудите это с врачом. Самостоятельно бросать не нужно; исследователи этого не советуют.",
+    "caveat": "Это связь, найденная в медицинских картах, а не доказательство. Люди, принимающие глюкозамин, могут отличаться по другим признакам, например по болям в суставах или малоподвижности. Приём лишь отмечен в картах, не измерен. Результаты предварительные, контролируемого исследования на людях ещё нет. Прежние исследования дали разные результаты."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Glucosamine_1_p.jpg/960px-Glucosamine_1_p.jpg",
+    "kind": "photo",
+    "credit": "Foto: Annalisa.scafidi, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Glucosamine_1_p.jpg"
+   },
+   "id": "2026-12-07-mythos-glucosamin-demenz",
+   "date": "2026-12-07",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-11-09",
+   "countries": [
+    "AU"
+   ],
+   "institution": "University of Western Australia (Australien)",
+   "maturity": "clinical",
+   "source": {
+    "name": "Nature Medicine",
+    "url": "https://doi.org/10.1038/s41591-026-04752-5"
+   },
+   "more": [
+    {
+     "name": "Pressemitteilung University of Western Australia",
+     "url": "https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm"
+    }
+   ],
+   "evidence": "rct",
+   "verdict": "partly",
+   "de": {
+    "title": "Abnehmspritze und Muskeln: Krafttraining bremste den Muskelverlust, stoppte ihn aber nicht",
+    "myth": "Wer mit einer Abnehmspritze stark abnimmt, verliert zwangsläufig viel Muskelmasse, und Krafttraining ändert daran nichts.",
+    "summary": "Spritzen wie Tirzepatid helfen vielen Menschen mit starkem Übergewicht beim Abnehmen. Weil dabei nicht nur Fett, sondern auch Muskeln schwinden, stellt sich die Frage, ob man dagegen etwas tun kann. Forschende aus Australien haben 120 Menschen zwischen 50 und 70 Jahren 40 Wochen lang begleitet, die alle diese Spritze bekamen. Per Los wurde die Hälfte in eine Gruppe eingeteilt, die dreimal pro Woche Krafttraining machte; die andere Hälfte trainierte nicht. Beide Gruppen nahmen fast gleich viel ab, jeweils gut 22 Kilogramm. In der Trainingsgruppe ging aber etwa ein Viertel weniger Muskel- und sonstige Magermasse verloren, und ihre Kraft stieg um rund 10 Prozent, während sie bei den anderen um etwa 10 Prozent sank.",
+    "why": "Wer eine solche Spritze nimmt oder darüber nachdenkt, kann dem Muskelverlust mit regelmäßigem Krafttraining spürbar entgegenwirken, und das Training behindert das Abnehmen offenbar nicht. Das Ziel ist, mehr Fett und weniger Muskeln zu verlieren.",
+    "caveat": "Ganz verhindert hat das Training den Muskelverlust nicht, er war nur kleiner. Ob es dadurch seltener zu Stürzen oder Knochenbrüchen kommt, wurde nicht untersucht. Die Gruppe war klein, es gab keine Menschen mit Diabetes, und bei Herz-Kreislauf-Werten zeigte das Training keinen klaren Zusatznutzen. Der Hersteller lieferte das Medikament kostenlos, hatte aber laut den Forschenden keinen Einfluss auf die Studie."
+   },
+   "en": {
+    "title": "Weight-loss jabs and muscle: strength training slowed muscle loss but did not stop it",
+    "myth": "If you lose a lot of weight with a weight-loss injection, you inevitably lose a lot of muscle, and strength training makes no difference.",
+    "summary": "Injections such as tirzepatide help many people with severe overweight to lose weight. But they lose not only fat but also muscle, so the question is whether anything can be done about it. Researchers in Australia followed 120 people aged 50 to 70 for 40 weeks, all of whom received the injection. By lot, half were assigned to strength training three times a week; the other half did not train. Both groups lost almost the same amount, a little over 22 kilograms each. But the training group lost about a quarter less lean mass (muscle and other non-fat tissue), and their strength rose by about 10 percent, while it fell by about 10 percent in the others.",
+    "why": "If you take such an injection or are thinking about it, regular strength training can noticeably counter muscle loss, and it does not seem to get in the way of losing weight. The aim is to lose more fat and less muscle.",
+    "caveat": "Training did not prevent muscle loss completely; it only made it smaller. Whether this means fewer falls or fractures was not tested. The group was small, nobody had diabetes, and the training showed no clear extra benefit for heart and circulation measures. The manufacturer supplied the drug free of charge but, according to the researchers, had no say in the study."
+   },
+   "ru": {
+    "title": "Уколы для похудения и мышцы: силовые тренировки замедлили потерю мышц, но не остановили её",
+    "myth": "Кто сильно худеет на уколах для похудения, неизбежно теряет много мышц, а силовые тренировки ничего не меняют.",
+    "summary": "Уколы вроде тирзепатида помогают многим людям с сильным лишним весом худеть. Но уходит не только жир, но и мышцы, поэтому возникает вопрос, можно ли этому противодействовать. Исследователи из Австралии 40 недель наблюдали за 120 людьми в возрасте от 50 до 70 лет, все получали такой укол. По жребию половину отправили на силовые тренировки три раза в неделю, другая половина не тренировалась. Обе группы похудели почти одинаково, чуть больше чем на 22 килограмма. Но в группе с тренировками потеряно примерно на четверть меньше безжировой массы (мышц и другой ткани без жира), а сила выросла примерно на 10 процентов, тогда как у остальных упала примерно на 10 процентов.",
+    "why": "Если вы принимаете такой препарат или думаете об этом, регулярные силовые тренировки заметно сдерживают потерю мышц и, судя по всему, не мешают худеть. Цель — терять больше жира и меньше мышц.",
+    "caveat": "Полностью потерю мышц тренировки не предотвратили, она лишь стала меньше. Приводит ли это к меньшему числу падений и переломов, не проверяли. Группа была небольшой, диабета ни у кого не было, а для показателей сердца и сосудов явной дополнительной пользы не нашли. Производитель бесплатно поставил препарат, но, по словам исследователей, на исследование не влиял."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04752-5/MediaObjects/41591_2026_4752_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Medicine",
+    "link": "https://doi.org/10.1038/s41591-026-04752-5"
+   },
+   "id": "2026-12-07-mythos-abnehmspritze-muskeln",
+   "date": "2026-12-07",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-07-31",
+   "countries": [
+    "CN",
+    "HK",
+    "CA"
+   ],
+   "institution": "Hong Kong Polytechnic University und weitere Hochschulen (China, Kanada)",
+   "maturity": "study",
+   "source": {
+    "name": "EurekAlert (Pressemitteilung, Machine Intelligence Research)",
+    "url": "https://www.eurekalert.org/news-releases/1154620"
+   },
+   "more": [
+    {
+     "name": "Machine Intelligence Research",
+     "url": "https://doi.org/10.1007/s11633-026-1659-4"
+    }
+   ],
+   "de": {
+    "title": "Die beste Medizin-KI beim Diagnostizieren ist nicht automatisch die beste Hilfe bei der Behandlung",
+    "summary": "Wenn von Medizin-KI die Rede ist, heißt es oft: Sie stellt Diagnosen so gut wie Ärzte. Aber Ärztinnen und Ärzte müssen mehr können, als eine Krankheit zu erkennen: Sie müssen entscheiden, was als Nächstes passiert. Forschende aus Hongkong, China und Kanada haben deshalb fünf Stufen ärztlichen Denkens definiert, vom Wissen über das Einordnen von Befunden und das Diagnostizieren bis zu individuellen Entscheidungen und dem Begleiten eines sich verändernden Krankheitsverlaufs. Auf jeder Stufe stellten sie 1.000 Aufgaben, insgesamt 5.000. Damit prüften sie 18 große Sprachmodelle, also KI-Programme, die Texte verstehen und schreiben. Ergebnis: Speziell auf Medizin trainierte Programme waren bei der ersten Diagnose besser. Allgemeine Programme schnitten bei den Stufen mit Entscheidungshilfe und Gesprächen im Mittel besser ab. Beide Gruppen taten sich schwer, vorherzusagen, wie lange ein Patient im Krankenhaus bleibt.",
+    "why": "Eine KI, die in einem Diagnose-Test glänzt, ist nicht automatisch für alles in der Klinik geeignet. Die Forschenden schlagen vor, Programme mit unterschiedlichen Stärken zu kombinieren, statt auf ein einziges Allzweck-Programm zu setzen.",
+    "caveat": "Es ist ein Test mit vorbereiteten Aufgaben, kein Einsatz bei echten Patienten. In der Pressemitteilung stehen keine genauen Punktwerte, ob die Ergebnisse auf vielfältige, unvollständige Alltagsfälle übertragbar sind, ist offen. Die Programme erfinden zudem manchmal Angaben."
+   },
+   "en": {
+    "title": "The best medical AI at diagnosing is not automatically the best help for treatment decisions",
+    "summary": "Medical AI is often described as diagnosing as well as doctors. But doctors must do more than recognise a disease: they have to decide what happens next. Researchers from Hong Kong, China and Canada therefore defined five levels of medical reasoning, from knowing facts, to sorting findings, diagnosing, making individual decisions and following a changing course of illness. They set 1,000 tasks per level, 5,000 in all, and tested 18 large language models, meaning AI programs that read and write text. Programs trained specifically on medicine did better at the first diagnosis. General-purpose programs did better on average on the levels about decision support and ongoing conversations. Both groups struggled to predict how long a patient would stay in hospital.",
+    "why": "An AI that shines in a diagnosis test is not automatically suited for everything in a clinic. The researchers suggest combining programs with different strengths rather than relying on one all-purpose system.",
+    "caveat": "This is a test with prepared tasks, not use on real patients. The press release gives no exact scores, and whether the results carry over to varied, incomplete everyday cases is open. The programs also sometimes make up information."
+   },
+   "ru": {
+    "title": "Лучший медицинский ИИ в диагностике не обязательно лучший помощник в выборе лечения",
+    "summary": "О медицинском ИИ часто говорят, что он ставит диагнозы не хуже врачей. Но врачам нужно уметь больше, чем распознать болезнь: надо решить, что делать дальше. Поэтому исследователи из Гонконга, Китая и Канады выделили пять уровней врачебного мышления: от знаний и сортировки данных до диагноза, индивидуальных решений и сопровождения меняющегося течения болезни. На каждом уровне они составили по 1000 заданий, всего 5000, и проверили 18 больших языковых моделей — программ, которые понимают и пишут тексты. Программы, обученные именно на медицине, лучше справились с первым диагнозом. Универсальные в среднем лучше справлялись с уровнями, где нужна помощь в решениях и диалог. Обе группы плохо предсказывали, как долго пациент пробудет в больнице.",
+    "why": "ИИ, блестящий в тесте на диагнозы, не обязательно годится для всего в клинике. Авторы предлагают сочетать программы с разными сильными сторонами, а не полагаться на одну универсальную.",
+    "caveat": "Это проверка на заготовленных заданиях, а не применение к реальным пациентам. В пресс-релизе нет точных баллов, и неизвестно, перенесутся ли результаты на разнообразные, неполные повседневные случаи. Программы также иногда выдумывают сведения."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2023_Stetoskop.jpg/960px-2023_Stetoskop.jpg",
+    "kind": "photo",
+    "credit": "Foto: Jacek Halicki, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg"
+   },
+   "id": "2026-12-07-medizin-ki-test-stufen-diagnose-entscheidung",
+   "date": "2026-12-07",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-04-27",
+   "countries": [
+    "US"
+   ],
+   "institution": "Advances in Archaeological Practice (USA, Louisiana)",
+   "maturity": "study",
+   "source": {
+    "name": "Advances in Archaeological Practice",
+    "url": "https://doi.org/10.1017/aap.2025.10130"
+   },
+   "more": [
+    {
+     "name": "Archaeology Magazine",
+     "url": "https://archaeologymag.com/2026/08/ai-trained-on-simulated-sites-finds-unknown-features/"
+    }
+   ],
+   "de": {
+    "title": "KI lernt an künstlich erzeugten Bodenspuren, wo im Wald Spuren alter Anlagen liegen, aber es gibt viele Fehlalarme",
+    "summary": "Um Spuren früherer Menschen in einem Wald zu finden, fliegt man mit Laserscannern darüber und erhält eine Höhenkarte des Bodens, in der kleine Hügel und Mulden sichtbar werden. Ein Computerprogramm soll diese Karten durchsuchen. Das Problem: Es braucht viele Beispiele zum Lernen, aber von seltenen Anlagen gibt es nur wenige. Forschende aus den USA haben deshalb am Computer künstliche Anlagen erzeugt und in echte Geländekarten aus einem Wald in Louisiana eingebaut. Damit lernte das Programm, nach rund einem Dutzend ungewöhnlicher Erdbauwerke zu suchen. Es fand alle zwölf bekannten und elf weitere Stellen, die einen Blick wert sind, lieferte aber auch viele Fehlalarme, vor allem natürliche Geländeformen.",
+    "why": "Wenn künstliche Beispiele genügen, lassen sich auch seltene Fundstellen mit KI suchen, ohne jahrelang Beispiele zu sammeln.",
+    "caveat": "Vor Ort zeigte sich, dass die Bauwerke vermutlich einen anderen Zweck hatten als gedacht. Die Treffer müssen immer zu Fuß geprüft werden. Die Studie ist von April, also gut sieben Monate alt."
+   },
+   "en": {
+    "title": "AI trained on artificial ground traces looks for old structures in a forest, but gives many false alarms",
+    "summary": "To find traces of past people in a forest, planes scan the ground with lasers and produce a height map in which small mounds and dips show up. A computer program is meant to search such maps. The problem: it needs many examples to learn from, but rare structures have few. Researchers in the USA therefore created artificial structures on a computer and built them into real terrain maps of a forest in Louisiana. With these, the program learned to look for about a dozen unusual earthworks. It found all twelve known ones and eleven more spots worth a look, but also produced many false alarms, mostly natural landforms.",
+    "why": "If artificial examples are enough, rare sites can be searched for with AI without years of collecting examples first.",
+    "caveat": "On the ground it turned out that the structures probably served a different purpose than assumed. Hits always have to be checked on foot. The study is from April, so a good seven months old."
+   },
+   "ru": {
+    "title": "ИИ учится на искусственных следах на земле и ищет в лесу остатки старых сооружений, но даёт много ложных тревог",
+    "summary": "Чтобы найти следы древних людей в лесу, над землёй летают с лазерным сканером и получают карту высот, на которой видны небольшие холмики и впадины. Искать на таких картах должна компьютерная программа. Проблема в том, что ей нужно много примеров для обучения, а редких сооружений мало. Поэтому исследователи из США создали на компьютере искусственные сооружения и встроили их в настоящие карты местности в лесу Луизианы. На них программа училась искать около дюжины необычных земляных сооружений. Она нашла все двенадцать известных и ещё одиннадцать мест, которые стоит осмотреть, но дала и много ложных тревог, в основном из-за природного рельефа.",
+    "why": "Если хватает искусственных примеров, редкие памятники можно искать с помощью ИИ, не собирая годами образцы.",
+    "caveat": "На месте выяснилось, что сооружения, вероятно, служили не той цели, что предполагали. Находки всегда нужно проверять пешком. Исследование вышло в апреле, то есть более семи месяцев назад."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/02026_Site_2_in_Motycz_%28the_stronghold%29%2C_lidar.png/960px-02026_Site_2_in_Motycz_%28the_stronghold%29%2C_lidar.png",
+    "kind": "photo",
+    "credit": "Bild: GUGiK, gemeinfrei, Wikimedia Commons (Beispiel einer Laser-Geländekarte, nicht aus der Studie)",
+    "link": "https://commons.wikimedia.org/wiki/File:02026_Site_2_in_Motycz_(the_stronghold),_lidar.png"
+   },
+   "id": "2026-12-07-lidar-ki-mit-kuenstlichen-vorbildern",
+   "date": "2026-12-07",
+   "category": "archaeologie"
   },
   {
    "published": "2026-11-23",
@@ -331,6 +712,52 @@
    "id": "2026-12-07-hiro-ace-extremwetter-emulator",
    "date": "2026-12-07",
    "category": "klima"
+  },
+  {
+   "published": "2026-11-02",
+   "countries": [
+    "PK",
+    "US"
+   ],
+   "institution": "University of Maryland Capital Region Medical Center (USA), Patienten aus Pakistan",
+   "maturity": "preprint",
+   "source": {
+    "name": "American Heart Association (Pressemitteilung, Kongress-Abstract)",
+    "url": "https://newsroom.heart.org/news/wearable-devices-+-ai-analysis-may-predict-high-blood-pressure-crisis-up-to-3-days-early"
+   },
+   "more": [
+    {
+     "name": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1149493"
+    }
+   ],
+   "de": {
+    "title": "Blutdruckmessung und Fitnessarmband könnten per KI eine Blutdruckkrise bis zu drei Tage vorher anzeigen",
+    "summary": "Bei manchen Menschen mit Bluthochdruck schießen die Werte plötzlich in gefährliche Höhen. Man nennt das eine Blutdruckkrise, sie kann Herz, Gehirn und Nieren schädigen. Forschende haben nun über ein Jahr lang 4.190 Erwachsene mit starkem Bluthochdruck in Pakistan begleitet. Die Teilnehmenden trugen eine tragbare Blutdruck-Manschette, die Tag und Nacht mehrfach maß, und ein Fitnessarmband für den Puls. Eine KI wertete 47 Merkmale dieser Daten aus und gab Alarm, wenn in den nächsten 72 Stunden eine Krise drohte. Als Warnzeichen fielen besonders auf: der Blutdruck sank nachts nicht wie sonst ab, oder er stieg nach dem Aufwachen um mehr als 35 Punkte. Bekam der Arzt einen Alarm und passte binnen 24 Stunden die Medikamente an, gab es laut den Forschenden etwa 61 Prozent weniger Krisen und 45 Prozent weniger Notaufnahme-Besuche.",
+    "why": "Die Idee: Statt erst zu reagieren, wenn der Blutdruck schon entgleist ist, könnte man gefährdete Menschen früh anrufen und die Behandlung anpassen. Heute ist das noch Forschung, kein Angebot für zu Hause.",
+    "caveat": "Das ist ein vorläufiger Kongress-Beitrag, noch nicht von unabhängigen Fachleuten begutachtet. Alle Teilnehmenden kamen aus einem einzigen Krankenhaus in Pakistan. Von den Alarmen traf nur etwa jeder dritte tatsächlich zu, es gab also viele Fehlalarme. Ob der Rückgang der Krisen wirklich am Alarm lag, ist ohne Vergleichsgruppe unsicher."
+   },
+   "en": {
+    "title": "Blood pressure cuff and fitness band could let AI warn of a blood pressure crisis up to three days ahead",
+    "summary": "In some people with high blood pressure, the readings suddenly shoot to dangerous levels. This is called a hypertensive crisis, and it can damage the heart, brain and kidneys. Researchers followed 4,190 adults with severe high blood pressure in Pakistan for a year. Participants wore a portable blood pressure cuff that measured repeatedly day and night, plus a fitness band for the pulse. An AI analysed 47 features of this data and raised an alert when a crisis looked likely within 72 hours. Two warning signs stood out: blood pressure that did not fall at night as it normally does, or rose by more than 35 points after waking. When a doctor received an alert and adjusted medication within 24 hours, the researchers report about 61 percent fewer crises and 45 percent fewer emergency visits.",
+    "why": "The idea is to act before blood pressure runs out of control: call at-risk people early and adjust treatment. For now this is research, not something you can use at home.",
+    "caveat": "This is a preliminary conference abstract, not yet reviewed by independent experts. All participants came from a single hospital in Pakistan. Only about one in three alerts was followed by a real crisis, so there were many false alarms. Without a comparison group, it is unclear whether the drop in crises was really due to the alerts."
+   },
+   "ru": {
+    "title": "Манжета для давления и фитнес-браслет помогут ИИ предупредить о гипертоническом кризе за трое суток",
+    "summary": "У некоторых людей с повышенным давлением показатели внезапно взлетают до опасных значений. Это называют гипертоническим кризом: он может повредить сердце, мозг и почки. Исследователи год наблюдали за 4190 взрослыми с тяжёлой гипертонией в Пакистане. Участники носили портативную манжету, которая измеряла давление днём и ночью, и фитнес-браслет для пульса. ИИ анализировал 47 признаков этих данных и подавал сигнал, если в ближайшие 72 часа грозил криз. Особенно заметными были два признака: ночью давление не снижалось, как обычно, или после пробуждения росло больше чем на 35 единиц. Если врач получал сигнал и в течение суток корректировал лекарства, то, по данным авторов, кризов было примерно на 61 процент меньше, а визитов в скорую — на 45 процентов.",
+    "why": "Идея в том, чтобы действовать до того, как давление выйдет из-под контроля: заранее связываться с людьми из группы риска и менять лечение. Пока это исследование, а не услуга для дома.",
+    "caveat": "Это предварительный доклад на конгрессе, его ещё не проверили независимые эксперты. Все участники — из одной больницы в Пакистане. Лишь примерно за каждым третьим сигналом следовал настоящий криз, так что ложных тревог много. Без группы сравнения неясно, действительно ли кризов стало меньше из-за сигналов."
+   },
+   "image": {
+    "src": "https://iprsoftwaremedia.com/67/files/20186/5b55fa372cfac24fd52ea168_Wearable%20device%20-%20checking%20progress/Wearable%20device%20-%20checking%20progress_hero.jpg?v=3bd87ac1-cac2-4c66-95b1-a9bc97b2b2d1",
+    "kind": "press",
+    "credit": "Bild: American Heart Association",
+    "link": "https://newsroom.heart.org/news/wearable-devices-+-ai-analysis-may-predict-high-blood-pressure-crisis-up-to-3-days-early"
+   },
+   "id": "2026-12-07-blutdruckkrise-armband-ki-72-stunden",
+   "date": "2026-12-07",
+   "category": "gesundheit"
   },
   {
    "published": "2026-09-03",

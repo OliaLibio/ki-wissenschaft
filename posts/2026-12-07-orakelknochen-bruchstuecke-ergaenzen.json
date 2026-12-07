@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-02",
+ "countries": [
+  "US"
+ ],
+ "institution": "Luoyang Institute of Science and Technology (China)",
+ "maturity": "lab",
+ "source": {
+  "name": "Discover Artificial Intelligence",
+  "url": "https://doi.org/10.1007/s44163-026-02773-0"
+ },
+ "more": [
+  {
+   "name": "Arkeonews",
+   "url": "https://arkeonews.net/ai-restores-damaged-oracle-bone-inscriptions-with-98-accuracy-in-tests/"
+  }
+ ],
+ "de": {
+  "title": "KI füllt beschädigte Schriftzeichen auf 3.000 Jahre alten Orakelknochen auf, getestet an wenigen Bildern",
+  "summary": "Die ältesten chinesischen Schriftzeichen wurden vor rund 3.000 Jahren in Knochen und Schildkrötenpanzer geritzt. Viele davon sind heute angebrochen oder verwittert, sodass man sie schlecht lesen kann. Forschende aus China haben ein Computerprogramm gebaut, das solche Lücken in den Zeichen auffüllen soll. Es lernt dabei im Wechselspiel zweier Teile: Der eine malt fehlende Striche nach, der andere prüft, ob das Ergebnis echt aussieht. Außerdem schaut es sich ähnliche, unbeschädigte Zeichen als Vorbild an. Getestet wurde mit nur 100 Fotos, aus denen durch Drehen und Verändern 2.000 Bilder gemacht wurden. Das Programm traf nach Angaben des Teams bei rund 98 von 100 Zeichen die richtige Ergänzung und erkannte danach etwa 90 bis 95 Prozent der Zeichen richtig, je besser das Foto war.",
+  "why": "Wenn Computer helfen, zerbrochene Schriftzeichen lesbar zu machen, können Fachleute mehr alte Knochen schneller auswerten. So könnte mehr über das Leben im alten China ans Licht kommen.",
+  "caveat": "Die Grundlage waren nur 100 Fotos aus derselben Sammlung. Wie gut das Programm bei fremden Knochen oder anderem Schaden arbeitet, wurde nicht geprüft. Ob die Ergänzungen wirklich dem Original entsprechen, kann niemand sicher sagen."
+ },
+ "en": {
+  "title": "AI fills in damaged characters on 3,000-year-old oracle bones, tested on only a few images",
+  "summary": "The oldest Chinese characters were carved into bones and turtle shells about 3,000 years ago. Many are now cracked or worn away and hard to read. Researchers in China built a computer program meant to fill such gaps. It works with two parts that push each other: one paints in missing strokes, the other checks whether the result looks real. It also looks at similar, undamaged characters as a model. The test used just 100 photos, which were rotated and altered to make 2,000 images. According to the team, the program picked the right fill-in for about 98 of 100 characters and then recognised roughly 90 to 95 percent of characters correctly, depending on photo quality.",
+  "why": "If computers help make broken characters readable, experts can work through more old bones faster. That could bring more about life in ancient China to light.",
+  "caveat": "The basis was only 100 photos from one collection. How well the program works on unfamiliar bones or other kinds of damage was not tested. Nobody can say for sure whether the fill-ins match the original."
+ },
+ "ru": {
+  "title": "ИИ дорисовывает повреждённые знаки на 3000-летних гадательных костях, но проверен лишь на немногих снимках",
+  "summary": "Древнейшие китайские знаки около 3000 лет назад вырезали на костях и панцирях черепах. Многие из них сегодня расколоты или стёрлись, и прочесть их трудно. Исследователи из Китая создали программу, которая должна заполнять такие пробелы. Она работает из двух частей, которые «подстёгивают» друг друга: одна дорисовывает недостающие штрихи, другая проверяет, выглядит ли результат правдоподобно. Кроме того, программа смотрит на похожие целые знаки как на образец. Для проверки взяли всего 100 снимков и превратили их поворотами и изменениями в 2000 изображений. По данным команды, программа выбирала верное дополнение примерно у 98 из 100 знаков, а затем узнавала около 90–95 процентов знаков, в зависимости от качества снимка.",
+  "why": "Если компьютер помогает сделать сломанные знаки читаемыми, специалисты смогут быстрее разбирать больше костей. Так можно узнать больше о жизни в древнем Китае.",
+  "caveat": "Основой были только 100 снимков из одной коллекции. Как программа справится с чужими костями или другими повреждениями, не проверяли. Совпадают ли дополнения с оригиналом, никто не знает наверняка."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Oracle_bone_from_the_Couling-Chalfant_collection.jpg/960px-Oracle_bone_from_the_Couling-Chalfant_collection.jpg",
+  "kind": "photo",
+  "credit": "Foto: Couling-Chalfant-Sammlung, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Oracle_bone_from_the_Couling-Chalfant_collection.jpg"
+ },
+ "id": "2026-12-07-orakelknochen-bruchstuecke-ergaenzen",
+ "date": "2026-12-07",
+ "category": "archaeologie"
+}

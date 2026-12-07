@@ -1,0 +1,45 @@
+{
+ "published": "2026-06-01",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Harbin Institute of Technology (China)",
+ "maturity": "lab",
+ "source": {
+  "name": "Sensors (MDPI)",
+  "url": "https://doi.org/10.3390/s26113483"
+ },
+ "more": [
+  {
+   "name": "Arkeonews",
+   "url": "https://arkeonews.net/ai-powered-detection-of-shipwrecks-in-murky-sonar-images/"
+  }
+ ],
+ "de": {
+  "title": "KI umrandet Schiffswracks auf körnigen Sonarbildern, aber nur etwa jeder zweite Treffer stimmt gut",
+  "summary": "Wer Schiffswracks am Meeresgrund sucht, fährt oft mit einem Sonar darüber, das Schall seitlich aussendet und daraus ein Bild vom Boden macht. In trübem Wasser sind diese Bilder körnig, und Felsen sehen leicht aus wie Wrackteile. Forschende aus China haben ein Programm entwickelt, das auf solchen Bildern die Umrisse von Wracks markiert. Eingebaut sind feste Kantenfilter für bestimmte Richtungen, denn Schiffe haben meist gerade Linien. Getestet wurde an einer öffentlichen Sammlung echter Sonarbilder gegen sieben bekannte Programme. Das neue Programm schnitt am besten ab, ist klein und schnell genug für Unterwasser-Roboter. Allerdings deckten sich seine Umrisse nur zu gut einem Drittel mit den echten, und die Trefferquote lag bei gut der Hälfte.",
+  "why": "Meeresböden sind riesig, und Wracks sind Zeugnisse der Geschichte. Ein Programm, das Kandidaten vorsortiert, könnte Tauchgänge und Zeit sparen.",
+  "caveat": "Die Werte sind noch niedrig. Stark reflektierende Felsen werden manchmal für Wracks gehalten, und mit Sand bedeckte oder zerfallene Wracks werden übersehen. Das Programm ist nicht veröffentlicht, andere können es also nicht testen. Die Studie erschien vor etwas mehr als sechs Monaten."
+ },
+ "en": {
+  "title": "AI outlines shipwrecks in grainy sonar images, but only about every second hit is a good match",
+  "summary": "To find shipwrecks on the seabed, boats often tow a sonar that sends sound sideways and builds a picture of the bottom. In murky water these pictures are grainy, and rocks easily look like wreckage. Researchers in China built a program that marks the outlines of wrecks on such images. It has fixed edge filters for certain directions built in, because ships mostly have straight lines. It was tested on a public collection of real sonar images against seven well-known programs. The new one did best, and is small and fast enough for underwater robots. Still, its outlines overlapped the true ones by only a bit more than a third, and its hit rate was a little over half.",
+  "why": "Seabeds are vast, and wrecks are witnesses of history. A program that pre-sorts candidates could save dives and time.",
+  "caveat": "The scores are still low. Highly reflective rocks are sometimes taken for wrecks, and wrecks covered in sand or broken up are missed. The program has not been released, so others cannot test it. The study appeared a little over six months ago."
+ },
+ "ru": {
+  "title": "ИИ обводит затонувшие корабли на зернистых снимках гидролокатора, но хорошо совпадает лишь примерно половина",
+  "summary": "Чтобы найти затонувшие корабли, суда часто буксируют гидролокатор, который посылает звук в сторону и строит картину дна. В мутной воде такие снимки зернистые, а скалы легко принять за обломки. Исследователи из Китая создали программу, которая отмечает контуры кораблей на таких снимках. В неё встроены фиксированные фильтры границ для заданных направлений, ведь у кораблей обычно прямые линии. Её проверили на открытой коллекции настоящих снимков и сравнили с семью известными программами. Новая справилась лучше всех, она мала и достаточно быстра для подводных роботов. Однако её контуры совпали с настоящими лишь чуть больше чем на треть, а доля попаданий была немногим выше половины.",
+  "why": "Морское дно огромно, а затонувшие корабли — свидетели истории. Программа, заранее отбирающая кандидатов, может сэкономить погружения и время.",
+  "caveat": "Показатели пока невысоки. Сильно отражающие скалы иногда принимают за корабли, а засыпанные песком или разрушенные корабли пропускают. Программа не опубликована, проверить её другие не могут. Исследование вышло чуть более полугода назад."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/USRC_Bear_wreck_sidescan_sonar_image_North_Atlantic_16_September_2019.png/960px-USRC_Bear_wreck_sidescan_sonar_image_North_Atlantic_16_September_2019.png",
+  "kind": "photo",
+  "credit": "Bild: NOAA/US-Küstenwache, gemeinfrei, Wikimedia Commons (Beispiel eines Seitensicht-Sonarbilds, nicht aus der Studie)",
+  "link": "https://commons.wikimedia.org/wiki/File:USRC_Bear_wreck_sidescan_sonar_image_North_Atlantic_16_September_2019.png"
+ },
+ "id": "2026-12-07-sonar-schiffswracks-erkennen",
+ "date": "2026-12-07",
+ "category": "archaeologie"
+}

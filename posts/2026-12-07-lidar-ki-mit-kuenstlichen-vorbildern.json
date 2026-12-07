@@ -1,0 +1,45 @@
+{
+ "published": "2026-04-27",
+ "countries": [
+  "US"
+ ],
+ "institution": "Advances in Archaeological Practice (USA, Louisiana)",
+ "maturity": "study",
+ "source": {
+  "name": "Advances in Archaeological Practice",
+  "url": "https://doi.org/10.1017/aap.2025.10130"
+ },
+ "more": [
+  {
+   "name": "Archaeology Magazine",
+   "url": "https://archaeologymag.com/2026/08/ai-trained-on-simulated-sites-finds-unknown-features/"
+  }
+ ],
+ "de": {
+  "title": "KI lernt an künstlich erzeugten Bodenspuren, wo im Wald Spuren alter Anlagen liegen, aber es gibt viele Fehlalarme",
+  "summary": "Um Spuren früherer Menschen in einem Wald zu finden, fliegt man mit Laserscannern darüber und erhält eine Höhenkarte des Bodens, in der kleine Hügel und Mulden sichtbar werden. Ein Computerprogramm soll diese Karten durchsuchen. Das Problem: Es braucht viele Beispiele zum Lernen, aber von seltenen Anlagen gibt es nur wenige. Forschende aus den USA haben deshalb am Computer künstliche Anlagen erzeugt und in echte Geländekarten aus einem Wald in Louisiana eingebaut. Damit lernte das Programm, nach rund einem Dutzend ungewöhnlicher Erdbauwerke zu suchen. Es fand alle zwölf bekannten und elf weitere Stellen, die einen Blick wert sind, lieferte aber auch viele Fehlalarme, vor allem natürliche Geländeformen.",
+  "why": "Wenn künstliche Beispiele genügen, lassen sich auch seltene Fundstellen mit KI suchen, ohne jahrelang Beispiele zu sammeln.",
+  "caveat": "Vor Ort zeigte sich, dass die Bauwerke vermutlich einen anderen Zweck hatten als gedacht. Die Treffer müssen immer zu Fuß geprüft werden. Die Studie ist von April, also gut sieben Monate alt."
+ },
+ "en": {
+  "title": "AI trained on artificial ground traces looks for old structures in a forest, but gives many false alarms",
+  "summary": "To find traces of past people in a forest, planes scan the ground with lasers and produce a height map in which small mounds and dips show up. A computer program is meant to search such maps. The problem: it needs many examples to learn from, but rare structures have few. Researchers in the USA therefore created artificial structures on a computer and built them into real terrain maps of a forest in Louisiana. With these, the program learned to look for about a dozen unusual earthworks. It found all twelve known ones and eleven more spots worth a look, but also produced many false alarms, mostly natural landforms.",
+  "why": "If artificial examples are enough, rare sites can be searched for with AI without years of collecting examples first.",
+  "caveat": "On the ground it turned out that the structures probably served a different purpose than assumed. Hits always have to be checked on foot. The study is from April, so a good seven months old."
+ },
+ "ru": {
+  "title": "ИИ учится на искусственных следах на земле и ищет в лесу остатки старых сооружений, но даёт много ложных тревог",
+  "summary": "Чтобы найти следы древних людей в лесу, над землёй летают с лазерным сканером и получают карту высот, на которой видны небольшие холмики и впадины. Искать на таких картах должна компьютерная программа. Проблема в том, что ей нужно много примеров для обучения, а редких сооружений мало. Поэтому исследователи из США создали на компьютере искусственные сооружения и встроили их в настоящие карты местности в лесу Луизианы. На них программа училась искать около дюжины необычных земляных сооружений. Она нашла все двенадцать известных и ещё одиннадцать мест, которые стоит осмотреть, но дала и много ложных тревог, в основном из-за природного рельефа.",
+  "why": "Если хватает искусственных примеров, редкие памятники можно искать с помощью ИИ, не собирая годами образцы.",
+  "caveat": "На месте выяснилось, что сооружения, вероятно, служили не той цели, что предполагали. Находки всегда нужно проверять пешком. Исследование вышло в апреле, то есть более семи месяцев назад."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/02026_Site_2_in_Motycz_%28the_stronghold%29%2C_lidar.png/960px-02026_Site_2_in_Motycz_%28the_stronghold%29%2C_lidar.png",
+  "kind": "photo",
+  "credit": "Bild: GUGiK, gemeinfrei, Wikimedia Commons (Beispiel einer Laser-Geländekarte, nicht aus der Studie)",
+  "link": "https://commons.wikimedia.org/wiki/File:02026_Site_2_in_Motycz_(the_stronghold),_lidar.png"
+ },
+ "id": "2026-12-07-lidar-ki-mit-kuenstlichen-vorbildern",
+ "date": "2026-12-07",
+ "category": "archaeologie"
+}
