@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-04",
+ "countries": [
+  "GB"
+ ],
+ "institution": "University of Cambridge (Großbritannien)",
+ "maturity": "study",
+ "source": {
+  "name": "EurekAlert (Pressemitteilung Universität Cambridge)",
+  "url": "https://www.eurekalert.org/news-releases/1153831"
+ },
+ "more": [
+  {
+   "name": "Nature Health",
+   "url": "https://doi.org/10.1038/s44360-026-00223-w"
+  }
+ ],
+ "de": {
+  "title": "KI findet Nierenkrebs auf CT-Bildern ohne Kontrastmittel, übersieht aber kleine Auffälligkeiten",
+  "summary": "Nierenkrebs bleibt oft lange unbemerkt, weil er kaum Beschwerden macht. Als Vorsorge für Risikogruppen kommt eine Computertomografie in Frage, also ein Röntgenbild in Schichten. Viel aussagekräftiger ist sie, wenn den Patienten vorher ein Kontrastmittel gespritzt wird, das die Gefäße hervorhebt. Das belastet aber die Nieren und kostet Zeit und Geld. Forschende aus Cambridge haben deshalb eine KI trainiert, die Nierenkrebs auch auf Aufnahmen ohne Kontrastmittel erkennt. Zum Lernen dienten ihr 1.300 Paare von Aufnahmen mit und ohne Kontrastmittel vom selben Menschen. Getestet wurde sie an fast 4.000 Teilnehmenden einer britischen Vorsorgestudie. Alle 13 bestätigten Nierenkrebs-Fälle markierte die KI. Dazu fand sie eine 2,3 Zentimeter große Raumforderung, die in der Studie zunächst übersehen worden war.",
+  "why": "Wenn solche Programme einmal zuverlässig arbeiten, könnte man bei Menschen mit höherem Risiko mit einer einfachen Aufnahme beginnen und nur bei Verdacht weitere Untersuchungen machen. Das würde Strahlung, Wartezeit und Kosten sparen. Nach Simulationen der Forschenden etwa 29 Prozent weniger Strahlung und 44 Prozent weniger Kosten.",
+  "caveat": "Nur 13 Krebsfälle sind eine kleine Zahl. Von den acht Auffälligkeiten, die weiter abgeklärt werden mussten, fand die KI nur vier; die übersehenen waren alle höchstens 18 Millimeter groß. Die Einsparungen stammen aus Computersimulationen, nicht aus einer echten Anwendung. Vor dem Alltagseinsatz sind weitere Prüfungen nötig."
+ },
+ "en": {
+  "title": "AI finds kidney cancer on CT scans without contrast dye, but misses small findings",
+  "summary": "Kidney cancer often goes unnoticed for a long time because it causes few symptoms. A CT scan, an X-ray picture taken in slices, could be used to screen people at higher risk. It is much more informative when a contrast dye is injected first to highlight the blood vessels, but that strains the kidneys and costs time and money. Researchers in Cambridge therefore trained an AI to spot kidney cancer on scans taken without contrast. It learned from 1,300 pairs of scans, with and without dye, from the same people. They tested it on almost 4,000 participants of a British screening trial. The AI flagged all 13 confirmed kidney cancers, and it also found a 2.3 centimetre mass that the trial had initially missed.",
+  "why": "If such tools prove reliable, people at higher risk could start with a simple scan and get further tests only when something looks suspicious. That would save radiation, waiting time and money. In the researchers' simulations, about 29 percent less radiation and 44 percent lower costs.",
+  "caveat": "13 cancers is a small number. Of the eight findings that needed follow-up, the AI caught only four, and the missed ones were all 18 millimetres or smaller. The savings come from computer simulations, not from real-world use. More testing is needed before everyday use."
+ },
+ "ru": {
+  "title": "ИИ находит рак почки на КТ без контраста, но пропускает мелкие изменения",
+  "summary": "Рак почки долго остаётся незамеченным, потому что почти не вызывает жалоб. Для проверки людей из группы риска можно использовать компьютерную томографию — рентгеновский снимок слоями. Она намного информативнее, если заранее ввести контрастное вещество, подсвечивающее сосуды, но оно нагружает почки, требует времени и денег. Поэтому исследователи из Кембриджа обучили ИИ находить рак почки на снимках без контраста. Он учился на 1300 парах снимков одних и тех же людей — с контрастом и без. Проверили его почти на 4000 участниках британского скринингового исследования. ИИ отметил все 13 подтверждённых случаев рака почки и нашёл образование размером 2,3 сантиметра, которое в исследовании сначала пропустили.",
+  "why": "Если такие программы окажутся надёжными, людям из группы риска можно будет начинать с простого снимка, а дальнейшие обследования назначать только при подозрении. Это сэкономит облучение, время и деньги: по расчётам исследователей, около 29 процентов облучения и 44 процента затрат.",
+  "caveat": "13 случаев рака — это мало. Из восьми находок, требовавших дальнейшего наблюдения, ИИ нашёл только четыре, а пропущенные были не больше 18 миллиметров. Экономия получена в компьютерных симуляциях, а не в реальной практике. Перед повседневным применением нужны новые проверки."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44360-026-00223-w/MediaObjects/44360_2026_223_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Health",
+  "link": "https://doi.org/10.1038/s44360-026-00223-w"
+ },
+ "id": "2026-12-07-nierenkrebs-ct-screening-radar",
+ "date": "2026-12-07",
+ "category": "gesundheit"
+}

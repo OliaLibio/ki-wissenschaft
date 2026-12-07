@@ -1,0 +1,47 @@
+{
+ "published": "2026-07-31",
+ "countries": [
+  "CN",
+  "HK",
+  "CA"
+ ],
+ "institution": "Hong Kong Polytechnic University und weitere Hochschulen (China, Kanada)",
+ "maturity": "study",
+ "source": {
+  "name": "EurekAlert (Pressemitteilung, Machine Intelligence Research)",
+  "url": "https://www.eurekalert.org/news-releases/1154620"
+ },
+ "more": [
+  {
+   "name": "Machine Intelligence Research",
+   "url": "https://doi.org/10.1007/s11633-026-1659-4"
+  }
+ ],
+ "de": {
+  "title": "Die beste Medizin-KI beim Diagnostizieren ist nicht automatisch die beste Hilfe bei der Behandlung",
+  "summary": "Wenn von Medizin-KI die Rede ist, heißt es oft: Sie stellt Diagnosen so gut wie Ärzte. Aber Ärztinnen und Ärzte müssen mehr können, als eine Krankheit zu erkennen: Sie müssen entscheiden, was als Nächstes passiert. Forschende aus Hongkong, China und Kanada haben deshalb fünf Stufen ärztlichen Denkens definiert, vom Wissen über das Einordnen von Befunden und das Diagnostizieren bis zu individuellen Entscheidungen und dem Begleiten eines sich verändernden Krankheitsverlaufs. Auf jeder Stufe stellten sie 1.000 Aufgaben, insgesamt 5.000. Damit prüften sie 18 große Sprachmodelle, also KI-Programme, die Texte verstehen und schreiben. Ergebnis: Speziell auf Medizin trainierte Programme waren bei der ersten Diagnose besser. Allgemeine Programme schnitten bei den Stufen mit Entscheidungshilfe und Gesprächen im Mittel besser ab. Beide Gruppen taten sich schwer, vorherzusagen, wie lange ein Patient im Krankenhaus bleibt.",
+  "why": "Eine KI, die in einem Diagnose-Test glänzt, ist nicht automatisch für alles in der Klinik geeignet. Die Forschenden schlagen vor, Programme mit unterschiedlichen Stärken zu kombinieren, statt auf ein einziges Allzweck-Programm zu setzen.",
+  "caveat": "Es ist ein Test mit vorbereiteten Aufgaben, kein Einsatz bei echten Patienten. In der Pressemitteilung stehen keine genauen Punktwerte, ob die Ergebnisse auf vielfältige, unvollständige Alltagsfälle übertragbar sind, ist offen. Die Programme erfinden zudem manchmal Angaben."
+ },
+ "en": {
+  "title": "The best medical AI at diagnosing is not automatically the best help for treatment decisions",
+  "summary": "Medical AI is often described as diagnosing as well as doctors. But doctors must do more than recognise a disease: they have to decide what happens next. Researchers from Hong Kong, China and Canada therefore defined five levels of medical reasoning, from knowing facts, to sorting findings, diagnosing, making individual decisions and following a changing course of illness. They set 1,000 tasks per level, 5,000 in all, and tested 18 large language models, meaning AI programs that read and write text. Programs trained specifically on medicine did better at the first diagnosis. General-purpose programs did better on average on the levels about decision support and ongoing conversations. Both groups struggled to predict how long a patient would stay in hospital.",
+  "why": "An AI that shines in a diagnosis test is not automatically suited for everything in a clinic. The researchers suggest combining programs with different strengths rather than relying on one all-purpose system.",
+  "caveat": "This is a test with prepared tasks, not use on real patients. The press release gives no exact scores, and whether the results carry over to varied, incomplete everyday cases is open. The programs also sometimes make up information."
+ },
+ "ru": {
+  "title": "Лучший медицинский ИИ в диагностике не обязательно лучший помощник в выборе лечения",
+  "summary": "О медицинском ИИ часто говорят, что он ставит диагнозы не хуже врачей. Но врачам нужно уметь больше, чем распознать болезнь: надо решить, что делать дальше. Поэтому исследователи из Гонконга, Китая и Канады выделили пять уровней врачебного мышления: от знаний и сортировки данных до диагноза, индивидуальных решений и сопровождения меняющегося течения болезни. На каждом уровне они составили по 1000 заданий, всего 5000, и проверили 18 больших языковых моделей — программ, которые понимают и пишут тексты. Программы, обученные именно на медицине, лучше справились с первым диагнозом. Универсальные в среднем лучше справлялись с уровнями, где нужна помощь в решениях и диалог. Обе группы плохо предсказывали, как долго пациент пробудет в больнице.",
+  "why": "ИИ, блестящий в тесте на диагнозы, не обязательно годится для всего в клинике. Авторы предлагают сочетать программы с разными сильными сторонами, а не полагаться на одну универсальную.",
+  "caveat": "Это проверка на заготовленных заданиях, а не применение к реальным пациентам. В пресс-релизе нет точных баллов, и неизвестно, перенесутся ли результаты на разнообразные, неполные повседневные случаи. Программы также иногда выдумывают сведения."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2023_Stetoskop.jpg/960px-2023_Stetoskop.jpg",
+  "kind": "photo",
+  "credit": "Foto: Jacek Halicki, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg"
+ },
+ "id": "2026-12-07-medizin-ki-test-stufen-diagnose-entscheidung",
+ "date": "2026-12-07",
+ "category": "gesundheit"
+}

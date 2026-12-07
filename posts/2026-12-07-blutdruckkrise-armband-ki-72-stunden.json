@@ -1,0 +1,46 @@
+{
+ "published": "2026-11-02",
+ "countries": [
+  "PK",
+  "US"
+ ],
+ "institution": "University of Maryland Capital Region Medical Center (USA), Patienten aus Pakistan",
+ "maturity": "preprint",
+ "source": {
+  "name": "American Heart Association (Pressemitteilung, Kongress-Abstract)",
+  "url": "https://newsroom.heart.org/news/wearable-devices-+-ai-analysis-may-predict-high-blood-pressure-crisis-up-to-3-days-early"
+ },
+ "more": [
+  {
+   "name": "EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1149493"
+  }
+ ],
+ "de": {
+  "title": "Blutdruckmessung und Fitnessarmband könnten per KI eine Blutdruckkrise bis zu drei Tage vorher anzeigen",
+  "summary": "Bei manchen Menschen mit Bluthochdruck schießen die Werte plötzlich in gefährliche Höhen. Man nennt das eine Blutdruckkrise, sie kann Herz, Gehirn und Nieren schädigen. Forschende haben nun über ein Jahr lang 4.190 Erwachsene mit starkem Bluthochdruck in Pakistan begleitet. Die Teilnehmenden trugen eine tragbare Blutdruck-Manschette, die Tag und Nacht mehrfach maß, und ein Fitnessarmband für den Puls. Eine KI wertete 47 Merkmale dieser Daten aus und gab Alarm, wenn in den nächsten 72 Stunden eine Krise drohte. Als Warnzeichen fielen besonders auf: der Blutdruck sank nachts nicht wie sonst ab, oder er stieg nach dem Aufwachen um mehr als 35 Punkte. Bekam der Arzt einen Alarm und passte binnen 24 Stunden die Medikamente an, gab es laut den Forschenden etwa 61 Prozent weniger Krisen und 45 Prozent weniger Notaufnahme-Besuche.",
+  "why": "Die Idee: Statt erst zu reagieren, wenn der Blutdruck schon entgleist ist, könnte man gefährdete Menschen früh anrufen und die Behandlung anpassen. Heute ist das noch Forschung, kein Angebot für zu Hause.",
+  "caveat": "Das ist ein vorläufiger Kongress-Beitrag, noch nicht von unabhängigen Fachleuten begutachtet. Alle Teilnehmenden kamen aus einem einzigen Krankenhaus in Pakistan. Von den Alarmen traf nur etwa jeder dritte tatsächlich zu, es gab also viele Fehlalarme. Ob der Rückgang der Krisen wirklich am Alarm lag, ist ohne Vergleichsgruppe unsicher."
+ },
+ "en": {
+  "title": "Blood pressure cuff and fitness band could let AI warn of a blood pressure crisis up to three days ahead",
+  "summary": "In some people with high blood pressure, the readings suddenly shoot to dangerous levels. This is called a hypertensive crisis, and it can damage the heart, brain and kidneys. Researchers followed 4,190 adults with severe high blood pressure in Pakistan for a year. Participants wore a portable blood pressure cuff that measured repeatedly day and night, plus a fitness band for the pulse. An AI analysed 47 features of this data and raised an alert when a crisis looked likely within 72 hours. Two warning signs stood out: blood pressure that did not fall at night as it normally does, or rose by more than 35 points after waking. When a doctor received an alert and adjusted medication within 24 hours, the researchers report about 61 percent fewer crises and 45 percent fewer emergency visits.",
+  "why": "The idea is to act before blood pressure runs out of control: call at-risk people early and adjust treatment. For now this is research, not something you can use at home.",
+  "caveat": "This is a preliminary conference abstract, not yet reviewed by independent experts. All participants came from a single hospital in Pakistan. Only about one in three alerts was followed by a real crisis, so there were many false alarms. Without a comparison group, it is unclear whether the drop in crises was really due to the alerts."
+ },
+ "ru": {
+  "title": "Манжета для давления и фитнес-браслет помогут ИИ предупредить о гипертоническом кризе за трое суток",
+  "summary": "У некоторых людей с повышенным давлением показатели внезапно взлетают до опасных значений. Это называют гипертоническим кризом: он может повредить сердце, мозг и почки. Исследователи год наблюдали за 4190 взрослыми с тяжёлой гипертонией в Пакистане. Участники носили портативную манжету, которая измеряла давление днём и ночью, и фитнес-браслет для пульса. ИИ анализировал 47 признаков этих данных и подавал сигнал, если в ближайшие 72 часа грозил криз. Особенно заметными были два признака: ночью давление не снижалось, как обычно, или после пробуждения росло больше чем на 35 единиц. Если врач получал сигнал и в течение суток корректировал лекарства, то, по данным авторов, кризов было примерно на 61 процент меньше, а визитов в скорую — на 45 процентов.",
+  "why": "Идея в том, чтобы действовать до того, как давление выйдет из-под контроля: заранее связываться с людьми из группы риска и менять лечение. Пока это исследование, а не услуга для дома.",
+  "caveat": "Это предварительный доклад на конгрессе, его ещё не проверили независимые эксперты. Все участники — из одной больницы в Пакистане. Лишь примерно за каждым третьим сигналом следовал настоящий криз, так что ложных тревог много. Без группы сравнения неясно, действительно ли кризов стало меньше из-за сигналов."
+ },
+ "image": {
+  "src": "https://iprsoftwaremedia.com/67/files/20186/5b55fa372cfac24fd52ea168_Wearable%20device%20-%20checking%20progress/Wearable%20device%20-%20checking%20progress_hero.jpg?v=3bd87ac1-cac2-4c66-95b1-a9bc97b2b2d1",
+  "kind": "press",
+  "credit": "Bild: American Heart Association",
+  "link": "https://newsroom.heart.org/news/wearable-devices-+-ai-analysis-may-predict-high-blood-pressure-crisis-up-to-3-days-early"
+ },
+ "id": "2026-12-07-blutdruckkrise-armband-ki-72-stunden",
+ "date": "2026-12-07",
+ "category": "gesundheit"
+}
