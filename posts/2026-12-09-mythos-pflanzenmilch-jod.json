@@ -1,0 +1,54 @@
+{
+ "published": "2026-11-04",
+ "countries": [
+  "GB"
+ ],
+ "institution": "University of Surrey und Queen's University Belfast (Großbritannien)",
+ "maturity": "study",
+ "source": {
+  "name": "The Lancet Planetary Health",
+  "url": "https://doi.org/10.1016/j.lanplh.2026.101515"
+ },
+ "more": [
+  {
+   "name": "Pressemitteilung University of Surrey",
+   "url": "https://www.surrey.ac.uk/news/replacing-dairy-products-unfortified-plant-based-alternatives-could-lead-deficiencies-certain"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm"
+  }
+ ],
+ "evidence": "review",
+ "verdict": "partly",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/alternative-milk-dairy-free-plant-based.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily / Shutterstock",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm"
+ },
+ "de": {
+  "title": "Hafer- und Mandelmilch statt Kuhmilch: Rechenmodell sieht in Großbritannien ein Jod-Risiko, vor allem bei Mädchen",
+  "myth": "Pflanzenmilch ist ein gleichwertiger Ersatz für Kuhmilch.",
+  "summary": "Viele Menschen greifen statt zu Kuhmilch zu Hafer-, Soja- oder Mandelgetränken. Forschende aus Großbritannien wollten wissen, was das für die Versorgung mit wichtigen Nährstoffen bedeuten würde. Sie nahmen die Angaben einer Ernährungsumfrage von mehr als 3.500 Menschen zwischen 18 Monaten und 100 Jahren und rechneten am Computer durch, was passiert, wenn ein Teil der Milchprodukte durch pflanzliche Alternativen ersetzt wird. Untersucht wurden vier Stoffe: Jod, Kalzium und die Vitamine B2 und B12. Am empfindlichsten reagierte Jod, das der Körper für die Schilddrüse braucht. Ersetzt man 20 bis 35 Prozent der Milchprodukte, steigt der Anteil junger Mädchen und Frauen mit zu niedriger Jodzufuhr deutlich, bei Mädchen von 54 auf 65 Prozent. Fällt Milch ganz weg, wären es in der Modellrechnung rund 80 Prozent der Mädchen. Eine Pflicht, Pflanzengetränke mit Jod anzureichern, würde helfen, reicht aber allein nicht: 59 Prozent der Mädchen lägen weiterhin zu niedrig, mit zusätzlich jodiertem Brot noch 37 Prozent.",
+  "why": "Pflanzenmilch ist nicht schlecht, aber sie ist nicht automatisch dasselbe wie Kuhmilch. Wer Milch ganz ersetzt, sollte beim Kauf auf den Hinweis „mit Jod“ und „mit Kalzium“ achten und Jod aus anderen Quellen bekommen, zum Beispiel aus Jodsalz oder Fisch.",
+  "caveat": "Das ist eine Modellrechnung, keine Messung bei echten Menschen. Sie gilt für Großbritannien, wo es anders als in Deutschland kein weit verbreitetes Jodsalz gibt. Wie viel Jod in einem Produkt steckt, schwankt stark; die Forschenden haben jedes Produkt gleich gewichtet. Kritiker aus der veganen Szene halten die Darstellung für zu pessimistisch."
+ },
+ "en": {
+  "title": "Oat and almond milk instead of cow's milk: a model sees an iodine risk in the UK, especially for girls",
+  "myth": "Plant-based milk is an equal substitute for cow's milk.",
+  "summary": "Many people choose oat, soy or almond drinks instead of cow's milk. Researchers in the UK wanted to know what that could mean for the supply of important nutrients. They took the answers of a dietary survey of more than 3,500 people aged 18 months to 100 years and calculated on a computer what happens when part of the dairy is swapped for plant-based alternatives. They looked at four nutrients: iodine, calcium and vitamins B2 and B12. Iodine, which the body needs for the thyroid gland, reacted most strongly. If 20 to 35 percent of dairy is replaced, the share of young girls and women with too low an iodine intake rises clearly, among girls from 54 to 65 percent. If milk disappears completely, the model gives about 80 percent of girls. A rule to add iodine to plant drinks would help but is not enough on its own: 59 percent of girls would still fall short, and 37 percent with iodine-fortified bread as well.",
+  "why": "Plant milk is not bad, but it is not automatically the same as cow's milk. If you replace milk entirely, look for 'with iodine' and 'with calcium' on the label and get iodine from other sources such as iodised salt or fish.",
+  "caveat": "This is a model calculation, not a measurement in real people. It applies to the UK, which unlike Germany has no widespread iodised salt. The iodine content of products varies a lot, and the researchers weighted each product equally. Critics from the vegan community think the presentation is too pessimistic."
+ },
+ "ru": {
+  "title": "Овсяное и миндальное молоко вместо коровьего: модель видит в Великобритании риск нехватки йода, особенно у девочек",
+  "myth": "Растительное молоко полностью заменяет коровье.",
+  "summary": "Многие вместо коровьего молока выбирают овсяные, соевые или миндальные напитки. Исследователи из Великобритании хотели узнать, что это значит для снабжения важными веществами. Они взяли ответы пищевого опроса более 3500 человек от 18 месяцев до 100 лет и просчитали на компьютере, что будет, если часть молочных продуктов заменить растительными аналогами. Рассматривались четыре вещества: йод, кальций и витамины B2 и B12. Сильнее всего реагировал йод, который нужен щитовидной железе. Если заменить от 20 до 35 процентов молочных продуктов, доля девушек и женщин с недостаточным потреблением йода заметно растёт, у девочек с 54 до 65 процентов. Если молоко исчезает совсем, по модели это около 80 процентов девочек. Обязательное обогащение растительных напитков йодом помогло бы, но одного его мало: 59 процентов девочек всё равно не хватало бы, а с йодированным хлебом — 37 процентов.",
+  "why": "Растительное молоко не плохое, но оно не равно коровьему автоматически. Если вы полностью заменяете молоко, ищите на этикетке «с йодом» и «с кальцием» и получайте йод из других источников, например из йодированной соли или рыбы.",
+  "caveat": "Это расчёт по модели, а не измерение у реальных людей. Он относится к Великобритании, где, в отличие от Германии, нет широко распространённой йодированной соли. Содержание йода в продуктах сильно различается, а исследователи взяли все продукты с равным весом. Критики из веганского сообщества считают подачу слишком пессимистичной."
+ },
+ "id": "2026-12-09-mythos-pflanzenmilch-jod",
+ "date": "2026-12-09",
+ "category": "mythen"
+}

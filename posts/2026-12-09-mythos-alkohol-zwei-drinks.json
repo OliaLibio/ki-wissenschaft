@@ -1,0 +1,55 @@
+{
+ "published": "2026-06-09",
+ "countries": [
+  "US",
+  "CA"
+ ],
+ "institution": "Columbia University Mailman School of Public Health (USA) und Universität Toronto (Kanada)",
+ "maturity": "review",
+ "source": {
+  "name": "Journal of Studies on Alcohol and Drugs",
+  "url": "https://doi.org/10.15288/jsad.25-00435"
+ },
+ "more": [
+  {
+   "name": "Pressemitteilung Columbia Mailman School",
+   "url": "https://www.publichealth.columbia.edu/news/new-research-links-even-low-alcohol-consumption-cancer-heart-disease-premature-death"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/10/261031221159.htm"
+  }
+ ],
+ "evidence": "review",
+ "verdict": "partly",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/doctor-rejecting-wine-alcohol.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily / Shutterstock",
+  "link": "https://www.sciencedaily.com/releases/2026/10/261031221159.htm"
+ },
+ "de": {
+  "title": "Zwei Gläser Alkohol am Tag: Eine Auswertung sieht kein Schutzeffekt, ab 14 Getränken pro Woche rechnet sie mit etwa 1 zu 25 Todesrisiko",
+  "myth": "Ein bis zwei Gläser Alkohol am Tag sind unbedenklich, vielleicht sogar gesund.",
+  "summary": "Lange hieß es, ein Glas Wein am Tag schütze das Herz. Forschende aus den USA und Kanada haben deshalb geprüft, was die Wissenschaft heute zu kleinen Mengen Alkohol sagt. Medizinische Fachleute werteten dafür mehr als 7.200 Fachartikel zu Krankheiten aus, die vom Alkohol mit verursacht werden können, und legten die gefundenen Risiken über große nationale Gesundheitsdaten. Daraus rechneten sie aus, wie sich verschiedene Trinkmengen über ein Leben auswirken. Das Ergebnis: Bei geringen Mengen sinkt zwar das Risiko für Herzinfarkt und Schlaganfall etwas, aber dieser Vorteil wird durch die übrigen Risiken, etwa für Krebs, aufgewogen. Wer im Schnitt 14 Getränke pro Woche trinkt, also zwei am Tag, hat nach der Rechnung ein Risiko von etwa 1 zu 25, an Alkohol zu sterben. Bis etwa sieben Getränke pro Woche waren die Risiken bei den meisten Krankheiten nur geringfügig erhöht.",
+  "why": "Ein „gesundes Glas“ Alkohol gibt es nach dieser Auswertung nicht. Gelegentliches Trinken in kleinen Mengen bleibt aber nach dieser Rechnung ein vergleichsweise kleines Risiko; deutlich ungünstiger wird es bei täglichem Trinken.",
+  "caveat": "Das sind Modellrechnungen für ganze Bevölkerungen, keine Vorhersage für einzelne Menschen; Veranlagung und Lebensstil spielen mit. Es ist keine neue Beobachtung an Menschen, sondern eine Zusammenfassung vorhandener Studien. Die Arbeit wurde unter anderem von einer Firma und einer US-Behörde für Suchtfragen bezahlt, und ein Begleitkommentar wirft der US-Regierung vor, sie bei den Ernährungsempfehlungen übergangen zu haben. Die Veröffentlichung ist knapp ein halbes Jahr alt."
+ },
+ "en": {
+  "title": "Two alcoholic drinks a day: an analysis sees no protective effect, and at 14 drinks a week it estimates about a 1-in-25 risk of death",
+  "myth": "One or two drinks a day are harmless, maybe even healthy.",
+  "summary": "For a long time people said a glass of wine a day protects the heart. Researchers in the US and Canada therefore checked what science says today about small amounts of alcohol. Medical experts reviewed more than 7,200 papers on diseases that alcohol can help cause and applied the risks they found to large national health data. From this they calculated how different drinking levels play out over a lifetime. The result: at low amounts the risk of heart attack and stroke falls a little, but this benefit is outweighed by the other risks, such as cancer. Someone who drinks 14 drinks a week on average, that is two a day, has about a 1-in-25 risk of dying from alcohol according to the calculation. Up to about seven drinks a week, risks for most diseases were only slightly raised.",
+  "why": "According to this analysis there is no 'healthy glass' of alcohol. Occasional small amounts still look like a comparatively small risk; it becomes clearly worse with daily drinking.",
+  "caveat": "These are model calculations for whole populations, not predictions for individuals; genes and lifestyle play a part. It is not a new observation in people but a summary of existing studies. The work was paid for partly by a company and a US addiction agency, and an accompanying commentary accuses the US government of sidelining it in its dietary guidelines. The publication is almost half a year old."
+ },
+ "ru": {
+  "title": "Два алкогольных напитка в день: анализ не видит защитного эффекта, при 14 напитках в неделю оценивает риск смерти примерно как 1 к 25",
+  "myth": "Один-два бокала алкоголя в день безвредны, а может, и полезны.",
+  "summary": "Долго говорили, что бокал вина в день защищает сердце. Исследователи из США и Канады проверили, что наука говорит о малых количествах алкоголя сегодня. Медицинские эксперты изучили более 7200 статей о болезнях, к которым алкоголь может приводить, и применили найденные риски к большим национальным данным о здоровье. Затем они рассчитали, как разные объёмы выпитого сказываются в течение жизни. Результат: при малых количествах риск инфаркта и инсульта немного снижается, но эту пользу перевешивают другие риски, например рака. По расчёту, у того, кто в среднем пьёт 14 напитков в неделю, то есть два в день, риск умереть из-за алкоголя составляет примерно 1 к 25. До семи напитков в неделю риски для большинства болезней были повышены лишь слегка.",
+  "why": "Согласно этому анализу, «полезного бокала» алкоголя нет. Но редкие небольшие порции остаются сравнительно малым риском; заметно хуже становится при ежедневном употреблении.",
+  "caveat": "Это модельные расчёты для целых популяций, а не прогноз для отдельного человека; роль играют гены и образ жизни. Это не новое наблюдение за людьми, а сводка уже имеющихся исследований. Работу частично оплатили компания и американское ведомство по зависимостям, а сопроводительный комментарий упрекает правительство США в том, что оно её проигнорировало в диетических рекомендациях. Публикации почти полгода."
+ },
+ "id": "2026-12-09-mythos-alkohol-zwei-drinks",
+ "date": "2026-12-09",
+ "category": "mythen"
+}

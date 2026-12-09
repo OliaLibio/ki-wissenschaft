@@ -1,0 +1,50 @@
+{
+ "published": "2026-10-21",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Studie mit rund 486.000 Erwachsenen in China (Journal of Internal Medicine)",
+ "maturity": "study",
+ "source": {
+  "name": "Journal of Internal Medicine",
+  "url": "https://doi.org/10.1111/joim.70172"
+ },
+ "more": [
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/10/261031221203.htm"
+  }
+ ],
+ "evidence": "cohort",
+ "verdict": "open",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/pouring-hot-tea.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily / Shutterstock",
+  "link": "https://www.sciencedaily.com/releases/2026/10/261031221203.htm"
+ },
+ "de": {
+  "title": "Tee und Herz-Kreislauf: Regelmäßige Teetrinker hatten seltener Gefäßkrankheiten, aber sehr heißer Tee passte nicht ins Bild",
+  "myth": "Viel Tee schützt Herz und Gefäße.",
+  "summary": "Tee gilt vielen als gesund, aber stimmt das für Herz und Gefäße? Forschende werteten dafür Daten von knapp 486.000 Erwachsenen in China aus. Die Menschen wurden im Schnitt gut neun Jahre lang begleitet und beobachtet, ohne dass die Forschenden etwas an ihrem Leben veränderten. In dieser Zeit traten knapp 15.000 Fälle von Gefäßkrankheiten auf, etwa Herzleiden oder Schlaganfälle. Wer regelmäßig Tee trank, hatte ein um etwa 11 Prozent geringeres Risiko. Schwarzer Tee zeigte ein deutlicheres Bild als grüner, mittelstarker Tee schnitt besser ab als sehr starker. Bei Menschen, die Tee „brühend heiß“ tranken, stieg das Risiko dagegen eher an.",
+  "why": "Eine Tasse Tee zwischendurch spricht nichts dagegen. Ob der Tee selbst schützt, ist aber offen, und mehr Tee ist nicht automatisch besser. Etwas abkühlen lassen schadet sicher nicht.",
+  "caveat": "Das ist eine reine Beobachtung. Teetrinker leben vielleicht auch sonst anders, zum Beispiel rauchen sie seltener und bewegen sich mehr. Die niedrigsten Risiken lagen bei sechs bis acht Tassen am Tag, die Forschenden warnen aber davor, daraus „je mehr, desto besser“ abzuleiten. Warum heißer Tee schlechter abschnitt, haben sie nicht geklärt."
+ },
+ "en": {
+  "title": "Tea and heart health: regular tea drinkers had fewer vascular diseases, but very hot tea did not fit the picture",
+  "myth": "Lots of tea protects the heart and blood vessels.",
+  "summary": "Many people think tea is healthy, but is that true for the heart and blood vessels? Researchers analysed data from almost 486,000 adults in China. The people were followed for a little over nine years on average and observed without the researchers changing anything in their lives. During that time almost 15,000 cases of vascular disease occurred, such as heart disease or strokes. People who drank tea regularly had an about 11 percent lower risk. Black tea showed a clearer picture than green, and moderately strong tea did better than very strong. For people who drank tea 'burning hot', the risk instead tended to rise.",
+  "why": "There is nothing against a cup of tea now and then. Whether the tea itself protects is open, and more tea is not automatically better. Letting it cool a little certainly does no harm.",
+  "caveat": "This is purely observational. Tea drinkers may live differently in other ways, for example smoking less and exercising more. The lowest risks were at six to eight cups a day, but the researchers warn against concluding 'the more the better'. They did not clarify why hot tea did worse."
+ },
+ "ru": {
+  "title": "Чай и сердце: у регулярно пьющих чай реже были болезни сосудов, но очень горячий чай в картину не вписывался",
+  "myth": "Много чая защищает сердце и сосуды.",
+  "summary": "Многие считают чай полезным, но верно ли это для сердца и сосудов? Исследователи проанализировали данные почти 486 000 взрослых в Китае. Людей наблюдали в среднем чуть более девяти лет, не меняя ничего в их жизни. За это время возникло почти 15 000 случаев болезней сосудов, например болезней сердца или инсультов. У тех, кто регулярно пил чай, риск был примерно на 11 процентов ниже. Чёрный чай показал более ясную картину, чем зелёный, а чай средней крепости — лучше очень крепкого. У тех, кто пил чай «обжигающе горячим», риск, наоборот, скорее повышался.",
+  "why": "Против чашки чая нет возражений. Защищает ли сам чай — открытый вопрос, и больше чая не значит лучше. Дать ему немного остыть точно не повредит.",
+  "caveat": "Это только наблюдение. Любители чая могут и в остальном жить иначе, например реже курить и больше двигаться. Самый низкий риск был при шести-восьми чашках в день, но исследователи предостерегают от вывода «чем больше, тем лучше». Почему горячий чай показал худший результат, они не выяснили."
+ },
+ "id": "2026-12-09-mythos-tee-gefaesse",
+ "date": "2026-12-09",
+ "category": "mythen"
+}

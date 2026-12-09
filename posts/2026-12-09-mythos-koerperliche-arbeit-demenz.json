@@ -1,0 +1,54 @@
+{
+ "published": "2026-08-18",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Southern California (USA)",
+ "maturity": "review",
+ "source": {
+  "name": "The Lancet Public Health",
+  "url": "https://doi.org/10.1016/S2468-2667(26)00142-8"
+ },
+ "more": [
+  {
+   "name": "Pressemitteilung USC (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1139738"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261125045246.htm"
+  }
+ ],
+ "evidence": "meta",
+ "verdict": "partly",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/tired-warehouse-worker.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily / Shutterstock",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261125045246.htm"
+ },
+ "de": {
+  "title": "Bewegung schützt vor Demenz, aber nur in der Freizeit: Körperliche Arbeit ging mit mehr Demenz einher",
+  "myth": "Jede Art von Bewegung schützt das Gehirn, auch die im Beruf.",
+  "summary": "Dass Bewegung dem Gehirn guttut, hört man oft. Forschende aus den USA wollten genauer wissen, ob es dabei egal ist, wo man sich bewegt. Sie haben dazu 74 frühere Studien zusammengeführt, in denen mehr als 4 Millionen Menschen zwischen 45 und 93 Jahren im Schnitt zehn Jahre lang beobachtet wurden. Wer in der Freizeit viel aktiv war, erkrankte im Vergleich zu den Unaktivsten mit etwa 24 Prozent geringerer Wahrscheinlichkeit an Demenz. Wer dagegen im Beruf körperlich viel leistete, hatte ein um etwa 20 Prozent höheres Risiko. Für Hausarbeit deutete sich ein Nutzen an, für den Arbeitsweg per Rad oder zu Fuß ein leicht erhöhtes Risiko, beides beruht aber nur auf einer beziehungsweise zwei Studien.",
+  "why": "Gute Nachricht: Sport, Spazieren und Gartenarbeit in der Freizeit sind eine verlässliche Investition. Wer körperlich arbeitet, muss sich aber keine Sorgen machen, dass der Job das Gehirn schädigt: Die Forschenden raten ausdrücklich nicht dazu, solche Berufe zu meiden.",
+  "caveat": "Es sind Beobachtungen, kein Beweis für Ursache und Wirkung. Fast alle Studien fragten die Menschen selbst nach ihrer Aktivität, da kann sich jeder irren. Wer körperlich arbeitet, hat oft auch weniger Geld, weniger Schlaf, mehr Stress oder mehr Schadstoffe in der Luft; das könnte den Unterschied erklären statt der Bewegung selbst. Die meisten Studien stammen aus reichen Ländern."
+ },
+ "en": {
+  "title": "Exercise protects against dementia, but only in leisure time: physical work went with more dementia",
+  "myth": "Every kind of physical activity protects the brain, including activity at work.",
+  "summary": "Many people have heard that exercise is good for the brain. Researchers in the US wanted to know whether it matters where you move. They pooled 74 earlier studies in which more than 4 million people aged 45 to 93 were followed for about ten years on average. People who were very active in their free time were about 24 percent less likely to develop dementia than the least active. People who did a lot of physical work in their job had an about 20 percent higher risk. Housework hinted at a benefit and active commuting at a slightly higher risk, but each rests on only one or two studies.",
+  "why": "Good news: sport, walking and gardening in your free time are a reliable investment. If you work physically, you need not worry that your job harms your brain: the researchers explicitly do not advise avoiding such jobs.",
+  "caveat": "These are observations, not proof of cause and effect. Almost all studies asked people about their own activity, and anyone can misremember. People with physical jobs often also have less money, less sleep, more stress or more air pollution, which could explain the difference rather than the movement itself. Most studies come from wealthy countries."
+ },
+ "ru": {
+  "title": "Движение защищает от деменции, но только в свободное время: физический труд сопровождался большим числом случаев деменции",
+  "myth": "Любая физическая активность защищает мозг, в том числе на работе.",
+  "summary": "Многие слышали, что движение полезно для мозга. Исследователи из США хотели узнать, важно ли, где именно человек двигается. Они объединили 74 прежних исследования, в которых более 4 миллионов человек в возрасте от 45 до 93 лет наблюдали в среднем десять лет. Те, кто был очень активен в свободное время, заболевали деменцией примерно на 24 процента реже, чем самые малоподвижные. У тех, кто много работал физически, риск был примерно на 20 процентов выше. Для домашней работы намечалась польза, для поездок на работу пешком или на велосипеде — слегка повышенный риск, но оба вывода основаны всего на одном-двух исследованиях.",
+  "why": "Хорошая новость: спорт, прогулки и работа в саду в свободное время — надёжное вложение. Если вы работаете физически, не нужно бояться, что работа вредит мозгу: исследователи прямо не советуют избегать таких профессий.",
+  "caveat": "Это наблюдения, а не доказательство причины и следствия. Почти во всех исследованиях людей спрашивали об их активности, а память может подвести. У людей физического труда часто меньше денег и сна, больше стресса и загрязнённого воздуха, и это могло бы объяснить разницу, а не само движение. Большинство исследований — из богатых стран."
+ },
+ "id": "2026-12-09-mythos-koerperliche-arbeit-demenz",
+ "date": "2026-12-09",
+ "category": "mythen"
+}
