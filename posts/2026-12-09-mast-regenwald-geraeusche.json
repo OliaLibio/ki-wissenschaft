@@ -1,0 +1,39 @@
+{
+ "published": "2026-09-14",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck auf arXiv (noch nicht begutachtet), Aufnahmen aus Indonesien und Spanien",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2609.15221"
+ },
+ "de": {
+  "title": "Tierstimmen im Regenwald finden mit wenig Handarbeit: KI lernt erst aus unbeschrifteten Aufnahmen, dann aus eigenen Vermutungen",
+  "summary": "Wer die Artenvielfalt eines Waldes messen will, stellt Mikrofone auf, die wochenlang aufnehmen. Dann muss jemand im Klang genau markieren, wann welches Tier ruft und in welchem Tonbereich. Diese Handarbeit ist teuer und passt oft nur zu einem einzigen Standort. Forschende haben deshalb ein Verfahren entwickelt, das in drei Schritten vorgeht. Zuerst übt die KI an vielen unbeschrifteten Aufnahmen, indem sie verdeckte Teile des Klangbilds errät. Dann lernt sie mit wenigen von Hand markierten Beispielen, Tierlaute zu finden. Zuletzt beschriftet sie selbst weitere Aufnahmen und lernt aus den sichersten eigenen Vermutungen. Getestet wurde an Regenwaldaufnahmen aus Indonesien und Vogelstimmen aus Spanien, jeweils an einem Ort, den die KI nicht kannte. Gegenüber dem stärksten Vergleichsverfahren stieg die Trefferquote im Regenwald um 0,22 und bei den Vögeln um 0,12 auf einer Skala bis 1.",
+  "why": "Mit weniger Handarbeit können Schutzprojekte große Wälder akustisch überwachen und erkennen, wo Tiere noch vorkommen, ohne überall Fachleute einzusetzen.",
+  "caveat": "Es ist ein Vorabdruck, den noch niemand unabhängig geprüft hat. Getestet wurde nur in zwei Regionen, und die Verbesserung wird gegenüber ausgewählten Vergleichsverfahren angegeben. Ob es in anderen Wäldern genauso gut klappt, ist offen."
+ },
+ "en": {
+  "title": "Finding animal sounds in the rainforest with little manual work: AI learns first from unlabeled recordings, then from its own guesses",
+  "summary": "To measure the biodiversity of a forest, researchers put out microphones that record for weeks. Then someone must mark exactly when which animal calls and in which sound range. This manual work is costly and often fits only one site. Researchers therefore developed a method with three steps. First the AI practices on many unlabeled recordings by guessing hidden parts of the sound picture. Then it learns from a few hand-marked examples how to find animal sounds. Finally it labels more recordings itself and learns from its most confident guesses. It was tested on rainforest recordings from Indonesia and bird calls from Spain, each at a site the AI had not seen. Compared with the strongest baseline method, the hit rate rose by 0.22 in the rainforest and by 0.12 for the birds, on a scale up to 1.",
+  "why": "With less manual work, conservation projects can monitor large forests by sound and see where animals still live, without sending experts everywhere.",
+  "caveat": "This is a preprint that nobody has independently reviewed. It was tested in only two regions, and the improvement is stated against selected comparison methods. Whether it works as well in other forests is open."
+ },
+ "ru": {
+  "title": "Голоса животных в тропическом лесу находят с минимумом ручной работы: ИИ учится сначала на неразмеченных записях, потом на собственных догадках",
+  "summary": "Чтобы измерить биоразнообразие леса, ставят микрофоны, которые пишут звук неделями. Затем кто-то должен точно отметить, когда и какое животное подаёт голос и в каком диапазоне звука. Эта ручная работа дорога и часто подходит только для одного места. Поэтому исследователи разработали метод из трёх шагов. Сначала ИИ тренируется на множестве неразмеченных записей, угадывая скрытые части звуковой картины. Затем по немногим размеченным вручную примерам учится находить голоса животных. Наконец, он сам размечает новые записи и учится на самых уверенных своих догадках. Проверяли на записях тропического леса в Индонезии и пении птиц в Испании, каждый раз в месте, которого ИИ не знал. По сравнению с сильнейшим базовым методом доля попаданий выросла на 0,22 в тропическом лесу и на 0,12 для птиц по шкале до 1.",
+  "why": "При меньшей ручной работе природоохранные проекты смогут следить за большими лесами по звуку и видеть, где животные ещё живут, не посылая всюду специалистов.",
+  "caveat": "Это препринт, который никто независимо не проверял. Тестировали только в двух регионах, а улучшение указано относительно выбранных методов сравнения. Будет ли так же хорошо в других лесах, неизвестно."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2609.15221v1/mast_new_fig_1.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 des Vorabdrucks auf arXiv",
+  "link": "https://arxiv.org/abs/2609.15221"
+ },
+ "id": "2026-12-09-mast-regenwald-geraeusche",
+ "date": "2026-12-09",
+ "category": "tiere"
+}

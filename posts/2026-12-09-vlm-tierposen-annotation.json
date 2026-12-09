@@ -1,0 +1,39 @@
+{
+ "published": "2026-12-08",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck auf arXiv (noch nicht begutachtet)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2612.13460"
+ },
+ "de": {
+  "title": "Sprach-KI zeichnet Körperpunkte von Mäusen und Wildtieren in Videos ein, fast so zuverlässig wie Menschen und viel billiger",
+  "summary": "Um das Verhalten von Tieren zu untersuchen, muss man auf Videos Punkte wie Pfoten, Nase oder Schwanzansatz markieren. Danach lernt ein Programm, diese Punkte selbst zu finden. Das Markieren von Hand ist mühsam und bremst viele Studien. Forschende haben nun getestet, ob allgemeine KI-Modelle, die Bilder und Text verstehen, das übernehmen können, wenn man ihnen die Punkte nur in normalen Worten beschreibt. Sie verglichen 13 solcher Modelle an Videos von Mäusen, die miteinander umgehen, von laufenden Mäusen und von Wildtieren. Die besten Modelle waren so zuverlässig wie einzelne menschliche Markierer. Bei Mäusen, die sich berührten, lagen mehrere sogar näher am Mittel mehrerer Menschen als ein einzelner Mensch. Programme, die mit den KI-Markierungen ohne Korrektur trainiert wurden, verfolgten laufende Mäuse ähnlich gut wie solche, die mit Menschenarbeit trainiert wurden. Nur bei Punkten ohne klare Kante, etwa entlang des Schwanzes, wichen sie ab. Die Kosten lagen bei etwa 0,03 bis 7 US-Dollar je 100 Bilder.",
+  "why": "Wenn das Markieren billiger wird, können mehr Labore und Naturschutzteams das Verhalten von Tieren genau auswerten, auch mit kleinem Budget.",
+  "caveat": "Es ist ein Vorabdruck ohne unabhängige Prüfung. Getestet wurden nur drei Videosammlungen, überwiegend Mäuse. Die KI-Modelle sind kommerzielle Dienste, die sich ändern können, und bei schwierigen Szenen mit verdeckten Tieren braucht es weiterhin Menschen, die unsichere Punkte prüfen."
+ },
+ "en": {
+  "title": "Language AI marks body points of mice and wild animals in videos, almost as reliably as people and far cheaper",
+  "summary": "To study animal behavior, people mark points such as paws, nose or tail base on videos. A program then learns to find these points itself. Marking by hand is tedious and slows many studies. Researchers have now tested whether general AI models that understand images and text can do it when the points are simply described in plain words. They compared 13 such models on videos of interacting mice, of walking mice and of wild mammals. The best models were as reliable as individual human annotators. For mice touching each other, several even came closer to the average of several people than a single person did. Programs trained on the unedited AI labels tracked walking mice about as well as programs trained on human work. Only for points without a clear edge, such as along the tail, did they differ. Costs were roughly 0.03 to 7 US dollars per 100 images.",
+  "why": "If marking becomes cheaper, more labs and conservation teams can analyze animal behavior in detail, even on small budgets.",
+  "caveat": "This is a preprint without independent review. Only three video collections were tested, mostly mice. The AI models are commercial services that can change, and in difficult scenes with hidden animals people are still needed to check uncertain points."
+ },
+ "ru": {
+  "title": "ИИ, понимающий текст, расставляет точки на теле мышей и диких животных в видео, почти так же надёжно, как люди, и гораздо дешевле",
+  "summary": "Чтобы изучать поведение животных, на видео отмечают точки: лапы, нос, основание хвоста. Затем программа учится находить их сама. Ручная разметка утомительна и тормозит многие исследования. Учёные проверили, могут ли универсальные модели ИИ, понимающие изображения и текст, взять это на себя, если описать им точки обычными словами. Они сравнили 13 таких моделей на видео взаимодействующих мышей, идущих мышей и диких млекопитающих. Лучшие модели были так же надёжны, как отдельные люди-разметчики. У касающихся друг друга мышей несколько моделей оказались даже ближе к среднему мнению нескольких людей, чем один человек. Программы, обученные на неисправленных разметках ИИ, отслеживали идущих мышей примерно так же хорошо, как обученные на работе людей. Расхождения были лишь для точек без чёткой границы, например вдоль хвоста. Стоимость составляла примерно от 0,03 до 7 долларов США за 100 кадров.",
+  "why": "Если разметка дешевеет, больше лабораторий и природоохранных команд смогут подробно анализировать поведение животных даже с небольшим бюджетом.",
+  "caveat": "Это препринт без независимой проверки. Тестировали лишь три набора видео, в основном мышей. Модели ИИ это коммерческие сервисы, которые могут меняться, а в сложных сценах со скрытыми животными по-прежнему нужны люди, проверяющие сомнительные точки."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2612.13460v1/figure-1.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 des Vorabdrucks auf arXiv",
+  "link": "https://arxiv.org/abs/2612.13460"
+ },
+ "id": "2026-12-09-vlm-tierposen-annotation",
+ "date": "2026-12-09",
+ "category": "tiere"
+}

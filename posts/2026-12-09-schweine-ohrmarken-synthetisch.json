@@ -1,0 +1,39 @@
+{
+ "published": "2026-12-08",
+ "countries": [
+  "US"
+ ],
+ "institution": "Vorabdruck auf arXiv (noch nicht begutachtet)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2612.12321"
+ },
+ "de": {
+  "title": "Schweine im Stall auf Video einzeln wiedererkennen: Ohrmarken lesen, ohne dass jemand Trainingsbilder beschriften muss",
+  "summary": "In Ställen leben viele fast gleich aussehende Schweine dicht beieinander. Wer per Kamera verfolgen will, wie es jedem einzelnen Tier geht, verliert es leicht aus den Augen, sobald es sich hinter anderen versteckt. Die Ohrmarken wären ein sicherer Ausweis, doch sie sind für die Kamera nur manchmal zu sehen. Die Forschenden haben deshalb ein Programm gebaut, das Ohrmarken auf Videos findet und die Nummer liest. Es lernte dafür an künstlich erzeugten Bildern, sodass niemand Fotos aus dem Zielstall von Hand beschriften musste. Dazu kommt ein Verfahren, das diese seltenen Lesetreffer mit den Bewegungsspuren der Tiere und der bekannten Liste aller Schweine im Stall zusammenbringt. Auf zwei einstündigen Videos stieg das Maß für die Spurtreue (ein Wert, bei dem 100 perfekt wäre) von etwa 53 auf 96 beziehungsweise von etwa 50 auf 86. Bei 86 beziehungsweise 59 Prozent der beobachteten Tiere konnte das System die Identität auf ein einziges Schwein eingrenzen, und wenn es sich festlegte, lag es in rund 99,6 Prozent der Fälle richtig.",
+  "why": "Wer erkennt, wie sich einzelne Tiere über Wochen verhalten, kann Krankheit oder Stress früher bemerken. Das könnte das Tierwohl in großen Beständen verbessern, ohne dass jemand ständig im Stall Notizen macht.",
+  "caveat": "Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Getestet wurde nur an zwei Videos von je einer Stunde. Wie gut es mit schmutzigen Marken, anderen Ställen oder über Monate klappt, ist offen."
+ },
+ "en": {
+  "title": "Recognizing individual pigs on video: reading ear tags without anyone labelling training images",
+  "summary": "In barns, many almost identical-looking pigs live close together. If you want a camera to follow how each single animal is doing, it easily loses track once a pig hides behind others. Ear tags would be a reliable ID, but the camera sees them only now and then. The researchers therefore built a program that finds ear tags in video and reads the number. It learned from artificially generated images, so nobody had to label photos from the target barn by hand. A second method combines these rare readings with the movement tracks of the animals and the known list of all pigs in the pen. On two one-hour videos, a tracking score (where 100 would be perfect) rose from about 53 to 96 and from about 50 to 86. For 86 and 59 percent of the observed animals, respectively, the system narrowed identity down to a single pig, and when it committed, it was right in about 99.6 percent of cases.",
+  "why": "If you can see how individual animals behave over weeks, illness or stress can be noticed earlier. This could improve animal welfare in large herds without anyone constantly taking notes in the barn.",
+  "caveat": "This is a preprint that independent experts have not yet reviewed. It was tested on only two one-hour videos. How well it works with dirty tags, other barns or over months is open."
+ },
+ "ru": {
+  "title": "Свиней в хлеву узнают по видео по отдельности: система читает ушные бирки без ручной разметки обучающих кадров",
+  "summary": "В хлевах рядом живёт много почти одинаковых свиней. Если хотите с помощью камеры следить за каждым животным, легко потерять его из виду, когда оно скрывается за другими. Ушная бирка была бы надёжным удостоверением, но камера видит её лишь изредка. Поэтому исследователи создали программу, которая находит бирки на видео и читает номер. Она училась на искусственно созданных изображениях, так что никому не пришлось вручную размечать фотографии из нужного хлева. Второй метод соединяет эти редкие считывания с траекториями движения животных и известным списком всех свиней в загоне. На двух часовых видео оценка точности слежения (100 было бы идеально) выросла примерно с 53 до 96 и с 50 до 86. Для 86 и 59 процентов наблюдаемых животных система сужала личность до одной свиньи, а когда она принимала решение, то ошибалась лишь примерно в 0,4 процента случаев.",
+  "why": "Если видеть, как ведут себя отдельные животные в течение недель, болезнь или стресс можно заметить раньше. Это может улучшить условия содержания в больших хозяйствах без постоянных записей в хлеву.",
+  "caveat": "Это препринт, который независимые специалисты ещё не проверили. Тестировали лишь на двух часовых видео. Как система работает с грязными бирками, в других хлевах и в течение месяцев, неизвестно."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2612.12321v1/figures/fig_v5_qual.png",
+  "kind": "figure",
+  "credit": "Abbildung aus dem Vorabdruck auf arXiv",
+  "link": "https://arxiv.org/abs/2612.12321"
+ },
+ "id": "2026-12-09-schweine-ohrmarken-synthetisch",
+ "date": "2026-12-09",
+ "category": "tiere"
+}

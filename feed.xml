@@ -6,6 +6,20 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>Sprach-KI zeichnet Körperpunkte von Mäusen und Wildtieren in Videos ein, fast so zuverlässig wie Menschen und viel billiger</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-vlm-tierposen-annotation</link>
+   <guid isPermaLink="false">2026-12-09-vlm-tierposen-annotation</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Um das Verhalten von Tieren zu untersuchen, muss man auf Videos Punkte wie Pfoten, Nase oder Schwanzansatz markieren. Danach lernt ein Programm, diese Punkte selbst zu finden. Das Markieren von Hand ist mühsam und bremst viele Studien. Forschende haben nun getestet, ob allgemeine KI-Modelle, die Bilder und Text verstehen, das übernehmen können, wenn man ihnen die Punkte nur in normalen Worten beschreibt. Sie verglichen 13 solcher Modelle an Videos von Mäusen, die miteinander umgehen, von laufenden Mäusen und von Wildtieren. Die besten Modelle waren so zuverlässig wie einzelne menschliche Markierer. Bei Mäusen, die sich berührten, lagen mehrere sogar näher am Mittel mehrerer Menschen als ein einzelner Mensch. Programme, die mit den KI-Markierungen ohne Korrektur trainiert wurden, verfolgten laufende Mäuse ähnlich gut wie solche, die mit Menschenarbeit trainiert wurden. Nur bei Punkten ohne klare Kante, etwa entlang des Schwanzes, wichen sie ab. Die Kosten lagen bei etwa 0,03 bis 7 US-Dollar je 100 Bilder.
+
+Warum das wichtig ist: Wenn das Markieren billiger wird, können mehr Labore und Naturschutzteams das Verhalten von Tieren genau auswerten, auch mit kleinem Budget.
+
+Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Prüfung. Getestet wurden nur drei Videosammlungen, überwiegend Mäuse. Die KI-Modelle sind kommerzielle Dienste, die sich ändern können, und bei schwierigen Szenen mit verdeckten Tieren braucht es weiterhin Menschen, die unsichere Punkte prüfen.
+
+Quelle: arXiv – https://arxiv.org/abs/2612.13460</description>
+  </item>
+  <item>
    <title>Kaum nachprüfbar: Nur etwa jede neunte Messung der „Giftigkeit“ von KI-Texten nennt das benutzte Messprogramm genau genug</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-toxizitaets-werte-nicht-nachpruefbar</link>
    <guid isPermaLink="false">2026-12-09-toxizitaets-werte-nicht-nachpruefbar</guid>
@@ -18,6 +32,20 @@ Warum das wichtig ist: Wenn du liest, ein KI-Programm sei „weniger giftig“ a
 Vorbehalt: Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Die Auswertung zeigt, dass Angaben fehlen, nicht, dass die Ergebnisse der einzelnen Studien falsch wären. Die Umfrage ist freiwillig beantwortet worden und muss nicht für alle Forschenden gelten.
 
 Quelle: arXiv – https://arxiv.org/abs/2612.13623</description>
+  </item>
+  <item>
+   <title>Schweine im Stall auf Video einzeln wiedererkennen: Ohrmarken lesen, ohne dass jemand Trainingsbilder beschriften muss</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-schweine-ohrmarken-synthetisch</link>
+   <guid isPermaLink="false">2026-12-09-schweine-ohrmarken-synthetisch</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>In Ställen leben viele fast gleich aussehende Schweine dicht beieinander. Wer per Kamera verfolgen will, wie es jedem einzelnen Tier geht, verliert es leicht aus den Augen, sobald es sich hinter anderen versteckt. Die Ohrmarken wären ein sicherer Ausweis, doch sie sind für die Kamera nur manchmal zu sehen. Die Forschenden haben deshalb ein Programm gebaut, das Ohrmarken auf Videos findet und die Nummer liest. Es lernte dafür an künstlich erzeugten Bildern, sodass niemand Fotos aus dem Zielstall von Hand beschriften musste. Dazu kommt ein Verfahren, das diese seltenen Lesetreffer mit den Bewegungsspuren der Tiere und der bekannten Liste aller Schweine im Stall zusammenbringt. Auf zwei einstündigen Videos stieg das Maß für die Spurtreue (ein Wert, bei dem 100 perfekt wäre) von etwa 53 auf 96 beziehungsweise von etwa 50 auf 86. Bei 86 beziehungsweise 59 Prozent der beobachteten Tiere konnte das System die Identität auf ein einziges Schwein eingrenzen, und wenn es sich festlegte, lag es in rund 99,6 Prozent der Fälle richtig.
+
+Warum das wichtig ist: Wer erkennt, wie sich einzelne Tiere über Wochen verhalten, kann Krankheit oder Stress früher bemerken. Das könnte das Tierwohl in großen Beständen verbessern, ohne dass jemand ständig im Stall Notizen macht.
+
+Vorbehalt: Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Getestet wurde nur an zwei Videos von je einer Stunde. Wie gut es mit schmutzigen Marken, anderen Ställen oder über Monate klappt, ist offen.
+
+Quelle: arXiv – https://arxiv.org/abs/2612.12321</description>
   </item>
   <item>
    <title>KI-Chatbot für Schwangere und junge Mütter senkt nach einem Jahr weder Angst noch Niedergeschlagenheit</title>
@@ -116,6 +144,20 @@ Warum das wichtig ist: Ein „gesundes Glas“ Alkohol gibt es nach dieser Auswe
 Vorbehalt: Das sind Modellrechnungen für ganze Bevölkerungen, keine Vorhersage für einzelne Menschen; Veranlagung und Lebensstil spielen mit. Es ist keine neue Beobachtung an Menschen, sondern eine Zusammenfassung vorhandener Studien. Die Arbeit wurde unter anderem von einer Firma und einer US-Behörde für Suchtfragen bezahlt, und ein Begleitkommentar wirft der US-Regierung vor, sie bei den Ernährungsempfehlungen übergangen zu haben. Die Veröffentlichung ist knapp ein halbes Jahr alt.
 
 Quelle: Journal of Studies on Alcohol and Drugs – https://doi.org/10.15288/jsad.25-00435</description>
+  </item>
+  <item>
+   <title>Tierstimmen im Regenwald finden mit wenig Handarbeit: KI lernt erst aus unbeschrifteten Aufnahmen, dann aus eigenen Vermutungen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-mast-regenwald-geraeusche</link>
+   <guid isPermaLink="false">2026-12-09-mast-regenwald-geraeusche</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wer die Artenvielfalt eines Waldes messen will, stellt Mikrofone auf, die wochenlang aufnehmen. Dann muss jemand im Klang genau markieren, wann welches Tier ruft und in welchem Tonbereich. Diese Handarbeit ist teuer und passt oft nur zu einem einzigen Standort. Forschende haben deshalb ein Verfahren entwickelt, das in drei Schritten vorgeht. Zuerst übt die KI an vielen unbeschrifteten Aufnahmen, indem sie verdeckte Teile des Klangbilds errät. Dann lernt sie mit wenigen von Hand markierten Beispielen, Tierlaute zu finden. Zuletzt beschriftet sie selbst weitere Aufnahmen und lernt aus den sichersten eigenen Vermutungen. Getestet wurde an Regenwaldaufnahmen aus Indonesien und Vogelstimmen aus Spanien, jeweils an einem Ort, den die KI nicht kannte. Gegenüber dem stärksten Vergleichsverfahren stieg die Trefferquote im Regenwald um 0,22 und bei den Vögeln um 0,12 auf einer Skala bis 1.
+
+Warum das wichtig ist: Mit weniger Handarbeit können Schutzprojekte große Wälder akustisch überwachen und erkennen, wo Tiere noch vorkommen, ohne überall Fachleute einzusetzen.
+
+Vorbehalt: Es ist ein Vorabdruck, den noch niemand unabhängig geprüft hat. Getestet wurde nur in zwei Regionen, und die Verbesserung wird gegenüber ausgewählten Vergleichsverfahren angegeben. Ob es in anderen Wäldern genauso gut klappt, ist offen.
+
+Quelle: arXiv – https://arxiv.org/abs/2609.15221</description>
   </item>
   <item>
    <title>Hybrid-KI hätte die Wetterlage vor den Bränden in Los Angeles schon einen Monat vorher erkannt</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Die Studie macht sichtbar, dass die Umweltkosten von KI n
 Vorbehalt: Das sind Modellrechnungen, keine Zählungen echter Todesfälle, und die Unsicherheit ist beträchtlich. Sie nehmen an, dass Rechenzentren rund um die Uhr laufen, und lassen eigene Kraftwerke vor Ort sowie flexible Betriebszeiten außen vor. Es geht nur um die USA und um das Jahr 2023, der Verbrauch ist seither vermutlich weiter gestiegen. Mit KI als Forschungswerkzeug hat die Studie nichts zu tun, sie untersucht die Folgen von KI.
 
 Quelle: MIT News – https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119</description>
-  </item>
-  <item>
-   <title>Computer liest 54.670 osmanische Gerichtsakten und misst „Ehre“ und „Individualismus“: bei manchen Werten kaum besser als Raten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-osmanische-gerichtsakten-ehre</link>
-   <guid isPermaLink="false">2026-12-02-osmanische-gerichtsakten-ehre</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Der Osmanische Staat ließ in seinen Gerichten über Jahrhunderte aufschreiben, was Richter entschieden: Erbschaften, Heiraten, Verträge, die Freilassung von Sklaven. Allein in Istanbul sind Zehntausende solcher Akten erhalten. Ein Team aus den USA und Finnland wollte wissen, ob ein Computer darin erkennen kann, wie stark Ideen wie Gemeinschaftsdenken, Individualismus und Ehre in den Texten zum Ausdruck kommen. Dafür haben sie ein Sprachmodell, also ein Programm, das aus Texten Bedeutungen ableitet, auf die Sprache dieser Akten angepasst und 54.670 Einträge aus 21 Gerichten zwischen 1513 und 1911 ausgewertet. Beim Wiederfinden passender Akten (84 von 100 Mal an erster Stelle) und beim Zuordnen von Fragebogensätzen (knapp 90 Prozent richtig) schnitt das angepasste Programm gut ab. Beim Vergleich mit dem Urteil von Fachleuten an 440 Akten war das Bild gemischt: Für „Individualismus“ lag das angepasste Modell kaum über dem Zufall, für „Ehre“ und „Gemeinschaftsdenken“ fielen die Werte mittelmäßig bis gut aus. Das Team stellt Modelle und eine Webseite zum Stöbern frei zur Verfügung. Ergebnisse über Veränderungen im Lauf der Jahrhunderte berichtet es in dieser Arbeit nicht.
-
-Warum das wichtig ist: Zeigt, wie Historikerinnen und Historiker versuchen, riesige Archive mit Computerhilfe zu lesen, die kein Mensch je ganz durcharbeiten könnte. Es zeigt auch, wie heikel es ist, abstrakte Begriffe wie „Ehre“ messen zu wollen.
-
-Vorbehalt: Das ist ein Vorabdruck ohne unabhängige Prüfung, und er liefert vor allem ein Werkzeug, noch keine Erkenntnis über die Geschichte. Die Fachleute haben nur 440 Akten bewertet, und für „Ehre“ gab es nur 31 passende. Hohe „Ehre“-Werte kamen vor allem von Freilassungsurkunden, das Programm erkennt also womöglich nur formelhafte Rechtssprache. Die Akten spiegeln zudem nur, was Schreiber über Gerichtsfälle notierten, nicht das Denken aller Menschen, und die Begriffe stammen aus heutiger, vor allem US-amerikanischer Psychologie.
-
-Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2611.24981</description>
-  </item>
-  <item>
-   <title>Vollkorn: Messbar besser bei Gewicht und Cholesterin, aber nur in kleinen Schritten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-mythos-vollkorn-risikofaktoren</link>
-   <guid isPermaLink="false">2026-12-02-mythos-vollkorn-risikofaktoren</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Dass Vollkornbrot, Haferflocken und Co. gesund sind, hört man ständig. Meist stützt sich das auf Beobachtungen: Menschen, die viel Vollkorn essen, bekommen seltener Herz-Kreislauf-Krankheiten, aber sie leben oft auch sonst gesünder. Forschende aus dem Iran, Großbritannien und Norwegen haben deshalb nur Versuche zusammengetragen, in denen Teilnehmende per Los zu mehr Vollkorn oder zu einer Vergleichskost eingeteilt wurden. Das waren 87 Versuche. Pro 48 Gramm Vollkorn am Tag, das entspricht grob drei Portionen, sank das Körpergewicht im Mittel um etwa 0,2 Kilogramm und das Gesamtcholesterin leicht. Auch das schädliche LDL-Cholesterin, der Blutzucker nüchtern und der obere Blutdruckwert gingen etwas zurück. Die größte Wirkung zeigte sich bei etwa 60 bis 100 Gramm am Tag.
-
-Warum das wichtig ist: Vollkorn ist eine solide, aber keine Wunderzutat. Wer statt Weißbrot und Nudeln aus Weißmehl öfter Vollkorn wählt, verbessert seine Werte ein wenig. Für das Abnehmen allein lohnt es sich kaum, wohl aber als Teil einer insgesamt ausgewogenen Ernährung.
-
-Vorbehalt: Die Effekte sind klein, mehrere davon laut den Forschenden klinisch kaum bedeutsam: 0,2 Kilogramm sind weniger als ein Glas Wasser wiegt. Die Versuche dauerten im Mittel nur etwa acht Wochen, über Herzinfarkte oder Todesfälle sagen sie nichts. Bei einigen Werten ist die Sicherheit der Aussage nur mittel, und für hohe Mengen gibt es wenig Daten.
-
-Quelle: European Heart Journal – https://doi.org/10.1093/eurheartj/ehag519</description>
-  </item>
-  <item>
-   <title>Kurkuma bei Kniearthrose: Kaum spürbare Schmerzlinderung</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-mythos-kurkuma-knie</link>
-   <guid isPermaLink="false">2026-12-02-mythos-kurkuma-knie</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Kurkuma, das gelbe Gewürz aus dem Curry, wird als Kapsel oft gegen Schmerzen bei Kniearthrose empfohlen, also bei Verschleiß des Kniegelenks. Die unabhängige Organisation Cochrane, die Studien nach strengen Regeln zusammenfasst, hat dazu neun Studien mit 1.245 Menschen ausgewertet. Die Teilnehmenden waren im Schnitt zwischen 52 und 62 Jahre alt, etwa zwei Drittel waren Frauen, die Studien stammten aus Australien, Belgien, Indien und Thailand. Verglichen wurde Kurkuma mit Scheinmitteln, mit entzündungshemmenden Schmerzmitteln wie Ibuprofen und mit Paracetamol. Das Ergebnis: Kurkuma lindert die Schmerzen wahrscheinlich kaum oder gar nicht spürbar, und es wirkte nicht besser als die Scheinmittel oder die Medikamente.
-
-Warum das wichtig ist: Wer Kurkuma als Gewürz mag, kann es weiter essen. Von Kapseln gegen Knieschmerzen ist nach dieser Auswertung wenig zu erwarten. Bei Kniearthrose haben andere Dinge einen besseren Ruf, etwa Bewegung. Das sollte man mit der Hausärztin besprechen.
-
-Vorbehalt: Die Studien waren kurz, sie dauerten vier Wochen bis drei Monate, und sie hatten Schwächen, daher ist die Beweislage unsicher. Zehn weitere Studien wurden wegen offener Zweifel an ihrer Verlässlichkeit nicht eingerechnet. Die Präparate unterschieden sich stark in Sorte und Dosis. Zu Nebenwirkungen macht die Mitteilung keine Angaben.
-
-Quelle: Cochrane Database of Systematic Reviews – https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD014683.pub2</description>
   </item>
  </channel>
 </rss>

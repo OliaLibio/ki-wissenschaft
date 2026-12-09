@@ -1,7 +1,46 @@
 {
- "generated": "2026-12-09T05:10:44Z",
- "count": 198,
+ "generated": "2026-12-09T05:11:01Z",
+ "count": 201,
  "posts": [
+  {
+   "published": "2026-12-08",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Vorabdruck auf arXiv (noch nicht begutachtet)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.13460"
+   },
+   "de": {
+    "title": "Sprach-KI zeichnet Körperpunkte von Mäusen und Wildtieren in Videos ein, fast so zuverlässig wie Menschen und viel billiger",
+    "summary": "Um das Verhalten von Tieren zu untersuchen, muss man auf Videos Punkte wie Pfoten, Nase oder Schwanzansatz markieren. Danach lernt ein Programm, diese Punkte selbst zu finden. Das Markieren von Hand ist mühsam und bremst viele Studien. Forschende haben nun getestet, ob allgemeine KI-Modelle, die Bilder und Text verstehen, das übernehmen können, wenn man ihnen die Punkte nur in normalen Worten beschreibt. Sie verglichen 13 solcher Modelle an Videos von Mäusen, die miteinander umgehen, von laufenden Mäusen und von Wildtieren. Die besten Modelle waren so zuverlässig wie einzelne menschliche Markierer. Bei Mäusen, die sich berührten, lagen mehrere sogar näher am Mittel mehrerer Menschen als ein einzelner Mensch. Programme, die mit den KI-Markierungen ohne Korrektur trainiert wurden, verfolgten laufende Mäuse ähnlich gut wie solche, die mit Menschenarbeit trainiert wurden. Nur bei Punkten ohne klare Kante, etwa entlang des Schwanzes, wichen sie ab. Die Kosten lagen bei etwa 0,03 bis 7 US-Dollar je 100 Bilder.",
+    "why": "Wenn das Markieren billiger wird, können mehr Labore und Naturschutzteams das Verhalten von Tieren genau auswerten, auch mit kleinem Budget.",
+    "caveat": "Es ist ein Vorabdruck ohne unabhängige Prüfung. Getestet wurden nur drei Videosammlungen, überwiegend Mäuse. Die KI-Modelle sind kommerzielle Dienste, die sich ändern können, und bei schwierigen Szenen mit verdeckten Tieren braucht es weiterhin Menschen, die unsichere Punkte prüfen."
+   },
+   "en": {
+    "title": "Language AI marks body points of mice and wild animals in videos, almost as reliably as people and far cheaper",
+    "summary": "To study animal behavior, people mark points such as paws, nose or tail base on videos. A program then learns to find these points itself. Marking by hand is tedious and slows many studies. Researchers have now tested whether general AI models that understand images and text can do it when the points are simply described in plain words. They compared 13 such models on videos of interacting mice, of walking mice and of wild mammals. The best models were as reliable as individual human annotators. For mice touching each other, several even came closer to the average of several people than a single person did. Programs trained on the unedited AI labels tracked walking mice about as well as programs trained on human work. Only for points without a clear edge, such as along the tail, did they differ. Costs were roughly 0.03 to 7 US dollars per 100 images.",
+    "why": "If marking becomes cheaper, more labs and conservation teams can analyze animal behavior in detail, even on small budgets.",
+    "caveat": "This is a preprint without independent review. Only three video collections were tested, mostly mice. The AI models are commercial services that can change, and in difficult scenes with hidden animals people are still needed to check uncertain points."
+   },
+   "ru": {
+    "title": "ИИ, понимающий текст, расставляет точки на теле мышей и диких животных в видео, почти так же надёжно, как люди, и гораздо дешевле",
+    "summary": "Чтобы изучать поведение животных, на видео отмечают точки: лапы, нос, основание хвоста. Затем программа учится находить их сама. Ручная разметка утомительна и тормозит многие исследования. Учёные проверили, могут ли универсальные модели ИИ, понимающие изображения и текст, взять это на себя, если описать им точки обычными словами. Они сравнили 13 таких моделей на видео взаимодействующих мышей, идущих мышей и диких млекопитающих. Лучшие модели были так же надёжны, как отдельные люди-разметчики. У касающихся друг друга мышей несколько моделей оказались даже ближе к среднему мнению нескольких людей, чем один человек. Программы, обученные на неисправленных разметках ИИ, отслеживали идущих мышей примерно так же хорошо, как обученные на работе людей. Расхождения были лишь для точек без чёткой границы, например вдоль хвоста. Стоимость составляла примерно от 0,03 до 7 долларов США за 100 кадров.",
+    "why": "Если разметка дешевеет, больше лабораторий и природоохранных команд смогут подробно анализировать поведение животных даже с небольшим бюджетом.",
+    "caveat": "Это препринт без независимой проверки. Тестировали лишь три набора видео, в основном мышей. Модели ИИ это коммерческие сервисы, которые могут меняться, а в сложных сценах со скрытыми животными по-прежнему нужны люди, проверяющие сомнительные точки."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2612.13460v1/figure-1.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 des Vorabdrucks auf arXiv",
+    "link": "https://arxiv.org/abs/2612.13460"
+   },
+   "id": "2026-12-09-vlm-tierposen-annotation",
+   "date": "2026-12-09",
+   "category": "tiere"
+  },
   {
    "published": "2026-12-08",
    "countries": [
@@ -41,6 +80,45 @@
    "id": "2026-12-09-toxizitaets-werte-nicht-nachpruefbar",
    "date": "2026-12-09",
    "category": "grenzen"
+  },
+  {
+   "published": "2026-12-08",
+   "countries": [
+    "US"
+   ],
+   "institution": "Vorabdruck auf arXiv (noch nicht begutachtet)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12321"
+   },
+   "de": {
+    "title": "Schweine im Stall auf Video einzeln wiedererkennen: Ohrmarken lesen, ohne dass jemand Trainingsbilder beschriften muss",
+    "summary": "In Ställen leben viele fast gleich aussehende Schweine dicht beieinander. Wer per Kamera verfolgen will, wie es jedem einzelnen Tier geht, verliert es leicht aus den Augen, sobald es sich hinter anderen versteckt. Die Ohrmarken wären ein sicherer Ausweis, doch sie sind für die Kamera nur manchmal zu sehen. Die Forschenden haben deshalb ein Programm gebaut, das Ohrmarken auf Videos findet und die Nummer liest. Es lernte dafür an künstlich erzeugten Bildern, sodass niemand Fotos aus dem Zielstall von Hand beschriften musste. Dazu kommt ein Verfahren, das diese seltenen Lesetreffer mit den Bewegungsspuren der Tiere und der bekannten Liste aller Schweine im Stall zusammenbringt. Auf zwei einstündigen Videos stieg das Maß für die Spurtreue (ein Wert, bei dem 100 perfekt wäre) von etwa 53 auf 96 beziehungsweise von etwa 50 auf 86. Bei 86 beziehungsweise 59 Prozent der beobachteten Tiere konnte das System die Identität auf ein einziges Schwein eingrenzen, und wenn es sich festlegte, lag es in rund 99,6 Prozent der Fälle richtig.",
+    "why": "Wer erkennt, wie sich einzelne Tiere über Wochen verhalten, kann Krankheit oder Stress früher bemerken. Das könnte das Tierwohl in großen Beständen verbessern, ohne dass jemand ständig im Stall Notizen macht.",
+    "caveat": "Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Getestet wurde nur an zwei Videos von je einer Stunde. Wie gut es mit schmutzigen Marken, anderen Ställen oder über Monate klappt, ist offen."
+   },
+   "en": {
+    "title": "Recognizing individual pigs on video: reading ear tags without anyone labelling training images",
+    "summary": "In barns, many almost identical-looking pigs live close together. If you want a camera to follow how each single animal is doing, it easily loses track once a pig hides behind others. Ear tags would be a reliable ID, but the camera sees them only now and then. The researchers therefore built a program that finds ear tags in video and reads the number. It learned from artificially generated images, so nobody had to label photos from the target barn by hand. A second method combines these rare readings with the movement tracks of the animals and the known list of all pigs in the pen. On two one-hour videos, a tracking score (where 100 would be perfect) rose from about 53 to 96 and from about 50 to 86. For 86 and 59 percent of the observed animals, respectively, the system narrowed identity down to a single pig, and when it committed, it was right in about 99.6 percent of cases.",
+    "why": "If you can see how individual animals behave over weeks, illness or stress can be noticed earlier. This could improve animal welfare in large herds without anyone constantly taking notes in the barn.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. It was tested on only two one-hour videos. How well it works with dirty tags, other barns or over months is open."
+   },
+   "ru": {
+    "title": "Свиней в хлеву узнают по видео по отдельности: система читает ушные бирки без ручной разметки обучающих кадров",
+    "summary": "В хлевах рядом живёт много почти одинаковых свиней. Если хотите с помощью камеры следить за каждым животным, легко потерять его из виду, когда оно скрывается за другими. Ушная бирка была бы надёжным удостоверением, но камера видит её лишь изредка. Поэтому исследователи создали программу, которая находит бирки на видео и читает номер. Она училась на искусственно созданных изображениях, так что никому не пришлось вручную размечать фотографии из нужного хлева. Второй метод соединяет эти редкие считывания с траекториями движения животных и известным списком всех свиней в загоне. На двух часовых видео оценка точности слежения (100 было бы идеально) выросла примерно с 53 до 96 и с 50 до 86. Для 86 и 59 процентов наблюдаемых животных система сужала личность до одной свиньи, а когда она принимала решение, то ошибалась лишь примерно в 0,4 процента случаев.",
+    "why": "Если видеть, как ведут себя отдельные животные в течение недель, болезнь или стресс можно заметить раньше. Это может улучшить условия содержания в больших хозяйствах без постоянных записей в хлеву.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверили. Тестировали лишь на двух часовых видео. Как система работает с грязными бирками, в других хлевах и в течение месяцев, неизвестно."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2612.12321v1/figures/fig_v5_qual.png",
+    "kind": "figure",
+    "credit": "Abbildung aus dem Vorabdruck auf arXiv",
+    "link": "https://arxiv.org/abs/2612.12321"
+   },
+   "id": "2026-12-09-schweine-ohrmarken-synthetisch",
+   "date": "2026-12-09",
+   "category": "tiere"
   },
   {
    "published": "2026-11-04",
@@ -384,6 +462,45 @@
    "id": "2026-12-09-mythos-alkohol-zwei-drinks",
    "date": "2026-12-09",
    "category": "mythen"
+  },
+  {
+   "published": "2026-09-14",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Vorabdruck auf arXiv (noch nicht begutachtet), Aufnahmen aus Indonesien und Spanien",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2609.15221"
+   },
+   "de": {
+    "title": "Tierstimmen im Regenwald finden mit wenig Handarbeit: KI lernt erst aus unbeschrifteten Aufnahmen, dann aus eigenen Vermutungen",
+    "summary": "Wer die Artenvielfalt eines Waldes messen will, stellt Mikrofone auf, die wochenlang aufnehmen. Dann muss jemand im Klang genau markieren, wann welches Tier ruft und in welchem Tonbereich. Diese Handarbeit ist teuer und passt oft nur zu einem einzigen Standort. Forschende haben deshalb ein Verfahren entwickelt, das in drei Schritten vorgeht. Zuerst übt die KI an vielen unbeschrifteten Aufnahmen, indem sie verdeckte Teile des Klangbilds errät. Dann lernt sie mit wenigen von Hand markierten Beispielen, Tierlaute zu finden. Zuletzt beschriftet sie selbst weitere Aufnahmen und lernt aus den sichersten eigenen Vermutungen. Getestet wurde an Regenwaldaufnahmen aus Indonesien und Vogelstimmen aus Spanien, jeweils an einem Ort, den die KI nicht kannte. Gegenüber dem stärksten Vergleichsverfahren stieg die Trefferquote im Regenwald um 0,22 und bei den Vögeln um 0,12 auf einer Skala bis 1.",
+    "why": "Mit weniger Handarbeit können Schutzprojekte große Wälder akustisch überwachen und erkennen, wo Tiere noch vorkommen, ohne überall Fachleute einzusetzen.",
+    "caveat": "Es ist ein Vorabdruck, den noch niemand unabhängig geprüft hat. Getestet wurde nur in zwei Regionen, und die Verbesserung wird gegenüber ausgewählten Vergleichsverfahren angegeben. Ob es in anderen Wäldern genauso gut klappt, ist offen."
+   },
+   "en": {
+    "title": "Finding animal sounds in the rainforest with little manual work: AI learns first from unlabeled recordings, then from its own guesses",
+    "summary": "To measure the biodiversity of a forest, researchers put out microphones that record for weeks. Then someone must mark exactly when which animal calls and in which sound range. This manual work is costly and often fits only one site. Researchers therefore developed a method with three steps. First the AI practices on many unlabeled recordings by guessing hidden parts of the sound picture. Then it learns from a few hand-marked examples how to find animal sounds. Finally it labels more recordings itself and learns from its most confident guesses. It was tested on rainforest recordings from Indonesia and bird calls from Spain, each at a site the AI had not seen. Compared with the strongest baseline method, the hit rate rose by 0.22 in the rainforest and by 0.12 for the birds, on a scale up to 1.",
+    "why": "With less manual work, conservation projects can monitor large forests by sound and see where animals still live, without sending experts everywhere.",
+    "caveat": "This is a preprint that nobody has independently reviewed. It was tested in only two regions, and the improvement is stated against selected comparison methods. Whether it works as well in other forests is open."
+   },
+   "ru": {
+    "title": "Голоса животных в тропическом лесу находят с минимумом ручной работы: ИИ учится сначала на неразмеченных записях, потом на собственных догадках",
+    "summary": "Чтобы измерить биоразнообразие леса, ставят микрофоны, которые пишут звук неделями. Затем кто-то должен точно отметить, когда и какое животное подаёт голос и в каком диапазоне звука. Эта ручная работа дорога и часто подходит только для одного места. Поэтому исследователи разработали метод из трёх шагов. Сначала ИИ тренируется на множестве неразмеченных записей, угадывая скрытые части звуковой картины. Затем по немногим размеченным вручную примерам учится находить голоса животных. Наконец, он сам размечает новые записи и учится на самых уверенных своих догадках. Проверяли на записях тропического леса в Индонезии и пении птиц в Испании, каждый раз в месте, которого ИИ не знал. По сравнению с сильнейшим базовым методом доля попаданий выросла на 0,22 в тропическом лесу и на 0,12 для птиц по шкале до 1.",
+    "why": "При меньшей ручной работе природоохранные проекты смогут следить за большими лесами по звуку и видеть, где животные ещё живут, не посылая всюду специалистов.",
+    "caveat": "Это препринт, который никто независимо не проверял. Тестировали только в двух регионах, а улучшение указано относительно выбранных методов сравнения. Будет ли так же хорошо в других лесах, неизвестно."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2609.15221v1/mast_new_fig_1.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 des Vorabdrucks auf arXiv",
+    "link": "https://arxiv.org/abs/2609.15221"
+   },
+   "id": "2026-12-09-mast-regenwald-geraeusche",
+   "date": "2026-12-09",
+   "category": "tiere"
   },
   {
    "published": "2026-11-29",
