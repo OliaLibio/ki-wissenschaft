@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T05:09:42Z",
- "count": 189,
+ "generated": "2026-12-09T05:09:52Z",
+ "count": 191,
  "posts": [
   {
    "published": "2026-12-08",
@@ -41,6 +41,51 @@
    "id": "2026-12-09-toxizitaets-werte-nicht-nachpruefbar",
    "date": "2026-12-09",
    "category": "grenzen"
+  },
+  {
+   "published": "2026-11-04",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of Maryland und National Institutes of Health (USA)",
+   "maturity": "clinical",
+   "source": {
+    "name": "JAMA Network Open (Studie)",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2026.41062"
+   },
+   "more": [
+    {
+     "name": "AJMC",
+     "url": "https://www.ajmc.com/view/generative-ai-chatbot-shows-no-postpartum-mental-health-benefit"
+    }
+   ],
+   "de": {
+    "title": "KI-Chatbot für Schwangere und junge Mütter senkt nach einem Jahr weder Angst noch Niedergeschlagenheit",
+    "summary": "Schwangere und Mütter mit Babys haben viele Fragen und oft Sorgen, und ein Chatbot, der rund um die Uhr antwortet, klingt nach einer guten Hilfe. Forschende aus den USA haben das in einer großen Studie geprüft. 400 Frauen aus fast allen US-Bundesstaaten, die schwanger waren oder ein Baby unter sechs Monaten hatten, wurden per Los in zwei Gruppen geteilt. Die eine bekam Zugang zu „Rosie“, einem Chatbot auf Basis moderner Sprach-KI, die andere erhielt monatlich Kinderbücher. Nach einem Jahr verglichen die Forschenden mit Fragebögen, wie ängstlich und niedergeschlagen die Frauen waren. Ergebnis: kein Unterschied. Der Chatbot wurde rege genutzt, fast alle Frauen stellten Fragen, im Mittel über hundert. Geholfen gegen Angst und Niedergeschlagenheit hat er aber nicht.",
+    "why": "Dass viele Menschen einen Chatbot gern nutzen, heißt noch nicht, dass er ihrer seelischen Gesundheit nützt. Für ernste Sorgen in Schwangerschaft und Wochenbett bleiben Hebammen, Ärztinnen und Beratungsstellen wichtig.",
+    "caveat": "Alle Angaben stammen aus Selbstauskünften der Frauen. Die Kontrollgruppe hatte ebenfalls Kontakt zum Studienteam, was Unterschiede verkleinert haben kann. Ein Team aus Fachleuten hat bei Warnsignalen des Chatbots Kontakt aufgenommen, die Ergebnisse gelten also nicht für einen völlig allein laufenden Chatbot. Bei schwangeren Teilnehmerinnen gab es in der Chatbot-Gruppe mehr Schwangerschaftskomplikationen, das sehen die Autoren nur als Hinweis für weitere Forschung."
+   },
+   "en": {
+    "title": "AI chatbot for pregnant women and new mothers does not reduce anxiety or low mood after one year",
+    "summary": "Pregnant women and mothers of babies have many questions and worries, and a chatbot that answers around the clock sounds like a good help. Researchers in the US tested this in a large study. 400 women from nearly every US state who were pregnant or had a baby under six months were split by lot into two groups. One got access to Rosie, a chatbot built on modern language AI; the other received children's books each month. After a year the researchers used questionnaires to compare how anxious and low the women felt. Result: no difference. The chatbot was used a lot, with almost all women asking questions, a typical woman more than a hundred. But it did not help against anxiety or low mood.",
+    "why": "That many people like using a chatbot does not mean it benefits their mental health. For serious worries during pregnancy and after birth, midwives, doctors and counselling services remain important.",
+    "caveat": "All data are self-reports by the women. The comparison group also had contact with the study team, which may have narrowed differences. A team of professionals followed up on warning signals from the chatbot, so results do not apply to a fully unsupervised chatbot. Among pregnant participants, the chatbot group had more pregnancy complications; the authors treat this only as a hint for further research."
+   },
+   "ru": {
+    "title": "ИИ-чат-бот для беременных и молодых мам через год не снизил ни тревогу, ни подавленность",
+    "summary": "У беременных и мам с младенцами много вопросов и тревог, и чат-бот, отвечающий круглые сутки, кажется хорошим помощником. Исследователи из США проверили это в крупном исследовании. 400 женщин почти из всех штатов, беременных или с ребёнком младше шести месяцев, жребием разделили на две группы. Одна получила доступ к «Рози», чат-боту на основе современного языкового ИИ, другая ежемесячно получала детские книги. Через год исследователи по анкетам сравнили, насколько женщины тревожны и подавлены. Результат: разницы нет. Бот использовали активно: почти все женщины задавали вопросы, обычно больше сотни. Но от тревоги и подавленности он не помог.",
+    "why": "То, что многим людям нравится пользоваться чат-ботом, ещё не значит, что он полезен для душевного здоровья. При серьёзных тревогах во время беременности и после родов по-прежнему важны акушерки, врачи и консультации.",
+    "caveat": "Все данные — это самоотчёты женщин. Контрольная группа тоже общалась с командой исследования, что могло сгладить различия. Специалисты связывались с участницами при тревожных сигналах бота, так что результаты неприменимы к полностью самостоятельному боту. У беременных в группе чат-бота осложнений беременности было больше; авторы считают это лишь поводом для дальнейших исследований."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/02_pregnant_woman.jpg/960px-02_pregnant_woman.jpg",
+    "kind": "photo",
+    "credit": "Foto: Twin79, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:02_pregnant_woman.jpg"
+   },
+   "id": "2026-12-09-schwangerschafts-chatbot-rosie-studie",
+   "date": "2026-12-09",
+   "category": "gesundheit"
   },
   {
    "published": "2026-09-29",
@@ -128,6 +173,46 @@
    "category": "gesundheit"
   },
   {
+   "published": "2026-11-30",
+   "countries": [
+    "US"
+   ],
+   "institution": "Duly Health and Care (USA), vorgestellt bei der Jahrestagung der Radiological Society of North America",
+   "maturity": "preprint",
+   "source": {
+    "name": "EurekAlert (Pressemitteilung der Radiological Society of North America)",
+    "url": "https://www.eurekalert.org/news-releases/1153087"
+   },
+   "more": [],
+   "de": {
+    "title": "KI schätzt allein aus der Körperform, wie viel gefährliches Bauchfett jemand hat und welche Krankheiten drohen",
+    "summary": "Gewicht und Bauchumfang sagen wenig darüber, ob jemand viel Fett zwischen den Organen hat, also das Bauchfett, das besonders schädlich ist. Das lässt sich bisher nur mit einer Computertomografie genau messen, einer Röntgen-Schichtuntersuchung. Forschende aus den USA haben deshalb einem lernenden Computerprogramm über 23.000 solcher Untersuchungen von knapp 19.000 Menschen gezeigt. Aus jedem Bild nahmen sie nur die äußere Form des Körpers, also die Hautoberfläche, und ließen das Programm raten, wie viel Fett und Muskeln im Inneren sitzen und welche Krankheiten wahrscheinlich sind. Danach prüften sie es an knapp 25.000 weiteren Untersuchungen aus einer anderen Datensammlung. Am besten klappte das beim Bauchfett. Auch für Herzschwäche, Nierenschwäche, Bluthochdruck und frühen Tod gab es brauchbare Vorhersagen. Bei Typ-2-Diabetes war die Treffsicherheit nur mäßig.",
+    "why": "Die Idee ist, dass später ein Handy mit 3D-Sensor den Bauch scannen könnte und so eine Art Gesundheits-Vorwarnung ohne Strahlung liefert. Bisher ist das ein Prototyp, den es für Patientinnen und Patienten nicht gibt.",
+    "caveat": "Das sind Ergebnisse eines Kongressvortrags, die noch nicht von unabhängigen Fachleuten geprüft wurden. Die Körperform stammte aus Computertomografien, nicht aus Handyscans. Knochendichte und verkalkte Gefäße ließen sich kaum vorhersagen. Der Prototyp ist nicht zugelassen, der nächste Schritt ist ein Vergleich mit echten Messungen."
+   },
+   "en": {
+    "title": "AI estimates dangerous belly fat and disease risk from body shape alone",
+    "summary": "Weight and waist size say little about whether someone has a lot of fat packed between the organs, the belly fat that is especially harmful. So far this can only be measured precisely with a CT scan, an X-ray slice examination. Researchers in the US therefore showed a learning computer programme more than 23,000 such scans from about 19,000 people. From each image they kept only the outer shape of the body, the skin surface, and asked the programme to guess how much fat and muscle sits inside and which diseases are likely. They then tested it on almost 25,000 further scans from a different collection. It worked best for belly fat. There were also useful predictions for heart failure, kidney weakness, high blood pressure and early death. For type 2 diabetes the accuracy was only moderate.",
+    "why": "The idea is that a phone with a 3D sensor could one day scan the belly and give a kind of health early warning without radiation. For now it is a prototype that patients cannot get.",
+    "caveat": "These are results from a conference talk that independent experts have not yet reviewed. The body shapes came from CT scans, not phone scans. Bone density and calcified arteries were hard to predict. The prototype is not approved; the next step is a comparison with real measurements."
+   },
+   "ru": {
+    "title": "ИИ по одной лишь форме тела оценивает опасный жир на животе и риск болезней",
+    "summary": "Вес и объём талии мало говорят о том, много ли у человека жира между органами, то есть самого вредного жира на животе. Точно это пока можно измерить только на компьютерной томографии, рентгеновском послойном исследовании. Поэтому исследователи из США показали обучающейся программе более 23 000 таких снимков примерно 19 000 людей. С каждого снимка они взяли только внешнюю форму тела, поверхность кожи, и попросили программу угадать, сколько внутри жира и мышц и какие болезни вероятны. Затем программу проверили почти на 25 000 других снимков из другой базы. Лучше всего получилось с жиром на животе. Были и полезные прогнозы для сердечной недостаточности, слабости почек, высокого давления и ранней смерти. Для диабета 2 типа точность была лишь умеренной.",
+    "why": "Идея в том, что когда-нибудь телефон с 3D-датчиком сможет сканировать живот и давать ранний сигнал о здоровье без излучения. Пока это прототип, недоступный пациентам.",
+    "caveat": "Это результаты доклада на конференции, независимые эксперты их ещё не проверяли. Формы тела взяты из томографии, а не из сканов телефоном. Плотность костей и обызвествление сосудов предсказать почти не удалось. Прототип не одобрен, следующий шаг — сравнение с реальными измерениями."
+   },
+   "image": {
+    "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/5c36ac8a-4627-480d-bfe8-57d0628983a5/Rendition/low-res/Content/Public",
+    "kind": "press",
+    "credit": "Bild: Radiological Society of North America (RSNA), über EurekAlert",
+    "link": "https://www.eurekalert.org/news-releases/1153087"
+   },
+   "id": "2026-12-09-koerperform-ki-krankheitsrisiko",
+   "date": "2026-12-09",
+   "category": "gesundheit"
+  },
+  {
    "published": "2026-12-08",
    "countries": [
     "INT"
@@ -208,47 +293,47 @@
    "category": "archaeologie"
   },
   {
-   "published": "2026-12-03",
+   "published": "2026-11-02",
    "countries": [
-    "US"
+    "SE"
    ],
-   "institution": "Auswertung der US-Gesundheitsumfrage NHANES",
-   "maturity": "study",
+   "institution": "Uppsala University (Schweden), mit Chalmers und Universität Göteborg",
+   "maturity": "lab",
    "source": {
-    "name": "Scientific Reports",
-    "url": "https://www.nature.com/articles/s41598-026-69827-2"
+    "name": "Nature Communications (Studie), ScienceDaily (Pressemitteilung)",
+    "url": "https://doi.org/10.1038/s41467-026-78908-9"
    },
    "more": [
     {
-     "name": "News-Medical",
-     "url": "https://news-medical.net/news/20261207/A-simple-statistical-model-rivals-complex-AI-in-spotting-possible-type-2-diabetes.aspx"
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm"
     }
    ],
    "de": {
-    "title": "Mögliche Diabetes-Fälle erkennen ohne Bluttest: Ein einfaches Rechenverfahren ist so gut wie komplizierte KI",
-    "summary": "Viele Menschen mit Typ-2-Diabetes wissen nichts davon, weil nie ihr Blutzucker gemessen wurde. Forschende haben getestet, ob man sie schon vorher ohne Blutprobe herausfiltern kann, allein aus elf einfachen Angaben wie Alter, Körpermaße oder Blutdruck. Dafür verglichen sie 18 Rechenverfahren, vom klassischen bis zu komplexer KI, anhand von Daten einer großen US-Gesundheitsumfrage mit rund 35.000 Erwachsenen. Das Ergebnis ist nüchtern: Das einfachste Verfahren, die klassische Statistik, schnitt praktisch genauso gut ab wie das beste KI-Verfahren (0,836 gegenüber 0,838, wobei 1,0 perfekt wäre). Es erkannte gut 80 Prozent der Betroffenen, stufte aber auch viele Gesunde fälschlich als auffällig ein.",
-    "why": "Für solche Aufgaben braucht es nicht immer eine schwer durchschaubare KI. Ein einfaches, nachvollziehbares Verfahren kann reichen und ist leichter zu überprüfen.",
-    "caveat": "Alles beruht auf einer einzigen US-Umfrage. Als ‚möglicher Diabetes‘ galt ein einzelner erhöhter Langzeit-Blutzuckerwert ohne Bestätigung. Auf 1.000 geprüfte Menschen kamen etwa 19 richtig und 342 fälschlich Markierte, es würde also viele unnötige Nachtests geben. Diagnostizieren kann das Verfahren nicht."
+    "title": "KI verfolgt einzelne Hirntumorzellen beim Wandern durch lebendes Gewebe und zeigt, welche Medikamente sie bremsen",
+    "summary": "Der gefährlichste Hirntumor, das Glioblastom, ist deshalb so schwer zu behandeln, weil seine Zellen sich wie kleine Wanderer ins gesunde Gehirn ausbreiten, wo man sie kaum alle entfernen kann. Forschende aus Schweden wollten diese Wanderung erstmals Zelle für Zelle beobachten. Dafür züchteten sie Tumorzellen von sechs Patientinnen und Patienten in Mäusegehirnen, schnitten das Gewebe in hauchdünne Scheiben und hielten diese im Labor am Leben. Automatische Mikroskope fotografierten die Scheiben bis zu fünf Tage lang mindestens alle zwei Stunden. Eine lernende Software erkannte darauf Tausende einzelne Zellen, verfolgte ihre Wege und ordnete ihnen zu, ob sie gerade schnell wanderten oder eher ruhig blieben. So fanden die Forschenden einen bestimmten, besonders beweglichen Zelltyp. Zwei Wirkstoffe bremsten die Bewegung der Zellen und damit die Ausbreitung in den Gewebescheiben. Eine Bestrahlung mit Chemotherapie ließ in manchen Modellen sogar den Anteil dieser beweglichen Zellen steigen.",
+    "why": "Für Betroffene ändert sich noch nichts. Die Arbeit liefert aber ein neues Werkzeug, mit dem man Medikamente künftig gezielt daraufhin prüfen kann, ob sie das Wandern der Tumorzellen verhindern. Die Software haben die Forschenden frei zugänglich gemacht.",
+    "caveat": "Das sind Versuche an Mäusegehirnen und Gewebescheiben im Labor, nicht an Menschen. Die Wirkung der beiden Wirkstoffe war von Patient zu Patient unterschiedlich. Ob der bewegliche Zelltyp tatsächlich gegen Behandlungen unempfindlicher ist und Rückfälle verursacht, ist noch offen."
    },
    "en": {
-    "title": "Spotting possible diabetes without a blood test: a simple calculation is as good as complex AI",
-    "summary": "Many people with type 2 diabetes do not know it because their blood sugar was never measured. Researchers tested whether they can be picked out beforehand without a blood sample, using only eleven simple details such as age, body measurements or blood pressure. They compared 18 calculation methods, from classic statistics to complex AI, on data from a large US health survey of about 35,000 adults. The result is sober: the simplest method, classic statistics, did practically as well as the best AI method (0.836 versus 0.838, where 1.0 would be perfect). It found a good 80 percent of those affected but also wrongly flagged many healthy people.",
-    "why": "For tasks like this, you do not always need an opaque AI. A simple, understandable method can be enough and is easier to check.",
-    "caveat": "Everything rests on a single US survey. 'Possible diabetes' meant one raised long-term blood sugar value without confirmation. Out of 1,000 people checked, about 19 were correctly flagged and 342 wrongly flagged, so there would be many unnecessary follow-up tests. The method cannot diagnose diabetes."
+    "title": "AI tracks single brain tumour cells as they travel through living tissue and shows which drugs slow them",
+    "summary": "The deadliest brain tumour, glioblastoma, is so hard to treat because its cells wander into healthy brain, where they can hardly all be removed. Researchers in Sweden wanted to watch this wandering cell by cell for the first time. They grew tumour cells from six patients inside mouse brains, cut the tissue into wafer-thin slices and kept those alive in the lab. Automated microscopes photographed the slices at least every two hours for up to five days. Learning software recognised thousands of single cells in these pictures, followed their paths and sorted them by whether they were moving fast or staying calm. This revealed one particularly mobile cell type. Two drugs slowed the cells down and limited spreading in the tissue slices. Radiation combined with chemotherapy even raised the share of these mobile cells in some models.",
+    "why": "Nothing changes for patients yet. But the work provides a new tool for testing whether drugs stop tumour cells from wandering. The researchers have made the software freely available.",
+    "caveat": "These are experiments on mouse brains and tissue slices in the lab, not on people. The effect of the two drugs differed from patient to patient. Whether the mobile cell type is really less sensitive to treatment and causes relapses is still unknown."
    },
    "ru": {
-    "title": "Выявить возможный диабет без анализа крови: простой расчёт не хуже сложного ИИ",
-    "summary": "Многие люди с диабетом 2 типа не знают о нём, потому что им никогда не измеряли сахар. Исследователи проверили, можно ли выделить их заранее без анализа крови, только по одиннадцати простым данным вроде возраста, размеров тела или давления. Они сравнили 18 способов расчёта, от классической статистики до сложного ИИ, на данных большого американского опроса о здоровье примерно 35 000 взрослых. Итог трезвый: самый простой способ, классическая статистика, почти не уступил лучшему методу ИИ (0,836 против 0,838, где 1,0 — идеал). Он находил более 80 процентов больных, но и многих здоровых ошибочно отмечал.",
-    "why": "Для таких задач не всегда нужен непрозрачный ИИ. Простой и понятный метод может быть достаточным, и его легче проверить.",
-    "caveat": "Всё основано на одном американском опросе. «Возможным диабетом» считали один повышенный показатель сахара за несколько месяцев без подтверждения. На 1000 проверенных человек примерно 19 отмечены верно и 342 ошибочно, то есть было бы много лишних повторных анализов. Диагноз метод поставить не может."
+    "title": "ИИ следит за отдельными клетками опухоли мозга в живой ткани и показывает, какие лекарства их тормозят",
+    "summary": "Самая опасная опухоль мозга, глиобластома, так трудно поддаётся лечению потому, что её клетки расползаются в здоровый мозг, откуда их почти невозможно убрать все. Исследователи из Швеции впервые захотели наблюдать это расползание клетка за клеткой. Они вырастили клетки опухоли шести пациентов в мозге мышей, нарезали ткань тончайшими срезами и поддерживали их живыми в лаборатории. Автоматические микроскопы снимали срезы не реже чем раз в два часа до пяти суток. Обучающаяся программа находила на снимках тысячи отдельных клеток, прослеживала их пути и определяла, быстро ли они движутся или почти стоят. Так нашли особенно подвижный тип клеток. Два препарата замедляли клетки и ограничивали распространение в срезах. Облучение вместе с химиотерапией в некоторых моделях даже увеличивало долю таких подвижных клеток.",
+    "why": "Для пациентов пока ничего не меняется. Но работа даёт новый инструмент, чтобы проверять, мешают ли лекарства клеткам опухоли расползаться. Программу авторы сделали открытой.",
+    "caveat": "Это опыты на мозге мышей и срезах ткани в лаборатории, а не на людях. Действие двух препаратов у разных пациентов различалось. Менее ли чувствителен подвижный тип клеток к лечению и вызывает ли он рецидивы, пока неизвестно."
    },
    "image": {
-    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-69827-2/MediaObjects/41598_2026_69827_Fig1_HTML.png",
-    "kind": "figure",
-    "credit": "Abbildung 1 der Studie, Scientific Reports",
-    "link": "https://www.nature.com/articles/s41598-026-69827-2"
+    "src": "https://www.sciencedaily.com/images/1920/glioblastoma-cells-invading-living-brain-tissue.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily (Pressemitteilung Uppsala University)",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm"
    },
-   "id": "2026-12-09-diabetes-risiko-einfaches-modell-18-verfahren",
+   "id": "2026-12-09-glioblastom-zellbewegung-gliotrace",
    "date": "2026-12-09",
    "category": "gesundheit"
   },

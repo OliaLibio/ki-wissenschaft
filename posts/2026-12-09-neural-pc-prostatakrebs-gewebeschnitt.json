@@ -1,0 +1,45 @@
+{
+ "published": "2026-08-06",
+ "countries": [
+  "US"
+ ],
+ "institution": "Weill Cornell Medicine, NewYork-Presbyterian, University of Washington (USA)",
+ "maturity": "study",
+ "source": {
+  "name": "JCI Insight (Studie), Cornell Chronicle (Pressemitteilung)",
+  "url": "https://insight.jci.org/articles/view/201872"
+ },
+ "more": [
+  {
+   "name": "Cornell Chronicle",
+   "url": "https://news.cornell.edu/stories/2026/12/ai-model-accurately-identifies-aggressive-prostate-cancer-subtype"
+  }
+ ],
+ "de": {
+  "title": "KI erkennt auf gewöhnlichen Gewebeschnitten eine besonders aggressive Form von Prostatakrebs",
+  "summary": "Manche Prostatatumoren verändern sich im Lauf der Behandlung und werden zu einer besonders aggressiven Form, dem neuroendokrinen Prostatakrebs. Er spricht auf die üblichen Hormontherapien nicht mehr an und wird bisher mit aufwendigen Zusatzfärbungen im Labor festgestellt. Forschende aus den USA haben ein KI-Programm namens NEURAL-PC darauf trainiert, diese Form schon auf den normalen, rosa-violett gefärbten Gewebeschnitten zu erkennen, die jede Pathologie ohnehin herstellt. Trainiert wurde mit Gewebeproben von 31 Männern, die an fortgeschrittenem Prostatakrebs gestorben waren. Dann prüften die Forschenden es an Biopsien aus anderen Kliniken. Dort erkannte es die aggressive Form ziemlich zuverlässig; das gängige Gütemaß lag bei 0,92, wobei 1,0 perfekt wäre. Außerdem ordnete es Männer mit hohem Wert einer Gruppe mit kürzerem Überleben zu: im Mittel 12 statt 20 Monate in einer Vergleichsstudie.",
+  "why": "Eine zusätzliche Stütze für Pathologen könnte helfen, die aggressive Form früher zu entdecken und die Behandlung passender zu wählen.",
+  "caveat": "Die Trainingsdaten stammen von nur wenigen Männern. In einer weiteren Klinikgruppe war der Zusammenhang mit dem Überleben nicht eindeutig. Winzige Herde in großen Proben übersah das Programm manchmal. Gebrauchsfertig für die Praxis ist es nicht; die Autoren verlangen Tests in weiteren Kliniken."
+ },
+ "en": {
+  "title": "AI spots an especially aggressive form of prostate cancer on ordinary tissue slides",
+  "summary": "Some prostate tumours change during treatment into an especially aggressive form called neuroendocrine prostate cancer. It no longer responds to the usual hormone therapies and is currently confirmed with extra laboratory stains. Researchers in the USA trained an AI program called NEURAL-PC to recognise this form on the normal pink-and-purple stained tissue slides that every pathology lab makes anyway. It was trained on tissue from 31 men who had died of advanced prostate cancer. The researchers then tested it on biopsies from other hospitals, where it detected the aggressive form fairly reliably: the usual score was 0.92, with 1.0 being perfect. Men with a high score also fell into a group with shorter survival, about 12 versus 20 months in a comparison study.",
+  "why": "An extra aid for pathologists could help find the aggressive form earlier and choose treatment more suitably.",
+  "caveat": "The training data came from only a few men. In another hospital group the link to survival was not clear-cut. The program sometimes missed tiny areas in large samples. It is not ready for practice; the authors call for tests at more hospitals."
+ },
+ "ru": {
+  "title": "ИИ распознаёт особенно агрессивную форму рака простаты на обычных срезах ткани",
+  "summary": "Некоторые опухоли простаты в ходе лечения превращаются в особенно агрессивную форму, нейроэндокринный рак простаты. Он перестаёт отвечать на обычную гормональную терапию, а подтверждают его пока дополнительными лабораторными окрасками. Исследователи из США обучили программу NEURAL-PC находить эту форму на обычных розово-фиолетовых срезах ткани, которые в любой патологоанатомической лаборатории делают и так. Обучали её на тканях 31 мужчины, умершего от запущенного рака простаты. Затем проверили на биопсиях из других клиник: агрессивную форму она находила довольно надёжно, обычный показатель составил 0,92 при максимуме 1,0. Мужчины с высоким баллом попадали и в группу с меньшей выживаемостью: в среднем около 12 против 20 месяцев в сравнительном исследовании.",
+  "why": "Дополнительная опора для патологов могла бы помочь раньше находить агрессивную форму и точнее выбирать лечение.",
+  "caveat": "Обучающие данные получены лишь от нескольких мужчин. В другой группе клиники связь с выживаемостью была неоднозначной. Крошечные очаги в больших образцах программа иногда пропускала. К практике она не готова; авторы просят проверить её в других клиниках."
+ },
+ "image": {
+  "src": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/1202_prostate_tnd.jpg?itok=ZlSRtFOl",
+  "kind": "press",
+  "credit": "Bild: Cornell Chronicle",
+  "link": "https://news.cornell.edu/stories/2026/12/ai-model-accurately-identifies-aggressive-prostate-cancer-subtype"
+ },
+ "id": "2026-12-09-neural-pc-prostatakrebs-gewebeschnitt",
+ "date": "2026-12-09",
+ "category": "gesundheit"
+}

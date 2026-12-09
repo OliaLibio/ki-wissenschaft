@@ -20,6 +20,20 @@ Vorbehalt: Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutac
 Quelle: arXiv – https://arxiv.org/abs/2612.13623</description>
   </item>
   <item>
+   <title>KI-Chatbot für Schwangere und junge Mütter senkt nach einem Jahr weder Angst noch Niedergeschlagenheit</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-schwangerschafts-chatbot-rosie-studie</link>
+   <guid isPermaLink="false">2026-12-09-schwangerschafts-chatbot-rosie-studie</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Schwangere und Mütter mit Babys haben viele Fragen und oft Sorgen, und ein Chatbot, der rund um die Uhr antwortet, klingt nach einer guten Hilfe. Forschende aus den USA haben das in einer großen Studie geprüft. 400 Frauen aus fast allen US-Bundesstaaten, die schwanger waren oder ein Baby unter sechs Monaten hatten, wurden per Los in zwei Gruppen geteilt. Die eine bekam Zugang zu „Rosie“, einem Chatbot auf Basis moderner Sprach-KI, die andere erhielt monatlich Kinderbücher. Nach einem Jahr verglichen die Forschenden mit Fragebögen, wie ängstlich und niedergeschlagen die Frauen waren. Ergebnis: kein Unterschied. Der Chatbot wurde rege genutzt, fast alle Frauen stellten Fragen, im Mittel über hundert. Geholfen gegen Angst und Niedergeschlagenheit hat er aber nicht.
+
+Warum das wichtig ist: Dass viele Menschen einen Chatbot gern nutzen, heißt noch nicht, dass er ihrer seelischen Gesundheit nützt. Für ernste Sorgen in Schwangerschaft und Wochenbett bleiben Hebammen, Ärztinnen und Beratungsstellen wichtig.
+
+Vorbehalt: Alle Angaben stammen aus Selbstauskünften der Frauen. Die Kontrollgruppe hatte ebenfalls Kontakt zum Studienteam, was Unterschiede verkleinert haben kann. Ein Team aus Fachleuten hat bei Warnsignalen des Chatbots Kontakt aufgenommen, die Ergebnisse gelten also nicht für einen völlig allein laufenden Chatbot. Bei schwangeren Teilnehmerinnen gab es in der Chatbot-Gruppe mehr Schwangerschaftskomplikationen, das sehen die Autoren nur als Hinweis für weitere Forschung.
+
+Quelle: JAMA Network Open (Studie) – https://doi.org/10.1001/jamanetworkopen.2026.41062</description>
+  </item>
+  <item>
    <title>Wie fehlerfrei muss eine KI antike Papyri lesen, damit sie nützt? Fürs Datieren fast perfekt, fürs Sortieren reichen viele Fehler</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-papyrus-handschrifterkennung-fehlertoleranz</link>
    <guid isPermaLink="false">2026-12-09-papyrus-handschrifterkennung-fehlertoleranz</guid>
@@ -46,6 +60,20 @@ Warum das wichtig ist: Eine zusätzliche Stütze für Pathologen könnte helfen,
 Vorbehalt: Die Trainingsdaten stammen von nur wenigen Männern. In einer weiteren Klinikgruppe war der Zusammenhang mit dem Überleben nicht eindeutig. Winzige Herde in großen Proben übersah das Programm manchmal. Gebrauchsfertig für die Praxis ist es nicht; die Autoren verlangen Tests in weiteren Kliniken.
 
 Quelle: JCI Insight (Studie), Cornell Chronicle (Pressemitteilung) – https://insight.jci.org/articles/view/201872</description>
+  </item>
+  <item>
+   <title>KI schätzt allein aus der Körperform, wie viel gefährliches Bauchfett jemand hat und welche Krankheiten drohen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-koerperform-ki-krankheitsrisiko</link>
+   <guid isPermaLink="false">2026-12-09-koerperform-ki-krankheitsrisiko</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Gewicht und Bauchumfang sagen wenig darüber, ob jemand viel Fett zwischen den Organen hat, also das Bauchfett, das besonders schädlich ist. Das lässt sich bisher nur mit einer Computertomografie genau messen, einer Röntgen-Schichtuntersuchung. Forschende aus den USA haben deshalb einem lernenden Computerprogramm über 23.000 solcher Untersuchungen von knapp 19.000 Menschen gezeigt. Aus jedem Bild nahmen sie nur die äußere Form des Körpers, also die Hautoberfläche, und ließen das Programm raten, wie viel Fett und Muskeln im Inneren sitzen und welche Krankheiten wahrscheinlich sind. Danach prüften sie es an knapp 25.000 weiteren Untersuchungen aus einer anderen Datensammlung. Am besten klappte das beim Bauchfett. Auch für Herzschwäche, Nierenschwäche, Bluthochdruck und frühen Tod gab es brauchbare Vorhersagen. Bei Typ-2-Diabetes war die Treffsicherheit nur mäßig.
+
+Warum das wichtig ist: Die Idee ist, dass später ein Handy mit 3D-Sensor den Bauch scannen könnte und so eine Art Gesundheits-Vorwarnung ohne Strahlung liefert. Bisher ist das ein Prototyp, den es für Patientinnen und Patienten nicht gibt.
+
+Vorbehalt: Das sind Ergebnisse eines Kongressvortrags, die noch nicht von unabhängigen Fachleuten geprüft wurden. Die Körperform stammte aus Computertomografien, nicht aus Handyscans. Knochendichte und verkalkte Gefäße ließen sich kaum vorhersagen. Der Prototyp ist nicht zugelassen, der nächste Schritt ist ein Vergleich mit echten Messungen.
+
+Quelle: EurekAlert (Pressemitteilung der Radiological Society of North America) – https://www.eurekalert.org/news-releases/1153087</description>
   </item>
   <item>
    <title>KI-Sprachprogramme können fehlende Personen in sozialen Netzwerken schlecht ergänzen: Einfache Rechenverfahren sind besser</title>
@@ -76,18 +104,18 @@ Vorbehalt: Ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Rund 30
 Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2611.35339</description>
   </item>
   <item>
-   <title>Mögliche Diabetes-Fälle erkennen ohne Bluttest: Ein einfaches Rechenverfahren ist so gut wie komplizierte KI</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-diabetes-risiko-einfaches-modell-18-verfahren</link>
-   <guid isPermaLink="false">2026-12-09-diabetes-risiko-einfaches-modell-18-verfahren</guid>
+   <title>KI verfolgt einzelne Hirntumorzellen beim Wandern durch lebendes Gewebe und zeigt, welche Medikamente sie bremsen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-glioblastom-zellbewegung-gliotrace</link>
+   <guid isPermaLink="false">2026-12-09-glioblastom-zellbewegung-gliotrace</guid>
    <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
    <category>gesundheit</category>
-   <description>Viele Menschen mit Typ-2-Diabetes wissen nichts davon, weil nie ihr Blutzucker gemessen wurde. Forschende haben getestet, ob man sie schon vorher ohne Blutprobe herausfiltern kann, allein aus elf einfachen Angaben wie Alter, Körpermaße oder Blutdruck. Dafür verglichen sie 18 Rechenverfahren, vom klassischen bis zu komplexer KI, anhand von Daten einer großen US-Gesundheitsumfrage mit rund 35.000 Erwachsenen. Das Ergebnis ist nüchtern: Das einfachste Verfahren, die klassische Statistik, schnitt praktisch genauso gut ab wie das beste KI-Verfahren (0,836 gegenüber 0,838, wobei 1,0 perfekt wäre). Es erkannte gut 80 Prozent der Betroffenen, stufte aber auch viele Gesunde fälschlich als auffällig ein.
+   <description>Der gefährlichste Hirntumor, das Glioblastom, ist deshalb so schwer zu behandeln, weil seine Zellen sich wie kleine Wanderer ins gesunde Gehirn ausbreiten, wo man sie kaum alle entfernen kann. Forschende aus Schweden wollten diese Wanderung erstmals Zelle für Zelle beobachten. Dafür züchteten sie Tumorzellen von sechs Patientinnen und Patienten in Mäusegehirnen, schnitten das Gewebe in hauchdünne Scheiben und hielten diese im Labor am Leben. Automatische Mikroskope fotografierten die Scheiben bis zu fünf Tage lang mindestens alle zwei Stunden. Eine lernende Software erkannte darauf Tausende einzelne Zellen, verfolgte ihre Wege und ordnete ihnen zu, ob sie gerade schnell wanderten oder eher ruhig blieben. So fanden die Forschenden einen bestimmten, besonders beweglichen Zelltyp. Zwei Wirkstoffe bremsten die Bewegung der Zellen und damit die Ausbreitung in den Gewebescheiben. Eine Bestrahlung mit Chemotherapie ließ in manchen Modellen sogar den Anteil dieser beweglichen Zellen steigen.
 
-Warum das wichtig ist: Für solche Aufgaben braucht es nicht immer eine schwer durchschaubare KI. Ein einfaches, nachvollziehbares Verfahren kann reichen und ist leichter zu überprüfen.
+Warum das wichtig ist: Für Betroffene ändert sich noch nichts. Die Arbeit liefert aber ein neues Werkzeug, mit dem man Medikamente künftig gezielt daraufhin prüfen kann, ob sie das Wandern der Tumorzellen verhindern. Die Software haben die Forschenden frei zugänglich gemacht.
 
-Vorbehalt: Alles beruht auf einer einzigen US-Umfrage. Als ‚möglicher Diabetes‘ galt ein einzelner erhöhter Langzeit-Blutzuckerwert ohne Bestätigung. Auf 1.000 geprüfte Menschen kamen etwa 19 richtig und 342 fälschlich Markierte, es würde also viele unnötige Nachtests geben. Diagnostizieren kann das Verfahren nicht.
+Vorbehalt: Das sind Versuche an Mäusegehirnen und Gewebescheiben im Labor, nicht an Menschen. Die Wirkung der beiden Wirkstoffe war von Patient zu Patient unterschiedlich. Ob der bewegliche Zelltyp tatsächlich gegen Behandlungen unempfindlicher ist und Rückfälle verursacht, ist noch offen.
 
-Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-69827-2</description>
+Quelle: Nature Communications (Studie), ScienceDaily (Pressemitteilung) – https://doi.org/10.1038/s41467-026-78908-9</description>
   </item>
   <item>
    <title>Chatbots bei Krebsfragen: Wer eine unbelegte Ansicht mitbringt, bekommt fast dreimal so oft unsichere Antworten</title>
@@ -816,34 +844,6 @@ Warum das wichtig ist: Wenn Tiere sich nicht äußern können, könnte so eine T
 Vorbehalt: Gut ein Viertel bis knapp ein Drittel der Einschätzungen war falsch. Getestet wurde nur in einer einzigen Anlage mit einer einzigen Tierart und kurzen Lebensphase. Die verborgenen Bedürfnisse lassen sich nicht direkt nachmessen, ob die Schätzungen stimmen, ist deshalb schwer zu belegen. Der Einsatz in der Praxis ist nur als Ausblick beschrieben.
 
 Quelle: Universität Illinois Urbana-Champaign (Pressemitteilung, Tagung BuildSys 2026) – https://ise.illinois.edu/news/behav2need-animal-welfare-ai</description>
-  </item>
-  <item>
-   <title>Chatbots verweisen bei Gesundheitsfragen oft auf Firmen, die Behandlungen verkaufen: bei einem Programm war es mehr als die Hälfte der Quellen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-chatbots-stammzellen-quellen</link>
-   <guid isPermaLink="false">2026-12-02-chatbots-stammzellen-quellen</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Wer einem Chatbot eine Gesundheitsfrage stellt, bekommt meist eine Antwort mit Links dazu, und die wirken seriös. Forschende aus Kanada wollten wissen, woher diese Quellen stammen. Sie stellten sechs bekannten Chatbots häufige Fragen zu Alzheimer, Autismus und Hirnlähmung, drei Krankheiten, bei denen im Netz auch Stammzellbehandlungen angepriesen werden, und taten das von fünf Städten in Europa und Nordamerika aus. Zusammen kamen 540 Anfragen und gut 5.000 Quellenlinks zusammen. Etwa jeder vierte Link führte zu einer Firma, die selbst Behandlungen verkauft. Je nach Chatbot schwankte der Anteil stark: Bei einem Programm war es über die Hälfte, bei anderen nur einzelne Prozent. Auffällig war außerdem, dass oft Praxen für eine bestimmte Verhaltenstherapie bei Autismus auftauchten, obwohl danach gar nicht gefragt worden war.
-
-Warum das wichtig ist: Ein Link in einer Chatbot-Antwort ist kein Qualitätsstempel. Schau bei Gesundheitsthemen nach, wer hinter einer Seite steht und ob dort etwas verkauft wird, besonders bei teuren Behandlungen.
-
-Vorbehalt: Es wurden nur drei Krankheiten, sechs Chatbots und fünf Städte untersucht, und die Studie ist als erste Erkundung gedacht. Dass die auffälligen Praxisseiten gezielt für Suchmaschinen optimiert wurden, ist eine Vermutung der Forschenden, kein geprüftes Ergebnis. Ob Menschen wegen solcher Links tatsächlich schlechtere Entscheidungen treffen, wurde nicht untersucht.
-
-Quelle: BMJ Connections Digital Health &amp; AI – https://doi.org/10.1136/bmjcdh-2026-000040</description>
-  </item>
-  <item>
-   <title>KI wählt Flächen für neue Wälder aus: Schon etwas Rücksicht auf Artenschutz kostet kaum Klimanutzen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-captain-wiederaufforstung-atlantischer-wald</link>
-   <guid isPermaLink="false">2026-12-02-captain-wiederaufforstung-atlantischer-wald</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wälder wiederherzustellen kann CO2 binden und bedrohte Arten schützen. Aber das Geld ist begrenzt, und welche Flächen man zuerst nimmt, hängt davon ab, was man erreichen will: möglichst viel Kohlenstoff oder möglichst viel Artenschutz. Ein Team aus der Schweiz, Schweden, Brasilien und Großbritannien hat dafür ein KI-Programm namens CAPTAIN genutzt. Es probiert in vielen Computersimulationen durch, welche Flächen sich auswählen lassen, und lernt dabei, mehrere Ziele zugleich unter einen Hut zu bringen. Als Beispiel diente die Pflanzenvielfalt im Atlantischen Küstenwald im Osten Südamerikas, einer der artenreichsten und gefährdetsten Waldregionen der Erde. Ergebnis: Schon wenn der Artenschutz nur ein wenig mitgewichtet wird, verbessert sich der Schutz bedrohter Arten deutlich, während der gebundene Kohlenstoff nur leicht sinkt. Die Forschenden schlagen vor, Kohlenstoff- und Artenschutz-Gutschriften zu bündeln, damit sich Wiederherstellung auch auf Flächen lohnt, die bisher aus wirtschaftlichen Gründen ausschieden.
-
-Warum das wichtig ist: Wenn Geld für Klimaschutz in Wälder fließt, muss es nicht ein Entweder-oder zwischen CO2 und Artenvielfalt sein. Die Studie zeigt, wie Planer beides in einer Rechnung vergleichen können.
-
-Vorbehalt: Alles beruht auf Computersimulationen, nicht auf Pflanzungen im Gelände. Ein Teil der Forschenden arbeitet bei der Firma, die das Programm vertreibt. Die Studie berücksichtigt nur Pflanzen und eine einzige Region, und wie die Gutschriften praktisch bewertet und gehandelt würden, bleibt offen. Wir konnten nur die Zusammenfassung der Studie einsehen, deshalb nennen wir keine genaueren Zahlen.
-
-Quelle: Global Change Biology – https://doi.org/10.1111/gcb.71165</description>
   </item>
  </channel>
 </rss>

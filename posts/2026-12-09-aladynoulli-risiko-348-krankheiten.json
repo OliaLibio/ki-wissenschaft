@@ -1,0 +1,40 @@
+{
+ "published": "2026-07-15",
+ "countries": [
+  "US"
+ ],
+ "institution": "Harvard Medical School, Dana-Farber Cancer Institute, Massachusetts General Hospital (USA)",
+ "maturity": "study",
+ "source": {
+  "name": "Nature (Studie), Harvard Medical School (Pressemitteilung)",
+  "url": "https://hms.harvard.edu/news/new-ai-tool-predicts-risk-more-300-diseases-existing-patient-data"
+ },
+ "more": [],
+ "de": {
+  "title": "KI schätzt aus Krankenakten und Erbanlagen das Risiko für 348 Krankheiten, bisher nur an Daten aus der Vergangenheit getestet",
+  "summary": "Ob jemand in den nächsten Jahren eine Herzkrankheit oder Krebs bekommt, lässt sich bisher meist nur für eine einzelne Krankheit mit einem eigenen Rechenverfahren abschätzen. Forschende aus den USA haben ein KI-Programm namens Aladynoulli entwickelt, das stattdessen für 348 Krankheiten gleichzeitig ein Risiko ausrechnet. Es nutzt dafür Informationen, die in Krankenakten ohnehin stehen, also frühere Diagnosen und ihren zeitlichen Verlauf, und verbindet sie mit dem erblichen Risiko eines Menschen. Das Programm fasst Krankheiten zu 20 ‚Mustern‘ zusammen, die gemeinsame biologische Ursachen widerspiegeln, damit man nachvollziehen kann, wie es zu einer Einschätzung kommt. Trainiert und geprüft wurde es mit den Daten von mehr als 683.000 Menschen aus drei großen Datensammlungen. Laut der Pressemitteilung sagte es das Herzinfarkt- und Schlaganfallrisiko für die nächsten zehn Jahre genauer voraus als drei gängige Rechenverfahren, die Ärzte heute nutzen, und bei Brustkrebs für das nächste Jahr besser als ein etabliertes Modell. Auch für Darmkrebs im kommenden Jahr gelang eine gute Vorhersage.",
+  "why": "Wenn solche Programme einmal geprüft und zugelassen sind, könnten sie Menschen früher zur Vorsorge schicken, etwa zur Darmspiegelung, bevor sie nach den Altersregeln eigentlich an der Reihe wären. Für Sie heute ändert sich noch nichts.",
+  "caveat": "Das Programm wurde nur an Daten aus der Vergangenheit getestet, also daran, ob es bekannte Krankheitsverläufe richtig vorhergesagt hätte. Ob es Ärzten und Patienten im echten Praxisalltag nützt, ist nicht untersucht. Genaue Trefferquoten nennt die Pressemitteilung nicht; die Zahlen stehen in der Studie selbst, die ich nicht vollständig einsehen konnte."
+ },
+ "en": {
+  "title": "AI estimates risk for 348 diseases from health records and inherited risk, so far tested only on past data",
+  "summary": "Whether someone will develop heart disease or cancer in the coming years is usually estimated one disease at a time, each with its own calculation. Researchers in the USA built an AI program called Aladynoulli that instead estimates risk for 348 diseases at once. It uses information that is already in health records, namely earlier diagnoses and when they occurred, and combines it with a person's inherited risk. The program groups diseases into 20 'patterns' that reflect shared biology, so that it is possible to see how it arrives at an estimate. It was trained and checked on the data of more than 683,000 people from three large data collections. According to the press release, it predicted ten-year heart attack and stroke risk more accurately than three risk calculators in use today, and one-year breast cancer risk better than an established model. It also predicted colorectal cancer in the coming year well.",
+  "why": "Once such programs are validated and approved, they could send people to screening earlier, for example for a colonoscopy, before the age-based rules would invite them. Nothing changes for you today.",
+  "caveat": "The program has only been tested on past data, that is, on whether it would have predicted known disease courses correctly. Whether it helps doctors and patients in everyday practice has not been studied. The press release gives no exact accuracy figures; those are in the study itself, which I could not read in full."
+ },
+ "ru": {
+  "title": "ИИ оценивает по медицинским картам и наследственности риск 348 болезней, пока проверено только на данных прошлых лет",
+  "summary": "Риск заболеть болезнью сердца или раком в ближайшие годы обычно оценивают отдельно для каждой болезни по своему расчёту. Исследователи из США создали программу Aladynoulli, которая считает риск сразу для 348 болезней. Она использует то, что и так есть в медицинских картах, то есть прежние диагнозы и время их появления, и объединяет это с наследственным риском человека. Болезни программа собирает в 20 «шаблонов» с общей биологической основой, чтобы можно было понять, как получена оценка. Её обучали и проверяли на данных более 683 000 человек из трёх крупных баз. По словам авторов в пресс-релизе, она точнее трёх применяемых сегодня калькуляторов предсказывала риск инфаркта и инсульта на десять лет и лучше известной модели — риск рака груди на год. Рак толстой кишки на ближайший год она тоже предсказывала хорошо.",
+  "why": "Когда такие программы проверят и одобрят, они смогут раньше направлять людей на обследование, например на колоноскопию, до того как подойдёт возраст по правилам. Для вас сегодня ничего не меняется.",
+  "caveat": "Программу проверяли только на данных прошлого, то есть смотрели, предсказала бы она известный ход болезней. Помогает ли она врачам и пациентам на практике, не изучалось. Точных показателей точности пресс-релиз не приводит; они есть в самой статье, которую я не смог прочитать полностью."
+ },
+ "image": {
+  "src": "https://hms.harvard.edu/sites/default/files/styles/hms_hero_featured/public/2026-08/848%20abstract%20colorful%20data%20points.jpg?itok=eBnVpzhu",
+  "kind": "press",
+  "credit": "Bild: Harvard Medical School",
+  "link": "https://hms.harvard.edu/news/new-ai-tool-predicts-risk-more-300-diseases-existing-patient-data"
+ },
+ "id": "2026-12-09-aladynoulli-risiko-348-krankheiten",
+ "date": "2026-12-09",
+ "category": "gesundheit"
+}
