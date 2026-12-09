@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-04",
+ "countries": [
+  "GR"
+ ],
+ "institution": "Nationale und Kapodistrias-Universität Athen / Athena Research Center (Griechenland)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+  "url": "https://arxiv.org/abs/2612.07830"
+ },
+ "more": [],
+ "de": {
+  "title": "Fundstücke und Epochen automatisch in griechischen Grabungsberichten finden: Kleine, gezielt trainierte Programme schlagen große Sprachmodelle",
+  "summary": "Wer wissen will, wo in Griechenland bestimmte Tonscherben oder Bauten gefunden wurden, muss sich durch viele Grabungsberichte lesen, und die sind oft nur auf Neugriechisch geschrieben. Forschende aus Griechenland haben deshalb ein Übungsmaterial angelegt, an dem Programme lernen können, in solchen Texten wichtige Begriffe zu erkennen: etwa Fundstücke, Fundschichten oder Zeitabschnitte. Dafür haben Fachleute von Hand gut 1.400 Sätze aus 99 Veröffentlichungen, Berichten und Katalogen durchgesehen und gut 5.000 solcher Begriffe in acht Gruppen markiert. Dann ließen sie zwei Programmarten gegeneinander antreten: allgemeine große Sprachmodelle, denen man die Aufgabe nur beschreibt oder mit wenigen Beispielen zeigt, und kleinere Programme, die gezielt mit dem Material trainiert wurden. Die kleineren trafen die Begriffe mit einem Wert von 0,75 bis 0,78 (1,0 wäre perfekt), die großen Sprachmodelle blieben bei höchstens 0,66.",
+  "why": "Aus Berichten, die heute nur Leute mit Griechischkenntnis durchsuchen können, ließe sich so eine Datenbank machen, in der man nach Fundstücken und Epochen sucht. Das Übungsmaterial ist frei verfügbar, andere können darauf aufbauen.",
+  "caveat": "Ein Vorabdruck ohne unabhängige Begutachtung. Auch das beste Programm lag bei knapp 0,8 von 1,0, macht also noch viele Fehler. Das Material umfasst nur 99 Texte in einer Sprache; ob es bei anderen Sprachen und Textarten gilt, ist offen."
+ },
+ "en": {
+  "title": "Finding artefacts and periods automatically in Greek excavation reports: small, specially trained programs beat large language models",
+  "summary": "Anyone who wants to know where in Greece certain pottery fragments or buildings were found has to read through many excavation reports, and these are often written only in Modern Greek. Researchers in Greece therefore built practice material on which programs can learn to spot important terms in such texts, such as finds, layers of soil or periods of time. Experts went through about 1,400 sentences from 99 publications, reports and catalogues by hand and marked more than 5,000 such terms in eight groups. Then they pitted two kinds of programs against each other: general large language models that are only told the task or shown a few examples, and smaller programs trained specifically on the material. The smaller ones got the terms right with a score of 0.75 to 0.78 (1.0 would be perfect), the large language models stayed at 0.66 at most.",
+  "why": "Reports that today only people who read Greek can search could be turned into a database where you look up finds and periods. The practice material is freely available, so others can build on it.",
+  "caveat": "A preprint without independent review. Even the best program scored just under 0.8 out of 1.0, so it still makes many mistakes. The material covers only 99 texts in one language; whether it holds for other languages and text types is open."
+ },
+ "ru": {
+  "title": "Находки и эпохи автоматически в греческих отчётах о раскопках: небольшие специально обученные программы обходят большие языковые модели",
+  "summary": "Кто хочет узнать, где в Греции нашли определённые черепки или постройки, должен читать множество отчётов о раскопках, а они часто написаны только на новогреческом. Поэтому исследователи из Греции создали учебный материал, на котором программы могут учиться находить в таких текстах важные понятия: например находки, культурные слои или периоды времени. Специалисты вручную просмотрели около 1400 предложений из 99 публикаций, отчётов и каталогов и разметили более 5000 таких понятий в восьми группах. Затем сравнили два вида программ: универсальные большие языковые модели, которым задачу лишь описывают или показывают на нескольких примерах, и небольшие программы, специально обученные на этом материале. Небольшие находили понятия с оценкой от 0,75 до 0,78 (1,0 было бы идеально), большие языковые модели не поднялись выше 0,66.",
+  "why": "Отчёты, которые сегодня могут искать лишь читающие по-гречески, можно превратить в базу данных, где ищут находки и эпохи. Учебный материал открыт, другие могут на него опираться.",
+  "caveat": "Препринт без независимой проверки. Даже лучшая программа получила чуть меньше 0,8 из 1,0, то есть ошибается ещё часто. Материал — всего 99 текстов на одном языке; верно ли это для других языков и типов текстов, неизвестно."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2612.07830v1/figures/screenshot_argilla_120.png",
+  "kind": "figure",
+  "credit": "Abbildung aus der Studie (Vorabdruck auf arXiv): Oberfläche zum Markieren der Begriffe",
+  "link": "https://arxiv.org/abs/2612.07830"
+ },
+ "id": "2026-12-09-archaeo-ner-griechisch",
+ "date": "2026-12-09",
+ "category": "archaeologie"
+}

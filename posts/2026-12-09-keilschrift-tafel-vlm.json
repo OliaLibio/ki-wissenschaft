@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-26",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of California, Berkeley (USA)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+  "url": "https://arxiv.org/abs/2611.35339"
+ },
+ "more": [],
+ "de": {
+  "title": "KI liest Keilschrifttafeln am Stück ab: Etwa drei von zehn Zeichen sind noch falsch, frühere Programme lagen bei mehr als sieben",
+  "summary": "Keilschrift ist die älteste bekannte Schrift der Welt: Schreiber drückten vor mehr als 4.000 Jahren Zeichen aus lauter kleinen Keilen in feuchten Ton. Wer eine solche Tafel lesen will, muss erst herausfinden, wo die Zeichen stehen, in welcher Reihenfolge man sie liest und welches Zeichen es überhaupt ist. Bisherige Programme versuchten vor allem, jedes Zeichen einzeln mit einem Rahmen zu markieren und zu erkennen. Dafür braucht man aber Trainingsbilder, auf denen Fachleute jedes einzelne Zeichen von Hand umrahmt haben, und davon gibt es nur wenige und lückenhafte. Forschende aus den USA haben deshalb ein Bild-Sprach-Programm trainiert, das die ganze Tafelseite anschaut und gleich die Zeichenfolge als Text ausgibt. Sie brachten es in Stufen bei, erst mit einzelnen Zeichen, dann mit Textzeilen, dann mit ganzen Seiten. Auf knapp 4.800 Tafelseiten, die das Programm vorher nie gesehen hatte, waren etwa 30 von 100 Zeichen falsch. Das Vergleichsprogramm, das auf denselben Daten nachtrainiert wurde, kam auf 77 Fehler pro 100 Zeichen. Ohne die Stufen-Ausbildung machte das neue Programm sogar mehr Fehler als Zeichen.",
+  "why": "Hunderttausende Keilschrifttafeln liegen in Museen, und nur ein Bruchteil ist gelesen. Ein Programm, das einen ersten Textentwurf liefert, den Fachleute dann nur noch korrigieren, könnte viel Abschreibarbeit sparen.",
+  "caveat": "Ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Rund 30 von 100 falschen Zeichen sind für sich allein noch kein brauchbarer Text; ohne Fachleute geht es nicht. Wie gut es bei anderen Tafelsammlungen und Epochen funktioniert, zeigt die Studie nicht."
+ },
+ "en": {
+  "title": "AI reads cuneiform tablets in one go: about three in ten signs are still wrong, where earlier programs missed more than seven in ten",
+  "summary": "Cuneiform is the oldest known writing in the world: more than 4,000 years ago, scribes pressed signs made of small wedges into wet clay. To read such a tablet you first have to find where the signs are, in which order to read them, and which sign each one is. Earlier programs mostly tried to put a box around every single sign and recognise it. That needs training pictures in which experts outlined every sign by hand, and there are only few, patchy ones. Researchers in the USA therefore trained a picture-and-language program that looks at a whole tablet side and writes out the sign sequence directly. They taught it in stages, first single signs, then lines of text, then whole sides. On almost 4,800 tablet sides it had never seen, about 30 of 100 signs were wrong. A comparison program re-trained on the same data got 77 wrong per 100. Without the staged teaching, the new program made even more errors than there were signs.",
+  "why": "Hundreds of thousands of cuneiform tablets sit in museums, and only a fraction has been read. A program that produces a first draft for experts to correct could save a lot of copying work.",
+  "caveat": "A preprint that nobody has independently reviewed yet. About 30 wrong signs in 100 is not yet a usable text on its own; experts are still needed. The study does not show how well it works on other tablet collections and periods."
+ },
+ "ru": {
+  "title": "ИИ читает клинописные таблички целиком: примерно три знака из десяти ещё неверны, у прежних программ ошибок было больше семи из десяти",
+  "summary": "Клинопись — старейшее известное письмо в мире: более 4000 лет назад писцы вдавливали в сырую глину знаки из маленьких клиньев. Чтобы прочитать такую табличку, нужно сначала найти, где стоят знаки, в каком порядке их читать и что это за знак. Прежние программы в основном пытались обвести рамкой каждый знак и распознать его. Для этого нужны обучающие снимки, на которых специалисты вручную обвели каждый знак, а таких снимков мало и они неполные. Поэтому исследователи из США обучили программу, понимающую картинки и текст: она смотрит на всю сторону таблички и сразу выдаёт последовательность знаков. Её учили поэтапно: сначала отдельные знаки, потом строки, потом целые стороны. На почти 4800 сторонах табличек, которых программа раньше не видела, неверными были около 30 знаков из 100. Программа для сравнения, дообученная на тех же данных, ошибалась в 77 знаках из 100. Без поэтапного обучения новая программа делала даже больше ошибок, чем было знаков.",
+  "why": "В музеях лежат сотни тысяч клинописных табличек, прочитана лишь малая часть. Программа, дающая первый черновик для проверки специалистами, могла бы сэкономить много работы по переписыванию.",
+  "caveat": "Это препринт, который пока никто независимо не проверил. Около 30 неверных знаков из 100 — ещё не пригодный текст сам по себе, без специалистов не обойтись. Как программа работает на других коллекциях и эпохах, исследование не показывает."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2611.35339v1/figures/curriculum_real_side.jpg",
+  "kind": "figure",
+  "credit": "Abbildung aus der Studie (Vorabdruck auf arXiv)",
+  "link": "https://arxiv.org/abs/2611.35339"
+ },
+ "id": "2026-12-09-keilschrift-tafel-vlm",
+ "date": "2026-12-09",
+ "category": "archaeologie"
+}

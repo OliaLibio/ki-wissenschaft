@@ -1,0 +1,40 @@
+{
+ "published": "2026-09-29",
+ "countries": [
+  "AT"
+ ],
+ "institution": "Universität Wien (Österreich)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+  "url": "https://arxiv.org/abs/2609.37755"
+ },
+ "more": [],
+ "de": {
+  "title": "Wie fehlerfrei muss eine KI antike Papyri lesen, damit sie nützt? Fürs Datieren fast perfekt, fürs Sortieren reichen viele Fehler",
+  "summary": "Die meisten griechischen Papyri, also Schriftstücke aus dem alten Ägypten wie Briefe, Rechnungen und Verträge, sind bis heute nie veröffentlicht worden. Programme, die Handschrift automatisch lesen, könnten sie zugänglich machen, aber sie machen Fehler. Eine Forschende aus Österreich wollte wissen, wie viele Fehler man hinnehmen kann, bevor die Texte für bestimmte Aufgaben unbrauchbar werden. Dafür nahm sie die gut 63.000 bereits gelesenen griechischen Papyrustexte einer Online-Sammlung und baute absichtlich Lesefehler ein, von 1 bis 50 von 100 Buchstaben. Dann prüfte sie, wie gut einfache Programme noch bestimmte Aufgaben lösen. Beim Trennen von Alltagsschriftstücken und Literatur hielten sie bis zu 20 Fehler pro 100 Buchstaben aus, ohne viel zu verlieren. Beim Datieren eines Textes dagegen nur etwa 3 Fehler pro 100 Buchstaben. Ein echtes Leseprogramm, das auf Papyri etwa 22 Fehler pro 100 Buchstaben machte, schnitt bei den Aufgaben sogar besser ab als die künstlich verfälschten Texte.",
+  "why": "Das hilft, Erwartungen zu klären: Ein Leseprogramm, das noch nicht perfekt ist, kann trotzdem schon beim Durchsuchen und Vorsortieren ungelesener Papyri nützen, nur nicht beim genauen Datieren.",
+  "caveat": "Ein Vorabdruck ohne unabhängige Begutachtung. Getestet wurden einfache Programme an künstlich verfälschten Texten; die Autorin nennt die Grenzwerte selbst nur Untergrenzen. Die echte Handschrifterkennung wurde nur an einer Auswahl von 373 Papyri verglichen."
+ },
+ "en": {
+  "title": "How error-free must an AI read ancient papyri to be useful? Almost perfect for dating, but sorting tolerates many mistakes",
+  "summary": "Most Greek papyri, that is, documents from ancient Egypt such as letters, bills and contracts, have never been published. Programs that read handwriting automatically could open them up, but they make mistakes. A researcher in Austria wanted to know how many mistakes are acceptable before the texts become useless for certain tasks. She took the roughly 63,000 already-read Greek papyrus texts of an online collection and deliberately built in reading errors, from 1 to 50 per 100 letters. Then she checked how well simple programs still solve certain tasks. Separating everyday documents from literature survived up to 20 errors per 100 letters without much loss. Dating a text, however, tolerated only about 3 errors per 100 letters. A real reading program that made about 22 errors per 100 letters on papyri actually did better on the tasks than the artificially corrupted texts.",
+  "why": "This helps set expectations: a reading program that is not yet perfect can already help with searching and pre-sorting unread papyri, just not with precise dating.",
+  "caveat": "A preprint without independent review. Simple programs were tested on artificially corrupted texts, and the author herself calls the thresholds lower bounds. The real handwriting recognition was compared on only a selection of 373 papyri."
+ },
+ "ru": {
+  "title": "Насколько безошибочно ИИ должен читать античные папирусы, чтобы быть полезным? Для датировки почти идеально, для сортировки хватает и многих ошибок",
+  "summary": "Большинство греческих папирусов, то есть документов из Древнего Египта вроде писем, счетов и договоров, так и не опубликовано. Программы, читающие рукописный текст автоматически, могли бы сделать их доступными, но они ошибаются. Исследовательница из Австрии хотела выяснить, сколько ошибок допустимо, прежде чем тексты станут бесполезными для определённых задач. Она взяла около 63 000 уже прочитанных греческих папирусных текстов из онлайн-коллекции и намеренно добавила ошибки чтения: от 1 до 50 на 100 букв. Затем проверила, насколько хорошо простые программы всё ещё решают задачи. Отделение бытовых документов от литературы выдерживало до 20 ошибок на 100 букв без большой потери. Датировка текста — лишь около 3 ошибок на 100 букв. Настоящая программа чтения, делавшая на папирусах около 22 ошибок на 100 букв, справилась с задачами даже лучше, чем искусственно испорченные тексты.",
+  "why": "Это помогает правильно оценить ожидания: ещё не идеальная программа чтения уже может помогать искать и предварительно сортировать непрочитанные папирусы, но не точно датировать.",
+  "caveat": "Препринт без независимой проверки. Простые программы проверяли на искусственно испорченных текстах, а пороги сама автор называет нижними границами. Настоящее распознавание рукописи сравнили лишь на выборке из 373 папирусов."
+ },
+ "image": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/P._Oxy._VI_932_private_letter_on_papyrus_from_Oxyrhynchus%2C_written_in_a_Greek_hand_of_the_second_century_AD.jpg",
+  "kind": "photo",
+  "credit": "Foto: Oxyrhynchus-Papyrus (Privatbrief, 2. Jh. n. Chr.), gemeinfrei, Wikimedia Commons (Beispiel, nicht aus der Studie)",
+  "link": "https://commons.wikimedia.org/wiki/File:P._Oxy._VI_932_private_letter_on_papyrus_from_Oxyrhynchus,_written_in_a_Greek_hand_of_the_second_century_AD.jpg"
+ },
+ "id": "2026-12-09-papyrus-handschrifterkennung-fehlertoleranz",
+ "date": "2026-12-09",
+ "category": "archaeologie"
+}
