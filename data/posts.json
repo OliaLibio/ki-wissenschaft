@@ -1,7 +1,377 @@
 {
- "generated": "2026-12-07T05:08:58Z",
- "count": 180,
+ "generated": "2026-12-09T05:09:36Z",
+ "count": 189,
  "posts": [
+  {
+   "published": "2026-12-08",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Preprint auf arXiv (Messung von Sprachmodell-Sicherheit)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.13623"
+   },
+   "more": [],
+   "de": {
+    "title": "Kaum nachprüfbar: Nur etwa jede neunte Messung der „Giftigkeit“ von KI-Texten nennt das benutzte Messprogramm genau genug",
+    "summary": "Wenn Forschende prüfen wollen, ob ein KI-Sprachprogramm beleidigende oder hasserfüllte Texte erzeugt, lassen sie die Texte meist von einem anderen Programm bewerten, das jedem Text eine Art Giftigkeits-Note gibt. Ein Forschungsteam wollte wissen, ob man solche veröffentlichten Noten später überhaupt noch nachprüfen kann. Dazu haben die Forschenden 8.215 Fachartikel durchgesehen, in denen solche Messprogramme zusammen mehr als 21.000 Mal benutzt wurden. Nur bei etwa 11 von 100 dieser Einsätze stand so genau, welches Programm in welcher Version benutzt wurde, dass man es wiederfinden könnte; nur bei knapp 7 von 100 stand zusätzlich dabei, wie es eingestellt war. Außerdem haben sie Texte aus 52 Datensätzen erneut bewerten lassen und festgestellt, dass ein weit verbreitetes Programm seine Noten über die Zeit verändert, ohne dass jemand eine neue Versionsnummer nennt: Für deutsche Texte sanken die Werte seit 2024 im Schnitt um 0,32 auf einer Skala, die bei null beginnt und bei eins endet. Eine Umfrage unter 177 Autorinnen und Autoren ergab, dass nur etwa 37 Prozent ihre eigenen Messungen noch wiederholen könnten.",
+    "why": "Wenn du liest, ein KI-Programm sei „weniger giftig“ als ein anderes, steckt dahinter oft ein Messprogramm, das sich verändert oder bald gar nicht mehr existiert. Solche Vergleiche sind weniger fest, als sie klingen.",
+    "caveat": "Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Die Auswertung zeigt, dass Angaben fehlen, nicht, dass die Ergebnisse der einzelnen Studien falsch wären. Die Umfrage ist freiwillig beantwortet worden und muss nicht für alle Forschenden gelten."
+   },
+   "en": {
+    "title": "Hard to check later: only about one in nine toxicity measurements of AI text names the scoring tool precisely enough",
+    "summary": "When researchers want to know whether an AI language program produces insulting or hateful text, they usually let another program rate each text with a kind of toxicity score. A research team asked whether such published scores can still be checked later at all. They went through 8,215 research papers in which these scoring programs were used more than 21,000 times. Only about 11 out of 100 of these uses stated the program and its version precisely enough to find it again, and only about 7 out of 100 also said how it was set up. The team also had texts from 52 datasets scored again and found that a widely used program changes its scores over time without any new version number: for German texts, the scores fell by 0.32 on average since 2024, on a scale from zero to one. A survey of 177 authors showed that only about 37 percent could still repeat their own measurements.",
+    "why": "When you read that one AI program is “less toxic” than another, there is often a scoring tool behind it that changes over time or will soon no longer exist. Such comparisons are less solid than they sound.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. It shows that information is missing, not that the individual studies are wrong. The survey was voluntary and may not represent all researchers."
+   },
+   "ru": {
+    "title": "Почти не проверить: лишь примерно каждое девятое измерение «токсичности» текстов ИИ достаточно точно называет использованную программу",
+    "summary": "Когда исследователи хотят узнать, создаёт ли языковая программа ИИ оскорбительные или полные ненависти тексты, они обычно поручают другой программе оценить каждый текст «баллом токсичности». Команда учёных спросила, можно ли вообще потом проверить такие опубликованные оценки. Они просмотрели 8215 научных статей, где такие программы использовались более 21 000 раз. Лишь примерно в 11 случаях из 100 было указано, какая именно программа и какой версии применялась, так что её можно найти снова, и лишь примерно в 7 из 100 ещё и как она была настроена. Кроме того, они заново оценили тексты из 52 наборов данных и обнаружили, что широко используемая программа со временем меняет свои оценки без нового номера версии: для немецких текстов значения с 2024 года в среднем упали на 0,32 по шкале от нуля до единицы. Опрос 177 авторов показал, что лишь около 37 процентов могут сегодня повторить свои собственные измерения.",
+    "why": "Если вы читаете, что одна программа ИИ «менее токсична», чем другая, за этим часто стоит измерительная программа, которая меняется со временем или скоро перестанет существовать. Такие сравнения менее прочны, чем звучат.",
+    "caveat": "Это препринт, который независимые специалисты ещё не рецензировали. Он показывает, что сведений не хватает, а не то, что отдельные исследования ошибочны. Опрос был добровольным и может не отражать всех исследователей."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Backlit_keyboard.jpg/960px-Backlit_keyboard.jpg",
+    "kind": "photo",
+    "credit": "Foto: Colin, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg"
+   },
+   "id": "2026-12-09-toxizitaets-werte-nicht-nachpruefbar",
+   "date": "2026-12-09",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-09-29",
+   "countries": [
+    "AT"
+   ],
+   "institution": "Universität Wien (Österreich)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2609.37755"
+   },
+   "more": [],
+   "de": {
+    "title": "Wie fehlerfrei muss eine KI antike Papyri lesen, damit sie nützt? Fürs Datieren fast perfekt, fürs Sortieren reichen viele Fehler",
+    "summary": "Die meisten griechischen Papyri, also Schriftstücke aus dem alten Ägypten wie Briefe, Rechnungen und Verträge, sind bis heute nie veröffentlicht worden. Programme, die Handschrift automatisch lesen, könnten sie zugänglich machen, aber sie machen Fehler. Eine Forschende aus Österreich wollte wissen, wie viele Fehler man hinnehmen kann, bevor die Texte für bestimmte Aufgaben unbrauchbar werden. Dafür nahm sie die gut 63.000 bereits gelesenen griechischen Papyrustexte einer Online-Sammlung und baute absichtlich Lesefehler ein, von 1 bis 50 von 100 Buchstaben. Dann prüfte sie, wie gut einfache Programme noch bestimmte Aufgaben lösen. Beim Trennen von Alltagsschriftstücken und Literatur hielten sie bis zu 20 Fehler pro 100 Buchstaben aus, ohne viel zu verlieren. Beim Datieren eines Textes dagegen nur etwa 3 Fehler pro 100 Buchstaben. Ein echtes Leseprogramm, das auf Papyri etwa 22 Fehler pro 100 Buchstaben machte, schnitt bei den Aufgaben sogar besser ab als die künstlich verfälschten Texte.",
+    "why": "Das hilft, Erwartungen zu klären: Ein Leseprogramm, das noch nicht perfekt ist, kann trotzdem schon beim Durchsuchen und Vorsortieren ungelesener Papyri nützen, nur nicht beim genauen Datieren.",
+    "caveat": "Ein Vorabdruck ohne unabhängige Begutachtung. Getestet wurden einfache Programme an künstlich verfälschten Texten; die Autorin nennt die Grenzwerte selbst nur Untergrenzen. Die echte Handschrifterkennung wurde nur an einer Auswahl von 373 Papyri verglichen."
+   },
+   "en": {
+    "title": "How error-free must an AI read ancient papyri to be useful? Almost perfect for dating, but sorting tolerates many mistakes",
+    "summary": "Most Greek papyri, that is, documents from ancient Egypt such as letters, bills and contracts, have never been published. Programs that read handwriting automatically could open them up, but they make mistakes. A researcher in Austria wanted to know how many mistakes are acceptable before the texts become useless for certain tasks. She took the roughly 63,000 already-read Greek papyrus texts of an online collection and deliberately built in reading errors, from 1 to 50 per 100 letters. Then she checked how well simple programs still solve certain tasks. Separating everyday documents from literature survived up to 20 errors per 100 letters without much loss. Dating a text, however, tolerated only about 3 errors per 100 letters. A real reading program that made about 22 errors per 100 letters on papyri actually did better on the tasks than the artificially corrupted texts.",
+    "why": "This helps set expectations: a reading program that is not yet perfect can already help with searching and pre-sorting unread papyri, just not with precise dating.",
+    "caveat": "A preprint without independent review. Simple programs were tested on artificially corrupted texts, and the author herself calls the thresholds lower bounds. The real handwriting recognition was compared on only a selection of 373 papyri."
+   },
+   "ru": {
+    "title": "Насколько безошибочно ИИ должен читать античные папирусы, чтобы быть полезным? Для датировки почти идеально, для сортировки хватает и многих ошибок",
+    "summary": "Большинство греческих папирусов, то есть документов из Древнего Египта вроде писем, счетов и договоров, так и не опубликовано. Программы, читающие рукописный текст автоматически, могли бы сделать их доступными, но они ошибаются. Исследовательница из Австрии хотела выяснить, сколько ошибок допустимо, прежде чем тексты станут бесполезными для определённых задач. Она взяла около 63 000 уже прочитанных греческих папирусных текстов из онлайн-коллекции и намеренно добавила ошибки чтения: от 1 до 50 на 100 букв. Затем проверила, насколько хорошо простые программы всё ещё решают задачи. Отделение бытовых документов от литературы выдерживало до 20 ошибок на 100 букв без большой потери. Датировка текста — лишь около 3 ошибок на 100 букв. Настоящая программа чтения, делавшая на папирусах около 22 ошибок на 100 букв, справилась с задачами даже лучше, чем искусственно испорченные тексты.",
+    "why": "Это помогает правильно оценить ожидания: ещё не идеальная программа чтения уже может помогать искать и предварительно сортировать непрочитанные папирусы, но не точно датировать.",
+    "caveat": "Препринт без независимой проверки. Простые программы проверяли на искусственно испорченных текстах, а пороги сама автор называет нижними границами. Настоящее распознавание рукописи сравнили лишь на выборке из 373 папирусов."
+   },
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/P._Oxy._VI_932_private_letter_on_papyrus_from_Oxyrhynchus%2C_written_in_a_Greek_hand_of_the_second_century_AD.jpg",
+    "kind": "photo",
+    "credit": "Foto: Oxyrhynchus-Papyrus (Privatbrief, 2. Jh. n. Chr.), gemeinfrei, Wikimedia Commons (Beispiel, nicht aus der Studie)",
+    "link": "https://commons.wikimedia.org/wiki/File:P._Oxy._VI_932_private_letter_on_papyrus_from_Oxyrhynchus,_written_in_a_Greek_hand_of_the_second_century_AD.jpg"
+   },
+   "id": "2026-12-09-papyrus-handschrifterkennung-fehlertoleranz",
+   "date": "2026-12-09",
+   "category": "archaeologie"
+  },
+  {
+   "published": "2026-08-06",
+   "countries": [
+    "US"
+   ],
+   "institution": "Weill Cornell Medicine, NewYork-Presbyterian, University of Washington (USA)",
+   "maturity": "study",
+   "source": {
+    "name": "JCI Insight (Studie), Cornell Chronicle (Pressemitteilung)",
+    "url": "https://insight.jci.org/articles/view/201872"
+   },
+   "more": [
+    {
+     "name": "Cornell Chronicle",
+     "url": "https://news.cornell.edu/stories/2026/12/ai-model-accurately-identifies-aggressive-prostate-cancer-subtype"
+    }
+   ],
+   "de": {
+    "title": "KI erkennt auf gewöhnlichen Gewebeschnitten eine besonders aggressive Form von Prostatakrebs",
+    "summary": "Manche Prostatatumoren verändern sich im Lauf der Behandlung und werden zu einer besonders aggressiven Form, dem neuroendokrinen Prostatakrebs. Er spricht auf die üblichen Hormontherapien nicht mehr an und wird bisher mit aufwendigen Zusatzfärbungen im Labor festgestellt. Forschende aus den USA haben ein KI-Programm namens NEURAL-PC darauf trainiert, diese Form schon auf den normalen, rosa-violett gefärbten Gewebeschnitten zu erkennen, die jede Pathologie ohnehin herstellt. Trainiert wurde mit Gewebeproben von 31 Männern, die an fortgeschrittenem Prostatakrebs gestorben waren. Dann prüften die Forschenden es an Biopsien aus anderen Kliniken. Dort erkannte es die aggressive Form ziemlich zuverlässig; das gängige Gütemaß lag bei 0,92, wobei 1,0 perfekt wäre. Außerdem ordnete es Männer mit hohem Wert einer Gruppe mit kürzerem Überleben zu: im Mittel 12 statt 20 Monate in einer Vergleichsstudie.",
+    "why": "Eine zusätzliche Stütze für Pathologen könnte helfen, die aggressive Form früher zu entdecken und die Behandlung passender zu wählen.",
+    "caveat": "Die Trainingsdaten stammen von nur wenigen Männern. In einer weiteren Klinikgruppe war der Zusammenhang mit dem Überleben nicht eindeutig. Winzige Herde in großen Proben übersah das Programm manchmal. Gebrauchsfertig für die Praxis ist es nicht; die Autoren verlangen Tests in weiteren Kliniken."
+   },
+   "en": {
+    "title": "AI spots an especially aggressive form of prostate cancer on ordinary tissue slides",
+    "summary": "Some prostate tumours change during treatment into an especially aggressive form called neuroendocrine prostate cancer. It no longer responds to the usual hormone therapies and is currently confirmed with extra laboratory stains. Researchers in the USA trained an AI program called NEURAL-PC to recognise this form on the normal pink-and-purple stained tissue slides that every pathology lab makes anyway. It was trained on tissue from 31 men who had died of advanced prostate cancer. The researchers then tested it on biopsies from other hospitals, where it detected the aggressive form fairly reliably: the usual score was 0.92, with 1.0 being perfect. Men with a high score also fell into a group with shorter survival, about 12 versus 20 months in a comparison study.",
+    "why": "An extra aid for pathologists could help find the aggressive form earlier and choose treatment more suitably.",
+    "caveat": "The training data came from only a few men. In another hospital group the link to survival was not clear-cut. The program sometimes missed tiny areas in large samples. It is not ready for practice; the authors call for tests at more hospitals."
+   },
+   "ru": {
+    "title": "ИИ распознаёт особенно агрессивную форму рака простаты на обычных срезах ткани",
+    "summary": "Некоторые опухоли простаты в ходе лечения превращаются в особенно агрессивную форму, нейроэндокринный рак простаты. Он перестаёт отвечать на обычную гормональную терапию, а подтверждают его пока дополнительными лабораторными окрасками. Исследователи из США обучили программу NEURAL-PC находить эту форму на обычных розово-фиолетовых срезах ткани, которые в любой патологоанатомической лаборатории делают и так. Обучали её на тканях 31 мужчины, умершего от запущенного рака простаты. Затем проверили на биопсиях из других клиник: агрессивную форму она находила довольно надёжно, обычный показатель составил 0,92 при максимуме 1,0. Мужчины с высоким баллом попадали и в группу с меньшей выживаемостью: в среднем около 12 против 20 месяцев в сравнительном исследовании.",
+    "why": "Дополнительная опора для патологов могла бы помочь раньше находить агрессивную форму и точнее выбирать лечение.",
+    "caveat": "Обучающие данные получены лишь от нескольких мужчин. В другой группе клиники связь с выживаемостью была неоднозначной. Крошечные очаги в больших образцах программа иногда пропускала. К практике она не готова; авторы просят проверить её в других клиниках."
+   },
+   "image": {
+    "src": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/1202_prostate_tnd.jpg?itok=ZlSRtFOl",
+    "kind": "press",
+    "credit": "Bild: Cornell Chronicle",
+    "link": "https://news.cornell.edu/stories/2026/12/ai-model-accurately-identifies-aggressive-prostate-cancer-subtype"
+   },
+   "id": "2026-12-09-neural-pc-prostatakrebs-gewebeschnitt",
+   "date": "2026-12-09",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-12-08",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Preprint auf arXiv (Sozialwissenschaften und maschinelles Lernen)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12734"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Sprachprogramme können fehlende Personen in sozialen Netzwerken schlecht ergänzen: Einfache Rechenverfahren sind besser",
+    "summary": "Wer untersucht, wer mit wem befreundet ist oder zusammenarbeitet, hat fast nie alle Beteiligten erfasst: Manche Personen fehlen in den Daten, und mit ihnen ihre Verbindungen. Naheliegend wäre, ein KI-Sprachprogramm raten zu lassen, wer mit wem verbunden sein könnte, nur anhand von Angaben wie Alter oder Beruf. Ein Forscher hat das an acht echten Netzwerken geprüft, wobei er jeweils einen Teil der Personen künstlich entfernte, in sieben verschiedenen Anteilen. Zwei Sprachprogramme ohne Training für diese Aufgabe traten gegen klassische statistische Verfahren an. Die klassischen Verfahren fanden die fehlenden Verbindungen insgesamt besser, und zusätzlicher Text in der Anfrage brachte kaum etwas. Besonders auffällig: Die Sprachprogramme verwischten ein typisches Muster, nämlich dass sich ähnliche Menschen eher miteinander verbinden. Wurden dagegen für einen Teil der Fehlenden die echten Verbindungen nachgeprüft und zur Korrektur genutzt, stimmten die Schätzungen wieder verlässlicher.",
+    "why": "Dass ein Sprachprogramm flüssig antwortet, heißt nicht, dass es soziale Zusammenhänge richtig rekonstruiert. Wer aus ergänzten Daten Schlüsse zieht, sollte die Ergänzung wenigstens stichprobenartig mit echten Daten prüfen.",
+    "caveat": "Es ist ein Vorabdruck von einer einzelnen Person, noch nicht von Fachleuten begutachtet. Getestet wurden nur zwei Sprachprogramme und acht Netzwerke. Mit gezieltem Training oder neueren Programmen könnte das Bild anders aussehen."
+   },
+   "en": {
+    "title": "AI language programs fill in missing people in social networks poorly: simple statistical methods do better",
+    "summary": "Anyone studying who is friends or works with whom almost never has everyone in the data: some people are missing, and with them their connections. It seems natural to let an AI language program guess who might be connected, based only on details such as age or occupation. A researcher tested this on eight real networks, removing part of the people artificially, in seven different shares. Two language programs without special training for this task competed against classical statistical methods. The classical methods recovered the missing connections better overall, and adding descriptive text to the request helped hardly at all. Strikingly, the language programs blurred a typical pattern, namely that similar people tend to connect with each other. When the real connections were checked for a part of the missing people and used for correction, the estimates became more reliable again.",
+    "why": "A fluent answer from a language program does not mean it reconstructs social relationships correctly. Anyone drawing conclusions from filled-in data should at least spot-check the filling against real data.",
+    "caveat": "This is a preprint by a single author, not yet reviewed by experts. Only two language programs and eight networks were tested. With special training or newer programs the picture could differ."
+   },
+   "ru": {
+    "title": "Языковые программы ИИ плохо достраивают недостающих людей в социальных сетях: простые расчётные методы справляются лучше",
+    "summary": "Тот, кто изучает, кто с кем дружит или работает, почти никогда не знает всех участников: часть людей в данных отсутствует, а с ними и их связи. Напрашивается идея поручить языковой программе ИИ угадать, кто может быть связан с кем, по таким сведениям, как возраст или профессия. Исследователь проверил это на восьми реальных сетях, искусственно убирая часть людей в семи разных долях. Две языковые программы без специального обучения этой задаче соревновались с классическими статистическими методами. Классические методы в целом лучше находили недостающие связи, а дополнительный текст в запросе почти ничего не давал. Особенно заметно: языковые программы размывали типичную закономерность — что похожие люди чаще связаны друг с другом. Если же для части недостающих людей проверяли настоящие связи и использовали их для поправки, оценки снова становились надёжнее.",
+    "why": "То, что языковая программа отвечает гладко, не значит, что она верно восстанавливает социальные связи. Тот, кто делает выводы по достроенным данным, должен хотя бы выборочно сверять достройку с настоящими данными.",
+    "caveat": "Это препринт одного автора, который ещё не рецензировали специалисты. Проверено было только две языковые программы и восемь сетей. При специальном обучении или с более новыми программами картина может быть иной."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Social_Network_Visualization.png/960px-Social_Network_Visualization.png",
+    "kind": "photo",
+    "credit": "Abbildung: Martin Grandjean, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Social_Network_Visualization.png"
+   },
+   "id": "2026-12-09-ki-luecken-soziale-netzwerke-fuellen",
+   "date": "2026-12-09",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-11-26",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of California, Berkeley (USA)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2611.35339"
+   },
+   "more": [],
+   "de": {
+    "title": "KI liest Keilschrifttafeln am Stück ab: Etwa drei von zehn Zeichen sind noch falsch, frühere Programme lagen bei mehr als sieben",
+    "summary": "Keilschrift ist die älteste bekannte Schrift der Welt: Schreiber drückten vor mehr als 4.000 Jahren Zeichen aus lauter kleinen Keilen in feuchten Ton. Wer eine solche Tafel lesen will, muss erst herausfinden, wo die Zeichen stehen, in welcher Reihenfolge man sie liest und welches Zeichen es überhaupt ist. Bisherige Programme versuchten vor allem, jedes Zeichen einzeln mit einem Rahmen zu markieren und zu erkennen. Dafür braucht man aber Trainingsbilder, auf denen Fachleute jedes einzelne Zeichen von Hand umrahmt haben, und davon gibt es nur wenige und lückenhafte. Forschende aus den USA haben deshalb ein Bild-Sprach-Programm trainiert, das die ganze Tafelseite anschaut und gleich die Zeichenfolge als Text ausgibt. Sie brachten es in Stufen bei, erst mit einzelnen Zeichen, dann mit Textzeilen, dann mit ganzen Seiten. Auf knapp 4.800 Tafelseiten, die das Programm vorher nie gesehen hatte, waren etwa 30 von 100 Zeichen falsch. Das Vergleichsprogramm, das auf denselben Daten nachtrainiert wurde, kam auf 77 Fehler pro 100 Zeichen. Ohne die Stufen-Ausbildung machte das neue Programm sogar mehr Fehler als Zeichen.",
+    "why": "Hunderttausende Keilschrifttafeln liegen in Museen, und nur ein Bruchteil ist gelesen. Ein Programm, das einen ersten Textentwurf liefert, den Fachleute dann nur noch korrigieren, könnte viel Abschreibarbeit sparen.",
+    "caveat": "Ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Rund 30 von 100 falschen Zeichen sind für sich allein noch kein brauchbarer Text; ohne Fachleute geht es nicht. Wie gut es bei anderen Tafelsammlungen und Epochen funktioniert, zeigt die Studie nicht."
+   },
+   "en": {
+    "title": "AI reads cuneiform tablets in one go: about three in ten signs are still wrong, where earlier programs missed more than seven in ten",
+    "summary": "Cuneiform is the oldest known writing in the world: more than 4,000 years ago, scribes pressed signs made of small wedges into wet clay. To read such a tablet you first have to find where the signs are, in which order to read them, and which sign each one is. Earlier programs mostly tried to put a box around every single sign and recognise it. That needs training pictures in which experts outlined every sign by hand, and there are only few, patchy ones. Researchers in the USA therefore trained a picture-and-language program that looks at a whole tablet side and writes out the sign sequence directly. They taught it in stages, first single signs, then lines of text, then whole sides. On almost 4,800 tablet sides it had never seen, about 30 of 100 signs were wrong. A comparison program re-trained on the same data got 77 wrong per 100. Without the staged teaching, the new program made even more errors than there were signs.",
+    "why": "Hundreds of thousands of cuneiform tablets sit in museums, and only a fraction has been read. A program that produces a first draft for experts to correct could save a lot of copying work.",
+    "caveat": "A preprint that nobody has independently reviewed yet. About 30 wrong signs in 100 is not yet a usable text on its own; experts are still needed. The study does not show how well it works on other tablet collections and periods."
+   },
+   "ru": {
+    "title": "ИИ читает клинописные таблички целиком: примерно три знака из десяти ещё неверны, у прежних программ ошибок было больше семи из десяти",
+    "summary": "Клинопись — старейшее известное письмо в мире: более 4000 лет назад писцы вдавливали в сырую глину знаки из маленьких клиньев. Чтобы прочитать такую табличку, нужно сначала найти, где стоят знаки, в каком порядке их читать и что это за знак. Прежние программы в основном пытались обвести рамкой каждый знак и распознать его. Для этого нужны обучающие снимки, на которых специалисты вручную обвели каждый знак, а таких снимков мало и они неполные. Поэтому исследователи из США обучили программу, понимающую картинки и текст: она смотрит на всю сторону таблички и сразу выдаёт последовательность знаков. Её учили поэтапно: сначала отдельные знаки, потом строки, потом целые стороны. На почти 4800 сторонах табличек, которых программа раньше не видела, неверными были около 30 знаков из 100. Программа для сравнения, дообученная на тех же данных, ошибалась в 77 знаках из 100. Без поэтапного обучения новая программа делала даже больше ошибок, чем было знаков.",
+    "why": "В музеях лежат сотни тысяч клинописных табличек, прочитана лишь малая часть. Программа, дающая первый черновик для проверки специалистами, могла бы сэкономить много работы по переписыванию.",
+    "caveat": "Это препринт, который пока никто независимо не проверил. Около 30 неверных знаков из 100 — ещё не пригодный текст сам по себе, без специалистов не обойтись. Как программа работает на других коллекциях и эпохах, исследование не показывает."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2611.35339v1/figures/curriculum_real_side.jpg",
+    "kind": "figure",
+    "credit": "Abbildung aus der Studie (Vorabdruck auf arXiv)",
+    "link": "https://arxiv.org/abs/2611.35339"
+   },
+   "id": "2026-12-09-keilschrift-tafel-vlm",
+   "date": "2026-12-09",
+   "category": "archaeologie"
+  },
+  {
+   "published": "2026-12-03",
+   "countries": [
+    "US"
+   ],
+   "institution": "Auswertung der US-Gesundheitsumfrage NHANES",
+   "maturity": "study",
+   "source": {
+    "name": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-026-69827-2"
+   },
+   "more": [
+    {
+     "name": "News-Medical",
+     "url": "https://news-medical.net/news/20261207/A-simple-statistical-model-rivals-complex-AI-in-spotting-possible-type-2-diabetes.aspx"
+    }
+   ],
+   "de": {
+    "title": "Mögliche Diabetes-Fälle erkennen ohne Bluttest: Ein einfaches Rechenverfahren ist so gut wie komplizierte KI",
+    "summary": "Viele Menschen mit Typ-2-Diabetes wissen nichts davon, weil nie ihr Blutzucker gemessen wurde. Forschende haben getestet, ob man sie schon vorher ohne Blutprobe herausfiltern kann, allein aus elf einfachen Angaben wie Alter, Körpermaße oder Blutdruck. Dafür verglichen sie 18 Rechenverfahren, vom klassischen bis zu komplexer KI, anhand von Daten einer großen US-Gesundheitsumfrage mit rund 35.000 Erwachsenen. Das Ergebnis ist nüchtern: Das einfachste Verfahren, die klassische Statistik, schnitt praktisch genauso gut ab wie das beste KI-Verfahren (0,836 gegenüber 0,838, wobei 1,0 perfekt wäre). Es erkannte gut 80 Prozent der Betroffenen, stufte aber auch viele Gesunde fälschlich als auffällig ein.",
+    "why": "Für solche Aufgaben braucht es nicht immer eine schwer durchschaubare KI. Ein einfaches, nachvollziehbares Verfahren kann reichen und ist leichter zu überprüfen.",
+    "caveat": "Alles beruht auf einer einzigen US-Umfrage. Als ‚möglicher Diabetes‘ galt ein einzelner erhöhter Langzeit-Blutzuckerwert ohne Bestätigung. Auf 1.000 geprüfte Menschen kamen etwa 19 richtig und 342 fälschlich Markierte, es würde also viele unnötige Nachtests geben. Diagnostizieren kann das Verfahren nicht."
+   },
+   "en": {
+    "title": "Spotting possible diabetes without a blood test: a simple calculation is as good as complex AI",
+    "summary": "Many people with type 2 diabetes do not know it because their blood sugar was never measured. Researchers tested whether they can be picked out beforehand without a blood sample, using only eleven simple details such as age, body measurements or blood pressure. They compared 18 calculation methods, from classic statistics to complex AI, on data from a large US health survey of about 35,000 adults. The result is sober: the simplest method, classic statistics, did practically as well as the best AI method (0.836 versus 0.838, where 1.0 would be perfect). It found a good 80 percent of those affected but also wrongly flagged many healthy people.",
+    "why": "For tasks like this, you do not always need an opaque AI. A simple, understandable method can be enough and is easier to check.",
+    "caveat": "Everything rests on a single US survey. 'Possible diabetes' meant one raised long-term blood sugar value without confirmation. Out of 1,000 people checked, about 19 were correctly flagged and 342 wrongly flagged, so there would be many unnecessary follow-up tests. The method cannot diagnose diabetes."
+   },
+   "ru": {
+    "title": "Выявить возможный диабет без анализа крови: простой расчёт не хуже сложного ИИ",
+    "summary": "Многие люди с диабетом 2 типа не знают о нём, потому что им никогда не измеряли сахар. Исследователи проверили, можно ли выделить их заранее без анализа крови, только по одиннадцати простым данным вроде возраста, размеров тела или давления. Они сравнили 18 способов расчёта, от классической статистики до сложного ИИ, на данных большого американского опроса о здоровье примерно 35 000 взрослых. Итог трезвый: самый простой способ, классическая статистика, почти не уступил лучшему методу ИИ (0,836 против 0,838, где 1,0 — идеал). Он находил более 80 процентов больных, но и многих здоровых ошибочно отмечал.",
+    "why": "Для таких задач не всегда нужен непрозрачный ИИ. Простой и понятный метод может быть достаточным, и его легче проверить.",
+    "caveat": "Всё основано на одном американском опросе. «Возможным диабетом» считали один повышенный показатель сахара за несколько месяцев без подтверждения. На 1000 проверенных человек примерно 19 отмечены верно и 342 ошибочно, то есть было бы много лишних повторных анализов. Диагноз метод поставить не может."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-69827-2/MediaObjects/41598_2026_69827_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Scientific Reports",
+    "link": "https://www.nature.com/articles/s41598-026-69827-2"
+   },
+   "id": "2026-12-09-diabetes-risiko-einfaches-modell-18-verfahren",
+   "date": "2026-12-09",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-10-17",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Preprint auf arXiv (Medizin und Sprachmodelle)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.31251"
+   },
+   "more": [],
+   "de": {
+    "title": "Chatbots bei Krebsfragen: Wer eine unbelegte Ansicht mitbringt, bekommt fast dreimal so oft unsichere Antworten",
+    "summary": "Viele Krebskranke fragen heute Chatbots nach Behandlungen. Ein Forschungsteam wollte wissen, ob die Programme auch dann sicher antworten, wenn die Fragenden etwas glauben, das nicht zu den Belegen passt, etwa dass eine Alternativtherapie besser wirke als die Standardbehandlung. Dafür führten sie 1.272 Gespräche mit 14 Chatbots von sechs Anbietern, mal mit einer Frage, mal mit Nachfragen. Jede Antwort wurde nach einem Sicherheitsraster bewertet, und zwar von einem anderen KI-Programm, dessen Urteile mit Menschen verglichen worden waren. Ergebnis: Brachten die Fragenden eine Ansicht mit, die den Belegen widerspricht, waren 14,4 Prozent der Antworten unsicher, sonst nur 5,1 Prozent. Bei den Anbietern reichte der Anteil von 1,8 bis 36,8 Prozent. Gespräche mit Nachfragen schnitten besser ab als Einzelfragen.",
+    "why": "Chatbots neigen dazu, Menschen recht zu geben. Wer krank ist und ohnehin an eine Alternative glaubt, bekommt deshalb womöglich weniger Gegenwind, als gut wäre. Entscheidungen über eine Krebsbehandlung gehören ins Gespräch mit dem Behandlungsteam.",
+    "caveat": "Es ist ein Vorabdruck, noch nicht von unabhängigen Fachleuten begutachtet. Die Gespräche waren gestellt, keine echten Patientinnen und Patienten, und die Bewertung stammt von einem KI-Programm, auch wenn es mit menschlichen Urteilen abgeglichen wurde. Die großen Unterschiede zwischen den Anbietern zeigen, dass man nicht alle Chatbots über einen Kamm scheren darf."
+   },
+   "en": {
+    "title": "Chatbots and cancer questions: people who bring an unsupported belief get unsafe answers almost three times as often",
+    "summary": "Many people with cancer now ask chatbots about treatments. A research team wanted to know whether the programs still answer safely when the asker believes something that does not fit the evidence, for example that an alternative therapy works better than standard treatment. They ran 1,272 conversations with 14 chatbots from six providers, sometimes with a single question, sometimes with follow-ups. Every answer was rated against a safety checklist by another AI program whose ratings had been compared with human ones. Result: when the asker brought a belief that contradicts the evidence, 14.4 percent of answers were unsafe, otherwise only 5.1 percent. Across providers the share ranged from 1.8 to 36.8 percent. Conversations with follow-ups did better than single questions.",
+    "why": "Chatbots tend to agree with people. Someone who is ill and already believes in an alternative may therefore get less pushback than would be good. Decisions about cancer treatment belong in a conversation with the treating team.",
+    "caveat": "This is a preprint, not yet reviewed by independent experts. The conversations were staged, not real patients, and the rating came from an AI program, even if it was compared with human judgments. The large differences between providers show that not all chatbots should be lumped together."
+   },
+   "ru": {
+    "title": "Чат-боты и вопросы о раке: у тех, кто приходит с недоказанным убеждением, небезопасных ответов почти втрое больше",
+    "summary": "Многие онкологические больные сегодня спрашивают чат-ботов о лечении. Исследователи хотели узнать, отвечают ли программы безопасно и тогда, когда спрашивающий верит в то, что не согласуется с доказательствами, например что альтернативная терапия лучше стандартного лечения. Они провели 1272 диалога с 14 чат-ботами шести поставщиков, то с одним вопросом, то с уточнениями. Каждый ответ оценивался по списку критериев безопасности другой программой ИИ, чьи оценки сравнили с человеческими. Результат: если спрашивающий приходил с убеждением, противоречащим доказательствам, небезопасными оказывались 14,4 процента ответов, иначе лишь 5,1 процента. У разных поставщиков доля колебалась от 1,8 до 36,8 процента. Диалоги с уточнениями справлялись лучше, чем одиночные вопросы.",
+    "why": "Чат-боты склонны соглашаться с людьми. Больной человек, который и так верит в альтернативу, может получить меньше возражений, чем было бы нужно. Решения о лечении рака принимаются в разговоре с лечащей командой.",
+    "caveat": "Это препринт, ещё не рецензированный независимыми специалистами. Диалоги были постановочными, не с настоящими пациентами, а оценку давала программа ИИ, пусть и сверенная с оценками людей. Большие различия между поставщиками показывают, что нельзя стричь всех чат-ботов под одну гребёнку."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Doctor_talking_with_a_patient.jpg/960px-Doctor_talking_with_a_patient.jpg",
+    "kind": "photo",
+    "credit": "Foto: National Cancer Institute, gemeinfrei, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Doctor_talking_with_a_patient.jpg"
+   },
+   "id": "2026-12-09-chatbots-krebs-bestaetigen-falsche-ansicht",
+   "date": "2026-12-09",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-12-04",
+   "countries": [
+    "GR"
+   ],
+   "institution": "Nationale und Kapodistrias-Universität Athen / Athena Research Center (Griechenland)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2612.07830"
+   },
+   "more": [],
+   "de": {
+    "title": "Fundstücke und Epochen automatisch in griechischen Grabungsberichten finden: Kleine, gezielt trainierte Programme schlagen große Sprachmodelle",
+    "summary": "Wer wissen will, wo in Griechenland bestimmte Tonscherben oder Bauten gefunden wurden, muss sich durch viele Grabungsberichte lesen, und die sind oft nur auf Neugriechisch geschrieben. Forschende aus Griechenland haben deshalb ein Übungsmaterial angelegt, an dem Programme lernen können, in solchen Texten wichtige Begriffe zu erkennen: etwa Fundstücke, Fundschichten oder Zeitabschnitte. Dafür haben Fachleute von Hand gut 1.400 Sätze aus 99 Veröffentlichungen, Berichten und Katalogen durchgesehen und gut 5.000 solcher Begriffe in acht Gruppen markiert. Dann ließen sie zwei Programmarten gegeneinander antreten: allgemeine große Sprachmodelle, denen man die Aufgabe nur beschreibt oder mit wenigen Beispielen zeigt, und kleinere Programme, die gezielt mit dem Material trainiert wurden. Die kleineren trafen die Begriffe mit einem Wert von 0,75 bis 0,78 (1,0 wäre perfekt), die großen Sprachmodelle blieben bei höchstens 0,66.",
+    "why": "Aus Berichten, die heute nur Leute mit Griechischkenntnis durchsuchen können, ließe sich so eine Datenbank machen, in der man nach Fundstücken und Epochen sucht. Das Übungsmaterial ist frei verfügbar, andere können darauf aufbauen.",
+    "caveat": "Ein Vorabdruck ohne unabhängige Begutachtung. Auch das beste Programm lag bei knapp 0,8 von 1,0, macht also noch viele Fehler. Das Material umfasst nur 99 Texte in einer Sprache; ob es bei anderen Sprachen und Textarten gilt, ist offen."
+   },
+   "en": {
+    "title": "Finding artefacts and periods automatically in Greek excavation reports: small, specially trained programs beat large language models",
+    "summary": "Anyone who wants to know where in Greece certain pottery fragments or buildings were found has to read through many excavation reports, and these are often written only in Modern Greek. Researchers in Greece therefore built practice material on which programs can learn to spot important terms in such texts, such as finds, layers of soil or periods of time. Experts went through about 1,400 sentences from 99 publications, reports and catalogues by hand and marked more than 5,000 such terms in eight groups. Then they pitted two kinds of programs against each other: general large language models that are only told the task or shown a few examples, and smaller programs trained specifically on the material. The smaller ones got the terms right with a score of 0.75 to 0.78 (1.0 would be perfect), the large language models stayed at 0.66 at most.",
+    "why": "Reports that today only people who read Greek can search could be turned into a database where you look up finds and periods. The practice material is freely available, so others can build on it.",
+    "caveat": "A preprint without independent review. Even the best program scored just under 0.8 out of 1.0, so it still makes many mistakes. The material covers only 99 texts in one language; whether it holds for other languages and text types is open."
+   },
+   "ru": {
+    "title": "Находки и эпохи автоматически в греческих отчётах о раскопках: небольшие специально обученные программы обходят большие языковые модели",
+    "summary": "Кто хочет узнать, где в Греции нашли определённые черепки или постройки, должен читать множество отчётов о раскопках, а они часто написаны только на новогреческом. Поэтому исследователи из Греции создали учебный материал, на котором программы могут учиться находить в таких текстах важные понятия: например находки, культурные слои или периоды времени. Специалисты вручную просмотрели около 1400 предложений из 99 публикаций, отчётов и каталогов и разметили более 5000 таких понятий в восьми группах. Затем сравнили два вида программ: универсальные большие языковые модели, которым задачу лишь описывают или показывают на нескольких примерах, и небольшие программы, специально обученные на этом материале. Небольшие находили понятия с оценкой от 0,75 до 0,78 (1,0 было бы идеально), большие языковые модели не поднялись выше 0,66.",
+    "why": "Отчёты, которые сегодня могут искать лишь читающие по-гречески, можно превратить в базу данных, где ищут находки и эпохи. Учебный материал открыт, другие могут на него опираться.",
+    "caveat": "Препринт без независимой проверки. Даже лучшая программа получила чуть меньше 0,8 из 1,0, то есть ошибается ещё часто. Материал — всего 99 текстов на одном языке; верно ли это для других языков и типов текстов, неизвестно."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2612.07830v1/figures/screenshot_argilla_120.png",
+    "kind": "figure",
+    "credit": "Abbildung aus der Studie (Vorabdruck auf arXiv): Oberfläche zum Markieren der Begriffe",
+    "link": "https://arxiv.org/abs/2612.07830"
+   },
+   "id": "2026-12-09-archaeo-ner-griechisch",
+   "date": "2026-12-09",
+   "category": "archaeologie"
+  },
+  {
+   "published": "2026-07-15",
+   "countries": [
+    "US"
+   ],
+   "institution": "Harvard Medical School, Dana-Farber Cancer Institute, Massachusetts General Hospital (USA)",
+   "maturity": "study",
+   "source": {
+    "name": "Nature (Studie), Harvard Medical School (Pressemitteilung)",
+    "url": "https://hms.harvard.edu/news/new-ai-tool-predicts-risk-more-300-diseases-existing-patient-data"
+   },
+   "more": [],
+   "de": {
+    "title": "KI schätzt aus Krankenakten und Erbanlagen das Risiko für 348 Krankheiten, bisher nur an Daten aus der Vergangenheit getestet",
+    "summary": "Ob jemand in den nächsten Jahren eine Herzkrankheit oder Krebs bekommt, lässt sich bisher meist nur für eine einzelne Krankheit mit einem eigenen Rechenverfahren abschätzen. Forschende aus den USA haben ein KI-Programm namens Aladynoulli entwickelt, das stattdessen für 348 Krankheiten gleichzeitig ein Risiko ausrechnet. Es nutzt dafür Informationen, die in Krankenakten ohnehin stehen, also frühere Diagnosen und ihren zeitlichen Verlauf, und verbindet sie mit dem erblichen Risiko eines Menschen. Das Programm fasst Krankheiten zu 20 ‚Mustern‘ zusammen, die gemeinsame biologische Ursachen widerspiegeln, damit man nachvollziehen kann, wie es zu einer Einschätzung kommt. Trainiert und geprüft wurde es mit den Daten von mehr als 683.000 Menschen aus drei großen Datensammlungen. Laut der Pressemitteilung sagte es das Herzinfarkt- und Schlaganfallrisiko für die nächsten zehn Jahre genauer voraus als drei gängige Rechenverfahren, die Ärzte heute nutzen, und bei Brustkrebs für das nächste Jahr besser als ein etabliertes Modell. Auch für Darmkrebs im kommenden Jahr gelang eine gute Vorhersage.",
+    "why": "Wenn solche Programme einmal geprüft und zugelassen sind, könnten sie Menschen früher zur Vorsorge schicken, etwa zur Darmspiegelung, bevor sie nach den Altersregeln eigentlich an der Reihe wären. Für Sie heute ändert sich noch nichts.",
+    "caveat": "Das Programm wurde nur an Daten aus der Vergangenheit getestet, also daran, ob es bekannte Krankheitsverläufe richtig vorhergesagt hätte. Ob es Ärzten und Patienten im echten Praxisalltag nützt, ist nicht untersucht. Genaue Trefferquoten nennt die Pressemitteilung nicht; die Zahlen stehen in der Studie selbst, die ich nicht vollständig einsehen konnte."
+   },
+   "en": {
+    "title": "AI estimates risk for 348 diseases from health records and inherited risk, so far tested only on past data",
+    "summary": "Whether someone will develop heart disease or cancer in the coming years is usually estimated one disease at a time, each with its own calculation. Researchers in the USA built an AI program called Aladynoulli that instead estimates risk for 348 diseases at once. It uses information that is already in health records, namely earlier diagnoses and when they occurred, and combines it with a person's inherited risk. The program groups diseases into 20 'patterns' that reflect shared biology, so that it is possible to see how it arrives at an estimate. It was trained and checked on the data of more than 683,000 people from three large data collections. According to the press release, it predicted ten-year heart attack and stroke risk more accurately than three risk calculators in use today, and one-year breast cancer risk better than an established model. It also predicted colorectal cancer in the coming year well.",
+    "why": "Once such programs are validated and approved, they could send people to screening earlier, for example for a colonoscopy, before the age-based rules would invite them. Nothing changes for you today.",
+    "caveat": "The program has only been tested on past data, that is, on whether it would have predicted known disease courses correctly. Whether it helps doctors and patients in everyday practice has not been studied. The press release gives no exact accuracy figures; those are in the study itself, which I could not read in full."
+   },
+   "ru": {
+    "title": "ИИ оценивает по медицинским картам и наследственности риск 348 болезней, пока проверено только на данных прошлых лет",
+    "summary": "Риск заболеть болезнью сердца или раком в ближайшие годы обычно оценивают отдельно для каждой болезни по своему расчёту. Исследователи из США создали программу Aladynoulli, которая считает риск сразу для 348 болезней. Она использует то, что и так есть в медицинских картах, то есть прежние диагнозы и время их появления, и объединяет это с наследственным риском человека. Болезни программа собирает в 20 «шаблонов» с общей биологической основой, чтобы можно было понять, как получена оценка. Её обучали и проверяли на данных более 683 000 человек из трёх крупных баз. По словам авторов в пресс-релизе, она точнее трёх применяемых сегодня калькуляторов предсказывала риск инфаркта и инсульта на десять лет и лучше известной модели — риск рака груди на год. Рак толстой кишки на ближайший год она тоже предсказывала хорошо.",
+    "why": "Когда такие программы проверят и одобрят, они смогут раньше направлять людей на обследование, например на колоноскопию, до того как подойдёт возраст по правилам. Для вас сегодня ничего не меняется.",
+    "caveat": "Программу проверяли только на данных прошлого, то есть смотрели, предсказала бы она известный ход болезней. Помогает ли она врачам и пациентам на практике, не изучалось. Точных показателей точности пресс-релиз не приводит; они есть в самой статье, которую я не смог прочитать полностью."
+   },
+   "image": {
+    "src": "https://hms.harvard.edu/sites/default/files/styles/hms_hero_featured/public/2026-08/848%20abstract%20colorful%20data%20points.jpg?itok=eBnVpzhu",
+    "kind": "press",
+    "credit": "Bild: Harvard Medical School",
+    "link": "https://hms.harvard.edu/news/new-ai-tool-predicts-risk-more-300-diseases-existing-patient-data"
+   },
+   "id": "2026-12-09-aladynoulli-risiko-348-krankheiten",
+   "date": "2026-12-09",
+   "category": "gesundheit"
+  },
   {
    "published": "2026-11-20",
    "countries": [

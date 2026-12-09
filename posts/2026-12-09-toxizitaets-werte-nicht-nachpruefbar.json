@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-08",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Preprint auf arXiv (Messung von Sprachmodell-Sicherheit)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2612.13623"
+ },
+ "more": [],
+ "de": {
+  "title": "Kaum nachprüfbar: Nur etwa jede neunte Messung der „Giftigkeit“ von KI-Texten nennt das benutzte Messprogramm genau genug",
+  "summary": "Wenn Forschende prüfen wollen, ob ein KI-Sprachprogramm beleidigende oder hasserfüllte Texte erzeugt, lassen sie die Texte meist von einem anderen Programm bewerten, das jedem Text eine Art Giftigkeits-Note gibt. Ein Forschungsteam wollte wissen, ob man solche veröffentlichten Noten später überhaupt noch nachprüfen kann. Dazu haben die Forschenden 8.215 Fachartikel durchgesehen, in denen solche Messprogramme zusammen mehr als 21.000 Mal benutzt wurden. Nur bei etwa 11 von 100 dieser Einsätze stand so genau, welches Programm in welcher Version benutzt wurde, dass man es wiederfinden könnte; nur bei knapp 7 von 100 stand zusätzlich dabei, wie es eingestellt war. Außerdem haben sie Texte aus 52 Datensätzen erneut bewerten lassen und festgestellt, dass ein weit verbreitetes Programm seine Noten über die Zeit verändert, ohne dass jemand eine neue Versionsnummer nennt: Für deutsche Texte sanken die Werte seit 2024 im Schnitt um 0,32 auf einer Skala, die bei null beginnt und bei eins endet. Eine Umfrage unter 177 Autorinnen und Autoren ergab, dass nur etwa 37 Prozent ihre eigenen Messungen noch wiederholen könnten.",
+  "why": "Wenn du liest, ein KI-Programm sei „weniger giftig“ als ein anderes, steckt dahinter oft ein Messprogramm, das sich verändert oder bald gar nicht mehr existiert. Solche Vergleiche sind weniger fest, als sie klingen.",
+  "caveat": "Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Die Auswertung zeigt, dass Angaben fehlen, nicht, dass die Ergebnisse der einzelnen Studien falsch wären. Die Umfrage ist freiwillig beantwortet worden und muss nicht für alle Forschenden gelten."
+ },
+ "en": {
+  "title": "Hard to check later: only about one in nine toxicity measurements of AI text names the scoring tool precisely enough",
+  "summary": "When researchers want to know whether an AI language program produces insulting or hateful text, they usually let another program rate each text with a kind of toxicity score. A research team asked whether such published scores can still be checked later at all. They went through 8,215 research papers in which these scoring programs were used more than 21,000 times. Only about 11 out of 100 of these uses stated the program and its version precisely enough to find it again, and only about 7 out of 100 also said how it was set up. The team also had texts from 52 datasets scored again and found that a widely used program changes its scores over time without any new version number: for German texts, the scores fell by 0.32 on average since 2024, on a scale from zero to one. A survey of 177 authors showed that only about 37 percent could still repeat their own measurements.",
+  "why": "When you read that one AI program is “less toxic” than another, there is often a scoring tool behind it that changes over time or will soon no longer exist. Such comparisons are less solid than they sound.",
+  "caveat": "This is a preprint that independent experts have not yet reviewed. It shows that information is missing, not that the individual studies are wrong. The survey was voluntary and may not represent all researchers."
+ },
+ "ru": {
+  "title": "Почти не проверить: лишь примерно каждое девятое измерение «токсичности» текстов ИИ достаточно точно называет использованную программу",
+  "summary": "Когда исследователи хотят узнать, создаёт ли языковая программа ИИ оскорбительные или полные ненависти тексты, они обычно поручают другой программе оценить каждый текст «баллом токсичности». Команда учёных спросила, можно ли вообще потом проверить такие опубликованные оценки. Они просмотрели 8215 научных статей, где такие программы использовались более 21 000 раз. Лишь примерно в 11 случаях из 100 было указано, какая именно программа и какой версии применялась, так что её можно найти снова, и лишь примерно в 7 из 100 ещё и как она была настроена. Кроме того, они заново оценили тексты из 52 наборов данных и обнаружили, что широко используемая программа со временем меняет свои оценки без нового номера версии: для немецких текстов значения с 2024 года в среднем упали на 0,32 по шкале от нуля до единицы. Опрос 177 авторов показал, что лишь около 37 процентов могут сегодня повторить свои собственные измерения.",
+  "why": "Если вы читаете, что одна программа ИИ «менее токсична», чем другая, за этим часто стоит измерительная программа, которая меняется со временем или скоро перестанет существовать. Такие сравнения менее прочны, чем звучат.",
+  "caveat": "Это препринт, который независимые специалисты ещё не рецензировали. Он показывает, что сведений не хватает, а не то, что отдельные исследования ошибочны. Опрос был добровольным и может не отражать всех исследователей."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Backlit_keyboard.jpg/960px-Backlit_keyboard.jpg",
+  "kind": "photo",
+  "credit": "Foto: Colin, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg"
+ },
+ "id": "2026-12-09-toxizitaets-werte-nicht-nachpruefbar",
+ "date": "2026-12-09",
+ "category": "grenzen"
+}

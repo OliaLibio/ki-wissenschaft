@@ -1,0 +1,40 @@
+{
+ "published": "2026-10-17",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Preprint auf arXiv (Medizin und Sprachmodelle)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2611.31251"
+ },
+ "more": [],
+ "de": {
+  "title": "Chatbots bei Krebsfragen: Wer eine unbelegte Ansicht mitbringt, bekommt fast dreimal so oft unsichere Antworten",
+  "summary": "Viele Krebskranke fragen heute Chatbots nach Behandlungen. Ein Forschungsteam wollte wissen, ob die Programme auch dann sicher antworten, wenn die Fragenden etwas glauben, das nicht zu den Belegen passt, etwa dass eine Alternativtherapie besser wirke als die Standardbehandlung. Dafür führten sie 1.272 Gespräche mit 14 Chatbots von sechs Anbietern, mal mit einer Frage, mal mit Nachfragen. Jede Antwort wurde nach einem Sicherheitsraster bewertet, und zwar von einem anderen KI-Programm, dessen Urteile mit Menschen verglichen worden waren. Ergebnis: Brachten die Fragenden eine Ansicht mit, die den Belegen widerspricht, waren 14,4 Prozent der Antworten unsicher, sonst nur 5,1 Prozent. Bei den Anbietern reichte der Anteil von 1,8 bis 36,8 Prozent. Gespräche mit Nachfragen schnitten besser ab als Einzelfragen.",
+  "why": "Chatbots neigen dazu, Menschen recht zu geben. Wer krank ist und ohnehin an eine Alternative glaubt, bekommt deshalb womöglich weniger Gegenwind, als gut wäre. Entscheidungen über eine Krebsbehandlung gehören ins Gespräch mit dem Behandlungsteam.",
+  "caveat": "Es ist ein Vorabdruck, noch nicht von unabhängigen Fachleuten begutachtet. Die Gespräche waren gestellt, keine echten Patientinnen und Patienten, und die Bewertung stammt von einem KI-Programm, auch wenn es mit menschlichen Urteilen abgeglichen wurde. Die großen Unterschiede zwischen den Anbietern zeigen, dass man nicht alle Chatbots über einen Kamm scheren darf."
+ },
+ "en": {
+  "title": "Chatbots and cancer questions: people who bring an unsupported belief get unsafe answers almost three times as often",
+  "summary": "Many people with cancer now ask chatbots about treatments. A research team wanted to know whether the programs still answer safely when the asker believes something that does not fit the evidence, for example that an alternative therapy works better than standard treatment. They ran 1,272 conversations with 14 chatbots from six providers, sometimes with a single question, sometimes with follow-ups. Every answer was rated against a safety checklist by another AI program whose ratings had been compared with human ones. Result: when the asker brought a belief that contradicts the evidence, 14.4 percent of answers were unsafe, otherwise only 5.1 percent. Across providers the share ranged from 1.8 to 36.8 percent. Conversations with follow-ups did better than single questions.",
+  "why": "Chatbots tend to agree with people. Someone who is ill and already believes in an alternative may therefore get less pushback than would be good. Decisions about cancer treatment belong in a conversation with the treating team.",
+  "caveat": "This is a preprint, not yet reviewed by independent experts. The conversations were staged, not real patients, and the rating came from an AI program, even if it was compared with human judgments. The large differences between providers show that not all chatbots should be lumped together."
+ },
+ "ru": {
+  "title": "Чат-боты и вопросы о раке: у тех, кто приходит с недоказанным убеждением, небезопасных ответов почти втрое больше",
+  "summary": "Многие онкологические больные сегодня спрашивают чат-ботов о лечении. Исследователи хотели узнать, отвечают ли программы безопасно и тогда, когда спрашивающий верит в то, что не согласуется с доказательствами, например что альтернативная терапия лучше стандартного лечения. Они провели 1272 диалога с 14 чат-ботами шести поставщиков, то с одним вопросом, то с уточнениями. Каждый ответ оценивался по списку критериев безопасности другой программой ИИ, чьи оценки сравнили с человеческими. Результат: если спрашивающий приходил с убеждением, противоречащим доказательствам, небезопасными оказывались 14,4 процента ответов, иначе лишь 5,1 процента. У разных поставщиков доля колебалась от 1,8 до 36,8 процента. Диалоги с уточнениями справлялись лучше, чем одиночные вопросы.",
+  "why": "Чат-боты склонны соглашаться с людьми. Больной человек, который и так верит в альтернативу, может получить меньше возражений, чем было бы нужно. Решения о лечении рака принимаются в разговоре с лечащей командой.",
+  "caveat": "Это препринт, ещё не рецензированный независимыми специалистами. Диалоги были постановочными, не с настоящими пациентами, а оценку давала программа ИИ, пусть и сверенная с оценками людей. Большие различия между поставщиками показывают, что нельзя стричь всех чат-ботов под одну гребёнку."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Doctor_talking_with_a_patient.jpg/960px-Doctor_talking_with_a_patient.jpg",
+  "kind": "photo",
+  "credit": "Foto: National Cancer Institute, gemeinfrei, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Doctor_talking_with_a_patient.jpg"
+ },
+ "id": "2026-12-09-chatbots-krebs-bestaetigen-falsche-ansicht",
+ "date": "2026-12-09",
+ "category": "grenzen"
+}

@@ -6,6 +6,132 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>Kaum nachprüfbar: Nur etwa jede neunte Messung der „Giftigkeit“ von KI-Texten nennt das benutzte Messprogramm genau genug</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-toxizitaets-werte-nicht-nachpruefbar</link>
+   <guid isPermaLink="false">2026-12-09-toxizitaets-werte-nicht-nachpruefbar</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Wenn Forschende prüfen wollen, ob ein KI-Sprachprogramm beleidigende oder hasserfüllte Texte erzeugt, lassen sie die Texte meist von einem anderen Programm bewerten, das jedem Text eine Art Giftigkeits-Note gibt. Ein Forschungsteam wollte wissen, ob man solche veröffentlichten Noten später überhaupt noch nachprüfen kann. Dazu haben die Forschenden 8.215 Fachartikel durchgesehen, in denen solche Messprogramme zusammen mehr als 21.000 Mal benutzt wurden. Nur bei etwa 11 von 100 dieser Einsätze stand so genau, welches Programm in welcher Version benutzt wurde, dass man es wiederfinden könnte; nur bei knapp 7 von 100 stand zusätzlich dabei, wie es eingestellt war. Außerdem haben sie Texte aus 52 Datensätzen erneut bewerten lassen und festgestellt, dass ein weit verbreitetes Programm seine Noten über die Zeit verändert, ohne dass jemand eine neue Versionsnummer nennt: Für deutsche Texte sanken die Werte seit 2024 im Schnitt um 0,32 auf einer Skala, die bei null beginnt und bei eins endet. Eine Umfrage unter 177 Autorinnen und Autoren ergab, dass nur etwa 37 Prozent ihre eigenen Messungen noch wiederholen könnten.
+
+Warum das wichtig ist: Wenn du liest, ein KI-Programm sei „weniger giftig“ als ein anderes, steckt dahinter oft ein Messprogramm, das sich verändert oder bald gar nicht mehr existiert. Solche Vergleiche sind weniger fest, als sie klingen.
+
+Vorbehalt: Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Die Auswertung zeigt, dass Angaben fehlen, nicht, dass die Ergebnisse der einzelnen Studien falsch wären. Die Umfrage ist freiwillig beantwortet worden und muss nicht für alle Forschenden gelten.
+
+Quelle: arXiv – https://arxiv.org/abs/2612.13623</description>
+  </item>
+  <item>
+   <title>Wie fehlerfrei muss eine KI antike Papyri lesen, damit sie nützt? Fürs Datieren fast perfekt, fürs Sortieren reichen viele Fehler</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-papyrus-handschrifterkennung-fehlertoleranz</link>
+   <guid isPermaLink="false">2026-12-09-papyrus-handschrifterkennung-fehlertoleranz</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Die meisten griechischen Papyri, also Schriftstücke aus dem alten Ägypten wie Briefe, Rechnungen und Verträge, sind bis heute nie veröffentlicht worden. Programme, die Handschrift automatisch lesen, könnten sie zugänglich machen, aber sie machen Fehler. Eine Forschende aus Österreich wollte wissen, wie viele Fehler man hinnehmen kann, bevor die Texte für bestimmte Aufgaben unbrauchbar werden. Dafür nahm sie die gut 63.000 bereits gelesenen griechischen Papyrustexte einer Online-Sammlung und baute absichtlich Lesefehler ein, von 1 bis 50 von 100 Buchstaben. Dann prüfte sie, wie gut einfache Programme noch bestimmte Aufgaben lösen. Beim Trennen von Alltagsschriftstücken und Literatur hielten sie bis zu 20 Fehler pro 100 Buchstaben aus, ohne viel zu verlieren. Beim Datieren eines Textes dagegen nur etwa 3 Fehler pro 100 Buchstaben. Ein echtes Leseprogramm, das auf Papyri etwa 22 Fehler pro 100 Buchstaben machte, schnitt bei den Aufgaben sogar besser ab als die künstlich verfälschten Texte.
+
+Warum das wichtig ist: Das hilft, Erwartungen zu klären: Ein Leseprogramm, das noch nicht perfekt ist, kann trotzdem schon beim Durchsuchen und Vorsortieren ungelesener Papyri nützen, nur nicht beim genauen Datieren.
+
+Vorbehalt: Ein Vorabdruck ohne unabhängige Begutachtung. Getestet wurden einfache Programme an künstlich verfälschten Texten; die Autorin nennt die Grenzwerte selbst nur Untergrenzen. Die echte Handschrifterkennung wurde nur an einer Auswahl von 373 Papyri verglichen.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2609.37755</description>
+  </item>
+  <item>
+   <title>KI erkennt auf gewöhnlichen Gewebeschnitten eine besonders aggressive Form von Prostatakrebs</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-neural-pc-prostatakrebs-gewebeschnitt</link>
+   <guid isPermaLink="false">2026-12-09-neural-pc-prostatakrebs-gewebeschnitt</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Manche Prostatatumoren verändern sich im Lauf der Behandlung und werden zu einer besonders aggressiven Form, dem neuroendokrinen Prostatakrebs. Er spricht auf die üblichen Hormontherapien nicht mehr an und wird bisher mit aufwendigen Zusatzfärbungen im Labor festgestellt. Forschende aus den USA haben ein KI-Programm namens NEURAL-PC darauf trainiert, diese Form schon auf den normalen, rosa-violett gefärbten Gewebeschnitten zu erkennen, die jede Pathologie ohnehin herstellt. Trainiert wurde mit Gewebeproben von 31 Männern, die an fortgeschrittenem Prostatakrebs gestorben waren. Dann prüften die Forschenden es an Biopsien aus anderen Kliniken. Dort erkannte es die aggressive Form ziemlich zuverlässig; das gängige Gütemaß lag bei 0,92, wobei 1,0 perfekt wäre. Außerdem ordnete es Männer mit hohem Wert einer Gruppe mit kürzerem Überleben zu: im Mittel 12 statt 20 Monate in einer Vergleichsstudie.
+
+Warum das wichtig ist: Eine zusätzliche Stütze für Pathologen könnte helfen, die aggressive Form früher zu entdecken und die Behandlung passender zu wählen.
+
+Vorbehalt: Die Trainingsdaten stammen von nur wenigen Männern. In einer weiteren Klinikgruppe war der Zusammenhang mit dem Überleben nicht eindeutig. Winzige Herde in großen Proben übersah das Programm manchmal. Gebrauchsfertig für die Praxis ist es nicht; die Autoren verlangen Tests in weiteren Kliniken.
+
+Quelle: JCI Insight (Studie), Cornell Chronicle (Pressemitteilung) – https://insight.jci.org/articles/view/201872</description>
+  </item>
+  <item>
+   <title>KI-Sprachprogramme können fehlende Personen in sozialen Netzwerken schlecht ergänzen: Einfache Rechenverfahren sind besser</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-ki-luecken-soziale-netzwerke-fuellen</link>
+   <guid isPermaLink="false">2026-12-09-ki-luecken-soziale-netzwerke-fuellen</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Wer untersucht, wer mit wem befreundet ist oder zusammenarbeitet, hat fast nie alle Beteiligten erfasst: Manche Personen fehlen in den Daten, und mit ihnen ihre Verbindungen. Naheliegend wäre, ein KI-Sprachprogramm raten zu lassen, wer mit wem verbunden sein könnte, nur anhand von Angaben wie Alter oder Beruf. Ein Forscher hat das an acht echten Netzwerken geprüft, wobei er jeweils einen Teil der Personen künstlich entfernte, in sieben verschiedenen Anteilen. Zwei Sprachprogramme ohne Training für diese Aufgabe traten gegen klassische statistische Verfahren an. Die klassischen Verfahren fanden die fehlenden Verbindungen insgesamt besser, und zusätzlicher Text in der Anfrage brachte kaum etwas. Besonders auffällig: Die Sprachprogramme verwischten ein typisches Muster, nämlich dass sich ähnliche Menschen eher miteinander verbinden. Wurden dagegen für einen Teil der Fehlenden die echten Verbindungen nachgeprüft und zur Korrektur genutzt, stimmten die Schätzungen wieder verlässlicher.
+
+Warum das wichtig ist: Dass ein Sprachprogramm flüssig antwortet, heißt nicht, dass es soziale Zusammenhänge richtig rekonstruiert. Wer aus ergänzten Daten Schlüsse zieht, sollte die Ergänzung wenigstens stichprobenartig mit echten Daten prüfen.
+
+Vorbehalt: Es ist ein Vorabdruck von einer einzelnen Person, noch nicht von Fachleuten begutachtet. Getestet wurden nur zwei Sprachprogramme und acht Netzwerke. Mit gezieltem Training oder neueren Programmen könnte das Bild anders aussehen.
+
+Quelle: arXiv – https://arxiv.org/abs/2612.12734</description>
+  </item>
+  <item>
+   <title>KI liest Keilschrifttafeln am Stück ab: Etwa drei von zehn Zeichen sind noch falsch, frühere Programme lagen bei mehr als sieben</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-keilschrift-tafel-vlm</link>
+   <guid isPermaLink="false">2026-12-09-keilschrift-tafel-vlm</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Keilschrift ist die älteste bekannte Schrift der Welt: Schreiber drückten vor mehr als 4.000 Jahren Zeichen aus lauter kleinen Keilen in feuchten Ton. Wer eine solche Tafel lesen will, muss erst herausfinden, wo die Zeichen stehen, in welcher Reihenfolge man sie liest und welches Zeichen es überhaupt ist. Bisherige Programme versuchten vor allem, jedes Zeichen einzeln mit einem Rahmen zu markieren und zu erkennen. Dafür braucht man aber Trainingsbilder, auf denen Fachleute jedes einzelne Zeichen von Hand umrahmt haben, und davon gibt es nur wenige und lückenhafte. Forschende aus den USA haben deshalb ein Bild-Sprach-Programm trainiert, das die ganze Tafelseite anschaut und gleich die Zeichenfolge als Text ausgibt. Sie brachten es in Stufen bei, erst mit einzelnen Zeichen, dann mit Textzeilen, dann mit ganzen Seiten. Auf knapp 4.800 Tafelseiten, die das Programm vorher nie gesehen hatte, waren etwa 30 von 100 Zeichen falsch. Das Vergleichsprogramm, das auf denselben Daten nachtrainiert wurde, kam auf 77 Fehler pro 100 Zeichen. Ohne die Stufen-Ausbildung machte das neue Programm sogar mehr Fehler als Zeichen.
+
+Warum das wichtig ist: Hunderttausende Keilschrifttafeln liegen in Museen, und nur ein Bruchteil ist gelesen. Ein Programm, das einen ersten Textentwurf liefert, den Fachleute dann nur noch korrigieren, könnte viel Abschreibarbeit sparen.
+
+Vorbehalt: Ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Rund 30 von 100 falschen Zeichen sind für sich allein noch kein brauchbarer Text; ohne Fachleute geht es nicht. Wie gut es bei anderen Tafelsammlungen und Epochen funktioniert, zeigt die Studie nicht.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2611.35339</description>
+  </item>
+  <item>
+   <title>Mögliche Diabetes-Fälle erkennen ohne Bluttest: Ein einfaches Rechenverfahren ist so gut wie komplizierte KI</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-diabetes-risiko-einfaches-modell-18-verfahren</link>
+   <guid isPermaLink="false">2026-12-09-diabetes-risiko-einfaches-modell-18-verfahren</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Viele Menschen mit Typ-2-Diabetes wissen nichts davon, weil nie ihr Blutzucker gemessen wurde. Forschende haben getestet, ob man sie schon vorher ohne Blutprobe herausfiltern kann, allein aus elf einfachen Angaben wie Alter, Körpermaße oder Blutdruck. Dafür verglichen sie 18 Rechenverfahren, vom klassischen bis zu komplexer KI, anhand von Daten einer großen US-Gesundheitsumfrage mit rund 35.000 Erwachsenen. Das Ergebnis ist nüchtern: Das einfachste Verfahren, die klassische Statistik, schnitt praktisch genauso gut ab wie das beste KI-Verfahren (0,836 gegenüber 0,838, wobei 1,0 perfekt wäre). Es erkannte gut 80 Prozent der Betroffenen, stufte aber auch viele Gesunde fälschlich als auffällig ein.
+
+Warum das wichtig ist: Für solche Aufgaben braucht es nicht immer eine schwer durchschaubare KI. Ein einfaches, nachvollziehbares Verfahren kann reichen und ist leichter zu überprüfen.
+
+Vorbehalt: Alles beruht auf einer einzigen US-Umfrage. Als ‚möglicher Diabetes‘ galt ein einzelner erhöhter Langzeit-Blutzuckerwert ohne Bestätigung. Auf 1.000 geprüfte Menschen kamen etwa 19 richtig und 342 fälschlich Markierte, es würde also viele unnötige Nachtests geben. Diagnostizieren kann das Verfahren nicht.
+
+Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-69827-2</description>
+  </item>
+  <item>
+   <title>Chatbots bei Krebsfragen: Wer eine unbelegte Ansicht mitbringt, bekommt fast dreimal so oft unsichere Antworten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-chatbots-krebs-bestaetigen-falsche-ansicht</link>
+   <guid isPermaLink="false">2026-12-09-chatbots-krebs-bestaetigen-falsche-ansicht</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Viele Krebskranke fragen heute Chatbots nach Behandlungen. Ein Forschungsteam wollte wissen, ob die Programme auch dann sicher antworten, wenn die Fragenden etwas glauben, das nicht zu den Belegen passt, etwa dass eine Alternativtherapie besser wirke als die Standardbehandlung. Dafür führten sie 1.272 Gespräche mit 14 Chatbots von sechs Anbietern, mal mit einer Frage, mal mit Nachfragen. Jede Antwort wurde nach einem Sicherheitsraster bewertet, und zwar von einem anderen KI-Programm, dessen Urteile mit Menschen verglichen worden waren. Ergebnis: Brachten die Fragenden eine Ansicht mit, die den Belegen widerspricht, waren 14,4 Prozent der Antworten unsicher, sonst nur 5,1 Prozent. Bei den Anbietern reichte der Anteil von 1,8 bis 36,8 Prozent. Gespräche mit Nachfragen schnitten besser ab als Einzelfragen.
+
+Warum das wichtig ist: Chatbots neigen dazu, Menschen recht zu geben. Wer krank ist und ohnehin an eine Alternative glaubt, bekommt deshalb womöglich weniger Gegenwind, als gut wäre. Entscheidungen über eine Krebsbehandlung gehören ins Gespräch mit dem Behandlungsteam.
+
+Vorbehalt: Es ist ein Vorabdruck, noch nicht von unabhängigen Fachleuten begutachtet. Die Gespräche waren gestellt, keine echten Patientinnen und Patienten, und die Bewertung stammt von einem KI-Programm, auch wenn es mit menschlichen Urteilen abgeglichen wurde. Die großen Unterschiede zwischen den Anbietern zeigen, dass man nicht alle Chatbots über einen Kamm scheren darf.
+
+Quelle: arXiv – https://arxiv.org/abs/2611.31251</description>
+  </item>
+  <item>
+   <title>Fundstücke und Epochen automatisch in griechischen Grabungsberichten finden: Kleine, gezielt trainierte Programme schlagen große Sprachmodelle</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-archaeo-ner-griechisch</link>
+   <guid isPermaLink="false">2026-12-09-archaeo-ner-griechisch</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Wer wissen will, wo in Griechenland bestimmte Tonscherben oder Bauten gefunden wurden, muss sich durch viele Grabungsberichte lesen, und die sind oft nur auf Neugriechisch geschrieben. Forschende aus Griechenland haben deshalb ein Übungsmaterial angelegt, an dem Programme lernen können, in solchen Texten wichtige Begriffe zu erkennen: etwa Fundstücke, Fundschichten oder Zeitabschnitte. Dafür haben Fachleute von Hand gut 1.400 Sätze aus 99 Veröffentlichungen, Berichten und Katalogen durchgesehen und gut 5.000 solcher Begriffe in acht Gruppen markiert. Dann ließen sie zwei Programmarten gegeneinander antreten: allgemeine große Sprachmodelle, denen man die Aufgabe nur beschreibt oder mit wenigen Beispielen zeigt, und kleinere Programme, die gezielt mit dem Material trainiert wurden. Die kleineren trafen die Begriffe mit einem Wert von 0,75 bis 0,78 (1,0 wäre perfekt), die großen Sprachmodelle blieben bei höchstens 0,66.
+
+Warum das wichtig ist: Aus Berichten, die heute nur Leute mit Griechischkenntnis durchsuchen können, ließe sich so eine Datenbank machen, in der man nach Fundstücken und Epochen sucht. Das Übungsmaterial ist frei verfügbar, andere können darauf aufbauen.
+
+Vorbehalt: Ein Vorabdruck ohne unabhängige Begutachtung. Auch das beste Programm lag bei knapp 0,8 von 1,0, macht also noch viele Fehler. Das Material umfasst nur 99 Texte in einer Sprache; ob es bei anderen Sprachen und Textarten gilt, ist offen.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2612.07830</description>
+  </item>
+  <item>
+   <title>KI schätzt aus Krankenakten und Erbanlagen das Risiko für 348 Krankheiten, bisher nur an Daten aus der Vergangenheit getestet</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-aladynoulli-risiko-348-krankheiten</link>
+   <guid isPermaLink="false">2026-12-09-aladynoulli-risiko-348-krankheiten</guid>
+   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Ob jemand in den nächsten Jahren eine Herzkrankheit oder Krebs bekommt, lässt sich bisher meist nur für eine einzelne Krankheit mit einem eigenen Rechenverfahren abschätzen. Forschende aus den USA haben ein KI-Programm namens Aladynoulli entwickelt, das stattdessen für 348 Krankheiten gleichzeitig ein Risiko ausrechnet. Es nutzt dafür Informationen, die in Krankenakten ohnehin stehen, also frühere Diagnosen und ihren zeitlichen Verlauf, und verbindet sie mit dem erblichen Risiko eines Menschen. Das Programm fasst Krankheiten zu 20 ‚Mustern‘ zusammen, die gemeinsame biologische Ursachen widerspiegeln, damit man nachvollziehen kann, wie es zu einer Einschätzung kommt. Trainiert und geprüft wurde es mit den Daten von mehr als 683.000 Menschen aus drei großen Datensammlungen. Laut der Pressemitteilung sagte es das Herzinfarkt- und Schlaganfallrisiko für die nächsten zehn Jahre genauer voraus als drei gängige Rechenverfahren, die Ärzte heute nutzen, und bei Brustkrebs für das nächste Jahr besser als ein etabliertes Modell. Auch für Darmkrebs im kommenden Jahr gelang eine gute Vorhersage.
+
+Warum das wichtig ist: Wenn solche Programme einmal geprüft und zugelassen sind, könnten sie Menschen früher zur Vorsorge schicken, etwa zur Darmspiegelung, bevor sie nach den Altersregeln eigentlich an der Reihe wären. Für Sie heute ändert sich noch nichts.
+
+Vorbehalt: Das Programm wurde nur an Daten aus der Vergangenheit getestet, also daran, ob es bekannte Krankheitsverläufe richtig vorhergesagt hätte. Ob es Ärzten und Patienten im echten Praxisalltag nützt, ist nicht untersucht. Genaue Trefferquoten nennt die Pressemitteilung nicht; die Zahlen stehen in der Studie selbst, die ich nicht vollständig einsehen konnte.
+
+Quelle: Nature (Studie), Harvard Medical School (Pressemitteilung) – https://hms.harvard.edu/news/new-ai-tool-predicts-risk-more-300-diseases-existing-patient-data</description>
+  </item>
+  <item>
    <title>Wetter-KI lernt im Betrieb dazu, damit sie im sich wandelnden Klima nicht veraltet</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-wettermodell-anpassung-klimawandel</link>
    <guid isPermaLink="false">2026-12-07-wettermodell-anpassung-klimawandel</guid>
@@ -718,132 +844,6 @@ Warum das wichtig ist: Wenn Geld für Klimaschutz in Wälder fließt, muss es ni
 Vorbehalt: Alles beruht auf Computersimulationen, nicht auf Pflanzungen im Gelände. Ein Teil der Forschenden arbeitet bei der Firma, die das Programm vertreibt. Die Studie berücksichtigt nur Pflanzen und eine einzige Region, und wie die Gutschriften praktisch bewertet und gehandelt würden, bleibt offen. Wir konnten nur die Zusammenfassung der Studie einsehen, deshalb nennen wir keine genaueren Zahlen.
 
 Quelle: Global Change Biology – https://doi.org/10.1111/gcb.71165</description>
-  </item>
-  <item>
-   <title>KI findet in Patientenakten Warnzeichen für Blasenkrebs, teils Jahre vor der Diagnose</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-blasenkrebs-akten-plymouth</link>
-   <guid isPermaLink="false">2026-12-02-blasenkrebs-akten-plymouth</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Blasenkrebs wird oft erst spät entdeckt, weil das erste Warnzeichen, Blut im Urin, auch viele harmlose Ursachen hat. Forschende aus Großbritannien wollten wissen, ob sich das Risiko schon früher in ganz gewöhnlichen Patientenakten ablesen lässt. Sie werteten dafür die elektronischen Akten von fast 70.000 Menschen aus Wales aus, die 25 Jahre umspannen. Ein Computerprogramm prüfte dabei mehr als 48.000 mögliche Hinweise, etwa Rauchen, Bewegung oder Medikamente, und behielt am Ende 38, die für die Vorhersage besonders nützlich waren. Das Programm erkannte 85 von 100 Menschen mit Blasenkrebs und stufte 91 von 100 Gesunden richtig als unauffällig ein. Damit war es besser als die bisherigen Überweisungsregeln des britischen Gesundheitsdienstes. Schon ein Jahr vor der Diagnose gab es Warnsignale, bei manchen sogar bis zu fünf Jahre vorher.
-
-Warum das wichtig ist: Aus alltäglichen Daten, die in der Arztpraxis sowieso gespeichert werden, könnte künftig ein Hinweis entstehen, wer genauer untersucht werden sollte. Wer Blut im Urin bemerkt, sollte aber schon heute zum Arzt gehen und nicht auf so ein Programm warten.
-
-Vorbehalt: Die Forschenden haben nur Daten aus einer einzigen Region, Wales, benutzt. Ob das Programm bei anderen Menschen und in anderen Aktensystemen genauso gut funktioniert, ist offen. Die Zusammenhänge sind reine Vorhersagemuster und keine Ursachen: Dass etwa Parkinson oder Demenz mit niedrigerem Risiko auftauchten, heißt nicht, dass sie schützen. Nach Angaben der Forschenden ist das Verfahren noch nicht reif für den breiten Einsatz.
-
-Quelle: University of Plymouth, veröffentlicht in IEEE Transactions on Biomedical Engineering (ScienceDaily) – https://www.sciencedaily.com/releases/2026/11/261120075604.htm</description>
-  </item>
-  <item>
-   <title>Welche Vogelart zieht gerade durch? Ein Rechenmodell mit Beobachtungen von Hobby-Ornithologen schätzt den Vogelzug für 153 Arten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-birdflow-zugvoegel-arten</link>
-   <guid isPermaLink="false">2026-12-02-birdflow-zugvoegel-arten</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Wetterradar zeigt, wie viele Vögel nachts über das Land ziehen, aber nicht, welche Arten es sind: Eine Wolke auf dem Radar kann eine Drossel sein oder ein Singvogel von ganz anderer Sorte. Ein US-Team hat das Problem mit einem Rechenmodell angepackt, das aus Millionen Meldungen von Hobby-Vogelbeobachtern lernt. Genutzt wurden rund zwei Milliarden Beobachtungen aus dem Meldeportal eBird. Das Modell schätzt daraus für jede Woche, wie stark 153 nordamerikanische Zugvogelarten unterwegs sind und wohin sie fliegen. Zur Probe verglich das Team die Schätzungen mit 28 Jahren Daten von 152 Wetterradaren: Beide stimmten gut überein. Ein zweiter Teil verknüpft das Modell mit Sendern, Funkdaten und Beringungen einzelner Vögel. So ergeben sich Zugrouten, die zu den Wegen echter, mit GPS verfolgter Vögel passen.
-
-Warum das wichtig ist: Wer wissen will, wann bedrohte Arten über eine Stadt oder ein Windrad ziehen, bekommt hier womöglich eine Grundlage, um Lichter zu dimmen oder Anlagen zu steuern. Gleichzeitig zeigt es, dass die Meldungen von Hobby-Beobachtern echte Forschung tragen können.
-
-Vorbehalt: Das Radar sieht Vögel, aber keine Arten. Das Modell schätzt nur, welche Art am wahrscheinlichsten dahintersteckt, bestätigt ist das nicht. Es hängt davon ab, wo Hobby-Beobachter überhaupt melden. Dinge wie Warnungen oder Seuchenvorhersagen sind bisher nur Pläne. Die Pressemitteilung nennt keine Fehlerquote für die Artbestimmung.
-
-Quelle: Cornell University via Phys.org (Global Ecology and Biogeography, Movement Ecology) – https://phys.org/news/2026-06-methods-tracking-individual-bird-species.html</description>
-  </item>
-  <item>
-   <title>KI-Verfahren datiert babylonische Himmelstagebücher auf Tontafeln: Bei 120 Tafeln mit bekanntem Jahr lag es fast immer richtig</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-babylon-tagebuecher-datierung</link>
-   <guid isPermaLink="false">2026-12-02-babylon-tagebuecher-datierung</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>In Babylon schrieben Gelehrte fast sechs Jahrhunderte lang auf Tontafeln auf, was sie am Himmel sahen: den Mond, Planeten, Finsternisse. Dazwischen notierten sie Getreidepreise, Flusspegel und politische Ereignisse. Für Geschichtsforschende sind diese „Astronomischen Tagebücher“ eine Fundgrube, aber viele Tafeln sind zerbrochen, und das Jahr, in das sie gehören, fehlt. Man kann es nur ermitteln, indem man die beschriebenen Himmelsereignisse mit der Berechnung des damaligen Himmels vergleicht, tafelweise und von Hand. Ein Team aus den USA und Israel hat diesen Schritt automatisiert: Ein Programm mit festen Regeln liest die Beobachtungen aus dem Text, ein Sprachmodell prüft das und ergänzt Übersehenes, und Himmelsberechnungen testen dann jedes der 701 Jahre zwischen 626 vor und 75 nach Christus. Bei 120 Tafeln, deren Jahr schon bekannt ist, stand das veröffentlichte Jahr in 96 Prozent der Fälle in der Gruppe der bestplatzierten Jahre. Für 56 Tafeln ohne bekanntes Datum nannte das Programm eine Rangliste möglicher Jahre. Der gesamte Test kostete rund drei Dollar an Sprachmodell-Gebühren.
-
-Warum das wichtig ist: Eine Tontafel erzählt erst dann etwas über die Geschichte, wenn man weiß, wann sie entstand. Dass der Himmel dabei als Uhr dient, ist eine schöne Idee, und der Computer kann Fachleuten die Vorarbeit abnehmen, damit sie sich um die schwierigen Fälle kümmern können.
-
-Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Prüfung. Oft bleibt nicht ein einzelnes Jahr übrig, sondern eine Gruppe von mehreren, bei den undatierten Tafeln im Mittel rund hundert mögliche Jahre. Nur bei 10 von 417 datierten Tafeln legte sich das Programm auf ein einziges Jahr fest, und diese zehn stimmten alle. Es nutzt nur den Himmel, nicht etwa Namen von Königen oder die Schrift. Die Vorschläge für undatierte Tafeln müssen noch Fachleute prüfen.
-
-Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2610.34297</description>
-  </item>
-  <item>
-   <title>Sprachmodell ergänzt Lücken in altgriechischen Texten: Bei kurzen Lücken in Alltagspapyri steht die richtige Lösung oft unter 20 Vorschlägen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-apollo-griechische-luecken</link>
-   <guid isPermaLink="false">2026-12-02-apollo-griechische-luecken</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Viele antike Texte sind nur Bruchstücke: Papyrus ist eingerissen, in Steininschriften sind Stellen abgeplatzt. Fachleute ergänzen die fehlenden Buchstaben und Wörter aus dem Zusammenhang, eine mühsame Detektivarbeit. Ein Forschungsteam aus dem Umfeld der Österreichischen Akademie der Wissenschaften hat dafür ein Sprachmodell, also ein Computerprogramm, das aus riesigen Textmengen gelernt hat, welche Wörter zusammenpassen, auf Altgriechisch trainiert. Es hat dazu rund 600 Millionen Wörter griechischer Texte aus der Antike bis ins Jahr 1900 gelesen und rund 156.000 Inschriften. Das Besondere: Es muss nicht wissen, wie viele Buchstaben fehlen, es schaut nur auf den Text vor und nach der Lücke. Bei Lücken von bis zu zehn Buchstaben stand die richtige Ergänzung bei Alltagsurkunden auf Papyrus in 80,6 Prozent der Fälle unter den 20 besten Vorschlägen, bei Inschriften auf Stein in 61 Prozent, bei literarischen Papyri in 54,6 Prozent. In einem Blindtest mit 20 Fachleuten bewerteten diese die Vorschläge in 77 Prozent der Fälle als mindestens so gut wie die Ergänzungen von Menschen. An einer verkohlten Schriftrolle aus Herculaneum, die beim Vesuvausbruch im Jahr 79 verschüttet wurde, schlug das Programm eine andere Lesart als die bisher veröffentlichte vor, die nun Fachleute prüfen können.
-
-Warum das wichtig ist: Wer sich fragt, wie wir überhaupt wissen, was vor 2.000 Jahren geschrieben wurde: Oft ist es eine Mischung aus Bruchstücken und kluger Ergänzung. Solche Programme können diese Arbeit beschleunigen und Fachleuten Ideen liefern, die sie dann prüfen. Entscheiden bleibt Menschensache.
-
-Vorbehalt: Das ist ein Vorabdruck, also eine Studie, die noch kein unabhängiges Fachgremium geprüft hat. Die guten Werte gelten für kurze Lücken, und es zählt schon, wenn die richtige Lösung irgendwo unter 20 Vorschlägen steht. Bei längeren Lücken, seltenen Dialekten oder mehreren Lücken nacheinander wird es schwerer. Der Blindtest zeigt nur, was Fachleute plausibel finden, nicht was wirklich dastand. Die neue Lesart der Herculaneum-Rolle ist ein Vorschlag, kein Beweis.
-
-Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2609.22455</description>
-  </item>
-  <item>
-   <title>KI-Modell warnt: Winzige Krebse in Nordsee und Umgebung könnten bei hohen Emissionen bis 2100 fast verschwinden</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-zooplankton-nordsee-prognose</link>
-   <guid isPermaLink="false">2026-11-30-zooplankton-nordsee-prognose</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Winzige Ruderfußkrebse treiben zu Milliarden im Meer und sind Futter für Heringe, die wiederum Seevögel, Lachse und Robben ernähren. Seit etwa 60 Jahren gehen diese Tiere im Nordostatlantik zurück, und unklar ist, wie es bei weiter steigenden Temperaturen weitergeht. Forschende aus Großbritannien haben dafür ein Computerprogramm trainiert, das aus Jahrzehnten von Fangdaten lernt. Diese stammen von Messschiffen, die seit Langem Plankton einsammeln. Das Programm lernte, welche Meeresbedingungen zu vielen oder wenigen Krebsen passen. Dann wendeten die Forschenden es auf Berechnungen zum künftigen Klima in den Meeren rund um Großbritannien und Irland an, und zwar für den Fall, dass die Treibhausgas-Emissionen sehr hoch bleiben. Ergebnis: Die Zahl der kleinen Ruderfußkrebse und einer größeren Art würde bis 2050 um 58 bis 72 Prozent sinken und bis 2100 um 84 bis 93 Prozent. Vor allem Erwärmung, weniger Salz und weniger Nährstoffe im Wasser sind schuld. An manchen Orten gehen die Bestände weniger stark zurück.
-
-Warum das wichtig ist: Was am Anfang der Nahrungskette fehlt, fehlt irgendwann auch bei Fischen, Vögeln und Meeressäugern. Die Studie zeigt, wie stark das Klima das Meer verändern könnte, wenn die Emissionen hoch bleiben, und sie hilft, besonders geschützte Meeresgebiete zu finden.
-
-Vorbehalt: Das ist keine Vorhersage, was passieren wird, sondern ein Gedankenspiel für den Fall sehr hoher Emissionen. Die Forschenden warnen selbst: Die Folgen für die Nahrungsnetze wären nur dann so schwer, wenn keine anderen Planktonarten die Lücke füllen. Das Modell kennt nur, was in den Messdaten vorkam, und rechnet für zwei Krebsgruppen, nicht für alle Meerestiere.
-
-Quelle: Communications Earth &amp; Environment (Nature Portfolio) – https://www.nature.com/articles/s43247-026-03840-1</description>
-  </item>
-  <item>
-   <title>KI-Verfahren misst den Takt von Walgesängen und findet: Die Pausen zwischen den Rufen der Zwergblauwale im Indischen Ozean verändern sich über die Jahre</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-wal-gesang-rhythmus</link>
-   <guid isPermaLink="false">2026-11-30-wal-gesang-rhythmus</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Blauwale singen unter Wasser Lieder, die immer nach demselben Muster aufgebaut sind. Wie schnell sie sich wiederholen, also wie viel Zeit zwischen einem Ruf und dem nächsten vergeht, verrät etwas über die Tiere und darüber, wie sich ihr Gesang über Jahre verändert. Das nachzumessen ist aber mühsam: Im Meer tragen Töne sehr weit, auf einer Aufnahme singen deshalb oft mehrere Wale durcheinander, und dazu kommen Echos, die wie Doppelgänger desselben Rufs klingen. Bisher haben Fachleute solche Aufnahmen deshalb meist von Hand ausgewertet, was langsam ist und nur für kleine Datenmengen taugt. Ein Team aus Australien hat dafür ein automatisches Verfahren entwickelt. Es sortiert die Rufe nach der Richtung, aus der sie kommen, trennt die Sänger voneinander, blendet die Echos aus und misst dann, wie regelmäßig jeder Wal singt. Als Test nutzten die Forschenden 25 Jahre Unterwasseraufnahmen vom Gesang der Zwergblauwale im Indischen Ozean (bei den Chagos-Inseln). Ergebnis: Die Pausen zwischen den Rufen der Population verändern sich über die Jahre, und einzelne Tiere singen innerhalb eines Gesangsabschnitts sehr gleichmäßig.
-
-Warum das wichtig ist: Gesänge sind ein Stück Kultur der Wale. Wer sie über Jahrzehnte automatisch auswerten kann, sieht, wie sich solche Tiergruppen verändern, ohne dass jemand tausende Stunden Aufnahmen von Hand durchhören muss.
-
-Vorbehalt: Gezeigt wurde das nur an einer einzigen Walgruppe und einem einzigen Aufnahmegebiet. Die Studie erklärt nicht, warum sich der Takt verändert, und das Verfahren baut auf einem bereits vorhandenen Programm auf, das die Rufe erst einmal findet. Ob es bei anderen Walarten genauso gut klappt, ist noch offen.
-
-Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-81020-z</description>
-  </item>
-  <item>
-   <title>Sprachmodelle ergänzen Lücken in mittelalterlichen Urkunden: Etwa jeder zweite Vorschlag stimmt, aber nur, wenn die Länge der Lücke bekannt ist</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-urkunden-luecken-sprachmodelle</link>
-   <guid isPermaLink="false">2026-11-30-urkunden-luecken-sprachmodelle</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Alte Urkunden sind oft beschädigt: Löcher, abgeriebene Stellen oder abgerissene Ränder lassen Wörter fehlen. Wer sie liest, muss raten, was dort stand. Forschende aus Italien wollten wissen, wie gut Computerprogramme, die Sprache gelernt haben, dabei helfen können. Sie nahmen rund 1.200 lateinische Urkunden von Notaren aus Bologna aus dem 11. bis 13. Jahrhundert. Aus unbeschädigten Stellen versteckten sie Textstücke und ließen verschiedene Programme raten, was dort gestanden hatte. So konnten sie die Vorschläge mit dem echten Text vergleichen. Das beste Programm, das ursprünglich für lateinische Inschriften gebaut wurde, traf bei bekannter Lückenlänge in gut der Hälfte der Fälle genau den fehlenden Text. Bei kurzen Lücken lag es in etwa sieben von zehn Fällen richtig, bei langen nur in knapp drei von zehn. Wusste das Programm nicht, wie lang die Lücke ist, wurden die Ergebnisse deutlich schlechter. Gut gelang es bei Standardformeln, mit denen Urkunden immer beginnen und enden, schlecht bei den freien Teilen mittendrin.
-
-Warum das wichtig ist: Die Studie zeigt, wo KI Fachleuten beim Lesen alter Texte wirklich nützt: als Vorschlagsgeber, der Möglichkeiten liefert, die ein Kenner dann prüft. Und sie zeigt, dass es auf Kleinigkeiten ankommt, etwa darauf, ob man weiß, wie viel Platz im Original fehlt.
-
-Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Lücken waren künstlich erzeugt, nicht echt, denn nur so kennt man die richtige Antwort. Alle Texte stammen aus einem einzigen Archiv in Bologna, ob es anderswo genauso klappt, ist offen. Die Autoren schreiben selbst, dass sich das Ergänzen nicht vollständig automatisieren lässt.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2608.28170</description>
-  </item>
-  <item>
-   <title>Knochenbrüche auf Röntgenbildern: KI half erfahrenem Fachpersonal in der Notaufnahme nur ein ganz klein wenig</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-roentgen-frakturen-radiographer</link>
-   <guid isPermaLink="false">2026-11-30-roentgen-frakturen-radiographer</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Viele Programme, die Knochenbrüche auf Röntgenbildern erkennen sollen, glänzen in Labortests. Wie gut sie im echten Klinikalltag helfen, ist viel seltener untersucht. In einer Notaufnahme in Singapur haben dreizehn Röntgenassistenten drei Monate lang knapp 2.500 Aufnahmen von Knochen und Gelenken beurteilt. Erst schauten sie allein, dann sahen sie, was ein handelsübliches KI-Programm meldete, und legten sich endgültig fest. Ein Radiologe, also ein Facharzt für Bilder, diente als Maßstab. Allein fand die KI nur etwa drei von vier Brüchen, bei schwer erkennbaren Brüchen weniger als die Hälfte. Die Assistenten lagen ohne Hilfe schon bei gut neun von zehn Brüchen richtig. Mit der KI wurden sie nur geringfügig besser: Sie korrigierten elf Fehler und machten einen neuen.
-
-Warum das wichtig ist: KI ist kein Ersatz für geübte Augen, kann aber als zweite Meinung ein paar übersehene Fälle auffangen. Für Patienten ist wichtig, dass trotzdem Menschen die Bilder prüfen.
-
-Vorbehalt: Die Studie lief nur in einer einzigen Notaufnahme und drei Monate lang. Bei fast jeder zehnten Aufnahme lieferte das Programm gar kein oder nur ein unvollständiges Ergebnis. Ob Patienten dadurch gesünder wurden, wurde nicht gemessen.
-
-Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03313-x</description>
-  </item>
-  <item>
-   <title>Ein Fragebogen genügt: KI erkennt Parkinson-Hinweise aus den Antworten, aber sie stellt keine Diagnose</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-11-30-parkinson-fragebogen-ki</link>
-   <guid isPermaLink="false">2026-11-30-parkinson-fragebogen-ki</guid>
-   <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Die Parkinson-Krankheit wird meist erst entdeckt, wenn Zittern oder Steifheit schon deutlich sind. Forschende aus den USA wollten wissen, ob man mit einem einfachen Fragebogen früher Hinweise finden kann, ganz ohne teure Untersuchungen. Sie nutzten Antworten aus zwei großen Studien, in denen Menschen mit und ohne Parkinson Fragen zu Schlaf, Stimmung, Alltag und Umwelt beantwortet hatten. Ein Sprachprogramm verstand dabei die Bedeutung jeder Frage, auch wenn Fragebögen unterschiedlich formuliert oder nur teilweise ausgefüllt waren. In den Daten beider Studien unterschied das Programm Menschen mit Parkinson von Gesunden sehr zuverlässig, deutlich besser als frühere Verfahren. Schon eine Kurzfassung mit den 30 aussagekräftigsten Fragen war fast so gut wie die langen Bögen.
-
-Warum das wichtig ist: Ein solcher Fragebogen könnte in der Hausarztpraxis helfen zu entscheiden, wer zum Spezialisten gehen sollte. Wer Beschwerden hat, sollte aber nicht auf ein solches Programm warten, sondern ärztlichen Rat suchen.
-
-Vorbehalt: Getestet wurde, ob Menschen schon als Parkinson-Patienten bekannt waren, nicht, ob die KI Betroffene Jahre vor der Diagnose findet. Die Teilnehmenden an diesen Studien sind keine Querschnitt der Bevölkerung. Es gibt falschen Alarm und übersehene Fälle, und viele Antworten, etwa zu Schlaf oder Angst, treffen auch auf andere Leiden zu.
-
-Quelle: Nature Aging via Rensselaer Polytechnic Institute – https://news.rpi.edu/2026/11/04/rpi-team-builds-ai-model-more-effective-early-parkinsons-screening</description>
   </item>
  </channel>
 </rss>

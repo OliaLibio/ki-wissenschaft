@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-08",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Preprint auf arXiv (Sozialwissenschaften und maschinelles Lernen)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2612.12734"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Sprachprogramme können fehlende Personen in sozialen Netzwerken schlecht ergänzen: Einfache Rechenverfahren sind besser",
+  "summary": "Wer untersucht, wer mit wem befreundet ist oder zusammenarbeitet, hat fast nie alle Beteiligten erfasst: Manche Personen fehlen in den Daten, und mit ihnen ihre Verbindungen. Naheliegend wäre, ein KI-Sprachprogramm raten zu lassen, wer mit wem verbunden sein könnte, nur anhand von Angaben wie Alter oder Beruf. Ein Forscher hat das an acht echten Netzwerken geprüft, wobei er jeweils einen Teil der Personen künstlich entfernte, in sieben verschiedenen Anteilen. Zwei Sprachprogramme ohne Training für diese Aufgabe traten gegen klassische statistische Verfahren an. Die klassischen Verfahren fanden die fehlenden Verbindungen insgesamt besser, und zusätzlicher Text in der Anfrage brachte kaum etwas. Besonders auffällig: Die Sprachprogramme verwischten ein typisches Muster, nämlich dass sich ähnliche Menschen eher miteinander verbinden. Wurden dagegen für einen Teil der Fehlenden die echten Verbindungen nachgeprüft und zur Korrektur genutzt, stimmten die Schätzungen wieder verlässlicher.",
+  "why": "Dass ein Sprachprogramm flüssig antwortet, heißt nicht, dass es soziale Zusammenhänge richtig rekonstruiert. Wer aus ergänzten Daten Schlüsse zieht, sollte die Ergänzung wenigstens stichprobenartig mit echten Daten prüfen.",
+  "caveat": "Es ist ein Vorabdruck von einer einzelnen Person, noch nicht von Fachleuten begutachtet. Getestet wurden nur zwei Sprachprogramme und acht Netzwerke. Mit gezieltem Training oder neueren Programmen könnte das Bild anders aussehen."
+ },
+ "en": {
+  "title": "AI language programs fill in missing people in social networks poorly: simple statistical methods do better",
+  "summary": "Anyone studying who is friends or works with whom almost never has everyone in the data: some people are missing, and with them their connections. It seems natural to let an AI language program guess who might be connected, based only on details such as age or occupation. A researcher tested this on eight real networks, removing part of the people artificially, in seven different shares. Two language programs without special training for this task competed against classical statistical methods. The classical methods recovered the missing connections better overall, and adding descriptive text to the request helped hardly at all. Strikingly, the language programs blurred a typical pattern, namely that similar people tend to connect with each other. When the real connections were checked for a part of the missing people and used for correction, the estimates became more reliable again.",
+  "why": "A fluent answer from a language program does not mean it reconstructs social relationships correctly. Anyone drawing conclusions from filled-in data should at least spot-check the filling against real data.",
+  "caveat": "This is a preprint by a single author, not yet reviewed by experts. Only two language programs and eight networks were tested. With special training or newer programs the picture could differ."
+ },
+ "ru": {
+  "title": "Языковые программы ИИ плохо достраивают недостающих людей в социальных сетях: простые расчётные методы справляются лучше",
+  "summary": "Тот, кто изучает, кто с кем дружит или работает, почти никогда не знает всех участников: часть людей в данных отсутствует, а с ними и их связи. Напрашивается идея поручить языковой программе ИИ угадать, кто может быть связан с кем, по таким сведениям, как возраст или профессия. Исследователь проверил это на восьми реальных сетях, искусственно убирая часть людей в семи разных долях. Две языковые программы без специального обучения этой задаче соревновались с классическими статистическими методами. Классические методы в целом лучше находили недостающие связи, а дополнительный текст в запросе почти ничего не давал. Особенно заметно: языковые программы размывали типичную закономерность — что похожие люди чаще связаны друг с другом. Если же для части недостающих людей проверяли настоящие связи и использовали их для поправки, оценки снова становились надёжнее.",
+  "why": "То, что языковая программа отвечает гладко, не значит, что она верно восстанавливает социальные связи. Тот, кто делает выводы по достроенным данным, должен хотя бы выборочно сверять достройку с настоящими данными.",
+  "caveat": "Это препринт одного автора, который ещё не рецензировали специалисты. Проверено было только две языковые программы и восемь сетей. При специальном обучении или с более новыми программами картина может быть иной."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Social_Network_Visualization.png/960px-Social_Network_Visualization.png",
+  "kind": "photo",
+  "credit": "Abbildung: Martin Grandjean, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Social_Network_Visualization.png"
+ },
+ "id": "2026-12-09-ki-luecken-soziale-netzwerke-fuellen",
+ "date": "2026-12-09",
+ "category": "grenzen"
+}
