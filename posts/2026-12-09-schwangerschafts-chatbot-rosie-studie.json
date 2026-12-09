@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-04",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Maryland und National Institutes of Health (USA)",
+ "maturity": "clinical",
+ "source": {
+  "name": "JAMA Network Open (Studie)",
+  "url": "https://doi.org/10.1001/jamanetworkopen.2026.41062"
+ },
+ "more": [
+  {
+   "name": "AJMC",
+   "url": "https://www.ajmc.com/view/generative-ai-chatbot-shows-no-postpartum-mental-health-benefit"
+  }
+ ],
+ "de": {
+  "title": "KI-Chatbot für Schwangere und junge Mütter senkt nach einem Jahr weder Angst noch Niedergeschlagenheit",
+  "summary": "Schwangere und Mütter mit Babys haben viele Fragen und oft Sorgen, und ein Chatbot, der rund um die Uhr antwortet, klingt nach einer guten Hilfe. Forschende aus den USA haben das in einer großen Studie geprüft. 400 Frauen aus fast allen US-Bundesstaaten, die schwanger waren oder ein Baby unter sechs Monaten hatten, wurden per Los in zwei Gruppen geteilt. Die eine bekam Zugang zu „Rosie“, einem Chatbot auf Basis moderner Sprach-KI, die andere erhielt monatlich Kinderbücher. Nach einem Jahr verglichen die Forschenden mit Fragebögen, wie ängstlich und niedergeschlagen die Frauen waren. Ergebnis: kein Unterschied. Der Chatbot wurde rege genutzt, fast alle Frauen stellten Fragen, im Mittel über hundert. Geholfen gegen Angst und Niedergeschlagenheit hat er aber nicht.",
+  "why": "Dass viele Menschen einen Chatbot gern nutzen, heißt noch nicht, dass er ihrer seelischen Gesundheit nützt. Für ernste Sorgen in Schwangerschaft und Wochenbett bleiben Hebammen, Ärztinnen und Beratungsstellen wichtig.",
+  "caveat": "Alle Angaben stammen aus Selbstauskünften der Frauen. Die Kontrollgruppe hatte ebenfalls Kontakt zum Studienteam, was Unterschiede verkleinert haben kann. Ein Team aus Fachleuten hat bei Warnsignalen des Chatbots Kontakt aufgenommen, die Ergebnisse gelten also nicht für einen völlig allein laufenden Chatbot. Bei schwangeren Teilnehmerinnen gab es in der Chatbot-Gruppe mehr Schwangerschaftskomplikationen, das sehen die Autoren nur als Hinweis für weitere Forschung."
+ },
+ "en": {
+  "title": "AI chatbot for pregnant women and new mothers does not reduce anxiety or low mood after one year",
+  "summary": "Pregnant women and mothers of babies have many questions and worries, and a chatbot that answers around the clock sounds like a good help. Researchers in the US tested this in a large study. 400 women from nearly every US state who were pregnant or had a baby under six months were split by lot into two groups. One got access to Rosie, a chatbot built on modern language AI; the other received children's books each month. After a year the researchers used questionnaires to compare how anxious and low the women felt. Result: no difference. The chatbot was used a lot, with almost all women asking questions, a typical woman more than a hundred. But it did not help against anxiety or low mood.",
+  "why": "That many people like using a chatbot does not mean it benefits their mental health. For serious worries during pregnancy and after birth, midwives, doctors and counselling services remain important.",
+  "caveat": "All data are self-reports by the women. The comparison group also had contact with the study team, which may have narrowed differences. A team of professionals followed up on warning signals from the chatbot, so results do not apply to a fully unsupervised chatbot. Among pregnant participants, the chatbot group had more pregnancy complications; the authors treat this only as a hint for further research."
+ },
+ "ru": {
+  "title": "ИИ-чат-бот для беременных и молодых мам через год не снизил ни тревогу, ни подавленность",
+  "summary": "У беременных и мам с младенцами много вопросов и тревог, и чат-бот, отвечающий круглые сутки, кажется хорошим помощником. Исследователи из США проверили это в крупном исследовании. 400 женщин почти из всех штатов, беременных или с ребёнком младше шести месяцев, жребием разделили на две группы. Одна получила доступ к «Рози», чат-боту на основе современного языкового ИИ, другая ежемесячно получала детские книги. Через год исследователи по анкетам сравнили, насколько женщины тревожны и подавлены. Результат: разницы нет. Бот использовали активно: почти все женщины задавали вопросы, обычно больше сотни. Но от тревоги и подавленности он не помог.",
+  "why": "То, что многим людям нравится пользоваться чат-ботом, ещё не значит, что он полезен для душевного здоровья. При серьёзных тревогах во время беременности и после родов по-прежнему важны акушерки, врачи и консультации.",
+  "caveat": "Все данные — это самоотчёты женщин. Контрольная группа тоже общалась с командой исследования, что могло сгладить различия. Специалисты связывались с участницами при тревожных сигналах бота, так что результаты неприменимы к полностью самостоятельному боту. У беременных в группе чат-бота осложнений беременности было больше; авторы считают это лишь поводом для дальнейших исследований."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/02_pregnant_woman.jpg/960px-02_pregnant_woman.jpg",
+  "kind": "photo",
+  "credit": "Foto: Twin79, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:02_pregnant_woman.jpg"
+ },
+ "id": "2026-12-09-schwangerschafts-chatbot-rosie-studie",
+ "date": "2026-12-09",
+ "category": "gesundheit"
+}

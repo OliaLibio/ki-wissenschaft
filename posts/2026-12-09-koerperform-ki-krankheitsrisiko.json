@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-30",
+ "countries": [
+  "US"
+ ],
+ "institution": "Duly Health and Care (USA), vorgestellt bei der Jahrestagung der Radiological Society of North America",
+ "maturity": "preprint",
+ "source": {
+  "name": "EurekAlert (Pressemitteilung der Radiological Society of North America)",
+  "url": "https://www.eurekalert.org/news-releases/1153087"
+ },
+ "more": [],
+ "de": {
+  "title": "KI schätzt allein aus der Körperform, wie viel gefährliches Bauchfett jemand hat und welche Krankheiten drohen",
+  "summary": "Gewicht und Bauchumfang sagen wenig darüber, ob jemand viel Fett zwischen den Organen hat, also das Bauchfett, das besonders schädlich ist. Das lässt sich bisher nur mit einer Computertomografie genau messen, einer Röntgen-Schichtuntersuchung. Forschende aus den USA haben deshalb einem lernenden Computerprogramm über 23.000 solcher Untersuchungen von knapp 19.000 Menschen gezeigt. Aus jedem Bild nahmen sie nur die äußere Form des Körpers, also die Hautoberfläche, und ließen das Programm raten, wie viel Fett und Muskeln im Inneren sitzen und welche Krankheiten wahrscheinlich sind. Danach prüften sie es an knapp 25.000 weiteren Untersuchungen aus einer anderen Datensammlung. Am besten klappte das beim Bauchfett. Auch für Herzschwäche, Nierenschwäche, Bluthochdruck und frühen Tod gab es brauchbare Vorhersagen. Bei Typ-2-Diabetes war die Treffsicherheit nur mäßig.",
+  "why": "Die Idee ist, dass später ein Handy mit 3D-Sensor den Bauch scannen könnte und so eine Art Gesundheits-Vorwarnung ohne Strahlung liefert. Bisher ist das ein Prototyp, den es für Patientinnen und Patienten nicht gibt.",
+  "caveat": "Das sind Ergebnisse eines Kongressvortrags, die noch nicht von unabhängigen Fachleuten geprüft wurden. Die Körperform stammte aus Computertomografien, nicht aus Handyscans. Knochendichte und verkalkte Gefäße ließen sich kaum vorhersagen. Der Prototyp ist nicht zugelassen, der nächste Schritt ist ein Vergleich mit echten Messungen."
+ },
+ "en": {
+  "title": "AI estimates dangerous belly fat and disease risk from body shape alone",
+  "summary": "Weight and waist size say little about whether someone has a lot of fat packed between the organs, the belly fat that is especially harmful. So far this can only be measured precisely with a CT scan, an X-ray slice examination. Researchers in the US therefore showed a learning computer programme more than 23,000 such scans from about 19,000 people. From each image they kept only the outer shape of the body, the skin surface, and asked the programme to guess how much fat and muscle sits inside and which diseases are likely. They then tested it on almost 25,000 further scans from a different collection. It worked best for belly fat. There were also useful predictions for heart failure, kidney weakness, high blood pressure and early death. For type 2 diabetes the accuracy was only moderate.",
+  "why": "The idea is that a phone with a 3D sensor could one day scan the belly and give a kind of health early warning without radiation. For now it is a prototype that patients cannot get.",
+  "caveat": "These are results from a conference talk that independent experts have not yet reviewed. The body shapes came from CT scans, not phone scans. Bone density and calcified arteries were hard to predict. The prototype is not approved; the next step is a comparison with real measurements."
+ },
+ "ru": {
+  "title": "ИИ по одной лишь форме тела оценивает опасный жир на животе и риск болезней",
+  "summary": "Вес и объём талии мало говорят о том, много ли у человека жира между органами, то есть самого вредного жира на животе. Точно это пока можно измерить только на компьютерной томографии, рентгеновском послойном исследовании. Поэтому исследователи из США показали обучающейся программе более 23 000 таких снимков примерно 19 000 людей. С каждого снимка они взяли только внешнюю форму тела, поверхность кожи, и попросили программу угадать, сколько внутри жира и мышц и какие болезни вероятны. Затем программу проверили почти на 25 000 других снимков из другой базы. Лучше всего получилось с жиром на животе. Были и полезные прогнозы для сердечной недостаточности, слабости почек, высокого давления и ранней смерти. Для диабета 2 типа точность была лишь умеренной.",
+  "why": "Идея в том, что когда-нибудь телефон с 3D-датчиком сможет сканировать живот и давать ранний сигнал о здоровье без излучения. Пока это прототип, недоступный пациентам.",
+  "caveat": "Это результаты доклада на конференции, независимые эксперты их ещё не проверяли. Формы тела взяты из томографии, а не из сканов телефоном. Плотность костей и обызвествление сосудов предсказать почти не удалось. Прототип не одобрен, следующий шаг — сравнение с реальными измерениями."
+ },
+ "image": {
+  "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/5c36ac8a-4627-480d-bfe8-57d0628983a5/Rendition/low-res/Content/Public",
+  "kind": "press",
+  "credit": "Bild: Radiological Society of North America (RSNA), über EurekAlert",
+  "link": "https://www.eurekalert.org/news-releases/1153087"
+ },
+ "id": "2026-12-09-koerperform-ki-krankheitsrisiko",
+ "date": "2026-12-09",
+ "category": "gesundheit"
+}

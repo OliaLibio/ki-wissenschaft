@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-02",
+ "countries": [
+  "SE"
+ ],
+ "institution": "Uppsala University (Schweden), mit Chalmers und Universität Göteborg",
+ "maturity": "lab",
+ "source": {
+  "name": "Nature Communications (Studie), ScienceDaily (Pressemitteilung)",
+  "url": "https://doi.org/10.1038/s41467-026-78908-9"
+ },
+ "more": [
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm"
+  }
+ ],
+ "de": {
+  "title": "KI verfolgt einzelne Hirntumorzellen beim Wandern durch lebendes Gewebe und zeigt, welche Medikamente sie bremsen",
+  "summary": "Der gefährlichste Hirntumor, das Glioblastom, ist deshalb so schwer zu behandeln, weil seine Zellen sich wie kleine Wanderer ins gesunde Gehirn ausbreiten, wo man sie kaum alle entfernen kann. Forschende aus Schweden wollten diese Wanderung erstmals Zelle für Zelle beobachten. Dafür züchteten sie Tumorzellen von sechs Patientinnen und Patienten in Mäusegehirnen, schnitten das Gewebe in hauchdünne Scheiben und hielten diese im Labor am Leben. Automatische Mikroskope fotografierten die Scheiben bis zu fünf Tage lang mindestens alle zwei Stunden. Eine lernende Software erkannte darauf Tausende einzelne Zellen, verfolgte ihre Wege und ordnete ihnen zu, ob sie gerade schnell wanderten oder eher ruhig blieben. So fanden die Forschenden einen bestimmten, besonders beweglichen Zelltyp. Zwei Wirkstoffe bremsten die Bewegung der Zellen und damit die Ausbreitung in den Gewebescheiben. Eine Bestrahlung mit Chemotherapie ließ in manchen Modellen sogar den Anteil dieser beweglichen Zellen steigen.",
+  "why": "Für Betroffene ändert sich noch nichts. Die Arbeit liefert aber ein neues Werkzeug, mit dem man Medikamente künftig gezielt daraufhin prüfen kann, ob sie das Wandern der Tumorzellen verhindern. Die Software haben die Forschenden frei zugänglich gemacht.",
+  "caveat": "Das sind Versuche an Mäusegehirnen und Gewebescheiben im Labor, nicht an Menschen. Die Wirkung der beiden Wirkstoffe war von Patient zu Patient unterschiedlich. Ob der bewegliche Zelltyp tatsächlich gegen Behandlungen unempfindlicher ist und Rückfälle verursacht, ist noch offen."
+ },
+ "en": {
+  "title": "AI tracks single brain tumour cells as they travel through living tissue and shows which drugs slow them",
+  "summary": "The deadliest brain tumour, glioblastoma, is so hard to treat because its cells wander into healthy brain, where they can hardly all be removed. Researchers in Sweden wanted to watch this wandering cell by cell for the first time. They grew tumour cells from six patients inside mouse brains, cut the tissue into wafer-thin slices and kept those alive in the lab. Automated microscopes photographed the slices at least every two hours for up to five days. Learning software recognised thousands of single cells in these pictures, followed their paths and sorted them by whether they were moving fast or staying calm. This revealed one particularly mobile cell type. Two drugs slowed the cells down and limited spreading in the tissue slices. Radiation combined with chemotherapy even raised the share of these mobile cells in some models.",
+  "why": "Nothing changes for patients yet. But the work provides a new tool for testing whether drugs stop tumour cells from wandering. The researchers have made the software freely available.",
+  "caveat": "These are experiments on mouse brains and tissue slices in the lab, not on people. The effect of the two drugs differed from patient to patient. Whether the mobile cell type is really less sensitive to treatment and causes relapses is still unknown."
+ },
+ "ru": {
+  "title": "ИИ следит за отдельными клетками опухоли мозга в живой ткани и показывает, какие лекарства их тормозят",
+  "summary": "Самая опасная опухоль мозга, глиобластома, так трудно поддаётся лечению потому, что её клетки расползаются в здоровый мозг, откуда их почти невозможно убрать все. Исследователи из Швеции впервые захотели наблюдать это расползание клетка за клеткой. Они вырастили клетки опухоли шести пациентов в мозге мышей, нарезали ткань тончайшими срезами и поддерживали их живыми в лаборатории. Автоматические микроскопы снимали срезы не реже чем раз в два часа до пяти суток. Обучающаяся программа находила на снимках тысячи отдельных клеток, прослеживала их пути и определяла, быстро ли они движутся или почти стоят. Так нашли особенно подвижный тип клеток. Два препарата замедляли клетки и ограничивали распространение в срезах. Облучение вместе с химиотерапией в некоторых моделях даже увеличивало долю таких подвижных клеток.",
+  "why": "Для пациентов пока ничего не меняется. Но работа даёт новый инструмент, чтобы проверять, мешают ли лекарства клеткам опухоли расползаться. Программу авторы сделали открытой.",
+  "caveat": "Это опыты на мозге мышей и срезах ткани в лаборатории, а не на людях. Действие двух препаратов у разных пациентов различалось. Менее ли чувствителен подвижный тип клеток к лечению и вызывает ли он рецидивы, пока неизвестно."
+ },
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/glioblastoma-cells-invading-living-brain-tissue.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily (Pressemitteilung Uppsala University)",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm"
+ },
+ "id": "2026-12-09-glioblastom-zellbewegung-gliotrace",
+ "date": "2026-12-09",
+ "category": "gesundheit"
+}
