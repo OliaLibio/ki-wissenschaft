@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-29",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck (arXiv)",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2611.40166"
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Palisades_Fire_2025.jpg/960px-Palisades_Fire_2025.jpg",
+  "kind": "photo",
+  "credit": "Foto: Tumford14, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Palisades_Fire_2025.jpg"
+ },
+ "de": {
+  "title": "Hybrid-KI hätte die Wetterlage vor den Bränden in Los Angeles schon einen Monat vorher erkannt",
+  "summary": "Im Januar 2025 wüteten bei Los Angeles verheerende Brände. Vorher hatte sich über dem Westen der USA wochenlang ein riesiges, kaum bewegliches Hochdruckgebiet festgesetzt, das trockene, windige Luft heranführte. Forschende haben im Nachhinein gefragt, ob man diese Wetterlage früh hätte kommen sehen können. Dafür nutzten sie ein Wettermodell, das klassische Physik mit einer lernenden KI kombiniert, und ließen es 50-mal mit leicht unterschiedlichen Startwerten rechnen. Wenn sie dem Modell nur das tatsächliche Wetter über Nordamerika aus wenigen Tagen im Dezember 2024 vorgaben, bildete es die Entwicklung dieser festgefahrenen Wetterlage bis Anfang Januar gut nach, also bis zu einen Monat vor den Bränden. Etwa die Hälfte der Wetterlage ging nach ihrer Rechnung auf den Startzustand der Atmosphäre zurück, den Rest erklärten ihnen Regenwolken über dem tropischen Westpazifik und die Meerestemperaturen einer La-Niña-Phase.",
+  "why": "Ob ein Brand ausbricht, lässt sich nicht so lange vorhersagen. Aber wenn man Wochen vorher weiß, dass eine gefährliche Wetterlage wahrscheinlicher wird, können Feuerwehren und Behörden früher vorsorgen.",
+  "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Forschenden haben nur einen einzigen Fall im Nachhinein untersucht und dem Modell dabei Teile des echten Wetters vorgegeben. Ob das im Alltag als Vorhersage funktioniert, ist offen."
+ },
+ "en": {
+  "title": "A hybrid AI weather model could have spotted the weather pattern behind the Los Angeles fires a month ahead",
+  "summary": "In January 2025, devastating fires hit the Los Angeles area. In the weeks before, a huge, slow-moving high-pressure system had stalled over the western United States, bringing dry, windy air. Researchers asked, looking back, whether this weather pattern could have been seen coming early. They used a weather model that combines classical physics with a learning AI, and ran it 50 times with slightly different starting conditions. When they gave the model only the real weather over North America from a few days in December 2024, it reproduced how the stuck weather pattern developed until early January, up to a month before the fires. By their calculation, about half of the pattern came from the starting state of the atmosphere; the rest was explained by rain clouds over the tropical western Pacific and the sea temperatures of a La Niña phase.",
+  "why": "Whether a fire starts cannot be predicted that far ahead. But knowing weeks earlier that a dangerous weather pattern is becoming more likely can help fire services and authorities prepare sooner.",
+  "caveat": "This is a preprint that other experts have not yet checked. The researchers examined a single case in hindsight and fed the model parts of the real weather. Whether this works as a real forecast is still open."
+ },
+ "ru": {
+  "title": "Гибридный ИИ-прогноз мог бы заметить погодную ситуацию перед пожарами в Лос-Анджелесе за месяц",
+  "summary": "В январе 2025 года вокруг Лос-Анджелеса бушевали разрушительные пожары. Перед этим несколько недель над западом США стоял огромный малоподвижный антициклон, который приносил сухой ветреный воздух. Исследователи задним числом спросили, можно ли было заметить такую ситуацию заранее. Они взяли модель погоды, сочетающую обычную физику с обучаемым ИИ, и прогнали её 50 раз с чуть разными начальными условиями. Когда модели задали только настоящую погоду над Северной Америкой за несколько дней декабря 2024 года, она хорошо воспроизвела развитие этой застрявшей ситуации до начала января, то есть за месяц до пожаров. По их расчёту, около половины картины объясняется начальным состоянием атмосферы, остальное связано с дождевыми облаками над западом тропической части Тихого океана и температурой моря в фазе Ла-Нинья.",
+  "why": "Предсказать сам пожар так заранее нельзя. Но если за недели известно, что опасная погодная ситуация становится вероятнее, пожарные службы и власти могут подготовиться раньше.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Исследователи разобрали один случай задним числом и подсказывали модели часть настоящей погоды. Сработает ли это как реальный прогноз, пока неясно."
+ },
+ "id": "2026-12-09-la-brand-neuralgcm-vorlauf",
+ "date": "2026-12-09",
+ "category": "klima",
+ "more": [],
+ "maturity": "preprint"
+}

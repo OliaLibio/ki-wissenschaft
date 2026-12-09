@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-18",
+ "countries": [
+  "BD"
+ ],
+ "institution": "Vorabdruck (arXiv)",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2611.25075"
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tista_river_in_drought_season.jpg/960px-Tista_river_in_drought_season.jpg",
+  "kind": "photo",
+  "credit": "Foto: Kayser Ahmad, CC BY-SA 3.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Tista_river_in_drought_season.jpg"
+ },
+ "de": {
+  "title": "Dürre-Vorhersage in Bangladesch: KI schlägt die simple Annahme „es bleibt wie jetzt“ nur teilweise",
+  "summary": "In Bangladesch leben fast 180 Millionen Menschen, und Dürren bedrohen dort Ernten und Einkommen. Viele Studien melden, wie genau ihre KI-Prognosen sind, vergleichen sie aber nicht mit der einfachsten Prognose, nämlich: Die Trockenheit bleibt, wie sie ist. Ein Forschungsteam hat fünf KI-Verfahren getestet, die für ein bis drei Monate im Voraus die Trockenheit in den acht Landesteilen vorhersagen sollten, und jedes mehrfach mit anderem Zufallsstart trainiert. Bei der Trockenheit der letzten sechs Monate schlugen die besten Verfahren die einfache Annahme klar und gaben weniger Fehlalarme. Bei der langfristigen Trockenheit über zwölf Monate war der Vorsprung klein oder verschwand. Einzelne Modelle hatten gute Zahlen, erkannten aber keinen einzigen der 119 Dürremonate.",
+  "why": "Wer Frühwarnungen vor Dürre baut, sollte nicht auf eine gute Trefferzahl allein vertrauen, sondern prüfen, ob die KI wirklich mehr kann als die einfache Annahme.",
+  "caveat": "Das ist ein Vorabdruck ohne Gutachten durch andere Fachleute. Die Studie gilt nur für Bangladesch und nur für ein bis drei Monate Vorlauf. Die Ergebnisse schwankten je nach Zufallsstart des Trainings."
+ },
+ "en": {
+  "title": "Drought forecasts in Bangladesh: AI beats the simple assumption \"it stays as it is now\" only in part",
+  "summary": "Almost 180 million people live in Bangladesh, and droughts threaten harvests and incomes. Many studies report how accurate their AI forecasts are but do not compare them with the simplest forecast of all: dryness stays as it is. A research team tested five AI methods that were meant to predict dryness one to three months ahead in the country's eight regions, and trained each several times from different random starts. For dryness over the last six months, the best methods clearly beat the simple assumption and gave fewer false alarms. For long-term dryness over twelve months, the advantage was small or vanished. Some models had good scores but detected none of the 119 drought months.",
+  "why": "Anyone building drought early-warning systems should not trust a good accuracy score alone, but check whether the AI really does better than the simple assumption.",
+  "caveat": "This is a preprint not yet reviewed by other experts. The study covers only Bangladesh and only one to three months of lead time. Results varied with the random start of the training."
+ },
+ "ru": {
+  "title": "Прогноз засухи в Бангладеш: ИИ лишь отчасти превосходит простое допущение «всё останется как сейчас»",
+  "summary": "В Бангладеш живёт почти 180 миллионов человек, и засухи угрожают урожаям и доходам. Во многих исследованиях сообщают о точности прогнозов ИИ, но не сравнивают их с самым простым прогнозом: сухость останется такой, как сейчас. Исследователи проверили пять методов ИИ, которые должны были предсказывать сухость на один-три месяца вперёд в восьми областях страны, и обучили каждый несколько раз с разным случайным началом. Для сухости за последние шесть месяцев лучшие методы явно превзошли простое допущение и давали меньше ложных тревог. Для долгосрочной сухости за двенадцать месяцев преимущество было малым или исчезало. У некоторых моделей были хорошие оценки, но они не распознали ни одного из 119 засушливых месяцев.",
+  "why": "Тем, кто строит системы раннего предупреждения о засухе, не стоит доверять одной оценке точности, а нужно проверять, что ИИ действительно лучше простого допущения.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Исследование касается только Бангладеш и только прогнозов на один-три месяца. Результаты менялись в зависимости от случайного начала обучения."
+ },
+ "id": "2026-12-09-bangladesch-duerre-ki-vs-persistenz",
+ "date": "2026-12-09",
+ "category": "klima",
+ "more": [],
+ "maturity": "preprint"
+}
