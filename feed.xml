@@ -6,6 +6,272 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>KI findet alte Ackerterrassen im Urwald von Kolumbien, aber an einem neuen Ort wird sie deutlich schlechter</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-terrassen-lidar-uebertragung</link>
+   <guid isPermaLink="false">2026-12-11-terrassen-lidar-uebertragung</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Im Bergwald Kolumbiens liegen die Reste alter Siedlungen, darunter Terrassen, auf denen Menschen früher gebaut und Felder angelegt haben. Aus dem Flugzeug lassen sie sich mit Lidar aufspüren, einem Laserverfahren, das aus den Echos ein dreidimensionales Bild des Bodens unter den Bäumen erzeugt. Ein Computerprogramm kann solche Terrassen in den Laserdaten markieren, wurde aber meist nur für ein Gebiet eingerichtet und wird an einem anderen Ort, wo Gelände und Bewuchs anders sind, deutlich schlechter. Ein Forschungsteam hat deshalb ein Verfahren getestet, das sich ohne neue Beispiele von Hand an das neue Gebiet anpasst. Dafür nutzt es dessen Laserdaten, bei denen niemand die Terrassen eingezeichnet hat. Zwischen zwei Gebieten, die beide in der Sierra Nevada de Santa Marta liegen, stieg die Trefferquote in einer Richtung von 0,40 auf 0,54, wobei 1,0 perfekt wäre. In der Gegenrichtung war der Gewinn kleiner, von 0,56 auf 0,61.
+
+Warum das wichtig ist: Archäologen müssen so nicht für jedes neue Waldgebiet erst wochenlang Terrassen von Hand einzeichnen, damit die KI loslegen kann. Das könnte die Suche nach alten Siedlungen unter dichtem Wald beschleunigen.
+
+Vorbehalt: Selbst mit dem neuen Verfahren liegt die Trefferquote nur bei etwa 0,5 bis 0,6, es wird also noch viel übersehen oder falsch markiert. Getestet wurde nur zwischen zwei Gebieten derselben Region, und es ist ein Vorabdruck ohne Begutachtung durch andere Fachleute.
+
+Quelle: arXiv – https://arxiv.org/abs/2611.18033</description>
+  </item>
+  <item>
+   <title>KI rechnet scharfe Meerestemperaturen für die Zukunft in Minuten auf einem normalen Computer aus</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-sst-downscaling-minuten</link>
+   <guid isPermaLink="false">2026-12-11-sst-downscaling-minuten</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wer wissen will, wie warm das Meer vor einer Küste in einigen Jahrzehnten ist, braucht bisher sehr aufwendige Rechnungen auf Supercomputern, denn die globalen Klimamodelle sind dafür zu grob. Forschende aus Südkorea haben eine schlanke KI gebaut, die diese Verfeinerung übernimmt. Sie lernt, aus den groben Werten eines Klimamodells die feine Meerestemperatur abzuleiten, und arbeitet dabei mit wenigen Grundmustern statt mit jedem einzelnen Rasterpunkt. Dadurch läuft sie in Minuten auf einem gewöhnlichen Prozessor. Ihre Ergebnisse stimmten gut mit den aufwendig berechneten Vergleichsdaten überein, auch für Klimamodelle, mit denen sie nicht trainiert wurde.
+
+Warum das wichtig ist: Wenn die Verfeinerung billig wird, können Küstenregionen viele Klimamodelle durchrechnen und sehen, wie sicher oder unsicher die Aussagen sind, etwa für Fischerei oder Korallenriffe.
+
+Vorbehalt: Die KI ahmt eine bestimmte Rechnung nach und ist nur so gut wie diese. Genaue Fehlerzahlen und die Gültigkeit in anderen Meeresregionen bleiben zu prüfen.
+
+Quelle: npj Climate and Atmospheric Science – https://doi.org/10.1038/s41612-026-01545-y</description>
+  </item>
+  <item>
+   <title>KI findet Speiseröhrenkrebs auf gewöhnlichen CT-Bildern der Brust, auch ohne Kontrastmittel</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-speiseroehrenkrebs-ct-eagle</link>
+   <guid isPermaLink="false">2026-12-11-speiseroehrenkrebs-ct-eagle</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Speiseröhrenkrebs wird oft spät entdeckt, weil man dafür bisher eine Spiegelung braucht, die kaum jemand ohne Beschwerden machen lässt. Ein Team aus China und den USA hat eine KI trainiert, die Krebs und Vorstufen auf Röntgen-Schichtbildern (CT) der Brust erkennt, bei denen kein Kontrastmittel gespritzt wurde. Solche Bilder entstehen ohnehin millionenfach, etwa bei der Früherkennung von Lungenkrebs. Die KI lernte an gut 6.800 Patienten und wurde dann an mehr als 80.000 Menschen in zwölf Kliniken in drei Ländern geprüft. Bei vorhandenen Aufnahmen erkannte sie rund 90 Prozent der Krebsfälle und schlug bei knapp 98,5 Prozent der Gesunden zu Recht keinen Alarm. Vorstufen fand sie deutlich seltener, in etwa der Hälfte der Fälle.
+
+Warum das wichtig ist: Wenn ohnehin gemachte Aufnahmen nebenbei Hinweise auf Speiseröhrenkrebs liefern, könnten Betroffene früher zur Spiegelung geschickt werden, ohne dass jemand extra untersucht werden muss.
+
+Vorbehalt: Ein Teil der Prüfung lief auf bereits vorhandenen Aufnahmen. Bei Vorstufen ist die Trefferquote deutlich niedriger, und auch bei einem guten Wert bleiben bei vielen Untersuchten einzelne Fehlalarme. Ob Menschen dadurch länger leben, wurde nicht gezeigt.
+
+Quelle: Nature Medicine – https://www.nature.com/articles/s41591-026-04656-4</description>
+  </item>
+  <item>
+   <title>KI-Assistent hilft Ärztinnen und Ärzten, seltene Krankheiten häufiger richtig zu erkennen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-seltene-krankheiten-radar-sprachmodell</link>
+   <guid isPermaLink="false">2026-12-11-seltene-krankheiten-radar-sprachmodell</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Wer eine seltene Krankheit hat, wartet oft viele Monate oder Jahre auf die richtige Diagnose, weil kaum ein Arzt all diese Leiden kennt. Forschende aus China, Singapur, Großbritannien und Australien haben deshalb ein Sprachmodell, also ein KI-Programm, das Texte versteht und schreibt, speziell für diese Aufgabe trainiert. Es lernte an rund 49.000 veröffentlichten Krankengeschichten und an gut 100.000 künstlich erzeugten, und es ist frei verfügbar. In einem Test per Los verglichen die Forschenden Ärztinnen und Ärzte, die das Programm nutzen durften, mit solchen, die nur im Internet suchten. Mit dem Programm lagen sie um gut 21 Prozentpunkte häufiger richtig. Außerdem sahen sich die Forschenden rückblickend Akten aus einer Klinik an: In gut 60 Prozent der Fälle hatte das Programm die spätere Diagnose unter seinen fünf ersten Vorschlägen, bevor die Ärzte sie in den Akten überhaupt erwogen. Im Schnitt wäre das fast zwei Monate früher gewesen.
+
+Warum das wichtig ist: Bei seltenen Krankheiten zählt jeder Monat, weil Betroffene sonst unnötige Untersuchungen und falsche Behandlungen durchlaufen. Ein solches Programm könnte Ärzten als zweite Meinung dienen, die auch an Exotisches denkt. Die Entscheidung bleibt bei den Fachleuten.
+
+Vorbehalt: Die Zeitersparnis wurde nur rückblickend aus Akten einer Klinik berechnet, nicht im echten Praxisalltag erprobt. Der Test mit Ärzten maß, wie oft sie richtig lagen, nicht, ob es den Patienten danach besser ging. Zugelassen ist das Programm nirgends.
+
+Quelle: Nature Medicine – https://www.nature.com/articles/s41591-026-04765-0</description>
+  </item>
+  <item>
+   <title>KI erkennt männliche Schimpansen an ihren Rufen, aber nur in sechs von zehn Fällen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-schimpansen-pant-hoot-individuen</link>
+   <guid isPermaLink="false">2026-12-11-schimpansen-pant-hoot-individuen</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Schimpansen leben in Gruppen, die sich ständig teilen und wieder zusammenfinden. Deshalb ist es nützlich, wenn man schon von weitem hören kann, wer ruft. Forschende aus Osnabrück wollten wissen, ob ein Computerprogramm einzelne Männchen an ihrem „Pant-Hoot“ erkennen kann, einem lauten, langen Ruf, der über weite Strecken trägt. Sie nutzten gut 500 Aufnahmen von elf Männchen aus einem Nationalpark in Gabun, aufgenommen an 85 verschiedenen Tagen. Ein Programm, das zuvor mit vielen Vogel- und Tierlauten vortrainiert worden war, ordnete die Rufe an neuen Tagen in etwa 6 von 10 Fällen dem richtigen Männchen zu. Ein herkömmlicher Ansatz mit klassischen Klangmerkmalen kam nur auf etwa 4 von 10. Dabei schien vor allem zu zählen, wie sich die Klangenergie auf hohe und tiefe Töne verteilt.
+
+Warum das wichtig ist: Die Studie ist ein Schritt, um Tierstimmen für die Forschung nutzbar zu machen: Wer weiß, welches Tier ruft, kann Gruppen und Wanderungen verfolgen, ohne die Tiere zu stören. Sie zeigt auch, dass Schimpansen sich tatsächlich in ihren Stimmen unterscheiden.
+
+Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es sind nur elf Männchen, und eine Trefferquote von rund 60 Prozent ist weit von sicherer Erkennung entfernt. Der Abstand zum Mikrofon und Hintergrundgeräusche könnten die Unterschiede mit beeinflusst haben. Ob Schimpansen selbst auf diese Merkmale achten, wurde nicht getestet.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2612.14438</description>
+  </item>
+  <item>
+   <title>Zebras und Jaguare am Fellmuster einzeln erkennen: Ein kostenloses Programm läuft sogar auf einem kleinen Feldgerät</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-rapid-tiere-musterung-edge</link>
+   <guid isPermaLink="false">2026-12-11-rapid-tiere-musterung-edge</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wer wissen will, wie viele Tiere in einem Gebiet leben und wie es einzelnen Tieren geht, muss sie voneinander unterscheiden können. Bei Zebras, Jaguaren oder Tigern geht das über das Fellmuster, denn es ist bei jedem Tier anders, ähnlich wie ein Fingerabdruck. Forschende aus Deutschland, Ungarn und anderen Ländern haben ein frei verfügbares Programm entwickelt, das ein Foto eines Tieres mit bekannten Tieren vergleicht und sagt, wer es ist. Das Besondere: Es braucht keine teure Grafikkarte, schafft auf einem normalen Computer rund 40 bis 60 Bilder pro Sekunde und etwa 10 auf einem günstigen Kleingerät, wie man es in eine Drohne oder Kamerafalle einbauen könnte. Getestet wurde es an sechs Fotosammlungen, darunter neue Aufnahmen von Zebras aus Kenia und Jaguaren aus Ecuador. Auf den bereits bekannten Sammlungen erkannte es 89 bis 99 von 100 Tieren richtig, bei den Jaguaren 93 von 100, bei den Zebras 80 von 100.
+
+Warum das wichtig ist: Wenn Kamerafallen oder Drohnen Tiere schon vor Ort erkennen können, müssen Forschende nicht mehr Tausende Fotos von Hand durchsehen. Das macht Bestandszählungen und die Beobachtung einzelner Tiere für kleine Naturschutzteams erschwinglicher.
+
+Vorbehalt: Es funktioniert nur bei Tieren mit Fellmuster, zum Beispiel nicht bei Elefanten. Außerdem erkennt das Programm nur Tiere, die schon mit Foto in der Vergleichssammlung stehen; ein neues Tier kann es nicht als neu melden. Bei den neuen Zebra-Fotos lag die Trefferquote mit 80 von 100 deutlich niedriger als bei den Vergleichssammlungen.
+
+Quelle: Methods in Ecology and Evolution (via Universität Stuttgart / Phys.org) – https://phys.org/news/2026-06-ai-tool-wild-animals-unique.html</description>
+  </item>
+  <item>
+   <title>KI-Programme, die Eiweißformen vorhersagen, liefern oft Strukturen, die es physikalisch gar nicht geben kann</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-proteinvorhersage-physik-pnas</link>
+   <guid isPermaLink="false">2026-12-11-proteinvorhersage-physik-pnas</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Eiweiße, auch Proteine genannt, sind die Bausteine und Maschinen unseres Körpers, und ihre Form entscheidet darüber, was sie tun. Moderne KI-Programme, darunter AlphaFold, das dafür 2024 den Chemie-Nobelpreis mitgewonnen hat, sagen aus der Abfolge der Bausteine voraus, wie sich ein Eiweiß faltet. Ein Forscher aus den USA hat verbreitete Programme dieser Art darauf geprüft, ob ihre Ergebnisse mit den Naturgesetzen der Faltung vereinbar sind. Das Ergebnis: Zwei der Programme lieferten für abgewandelte Eiweiße immer wieder Formen, die physikalisch kaum möglich sind, weil sie eher Muster aus ihren Trainingsdaten nachahmen, als die Kräfte zu berücksichtigen, die ein Eiweiß in Form bringen. Bei zwei anderen Programmen, die nur mit den Buchstabenfolgen arbeiten, waren solche Unmöglichkeiten seltener. Alle getesteten Programme schätzten ihre eigene Genauigkeit höher ein, als die Ergebnisse es hergaben. Besonders schwer taten sich beide Gruppen mit Bausteinen, die je nach Umgebung eine elektrische Ladung aufnehmen oder abgeben können.
+
+Warum das wichtig ist: Wenn in einer Meldung steht, eine KI habe die Struktur eines Eiweißes „berechnet“, ist das ein sehr guter Hinweis, aber noch kein Beweis. Forschende prüfen solche Vorhersagen deshalb zusätzlich mit physikalischen Computersimulationen, und das ist eine Vorsichtsmaßnahme, die man ernst nehmen sollte.
+
+Vorbehalt: Die Pressemitteilung nennt keine genauen Zahlen, etwa wie viele Eiweiße getestet wurden oder wie oft die Programme danebenlagen. Es ist die Arbeit eines einzelnen Forschers, und sie sagt nicht, dass die Programme insgesamt schlecht sind. AlphaFold gilt weiterhin als sehr leistungsfähig.
+
+Quelle: RPI News (zur PNAS-Studie) – https://news.rpi.edu/2026/07/24/ai-growing-pains-reach-scientific-labs-new-rpi-study-finds</description>
+  </item>
+  <item>
+   <title>Chips und Co. im Teenageralter: Wer viel davon aß, bekam später etwas häufiger eine chronische Darmentzündung, bewiesen ist das nicht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-mythos-salzige-snacks-darm</link>
+   <guid isPermaLink="false">2026-12-11-mythos-salzige-snacks-darm</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Chronisch-entzündliche Darmerkrankungen wie Morbus Crohn und Colitis ulcerosa beginnen oft in jungen Jahren, und niemand weiß genau, warum. Forschende aus Skandinavien haben deshalb Daten von rund 112.000 Kindern aus Norwegen, Dänemark und Schweden zusammengelegt. Die Kinder und Jugendlichen hatten per Fragebogen angegeben, wie oft sie bestimmte Lebensmittel essen, und wurden danach mehr als ein Jahrzehnt lang begleitet, ohne dass die Forschenden etwas veränderten. In dieser Zeit erkrankten gut 650 von ihnen. Wer als Teenager viel salzige Snacks wie Chips aß, hatte ein um etwa ein Drittel höheres Risiko für eine solche Darmentzündung. Viel Obst und Fisch in der Kindheit ging dagegen mit einem niedrigeren Risiko für Morbus Crohn einher. Bei anderen Lebensmitteln wie Gemüse, Milchprodukten oder Fleisch fiel nichts Klares auf.
+
+Warum das wichtig ist: Es gibt Hinweise, dass das Essen in jungen Jahren eine Rolle spielen könnte, aber keinen Grund zur Panik wegen einer Tüte Chips. Mehr Obst und Fisch im Speiseplan von Kindern ist ohnehin sinnvoll.
+
+Vorbehalt: Das ist eine reine Beobachtung, die nicht zeigt, dass Chips die Krankheit auslösen. Die Forschenden konnten nicht berücksichtigen, wie viel sich die Jugendlichen später bewegten oder ob sie Antibiotika nahmen, und sie haben nur einzelne Lebensmittelgruppen betrachtet, nicht die ganze Ernährung. Auch das Ergebnis zu Obst ist widersprüchlich: In der Kindheit ging viel Obst mit einem höheren Risiko für Colitis ulcerosa einher. Die Befunde müssen erst von anderen Gruppen bestätigt werden.
+
+Quelle: Gut (BMJ-Pressemitteilung) – https://www.eurekalert.org/news-releases/1152831</description>
+  </item>
+  <item>
+   <title>Kreatin plus Krafttraining: Ältere stehen etwas leichter vom Stuhl auf, bei Gehen und Sturzrisiko bleibt vieles offen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-mythos-kreatin-aeltere</link>
+   <guid isPermaLink="false">2026-12-11-mythos-kreatin-aeltere</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Kreatin ist ein Pulver, das vor allem Kraftsportler kennen. Es soll den Muskeln helfen, kurzfristig mehr Leistung abzurufen. Aber nützt es auch Menschen mittleren und höheren Alters im Alltag, etwa beim Aufstehen vom Stuhl? Forschende aus China haben dazu acht Studien zusammengetragen, in denen Teilnehmende per Los entweder Kreatin oder ein Scheinpulver bekamen und alle zusätzlich Krafttraining machten. Insgesamt ging es um gut 400 Menschen. Beim Test, wie oft man in kurzer Zeit von einem Stuhl aufstehen kann, schnitten die Kreatin-Gruppen mit Krafttraining im Mittel spürbar besser ab als die Gruppen mit Scheinpulver. Bei Gehen, Treppensteigen, Gleichgewicht und Stürzen zeigte sich dagegen kein klares Bild.
+
+Warum das wichtig ist: Wer im höheren Alter ohnehin Krafttraining macht, könnte mit Kreatin einen kleinen Zusatznutzen haben. Das Pulver ersetzt das Training aber nicht, und bei Nierenproblemen oder vielen Medikamenten sollte man vorher mit der Ärztin oder dem Arzt sprechen.
+
+Vorbehalt: Die Datenlage ist dünn: nur acht Studien, die sich in Dauer, Training und Teilnehmenden stark unterscheiden, und nur fünf davon flossen in den Stuhl-Test ein. Ob die Studien Verzerrungen enthalten, ist nicht ganz klar, und ein Teil des Muskelzuwachses kann auch einfach zusätzliches Wasser im Gewebe sein. Dass Kreatin Stürze oder Knochenbrüche verhindert, belegt die Auswertung nicht.
+
+Quelle: Frontiers in Nutrition – https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1936501/full</description>
+  </item>
+  <item>
+   <title>Kaffee und Darm: Bei regelmäßigen Kaffeetrinkern sah der Darm anders aus, ob der Kaffee der Grund ist, bleibt offen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-mythos-kaffee-darm</link>
+   <guid isPermaLink="false">2026-12-11-mythos-kaffee-darm</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Viele merken, dass Kaffee „auf den Darm schlägt“, und manche halten ihn deshalb für schädlich. Forschende aus Dänemark haben das bei 61 gesunden Erwachsenen genauer angeschaut. Alle führten acht Tage lang Protokoll über Essen und Trinken, und im Urin wurde gemessen, wie viel Koffein ihr Körper abgebaut hatte. Fünfzig von ihnen schluckten außerdem eine kleine Messkapsel, die auf ihrem Weg durch den Verdauungstrakt neun Tage lang Säuregrad, Druck und Bewegungen aufzeichnete. Wer täglich ein bis fünf Tassen trank, hatte im Stuhl eine vielfältigere Darmflora, einen etwas saureren Dünndarm und mehr Zusammenziehungen des Dickdarms, also mehr Bewegung, die den Inhalt weiterschiebt. Dass etwas davon schädlich wäre, zeigte die Studie nicht.
+
+Warum das wichtig ist: Für gesunde Menschen gibt es hier keinen Hinweis, dass normaler Kaffeekonsum dem Darm schadet. Dass Kaffee die Verdauung anregt, passt zu dem, was viele ohnehin bemerken.
+
+Vorbehalt: Es waren nur 61 Menschen, und die Studie hat sie nur beobachtet. Vielleicht unterscheiden sich Kaffeetrinker auch sonst in ihrem Leben vom Rest. Ob der etwas saurere Dünndarm gut, schlecht oder egal ist, ist unklar, und dass Kaffee gegen Verstopfung hilft, wurde nicht geprüft. Die Forschenden wünschen sich einen Versuch, in dem Menschen zeitweise Kaffee trinken und zeitweise nicht.
+
+Quelle: Gut Microbiology (EurekAlert-Pressemitteilung) – https://www.eurekalert.org/news-releases/1151101</description>
+  </item>
+  <item>
+   <title>KI in der Walforschung: Manches wird 1000-mal schneller, aber Menschen sollen die Fragen und Ziele festlegen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-meeressaeuger-ki-kapitaen-nicht-crew</link>
+   <guid isPermaLink="false">2026-12-11-meeressaeuger-ki-kapitaen-nicht-crew</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wer Wale und Robben erforscht, hat Berge von Fotos und Unterwasseraufnahmen. Forschende aus den USA, Australien und Kroatien beschreiben in einem Übersichtsartikel, was KI hier inzwischen leistet. Nach ihrer Darstellung ist das Erkennen einzelner Tiere auf Fotos mit KI etwa 1000-mal schneller geworden, und beim Aufspüren von Rufen in Unterwasseraufnahmen sind die Ergebnisse um ein Vielfaches besser. Manche Systeme sind besser als menschliche Fachleute. Die Autoren warnen aber: Entscheidend ist weniger, wie raffiniert das Rechenverfahren ist, sondern wie gut die Daten und Abläufe drumherum organisiert sind. Sie fordern, dass Forschende die Entwicklung selbst steuern, wie ein Kapitän und nicht wie Besatzung. Muster erkennen kann die KI gut. Abwägen, was etwas bedeutet oder was wichtig ist, soll bei Menschen bleiben.
+
+Warum das wichtig ist: Die Meldung „KI ist besser als Menschen“ stimmt oft nur für eine eng umrissene Aufgabe. Für den Schutz der Meeressäuger zählt, dass Fachleute die Systeme verstehen, kontrollieren und nachprüfen können.
+
+Vorbehalt: Das ist ein Meinungs- und Übersichtsartikel, keine neue Messung. Die Zahlen sind Beispiele der Autoren aus bestehenden Anwendungen und gelten nicht für jede Art oder jedes Gewässer.
+
+Quelle: Marine Mammal Science – https://doi.org/10.1111/mms.70238</description>
+  </item>
+  <item>
+   <title>Ein größeres KI-Modell ist nicht automatisch sicherer: Entscheidend sind gute Quellen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-medizin-ki-sicherheit-nicht-groesse</link>
+   <guid isPermaLink="false">2026-12-11-medizin-ki-sicherheit-nicht-groesse</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Oft heißt es: Je größer und leistungsfähiger ein KI-Sprachmodell, desto besser und damit auch sicherer in der Medizin. Forschende aus Deutschland wollten wissen, ob das stimmt. Sie stellten 34 Sprachmodelle, die man auf eigenen Rechnern betreiben kann, 200 Wissensfragen aus der Röntgenmedizin und prüften nicht nur, wie oft die Antwort stimmte, sondern auch, wie oft gefährlich falsch und dabei sehr selbstsicher geantwortet wurde. Das Ganze testeten sie unter sechs Bedingungen, zum Beispiel mit und ohne nachgeschlagene Texte. Am meisten half es, wenn dem Modell ein sauberer, von Ärzten geschriebener Text zur Frage mitgegeben wurde: Die Trefferquote stieg im Schnitt von gut 73 auf gut 94 Prozent, und gefährliche Fehlantworten sanken von 12 auf unter 3 Prozent. Die üblichen Tricks, etwa automatisch im Internet oder in Dokumenten nachschlagen zu lassen oder dem Modell mehr Rechenzeit zu geben, brachten diese Sicherheit nicht im gleichen Maß.
+
+Warum das wichtig ist: Wenn Kliniken oder Apps KI-Antworten nutzen, kommt es nicht nur auf das Modell an, sondern darauf, womit es gefüttert wird. Wer auf Sicherheit achtet, sollte verlässliche Quellen einbauen und nicht allein auf Größe vertrauen.
+
+Vorbehalt: Es waren nur 200 Textfragen mit Auswahlantworten aus einem Fachgebiet, keine echten Patientinnen und Patienten. Das beste Ergebnis galt für ideale, von Ärzten vorbereitete Texte, die im Alltag nicht immer vorliegen.
+
+Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03455-y</description>
+  </item>
+  <item>
+   <title>Eine Million Wörter aus alten mandschurischen Büchern per Computer erfasst, etwa jedes hundertste davon aber falsch beschriftet</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-mandschu-wortbilder-datensatz</link>
+   <guid isPermaLink="false">2026-12-11-mandschu-wortbilder-datensatz</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Die Mandschu waren das Herrscherhaus des letzten chinesischen Kaiserreichs, und ihre Schrift ist heute nur noch wenigen Menschen vertraut. Viele alte Bücher in dieser Schrift sind eingescannt, aber niemand kann sie durchsuchen, weil der Computer die Wörter nicht lesen kann. Ein Forschungsteam hat deshalb Seiten aus 15 Titeln der Staatsbibliothek zu Berlin, meist Holzdruckbücher aus dem 17. bis 19. Jahrhundert, in einzelne Wortbilder zerlegt. Drei verschiedene Leseprogramme haben jedes Wort unabhängig gelesen, und nur wenn alle drei übereinstimmten, wurde die Lesung als Beschriftung übernommen. So entstanden gut eine Million Wortbilder mit Umschrift in lateinische Buchstaben. Ein Stichproben-Check ergab, dass etwa 99 von 100 Beschriftungen stimmen. Ein darauf trainiertes Programm las Wörter aus anderen Quellen, etwa Berichten an den Kaiserhof, zu rund 98 Prozent richtig. Die Daten sind frei verfügbar, sodass andere damit eigene Lesehilfen bauen können.
+
+Warum das wichtig ist: Wer solche Bücher bisher nur Seite für Seite durchblättern konnte, bekommt so die Chance, sie nach Wörtern zu durchsuchen. Das hilft vor allem bei Schriften, die kaum jemand liest.
+
+Vorbehalt: Die Beschriftungen stammen fast nur von Computern, nicht von Menschen. Wenn alle drei Programme denselben Fehler machen, bleibt er unentdeckt. Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und fast alle Texte sind Holzdrucke, kaum Handschriften.
+
+Quelle: arXiv – https://arxiv.org/abs/2612.08137</description>
+  </item>
+  <item>
+   <title>KI-Programme fassen medizinische Forschung nur in etwa zwei von drei Fällen verlässlich zusammen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-ki-medizinforschung-zusammenfassen-cochrane</link>
+   <guid isPermaLink="false">2026-12-11-ki-medizinforschung-zusammenfassen-cochrane</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Immer mehr Ärztinnen und Ärzte lassen sich von KI-Programmen zusammenfassen, was die Forschung zu einer Behandlung sagt. Forschende aus den USA wollten wissen, ob das verlässlich klappt. Dafür bauten sie einen Test aus über 9.000 Zusammenfassungen der Cochrane-Datenbank, in der Fachleute die Studienlage zu medizinischen Fragen sorgfältig bewerten. Aus den Zusammenfassungen entstanden Fragen mit bekannter Antwort, die Mediziner und Medizinstudierende geprüft haben. Elf KI-Programme mussten diese beantworten, darunter bekannte Chatbots und spezielle Suchhilfen für Ärzte. Selbst die besten trafen das Urteil der Fachleute nur in etwa zwei von drei Fällen, die schwächsten in nur etwa einem von fünf. Bei einem getesteten Programm lag die Trefferquote bei knapp 48 Prozent, und ohne Zugriff auf die Originalberichte sank sie auf gut 40 Prozent. Ein auf Ärzte zugeschnittenes Programm widersprach selbst bei vollem Zugriff den Fachleuten sachlich in etwa der Hälfte der Fälle.
+
+Warum das wichtig ist: Wer sich von einem Chatbot oder einer KI-Suche erklären lässt, was die Forschung zu einer Behandlung sagt, bekommt eine brauchbare, aber oft unvollständige oder sogar falsche Antwort. Bei Gesundheitsfragen lohnt sich der Blick in verlässliche Originalquellen oder das Gespräch mit der Ärztin.
+
+Vorbehalt: Die Fragen wurden zunächst von einer KI aus den Zusammenfassungen erzeugt und dann von Menschen geprüft. Es ist ein Vorabdruck für eine Fachtagung, noch ohne unabhängige Begutachtung. Die Programme ändern sich laufend, die Ergebnisse gelten für die getesteten Versionen.
+
+Quelle: Princeton Engineering – https://engineering.princeton.edu/news/2026/12/07/ai-tools-have-limits-when-interpreting-medical-research</description>
+  </item>
+  <item>
+   <title>KI sortiert 15.000 Bilder aus mittelalterlichen Handschriften in 22 Gruppen, rund jedes neunte ordnet sie falsch ein</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-handschrift-bilder-sortieren</link>
+   <guid isPermaLink="false">2026-12-11-handschrift-bilder-sortieren</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Alte Handschriften enthalten nicht nur Text, sondern auch Zeichnungen von Tieren, Heiligen, Schiffen oder Sternen. Wer in Archiven nach einem bestimmten Bildmotiv suchen will, muss bisher meist Seite für Seite blättern. Ein Forschungsteam hat deshalb 15.000 solcher Bilder von Hand in 22 Themengruppen eingeteilt und damit verschiedene Bilderkennungsprogramme trainiert und getestet. Das beste Programm ordnete etwa 89 von 100 Bildern der richtigen Gruppe zu. Programme, die ohne solche Übung einfach nach Beschreibung sortieren sollten, schnitten deutlich schlechter ab. Viele Fehler entstanden, weil ein Bild zu mehreren Gruppen passen kann.
+
+Warum das wichtig ist: Archive könnten ihre Bilderschätze damit nach Motiven durchsuchbar machen, etwa „alle Darstellungen von Schiffen“. Das hilft Forschenden und Interessierten, Dinge zu finden, die sonst verborgen bleiben.
+
+Vorbehalt: Rund jedes neunte Bild wird falsch eingeordnet, und manche Gruppen überschneiden sich. Es ist ein Vorabdruck, den andere Fachleute noch nicht begutachtet haben.
+
+Quelle: arXiv – https://arxiv.org/abs/2609.33449</description>
+  </item>
+  <item>
+   <title>KI macht grobe Klimaprojektionen scharf genug für Hitzewellen und Hurrikane vor Ort</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-genfocal-klimarisiko-regional</link>
+   <guid isPermaLink="false">2026-12-11-genfocal-klimarisiko-regional</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Globale Klimamodelle rechnen mit Rasterfeldern von rund 150 Kilometern Kantenlänge, viel zu grob, um zu sagen, wie heiß es in einer bestimmten Region wird oder wie viele Hurrikane dort ankommen. Ein Team aus den USA hat eine KI entwickelt, die aus diesen groben Daten feines Wetter auf etwa 25 Kilometer genau erzeugt. Das Besondere: Sie braucht beim Lernen keine passenden Paare aus Simulation und Beobachtung, die es für künftige Klimaläufe gar nicht gibt. Die KI wurde mit Daten von 1980 bis 1999 trainiert und dann an den Jahren 2010 bis 2019 geprüft. Bei der Hitze an den heißesten Tagen lag sie etwa ein Drittel näher an der Wirklichkeit als gängige statistische Verfahren. Im Nordatlantik erzeugte sie 80 Hurrikane, beobachtet wurden 78, die grobe Simulation selbst enthielt nur 17.
+
+Warum das wichtig ist: Wer Hochwasserschutz, Stromnetze oder Hitzewarnungen für die kommenden Jahrzehnte plant, braucht Zahlen für den eigenen Ort und nicht nur für die ganze Erde. Solche KI-Verfahren machen das viel billiger als Superrechner.
+
+Vorbehalt: Die KI übersetzt nur, was das grobe Klimamodell vorgibt. Ist dieses falsch, wird auch das feine Ergebnis falsch. Geprüft wurde sie an einer Simulation mit Daten aus der jüngeren Vergangenheit, nicht an der echten Zukunft.
+
+Quelle: Nature Machine Intelligence – https://doi.org/10.1038/s42256-026-01308-7</description>
+  </item>
+  <item>
+   <title>KI hilft weniger erfahrenen Pathologen, Brustkrebs im Gewebe genauer einzuordnen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-brustkrebs-pathologie-bcacad</link>
+   <guid isPermaLink="false">2026-12-11-brustkrebs-pathologie-bcacad</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Wenn bei Verdacht auf Brustkrebs Gewebe entnommen wird, schauen Fachärzte unter dem Mikroskop, um welche Art von Tumor es sich handelt und wie aggressiv er aussieht. Das ist schwierig, und gerade bei jüngeren Fachleuten oder in Kliniken ohne Spezialisten gehen die Einschätzungen auseinander. Ein Team aus den USA und China hat eine KI entwickelt, die Gewebebilder liest, die Tumorart bestimmt und den Grad der Aggressivität einschätzt. Sie wurde an knapp 1.000 Patientinnen trainiert und an sieben weiteren Datensätzen aus Ost und West mit gut 1.500 Fällen geprüft. Die Tumorart bestimmte sie sehr zuverlässig, die Aggressivität deutlich schwächer. Mit ihrer Hilfe wurden Einschätzungen von Pathologen mit weniger als zehn Jahren Erfahrung einheitlicher, und es gab weniger Fehldiagnosen.
+
+Warum das wichtig ist: Wo erfahrene Spezialisten fehlen, könnte eine solche KI eine zweite Meinung liefern, damit Patientinnen vergleichbar eingeschätzt und behandelt werden.
+
+Vorbehalt: Die Einschätzung der Aggressivität war nur mäßig gut, und die Fehldiagnosen sanken nur um wenige Prozentpunkte. Getestet wurde an gespeicherten Bildern, nicht im laufenden Klinikalltag.
+
+Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-79748-3</description>
+  </item>
+  <item>
+   <title>KI sagt die Meerestemperatur im Nordatlantik acht statt sieben Monate voraus, wenn man ihre Lernbeispiele klug auswählt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-atlantik-sst-ki-physik-auswahl</link>
+   <guid isPermaLink="false">2026-12-11-atlantik-sst-ki-physik-auswahl</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wie warm das Wasser im tropischen Nordatlantik im Frühjahr ist, beeinflusst Wetterextreme in vielen Weltgegenden, doch Vorhersagen darüber sind schwierig. Forschende aus China und Großbritannien haben eine KI darauf trainiert, die mit Simulationen von Klimamodellen übt, weil es nicht genug echte Messjahre gibt. Der Trick: Sie nahmen nicht alle Klimamodelle, sondern nur jene, die einen bekannten Zusammenhang zwischen dem pazifischen El Niño und dem Atlantik realistisch nachbilden. Mit dieser Auswahl konnte die KI die Wassertemperatur bis zu acht Monate im Voraus brauchbar vorhersagen, eine Gruppe herkömmlicher Rechenmodelle schaffte sieben Monate. Bei extremen Frühjahren war sie nur ein wenig besser.
+
+Warum das wichtig ist: Es zeigt, dass bei KI nicht nur die Menge der Trainingsdaten zählt, sondern auch, ob sie die richtige Physik enthalten. Das kann langfristig Vorhersagen für Hurrikansaison oder Regen helfen.
+
+Vorbehalt: Der Vorsprung beträgt nur einen Monat und gilt nur für eine Meeresregion. Bei den extremsten Ereignissen ist der Gewinn klein.
+
+Quelle: npj Climate and Atmospheric Science – https://doi.org/10.1038/s41612-026-01546-x</description>
+  </item>
+  <item>
+   <title>AlphaFold3 liegt bei Eiweißen, die an Erbgut andocken, oft daneben, und zeigt sich trotzdem sicher</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-alphafold3-protein-dna</link>
+   <guid isPermaLink="false">2026-12-11-alphafold3-protein-dna</guid>
+   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Viele Eiweiße arbeiten, indem sie an einen bestimmten Abschnitt der Erbsubstanz DNA andocken, etwa um ein Gen an- oder auszuschalten. Forschende aus den USA wollten wissen, wie gut die KI AlphaFold3 solche Paarungen vorhersagt. Dafür verglichen sie ihre Vorhersagen mit Strukturen, die im Labor mit einer Röntgenmethode genau vermessen worden waren. Dabei nahmen sie ein DNA-schneidendes Eiweiß samt mehrerer leicht abgewandelter Varianten und ein weiteres Eiweiß, dessen DNA-Bindung noch nicht beschrieben war. Das Gesamtbild des Eiweißes traf die KI gut. An der Kontaktstelle zur DNA aber lag sie falsch: Sie verschob Bausteine, bildete die Form der DNA nicht richtig ab und drehte in einem Fall das Eiweiß auf der DNA sogar um. Wassermoleküle, die an der Kontaktstelle wichtig sind, fehlten ganz. Dabei meldete das Programm für die ganzen Komplexe hohe Sicherheit.
+
+Warum das wichtig ist: Eine KI-Vorhersage kann sehr überzeugend aussehen und trotzdem falsch sein, vor allem dann, wenn das Programm keine Unsicherheit anzeigt. Für die Entwicklung von Medikamenten oder Gen-Werkzeugen heißt das: Vorhersagen sollten im Labor oder mit klassischen Rechenverfahren gegengeprüft werden.
+
+Vorbehalt: Die Studie zeigt nur wenige Beispiele und nennt keine Fehlerquoten. Getestet wurde nur AlphaFold3, nicht andere Programme. Die Forschenden warnen aber, dass künftige Programme auch mit fehlerhaften Vorhersagen trainiert werden könnten und die Fehler dann weitergeben.
+
+Quelle: Fred Hutch Science Spotlight (zur Studie in Nucleic Acids Research) – https://www.fredhutch.org/en/news/spotlight/2026/09/bs-esler-nuc-acid-res.html</description>
+  </item>
+  <item>
    <title>Sprach-KI zeichnet Körperpunkte von Mäusen und Wildtieren in Videos ein, fast so zuverlässig wie Menschen und viel billiger</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-vlm-tierposen-annotation</link>
    <guid isPermaLink="false">2026-12-09-vlm-tierposen-annotation</guid>
@@ -578,272 +844,6 @@ Warum das wichtig ist: Chatbots sind kein Ersatz für Menschen, wenn es einem Ju
 Vorbehalt: Es sind simulierte Gespräche, keine echten Jugendlichen, und ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Kriterien stammen aus zuvor beschriebenen Schäden durch Chatbots. Wie viel davon im Alltag passiert, sagt die Studie nicht.
 
 Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.07218</description>
-  </item>
-  <item>
-   <title>KI wertet Reddit-Beiträge aus: Wer ein nicht zugelassenes Abnehmmittel nimmt, berichtet über andere Beschwerden als in den Studien</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-reddit-abnehmmittel-retatrutid</link>
-   <guid isPermaLink="false">2026-12-04-reddit-abnehmmittel-retatrutid</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Manche Menschen kaufen auf dem Schwarzmarkt Abnehmmittel, die noch nicht zugelassen sind, etwa den Wirkstoff Retatrutid. Über Nebenwirkungen weiß man dann nur, was in kleinen Studien steht. Forschende aus den USA haben deshalb mit Sprachprogrammen fast 150.000 Beiträge und Kommentare aus Diskussionsforen im Netz durchsucht, geschrieben von rund 40.000 Nutzerinnen und Nutzern. Etwa 14.000 davon gaben an, das Mittel zu nehmen. Die Programme zogen aus den Texten die genannten Beschwerden heraus und ordneten sie medizinischen Begriffen zu. Bei 7.823 Personen blieb mindestens eine Beschwerde übrig, die nicht einfach zur erwarteten Wirkung gehört, also nicht Gewichtsverlust oder weniger Appetit. Am häufigsten war gesteigerter Appetit, während in den Studien meist Übelkeit und Verdauungsprobleme im Vordergrund standen.
-
-Warum das wichtig ist: Die Auswertung zeigt, wie man aus offenen Erfahrungsberichten Hinweise auf mögliche Nebenwirkungen sammeln kann. Sie ersetzt aber keinen Rat der Ärztin und ist keine Empfehlung, solche Mittel zu kaufen.
-
-Vorbehalt: Das sind Selbstauskünfte aus dem Netz. Ob die Leute überhaupt echten Wirkstoff genommen haben, ist unklar, denn Schwarzmarktware kann anders zusammengesetzt sein, und manche nehmen mehrere Mittel zugleich. Die Forschenden sehen die Ergebnisse nur als Ideen, die erst noch richtig geprüft werden müssen.
-
-Quelle: JAMA Network Open – https://doi.org/10.1001/jamanetworkopen.2026.38929</description>
-  </item>
-  <item>
-   <title>Maschinelles Lernen schätzt: Auftauende Küsten der kanadischen Arktis setzen jährlich etwa 120 Kilo Quecksilber frei</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-quecksilber-permafrost-kueste-ki</link>
-   <guid isPermaLink="false">2026-12-04-quecksilber-permafrost-kueste-ki</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Im gefrorenen Boden der Arktis lagert Quecksilber, ein Gift, das sich in Fischen anreichert. Wenn der Boden taut und das Meer die Küsten wegfrisst, kann es freikommen. Wie viel es ist, weiß kaum jemand, weil Messungen an diesen entlegenen Küsten selten sind. Forschende aus Deutschland und Schweden haben deshalb ein lernfähiges Programm mit Messwerten von wenigen Orten gefüttert, zusammen mit Angaben zur Bodenart und Bodenbedeckung, und es die Werte auf die ganze Küste der Yukon-Region in Nordwestkanada hochrechnen lassen. Heraus kam: In einem zwei Kilometer breiten Küstenstreifen stecken etwa 381.000 Kilogramm Quecksilber, und pro Jahr gelangen durch Erosion rund 120 Kilogramm ins Meer. Die Messwerte zum Meer deuten darauf hin, dass das Quecksilber nicht vor der Küste liegen bleibt, sondern weiter hinaus transportiert wird.
-
-Warum das wichtig ist: Das zeigt, dass auftauende Arktisküsten nicht nur Treibhausgase, sondern auch Schadstoffe freisetzen können. Für Menschen, die dort Fisch essen, kann das später ein Thema werden.
-
-Vorbehalt: Das Programm erklärt nur etwa 44 bis 46 Prozent der Schwankungen der gemessenen Werte, und die Spanne der Schätzung ist groß (zwischen 267.000 und 503.000 Kilogramm). Es ist eine Hochrechnung für eine Küste, nicht für die ganze Arktis, und sagt noch nichts darüber, wie viel davon in der Nahrungskette ankommt.
-
-Quelle: Communications Earth &amp; Environment – https://www.nature.com/articles/s43247-026-04212-5</description>
-  </item>
-  <item>
-   <title>KI erkennt einzelne Waldsänger an ihrem Gesang und verfolgt sie über vier Jahre</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-ovenbird-einzelne-voegel-gesang</link>
-   <guid isPermaLink="false">2026-12-04-ovenbird-einzelne-voegel-gesang</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Ob es einer Vogelart gut geht, weiß man nur, wenn man einzelne Tiere über Jahre wiederfindet. Das ging bisher fast nur, indem man Vögel fängt, beringt und später wieder fängt, was aufwendig ist und die Tiere stört. Forschende aus den USA haben stattdessen Tonaufnahmen genutzt, die automatische Rekorder ohnehin im Wald machen. Ein lernfähiges Programm sollte aus dem Gesang des Ofenvogels, eines kleinen nordamerikanischen Waldvogels, heraushören, welches Männchen gerade singt. Bei Vögeln, die das Programm beim Lernen nie gehört hatte, lag es nach Angaben der Studie in 96 von 100 Fällen richtig. Damit verfolgten die Forschenden 405 singende Männchen an 126 Orten über vier Jahre und schätzten daraus, wie viele Vögel es gibt und wie viele von einem Jahr zum nächsten überleben.
-
-Warum das wichtig ist: Wenn das auch bei anderen Arten klappt, ließe sich der Zustand bedrohter Vogelbestände künftig mit Mikrofonen beobachten, ohne die Tiere einzufangen.
-
-Vorbehalt: Getestet wurde nur an einer Vogelart, bei der sich die Männchen im Gesang spürbar unterscheiden. Ob andere Arten ebenso eindeutige Stimmen haben, ist offen. Die Überlebensraten sind Schätzungen aus einem Modell, keine gezählten Werte.
-
-Quelle: Nature Methods – https://www.nature.com/articles/s41592-026-03303-7</description>
-  </item>
-  <item>
-   <title>KI-Puzzlelöser setzt zerfetzte Wikinger-Stoffreste fast doppelt so gut zusammen, wenn man ihn mit Textilbildern nachtrainiert</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-oseberg-textilien-puzzle-ki</link>
-   <guid isPermaLink="false">2026-12-04-oseberg-textilien-puzzle-ki</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Im Osebergschiff, einem Wikinger-Grab aus dem Jahr 834, fanden Archäologen hunderte stark zerfallene Stoffstücke. Sie wieder zusammenzusetzen ist wie ein Puzzle ohne Vorlage. Ein Forschungsteam hat geprüft, ob Programme, die Bilderpuzzle lösen können, dabei helfen. Dafür bauten sie eine Sammlung von 18.644 Bildern historischer Stoffe aus dem frei zugänglichen Bestand eines großen Museums in New York und testeten drei bekannte Puzzle-Programme. Ergebnis: Programme, die nur mit gewöhnlichen Bildern trainiert wurden, scheitern an Stoffen. Wurde das beste von ihnen mit Stoffbildern nachtrainiert, löste es 85,89 Prozent der Stoff-Puzzles. Bei 45 stark zerfallenen echten Oseberg-Stücken stieg die Trefferquote durch das Nachtrainieren von gut einem Viertel (26,67 Prozent) auf knapp zwei Drittel (64,44 Prozent).
-
-Warum das wichtig ist: Zeigt, dass Computerverfahren Archäologen zeitraubende Puzzlearbeit erleichtern können, wenn sie auf das Material zugeschnitten werden. Ein fertig rekonstruierter Wikinger-Wandteppich ist es aber noch nicht.
-
-Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Nur 45 Fragmente wurden getestet, und bewertet wurde, ob die Anordnung stimmt, nicht, ob das Ergebnis das echte Original wiedergibt. Die Trainingsbilder zeigen Museumsstoffe, keine Wikingerzeit.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.04734</description>
-  </item>
-  <item>
-   <title>KI-Klimamodell zeigt glaubwürdige Schwankungen, aber in langen Läufen schleicht sich ein Drift ein</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-neuralgcm-klima-drift-ensemble</link>
-   <guid isPermaLink="false">2026-12-04-neuralgcm-klima-drift-ensemble</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Neue KI-Programme können das Wetter und sogar das Klima für Jahrzehnte nachrechnen und liefern dabei viele leicht unterschiedliche Läufe, um die natürliche Schwankung abzubilden. Ob die Unterschiede zwischen den Läufen wirklich Physik sind oder nur Zufall im Programm, ist damit aber nicht gesagt. Eine Studie aus den USA hat das beim Programm NeuralGCM an einem bekannten Muster des Sommermonsuns im Nordwestpazifik geprüft. Das Programm gab Aufbau und Stärke dieses Musters ähnlich gut wieder wie ein klassisches Klimamodell. Gleichzeitig entwickelte jeder einzelne Lauf aber einen Drift, bei dem sich die Luftmasse in einer Säule langsam verschiebt, mal in die eine, mal in die andere Richtung. Im Mittel über alle Läufe hebt sich das auf, in jedem einzelnen verfälscht es aber Schwankung und Dauer.
-
-Warum das wichtig ist: Das ist ein Hinweis, mit KI-Klimaläufen sorgfältig umzugehen: Ein plausibles Ergebnis allein reicht nicht, man muss prüfen, ob die Physik stimmt.
-
-Vorbehalt: Es ist eine Prüfung an einem einzigen Muster und einem einzigen Programm, von einem einzelnen Autor. Wie ausgeprägt der Drift in anderen KI-Klimamodellen oder bei anderen Fragen ist, zeigt die Studie nicht. Sie sagt nichts über die Qualität der Wettervorhersage dieser Programme.
-
-Quelle: npj Climate and Atmospheric Science – https://www.nature.com/articles/s41612-026-01620-4</description>
-  </item>
-  <item>
-   <title>Ultraverarbeitete Lebensmittel: Auswertung von 51 Studien mit fast 9 Millionen Menschen sieht höhere Krankheitsrisiken, aber keinen Beweis</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-mythos-ultraverarbeitet-8-millionen</link>
-   <guid isPermaLink="false">2026-12-04-mythos-ultraverarbeitet-8-millionen</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Wer viele ultraverarbeitete Lebensmittel isst, also stark industriell hergestellte Produkte wie Fertiggerichte, Süßigkeiten oder Softdrinks, hat ein höheres Risiko für Krankheiten.
-
-Warum das wichtig ist: Forschende haben 51 Langzeit-Beobachtungsstudien ausgewertet, in denen zusammen 8,8 Millionen Erwachsene über 2 bis 32 Jahre begleitet wurden. Wer viel ultraverarbeitete Kost aß, hatte im Vergleich zu denen, die wenig aßen, ein um etwa ein Viertel höheres Risiko für Herz-Kreislauf-Ereignisse, ein um etwa ein Viertel höheres Risiko für Zuckerkrankheit und Stoffwechselstörungen, ein um 12 Prozent höheres für Krebs und ein um 18 Prozent höheres Sterberisiko insgesamt. Mit jeweils 100 Gramm mehr pro Tag stieg das Herzrisiko um 14 Prozent. Die Autoren schätzen die Beweislage als niedrig bis mäßig ein.
-
-Vorbehalt: Ein Hinweis, dass weniger Fertigprodukte langfristig sinnvoll sein können. Wie stark das wirklich an den Produkten liegt, ist damit nicht bewiesen.
-
-Quelle: Family Medicine and Community Health – https://doi.org/10.1136/fmch-2026-003925</description>
-  </item>
-  <item>
-   <title>Stent bei stabiler Herzerkrankung: Kein Unterschied bei Herzinfarkt und Sterblichkeit, auch nach 15 Jahren</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-mythos-stents-herzinfarkt</link>
-   <guid isPermaLink="false">2026-12-04-mythos-stents-herzinfarkt</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Ein Stent, das ist ein kleines Röhrchen, das eine verengte Herzkranzarterie offen hält, schützt Menschen mit stabiler Herzerkrankung vor einem späteren Herzinfarkt und verlängert ihr Leben.
-
-Warum das wichtig ist: Stabile Herzerkrankung heißt: Die Gefäße sind verengt, es gibt aber keinen akuten Notfall. In den 2000er-Jahren wurden dafür fast 1.000 Veteranen in den USA per Los entweder mit Stent und Medikamenten oder nur mit Medikamenten behandelt. Forschende haben diese Gruppe jetzt anhand von Krankenakten im Median 15 Jahre, bei manchen bis zu 25 Jahre weiterverfolgt. Am Ende hatten in beiden Gruppen fast alle einen Herzinfarkt erlitten oder waren gestorben (93,3 Prozent mit Stent, 91 Prozent nur mit Medikamenten), ein statistisch bedeutsamer Unterschied bestand nicht. Ein Stent kann Beschwerden lindern, einen Herzinfarkt oder früheren Tod verhinderte er in dieser Auswertung aber nicht.
-
-Vorbehalt: Wenn du ein Stent bei einer stabilen Herzerkrankung erwägst, lohnt die Frage an den Arzt: Geht es um deine Beschwerden oder um das Risiko? Für akute Herzinfarkte gilt dieses Ergebnis ausdrücklich nicht, dort retten Stents Leben.
-
-Quelle: JAMA – https://doi.org/10.1001/jama.2026.23488</description>
-  </item>
-  <item>
-   <title>Spritzen bei Achillessehnen-Schmerz helfen nach einem Jahr nicht besser als eine Schein-Spritze</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-mythos-achillessehne-spritze</link>
-   <guid isPermaLink="false">2026-12-04-mythos-achillessehne-spritze</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Eine große Spritze mit Flüssigkeit, mit oder ohne Kortison, löst langwierige Achillessehnen-Schmerzen besser als Übungen allein.
-
-Warum das wichtig ist: 192 Erwachsene mit langem Achillessehnenschmerz bekamen per Los entweder eine echte große Spritze mit Flüssigkeit und Betäubungsmittel, dazu mit oder ohne Kortison, oder nur eine Schein-Spritze. Alle machten das gleiche Übungsprogramm. Weder die Teilnehmenden noch die Auswertenden wussten, wer was bekommen hatte. Nach einem Jahr ging es allen ähnlich gut. Die Kortison-Spritze half nach sechs Wochen etwas, nach einem halben Jahr ging es dieser Gruppe aber schlechter als der Gruppe ohne Kortison. Die Ergebnisse stützen eine Routine-Spritze nicht.
-
-Vorbehalt: Wer lange Achillessehnenschmerz hat, sollte vor der Spritze mit der Ärztin klären, was sie langfristig bringt. Geduldiges Üben ist offenbar kein schlechter Ersatz.
-
-Quelle: The BMJ – https://doi.org/10.1136/bmj-2026-100807</description>
-  </item>
-  <item>
-   <title>Acht KI-Gutachter zusammen urteilen nur so gut wie zwei bis drei Menschen, weil sie dieselben Fehler machen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-llm-gutachter-gleiche-fehler</link>
-   <guid isPermaLink="false">2026-12-04-llm-gutachter-gleiche-fehler</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Bevor Forschungsarbeiten veröffentlicht werden, lesen mehrere Fachleute sie gegen und suchen Schwächen. Das funktioniert, weil sie unabhängig voneinander urteilen und Unterschiedliches bemerken. Forschende haben geprüft, ob sich das auch mit Sprachprogrammen nachbauen lässt. Dafür ließen sie Gruppen von bis zu acht Programmen verschiedener Hersteller 1.404 Einreichungen für sechs Fachtagungen zur Künstlichen Intelligenz aus den Jahren 2021 bis 2025 beurteilen und verglichen die Urteile mit denen der echten Gutachter. Ein einzelnes Programm lag im Schnitt so nah an den Menschen wie ein Mensch an den anderen. Doch acht Programme zusammen urteilten nur so gut wie etwa zwei bis drei Menschen. Selbst zusammen übersahen sie 33 bis 47 Prozent der Schwächen, die menschliche Gutachter fanden, und ihre Irrtümer waren zwei- bis viermal so ähnlich wie die der Menschen. Sechs Gegenmittel, etwa unterschiedliche Programme zu mischen, brachten die Unabhängigkeit nicht zurück.
-
-Warum das wichtig ist: KI-Gutachten können Hinweise auf Probleme liefern. Wer sie als Ersatz für menschliche Begutachtung ansieht, gewinnt wenig und verliert Vielfalt der Urteile.
-
-Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Arbeiten stammen aus der KI-Forschung selbst, in anderen Fächern kann es anders sein. Bewertet wurde nach den damaligen menschlichen Urteilen, die selbst nicht immer richtig sind.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2612.05742</description>
-  </item>
-  <item>
-   <title>Videoauswertung zeigt: Ob Legehennen sich zu gefährlichen Haufen drängen, liegt zum Teil in den Genen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-legehennen-haeufchenbildung-videotracking</link>
-   <guid isPermaLink="false">2026-12-04-legehennen-haeufchenbildung-videotracking</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>In großen Hühnerställen drängen sich Hennen manchmal dicht zu einem Haufen zusammen. Dabei können Tiere überhitzen, sich verletzen oder sogar erdrückt werden. Warum das passiert, ist kaum verstanden. Forschende aus den Niederlanden haben deshalb 1.441 Hennen mit kleinen, per Kamera lesbaren Markierungen versehen und neun Tage lang automatisch per Video verfolgen lassen, welches Tier bei welchem der 115 beobachteten Haufen mitmachte. Zusammen mit dem Erbgut der Tiere zeigte sich: Die Neigung zum Haufenbilden ist zu einem kleinen bis mittleren Teil erblich. Rechnerisch könnte es das Verhalten um etwa ein Fünftel bis zwei Fünftel verringern, wenn man in der Zucht gezielt gegen die 10 Prozent der Tiere mit der größten Neigung auswählt.
-
-Warum das wichtig ist: Das ist ein Hinweis, dass sich Tierleid in Ställen auch durch Zucht verringern ließe, nicht nur durch Haltungsänderungen. Für Verbraucher ist das aber noch weit weg von Eierpackung oder Kaufentscheidung.
-
-Vorbehalt: Die Auswertung der Kameras folgte klaren Markierungen, es ist also eher klassische Bildverarbeitung als lernende KI. Untersucht wurde nur eine Zuchtlinie in einem Stall, die Erblichkeit ist niedrig, und die Vorhersage der Zuchterfolge ist eine Modellrechnung, kein Praxisergebnis.
-
-Quelle: Genetics Selection Evolution – https://doi.org/10.1186/s12711-026-01109-x</description>
-  </item>
-  <item>
-   <title>KI kann einzelne Fledermäuse an ihren Ortungsrufen auseinanderhalten, wo ein klassisches Verfahren versagt</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-fledermaus-echoortung-individuen</link>
-   <guid isPermaLink="false">2026-12-04-fledermaus-echoortung-individuen</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Fledermäuse orientieren sich im Dunkeln mit Rufen, deren Echo ihnen die Umgebung zeigt. Ob diese Rufe auch verraten, welches Tier gerade ruft, war bisher kaum zu sagen, weil sie sich schnell verändern und für unser Ohr gleich klingen. Forschende aus China haben im Labor 17.584 Rufe von 34 Großen Rundblattnasen aufgenommen, 19 der Tiere über drei Monate immer wieder. Ein lernfähiges Programm erkannte einzelne Tiere bei einem einzelnen Ruf im Schnitt in 84 Prozent der Fälle, bei einer ganzen Rufabfolge in 91 Prozent. Das klassische statistische Verfahren kam nur auf 39 und 47 Prozent. Die Rufe tragen also offenbar eine über Monate stabile Stimm-Signatur, und der zeitliche Rhythmus der Rufe trägt dazu bei.
-
-Warum das wichtig ist: Das könnte es später erleichtern, Fledermäuse nur mit Mikrofonen zu zählen und zu verfolgen, ohne sie zu fangen.
-
-Vorbehalt: Die Aufnahmen entstanden unter Laborbedingungen, nicht in freier Natur, wo Geräusche, Entfernung und viele Tiere die Erkennung deutlich schwerer machen. Es ging um nur eine Art und 34 Tiere. Die Studie erschien als begutachteter Artikel; ob die Methode im Freiland trägt, ist offen.
-
-Quelle: Zoological Research – https://zoores.ac.cn/article/doi/10.24272/j.issn.2095-8137.2025.642</description>
-  </item>
-  <item>
-   <title>KI-Korrektur an Ozean-Modellen macht den Ausblick für El Niño bis 2100 etwas weniger streuend und schwächer</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-enso-ozeanmodell-bias-unet</link>
-   <guid isPermaLink="false">2026-12-04-enso-ozeanmodell-bias-unet</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>El Niño und La Niña, die Schwankungen der Meerestemperatur im tropischen Pazifik, beeinflussen das Wetter weltweit. Wie sie sich bei fortschreitender Erwärmung verändern, sagen die Klimamodelle aber sehr unterschiedlich voraus. Ein Grund ist, dass jedes Modell die Meerestemperatur systematisch ein Stück falsch berechnet. Gängige Korrekturen verwechseln dabei leicht natürliche Schwankungen mit Modellfehlern. Forschende aus China haben deshalb ein lernfähiges Bildprogramm an Ozeanmodellen trainiert, bei denen der Unterschied zu den Messungen eher ein echter Modellfehler ist, und es danach unverändert auf die großen Klimamodelle angewendet. Mit dieser Korrektur fiel die Stärke des El Niño am Ende des Jahrhunderts im Mittel aller Modelle bei hohem Ausstoß von Treibhausgasen mit 0,86 Grad geringer aus als ohne (1,20 Grad), und die Streuung zwischen den Modellen sank von 0,31 auf 0,24 Grad.
-
-Warum das wichtig ist: Das ist ein Beitrag, die Unsicherheit bei der Frage zu verkleinern, wie sich Wetterextreme in einem wärmeren Klima verändern. Ein Grund zur Entwarnung ist es nicht.
-
-Vorbehalt: Das Ergebnis hängt davon ab, dass die Korrektur wirklich nur Modellfehler beseitigt. Das lässt sich für die Zukunft nicht prüfen. Es geht nur um die Schwankung der Meerestemperatur im Pazifik, nicht um die Folgen, etwa für Regen. Die Zahlen sind Mittelwerte aus Computermodellen, keine Vorhersage für ein einzelnes Jahr.
-
-Quelle: npj Climate and Atmospheric Science – https://www.nature.com/articles/s41612-026-01611-5</description>
-  </item>
-  <item>
-   <title>KI sagt aus gewöhnlichen Gewebeschnitten voraus, welche Eierstockkrebs-Patientinnen auf ein Krebsmittel ansprechen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-eierstockkrebs-gewebeschnitt-parp</link>
-   <guid isPermaLink="false">2026-12-04-eierstockkrebs-gewebeschnitt-parp</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Bei einer häufigen Form von Eierstockkrebs hat sich eine Medikamentengruppe bewährt, die Krebszellen daran hindert, ihre Erbgutschäden zu reparieren. Sie hilft aber nicht allen, und die bisherigen Tests, die vorab zeigen sollen, wem sie hilft, sind ungenau, teuer oder nicht überall verfügbar. Forschende aus Kanada haben deshalb ein KI-Programm darauf trainiert, nur aus den ohnehin angefertigten, eingefärbten Gewebeschnitten unter dem Mikroskop abzulesen, wie gut ein Tumor auf Behandlung anspricht. Weil es kaum große Datensätze mit genau diesem Medikament gibt, lernte das Programm zunächst an 519 Frauen, die die übliche Chemotherapie bekommen hatten, und wurde dann an zwei unabhängigen Gruppen mit zusammen 3.905 Frauen geprüft. Es teilte die Frauen in Gruppen mit besserer und schlechterer Überlebenschance ein. Bei 118 Frauen, die das Medikament tatsächlich bekamen, hing die Vorhersage des Programms ebenfalls mit Krankheitsverlauf und Überleben zusammen.
-
-Warum das wichtig ist: Wenn sich das bestätigt, könnten Ärzte künftig schon mit Material, das ohnehin vorhanden ist, besser entscheiden, wer das Medikament bekommt. Das wäre besonders dort hilfreich, wo teure Gentests fehlen.
-
-Vorbehalt: Das Programm wurde mit Daten zur Chemotherapie trainiert und nur an einer vergleichsweise kleinen Gruppe von 118 Frauen mit dem eigentlichen Medikament geprüft. Es ist keine Zulassung und noch kein Test für die Praxis. Ob es Entscheidungen verbessert, müsste eine eigene Studie zeigen.
-
-Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-79239-5</description>
-  </item>
-  <item>
-   <title>Chatbots geben Jugendlichen beim Rauchstopp weniger medizinische Hinweise als Erwachsenen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-chatbots-rauchstopp-persona-unterschiede</link>
-   <guid isPermaLink="false">2026-12-04-chatbots-rauchstopp-persona-unterschiede</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Hunderte Millionen Menschen fragen Chatbots um Gesundheitsrat. Doch bekommen alle dieselbe Antwort? Ein Forschungsteam hat das beim Rauchstopp geprüft, wo es klare ärztliche Empfehlungen gibt. Sie stellten sechs weit verbreiteten Chatbots von vier Anbietern dieselben vier Fragen, nur gestellt von zwölf erfundenen Personen, die sich in Alter, Vorwissen und Rauchgeschichte unterschieden, insgesamt 2.880 Antworten. Die Antworten hingen davon ab, wer fragte. Jeder Chatbot nannte Jugendlichen die zugelassenen Medikamente zum Rauchstopp um 32 bis 67 Prozentpunkte seltener als Erwachsenen. Bei fünf von sechs Chatbots bekam eine Person, die sich als medizinisch gebildet ausgab, weniger Fakten als eine ohne Angabe. Eine kurze Zusatzanweisung mit Mindestfakten verringerte die Unterschiede, wirkte aber je nach Chatbot unterschiedlich.
-
-Warum das wichtig ist: Wenn du Gesundheitsfragen an Chatbots stellst, kann die Antwort davon abhängen, wie du dich beschreibst. Für Medikamente gilt: Was ein Chatbot nicht erwähnt, gibt es trotzdem.
-
-Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Bei Jugendlichen sind diese Medikamente gar nicht empfohlen, gleiche Häufigkeit ist also nicht immer das richtige Ziel. Die Personen unterschieden sich in mehreren Merkmalen zugleich, Alter allein lässt sich daher nicht als Ursache festmachen.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2610.42039</description>
-  </item>
-  <item>
-   <title>KI hilft einem blinden Mann, mit einem Hirnimplantat gezielter Lichtpunkte zu sehen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-bionisches-auge-ki-stimulation</link>
-   <guid isPermaLink="false">2026-12-04-bionisches-auge-ki-stimulation</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Manche Blinde könnten in Zukunft mit einem „Auge“ sehen, das nicht im Auge sitzt, sondern direkt Strom an die Sehrinde im Hinterkopf abgibt. Das Problem: Jeder Mensch reagiert auf denselben Stromimpuls etwas anders, und die Lichtpunkte, die er dann wahrnimmt, sind schwer vorherzusagen. Forschende aus den USA, der Schweiz und Spanien haben deshalb ein lernfähiges Computerprogramm darauf trainiert, vorherzusagen, wie die Nervenzellen eines Menschen auf bestimmte Stromimpulse antworten, und daraus passende Impulse auszuwählen. Getestet wurde das bei einem 27-jährigen Mann, der nach einem Unfall erblindet war und vorübergehend ein Implantat mit 96 winzigen Elektroden in der Sehrinde trug. Die vom Programm ausgewählten Impulse erzeugten die gewünschte Hirnaktivität genauer als die Vergleichsverfahren und brauchten dafür weniger Strom.
-
-Warum das wichtig ist: Das Ergebnis ist ein kleiner Schritt auf dem Weg zu Sehprothesen, die sich an jeden einzelnen Menschen anpassen lassen, statt für alle gleich zu funktionieren. Wer wieder richtig sehen kann, ist davon aber noch weit entfernt.
-
-Vorbehalt: Es war nur ein einziger Teilnehmer, und der Versuch war ein Machbarkeitstest. Der Mann nahm lediglich Lichtblitze und einfache Formen wahr, keine Bilder. Wie das Gehirn aus Strom Wahrnehmung macht, ist weiterhin nicht gut verstanden, und das Implantat sollte nur sechs Monate drin bleiben. Konkrete Genauigkeitszahlen nennt die Pressemitteilung nicht.
-
-Quelle: Neuron – https://doi.org/10.1016/j.neuron.2026.07.006</description>
-  </item>
-  <item>
-   <title>Mittelalterliche arabische Wissenschaftshandschriften bleiben für Bild-Sprach-KI schwer lesbar</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-athaar-arabische-handschriften-erkennung</link>
-   <guid isPermaLink="false">2026-12-04-athaar-arabische-handschriften-erkennung</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Im Mittelalter wurden auf Arabisch bedeutende wissenschaftliche Bücher geschrieben, viele davon liegen bis heute nur als Handschrift vor. Um sie schneller lesbar zu machen, sollen Computerprogramme sie abtippen. Das ist schwierig: Die Buchstaben sind verbunden, Zeichen über und unter den Buchstaben fehlen oder variieren, und es gibt kaum Trainingsmaterial. Ein Forschungsteam hat deshalb zuerst Regeln aufgestellt, wie solche Handschriften zu transkribieren sind, und danach eine erste Sammlung ATHAAR mit von Hand abgetippten Seiten angelegt. Sie enthält mehrere Abschriften desselben Textes, verschiedene Schreibstile und auch Zahlen. Mit modernen Programmen, die Bild und Sprache verbinden, testeten sie dann, wie gut diese von einer Schrift, einem Kapitel oder einem Buch auf ein anderes übertragen können. Die Programme taten sich mit den Besonderheiten dieser Texte erkennbar schwer.
-
-Warum das wichtig ist: Ein ehrlicher Zwischenstand: Die Sammlung hilft künftigen Programmen, besser zu werden. Alte arabische Wissenschaftsbücher lassen sich heute trotzdem noch nicht zuverlässig automatisch lesen.
-
-Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Zusammenfassung nennt keine Prozentzahlen, deshalb können wir nicht sagen, wie schlecht die Programme genau sind. Und die Sammlung ist noch klein im Vergleich zu den vielen erhaltenen Handschriften.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.08091</description>
-  </item>
-  <item>
-   <title>Neue KI-Methode markiert archäologische Spuren in Luftbildern und Laserscans, auch wenn nur grobe Hinweise vorliegen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-aeft-luftbild-lidar-archaeologie</link>
-   <guid isPermaLink="false">2026-12-04-aeft-luftbild-lidar-archaeologie</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Alte Mauern, Gräben und Wege verraten sich aus der Luft manchmal durch Pflanzenwuchs, Bodenfärbung oder winzige Geländeunebenheiten. Damit ein Computerprogramm sie automatisch findet, muss man ihm normalerweise Bilder zeigen, in denen jemand jedes Pixel einzeln markiert hat. Das ist sehr aufwendig und selbst nur eine Deutung. Eine chinesische Forschungsgruppe hat deshalb ein Verfahren entwickelt, das mit groben Hinweisen auskommt: Etiketten für ganze Bilder, einzelne Punkte, ungefähre Rahmen oder spärliche Spuren. Es berechnet daraus eine Karte, wie wahrscheinlich an welcher Stelle Archäologisches liegt. An vier bekannten Datensätzen aus Kambodscha, Mexiko, den Niederlanden und England deckte sich die Karte zu 57 bis 67 Prozent mit den von Fachleuten eingezeichneten Strukturen. Zusätzlich zeigt sie, wie sicher sie sich ist, damit man Grabungen gezielter planen kann.
-
-Warum das wichtig ist: Solche Verfahren könnten helfen, große bewaldete oder bewachsene Landschaften schneller nach Spuren abzusuchen. Gegraben wird am Ende aber weiter von Menschen.
-
-Vorbehalt: Die Autoren betonen selbst: Verglichen wurde nur mit den von Fachleuten gezeichneten Karten, nicht mit tatsächlichen Funden im Boden. Eine Übereinstimmung von 57 bis 67 Prozent heißt, dass vieles noch falsch oder unentdeckt bleibt. Und auch die Vergleichskarten sind menschliche Deutungen.
-
-Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-82915-7</description>
-  </item>
-  <item>
-   <title>KI mit eingebautem Physikwissen sagt die Stärke von Taifunen für ein bis zwei Tage besser voraus als offizielle Vorhersagen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-taifun-staerke-ki-physik</link>
-   <guid isPermaLink="false">2026-12-02-taifun-staerke-ki-physik</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wie stark ein tropischer Wirbelsturm wird, ist schwerer vorherzusagen als sein Weg. Reine KI-Programme, die einfach alle Rohdaten bekommen, verlieren dabei leicht den Blick für die Physik dahinter, etwa dass warmes Meerwasser dem Sturm Kraft gibt. Ältere statistische Verfahren pressen dagegen alles in einzelne Zahlen und verlieren dabei die räumliche Anordnung. Forschende aus China haben deshalb ein KI-Programm gebaut, das vorab ausgewählte, physikalisch sinnvolle Größen als Karten bekommt, vor allem Meerestemperatur und Wärmegehalt des Ozeans rund um den Sturm. Bei der Vorhersage der Windgeschwindigkeit 24 Stunden im Voraus lag es im Mittel um 3,85 Meter pro Sekunde daneben. Für 24 und 48 Stunden war es nach Angaben der Studie besser als die offiziellen Vorhersagen, für 72 bis 120 Stunden etwa so gut wie die führenden Wetterdienste. Das Programm achtete bei kurzen Zeiträumen vor allem auf die Meerestemperatur direkt im Sturmkern, bei längeren auf die Wärme in tieferen Meeresschichten.
-
-Warum das wichtig ist: Wer an einer Küste lebt, die von Taifunen oder Hurrikanen getroffen wird, profitiert davon, wenn Warnungen früher und genauer sagen, wie stark ein Sturm wird. Die Studie zeigt außerdem: KI wird zuverlässiger, wenn man ihr nicht einfach alle Daten gibt, sondern Wissen über die Physik einbaut.
-
-Vorbehalt: Das Programm wurde nur mit Taifunen im nordwestlichen Pazifik getestet, und nach Angaben der Quelle über die Saisons 2021 und 2022. Ob es in anderen Meeresgebieten oder in künftigen Jahren ebenso gut ist, ist offen. Im Alltagsbetrieb eines Wetterdienstes wurde es noch nicht erprobt. Die genauen Fehlerzahlen stammen aus einer Zusammenfassung der Studie, nicht aus der Studie selbst, deren Volltext wir nicht einsehen konnten.
-
-Quelle: Communications Earth &amp; Environment – https://www.nature.com/articles/s43247-026-04229-w</description>
-  </item>
-  <item>
-   <title>Strom für KI-Rechenzentren: Die Luftverschmutzung hängt mit etwa 650 vorzeitigen Todesfällen pro Jahr in den USA zusammen, oft weit vom Standort entfernt</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-02-rechenzentren-luftqualitaet-usa</link>
-   <guid isPermaLink="false">2026-12-02-rechenzentren-luftqualitaet-usa</guid>
-   <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>KI braucht Rechenzentren, und die brauchen viel Strom. Wo dieser Strom herkommt, bestimmt, wie viel Abgas in die Luft gelangt, und die Abgase der Kraftwerke ziehen oft weit. Forschende aus den USA haben deshalb für das Jahr 2023 am Computer nachgerechnet, wie sich das Stromnetz verändert, wenn man die Rechenzentren wegdenkt. Sie verglichen, welche Kraftwerke stündlich mehr oder weniger laufen, und ließen ein Modell der Atmosphäre berechnen, wie sich die Schadstoffe, vor allem Feinstaub und Ozon (bodennahes Smog-Gas), ausbreiten. Daraus schätzten sie anhand bekannter Zusammenhänge zwischen Luftverschmutzung und Sterberisiko, wie viele Menschen früher sterben: etwa 650 pro Jahr, davon rund 513 durch Feinstaub und 137 durch Ozon. Auffällig ist, dass nicht die Staaten mit den meisten Rechenzentren am stärksten betroffen sind. Der Strom kommt aus einem verbundenen Netz, und im Mittleren Westen der USA werden dafür viele Kohlekraftwerke hochgefahren.
-
-Warum das wichtig ist: Die Studie macht sichtbar, dass die Umweltkosten von KI nicht nur im CO2 stecken, sondern auch in der Luft, die Menschen atmen, und dass sie oft woanders anfallen als der Verbrauch. Für die Standortwahl neuer Rechenzentren und für den Ausbau sauberer Stromquellen ist das eine wichtige Information.
-
-Vorbehalt: Das sind Modellrechnungen, keine Zählungen echter Todesfälle, und die Unsicherheit ist beträchtlich. Sie nehmen an, dass Rechenzentren rund um die Uhr laufen, und lassen eigene Kraftwerke vor Ort sowie flexible Betriebszeiten außen vor. Es geht nur um die USA und um das Jahr 2023, der Verbrauch ist seither vermutlich weiter gestiegen. Mit KI als Forschungswerkzeug hat die Studie nichts zu tun, sie untersucht die Folgen von KI.
-
-Quelle: MIT News – https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119</description>
   </item>
  </channel>
 </rss>

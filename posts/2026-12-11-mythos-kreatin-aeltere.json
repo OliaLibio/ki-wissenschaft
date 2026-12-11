@@ -1,0 +1,50 @@
+{
+ "published": "2026-11-16",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Shenyang Sport University (China), Übersichtsarbeit in Frontiers in Nutrition",
+ "maturity": "review",
+ "source": {
+  "name": "Frontiers in Nutrition",
+  "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1936501/full"
+ },
+ "more": [
+  {
+   "name": "News-Medical",
+   "url": "https://www.news-medical.net/news/20261210/Rising-from-a-chair-gets-harder-with-age-Could-creatine-help.aspx"
+  }
+ ],
+ "evidence": "meta",
+ "verdict": "partly",
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Creatine_monohydrate_powder.jpg/960px-Creatine_monohydrate_powder.jpg",
+  "kind": "photo",
+  "credit": "Foto: Awkwafaba, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Creatine_monohydrate_powder.jpg"
+ },
+ "de": {
+  "title": "Kreatin plus Krafttraining: Ältere stehen etwas leichter vom Stuhl auf, bei Gehen und Sturzrisiko bleibt vieles offen",
+  "myth": "Kreatin ist nur etwas für junge Kraftsportler und bringt älteren Menschen nichts.",
+  "summary": "Kreatin ist ein Pulver, das vor allem Kraftsportler kennen. Es soll den Muskeln helfen, kurzfristig mehr Leistung abzurufen. Aber nützt es auch Menschen mittleren und höheren Alters im Alltag, etwa beim Aufstehen vom Stuhl? Forschende aus China haben dazu acht Studien zusammengetragen, in denen Teilnehmende per Los entweder Kreatin oder ein Scheinpulver bekamen und alle zusätzlich Krafttraining machten. Insgesamt ging es um gut 400 Menschen. Beim Test, wie oft man in kurzer Zeit von einem Stuhl aufstehen kann, schnitten die Kreatin-Gruppen mit Krafttraining im Mittel spürbar besser ab als die Gruppen mit Scheinpulver. Bei Gehen, Treppensteigen, Gleichgewicht und Stürzen zeigte sich dagegen kein klares Bild.",
+  "why": "Wer im höheren Alter ohnehin Krafttraining macht, könnte mit Kreatin einen kleinen Zusatznutzen haben. Das Pulver ersetzt das Training aber nicht, und bei Nierenproblemen oder vielen Medikamenten sollte man vorher mit der Ärztin oder dem Arzt sprechen.",
+  "caveat": "Die Datenlage ist dünn: nur acht Studien, die sich in Dauer, Training und Teilnehmenden stark unterscheiden, und nur fünf davon flossen in den Stuhl-Test ein. Ob die Studien Verzerrungen enthalten, ist nicht ganz klar, und ein Teil des Muskelzuwachses kann auch einfach zusätzliches Wasser im Gewebe sein. Dass Kreatin Stürze oder Knochenbrüche verhindert, belegt die Auswertung nicht."
+ },
+ "en": {
+  "title": "Creatine plus strength training: older adults rise from a chair a little more easily, but walking and fall risk remain unclear",
+  "myth": "Creatine is only for young weightlifters and does nothing for older people.",
+  "summary": "Creatine is a powder best known among strength athletes. It is meant to help muscles deliver more effort in short bursts. But does it also help middle-aged and older people in everyday tasks, such as getting up from a chair? Researchers from China gathered eight studies in which participants were assigned by lot to take either creatine or a dummy powder, and everyone also did strength training. In total this covered a little over 400 people. In the test of how often you can stand up from a chair in a short time, the creatine groups with strength training did noticeably better on average than the dummy-powder groups. For walking, climbing stairs, balance and falls, there was no clear picture.",
+  "why": "If you already do strength training in later life, creatine might add a small extra benefit. But the powder does not replace the training, and with kidney problems or many medications you should talk to your doctor first.",
+  "caveat": "The evidence is thin: only eight studies that differ a lot in length, training and participants, and only five of them went into the chair test. It is not entirely clear how biased the studies are, and part of the muscle gain may simply be extra water in the tissue. The analysis does not show that creatine prevents falls or broken bones."
+ },
+ "ru": {
+  "title": "Креатин и силовые тренировки: пожилые чуть легче встают со стула, но по ходьбе и риску падений картина неясна",
+  "myth": "Креатин — только для молодых атлетов, пожилым он ничего не даёт.",
+  "summary": "Креатин — порошок, известный в основном силовым атлетам. Считается, что он помогает мышцам кратковременно выдавать больше усилия. Но полезен ли он людям среднего и старшего возраста в повседневных делах, например при вставании со стула? Исследователи из Китая собрали восемь исследований, где участников по жребию делили на тех, кто принимал креатин, и тех, кто получал порошок-пустышку, а силовые тренировки делали все. Всего это чуть более 400 человек. В тесте на то, сколько раз за короткое время можно встать со стула, группы с креатином и тренировками в среднем показали заметно лучший результат, чем группы с пустышкой. По ходьбе, подъёму по лестнице, равновесию и падениям чёткой картины нет.",
+  "why": "Если вы и так занимаетесь силовыми тренировками в зрелом возрасте, креатин, возможно, даст небольшую добавку. Но порошок не заменяет тренировки, а при проблемах с почками или многих лекарствах стоит сначала поговорить с врачом.",
+  "caveat": "Данных мало: всего восемь исследований, сильно различающихся по длительности, тренировкам и участникам, и лишь пять вошли в тест со стулом. Насколько исследования искажены, не совсем ясно, а часть прироста мышц может быть просто лишней водой в тканях. Что креатин предотвращает падения или переломы, анализ не доказывает."
+ },
+ "id": "2026-12-11-mythos-kreatin-aeltere",
+ "date": "2026-12-11",
+ "category": "mythen"
+}

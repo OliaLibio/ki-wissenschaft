@@ -1,7 +1,848 @@
 {
- "generated": "2026-12-09T05:11:01Z",
- "count": 201,
+ "generated": "2026-12-11T05:09:22Z",
+ "count": 220,
  "posts": [
+  {
+   "id": "2026-12-11-terrassen-lidar-uebertragung",
+   "date": "2026-12-11",
+   "published": "2026-11-13",
+   "category": "archaeologie",
+   "countries": [
+    "CO"
+   ],
+   "institution": "Vorabdruck auf arXiv (Lidar-Daten aus der Sierra Nevada de Santa Marta, Kolumbien)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.18033"
+   },
+   "more": [],
+   "de": {
+    "title": "KI findet alte Ackerterrassen im Urwald von Kolumbien, aber an einem neuen Ort wird sie deutlich schlechter",
+    "summary": "Im Bergwald Kolumbiens liegen die Reste alter Siedlungen, darunter Terrassen, auf denen Menschen früher gebaut und Felder angelegt haben. Aus dem Flugzeug lassen sie sich mit Lidar aufspüren, einem Laserverfahren, das aus den Echos ein dreidimensionales Bild des Bodens unter den Bäumen erzeugt. Ein Computerprogramm kann solche Terrassen in den Laserdaten markieren, wurde aber meist nur für ein Gebiet eingerichtet und wird an einem anderen Ort, wo Gelände und Bewuchs anders sind, deutlich schlechter. Ein Forschungsteam hat deshalb ein Verfahren getestet, das sich ohne neue Beispiele von Hand an das neue Gebiet anpasst. Dafür nutzt es dessen Laserdaten, bei denen niemand die Terrassen eingezeichnet hat. Zwischen zwei Gebieten, die beide in der Sierra Nevada de Santa Marta liegen, stieg die Trefferquote in einer Richtung von 0,40 auf 0,54, wobei 1,0 perfekt wäre. In der Gegenrichtung war der Gewinn kleiner, von 0,56 auf 0,61.",
+    "why": "Archäologen müssen so nicht für jedes neue Waldgebiet erst wochenlang Terrassen von Hand einzeichnen, damit die KI loslegen kann. Das könnte die Suche nach alten Siedlungen unter dichtem Wald beschleunigen.",
+    "caveat": "Selbst mit dem neuen Verfahren liegt die Trefferquote nur bei etwa 0,5 bis 0,6, es wird also noch viel übersehen oder falsch markiert. Getestet wurde nur zwischen zwei Gebieten derselben Region, und es ist ein Vorabdruck ohne Begutachtung durch andere Fachleute."
+   },
+   "en": {
+    "title": "AI finds ancient farming terraces in Colombian rainforest, but at a new site it gets much worse",
+    "summary": "In the mountain forests of Colombia lie the remains of old settlements, including terraces where people once built and made fields. From the air they can be tracked down with lidar, a laser method that uses echoes to build a three-dimensional picture of the ground beneath the trees. A computer program can mark such terraces in the laser data, but it is usually set up for one area and gets much worse at another place, where terrain and vegetation differ. A research team therefore tested a method that adapts to the new area without new hand-marked examples. It uses the laser data of that area, in which nobody has marked the terraces. Between two areas in the Sierra Nevada de Santa Marta, the hit rate in one direction rose from 0.40 to 0.54, where 1.0 would be perfect. In the other direction the gain was smaller, from 0.56 to 0.61.",
+    "why": "Archaeologists would not have to spend weeks marking terraces by hand in every new forest area before the AI can start. That could speed up the search for old settlements under dense forest.",
+    "caveat": "Even with the new method the hit rate is only about 0.5 to 0.6, so a lot is still missed or wrongly marked. It was tested only between two areas of the same region, and it is a preprint that other experts have not yet reviewed."
+   },
+   "ru": {
+    "title": "ИИ находит древние земледельческие террасы в лесах Колумбии, но на новом месте работает заметно хуже",
+    "summary": "В горных лесах Колумбии лежат остатки старых поселений, в том числе террасы, на которых люди когда-то строили и разбивали поля. С воздуха их можно найти с помощью лидара — лазерного метода, который по эху строит трёхмерную картину земли под деревьями. Компьютерная программа умеет отмечать такие террасы в лазерных данных, но обычно настроена на один район и на другом месте, где рельеф и растительность иные, работает заметно хуже. Поэтому исследователи испытали метод, который подстраивается под новый район без новых размеченных вручную примеров. Он использует лазерные данные этого района, где никто террасы не отмечал. Между двумя районами в Сьерра-Невада-де-Санта-Марта доля попаданий в одном направлении выросла с 0,40 до 0,54, где 1,0 было бы идеально. В обратном направлении прирост был меньше: с 0,56 до 0,61.",
+    "why": "Археологам не придётся для каждого нового лесного района неделями размечать террасы вручную, прежде чем ИИ сможет начать работу. Это может ускорить поиск старых поселений под густым лесом.",
+    "caveat": "Даже с новым методом доля попаданий лишь около 0,5–0,6, то есть многое всё ещё пропускается или отмечается ошибочно. Проверка шла только между двумя районами одного региона, и это препринт, который другие специалисты ещё не оценили."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cienaga%2C_Magdalena%2C_Colombia_-_Ciudad_Perdida_trek_78.jpg/960px-Cienaga%2C_Magdalena%2C_Colombia_-_Ciudad_Perdida_trek_78.jpg",
+    "kind": "photo",
+    "credit": "Foto: McKay Savage, CC BY 2.0, Wikimedia Commons (Steinpfad im Bergwald der Sierra Nevada de Santa Marta)",
+    "link": "https://commons.wikimedia.org/wiki/File:Cienaga,_Magdalena,_Colombia_-_Ciudad_Perdida_trek_78.jpg"
+   }
+  },
+  {
+   "published": "2026-09-24",
+   "countries": [
+    "KR"
+   ],
+   "institution": "DI Lab Inc. und Yonsei-Universität, Seoul",
+   "maturity": "study",
+   "source": {
+    "name": "npj Climate and Atmospheric Science",
+    "url": "https://doi.org/10.1038/s41612-026-01545-y"
+   },
+   "more": [],
+   "de": {
+    "title": "KI rechnet scharfe Meerestemperaturen für die Zukunft in Minuten auf einem normalen Computer aus",
+    "summary": "Wer wissen will, wie warm das Meer vor einer Küste in einigen Jahrzehnten ist, braucht bisher sehr aufwendige Rechnungen auf Supercomputern, denn die globalen Klimamodelle sind dafür zu grob. Forschende aus Südkorea haben eine schlanke KI gebaut, die diese Verfeinerung übernimmt. Sie lernt, aus den groben Werten eines Klimamodells die feine Meerestemperatur abzuleiten, und arbeitet dabei mit wenigen Grundmustern statt mit jedem einzelnen Rasterpunkt. Dadurch läuft sie in Minuten auf einem gewöhnlichen Prozessor. Ihre Ergebnisse stimmten gut mit den aufwendig berechneten Vergleichsdaten überein, auch für Klimamodelle, mit denen sie nicht trainiert wurde.",
+    "why": "Wenn die Verfeinerung billig wird, können Küstenregionen viele Klimamodelle durchrechnen und sehen, wie sicher oder unsicher die Aussagen sind, etwa für Fischerei oder Korallenriffe.",
+    "caveat": "Die KI ahmt eine bestimmte Rechnung nach und ist nur so gut wie diese. Genaue Fehlerzahlen und die Gültigkeit in anderen Meeresregionen bleiben zu prüfen."
+   },
+   "en": {
+    "title": "AI computes sharp future sea temperatures in minutes on an ordinary computer",
+    "summary": "Anyone who wants to know how warm the sea off a coast will be in a few decades has needed very costly calculations on supercomputers, because global climate models are too coarse for that. Researchers in South Korea built a lightweight AI that takes over this refinement. It learns to derive fine sea temperatures from the coarse values of a climate model, working with a few basic patterns instead of every single grid point. This lets it run in minutes on an ordinary processor. Its results matched the laboriously computed comparison data well, including for climate models it was not trained on.",
+    "why": "If the refinement becomes cheap, coastal regions can run many climate models and see how certain or uncertain the statements are, for example for fisheries or coral reefs.",
+    "caveat": "The AI imitates one particular calculation and is only as good as that. Exact error figures and validity in other ocean regions remain to be checked."
+   },
+   "ru": {
+    "title": "ИИ за минуты на обычном компьютере рассчитывает детальную температуру моря в будущем",
+    "summary": "Чтобы узнать, насколько тёплым будет море у берега через несколько десятилетий, раньше требовались очень дорогие расчёты на суперкомпьютерах, ведь глобальные климатические модели для этого слишком грубы. Исследователи из Южной Кореи создали лёгкий ИИ, который берёт на себя это уточнение. Он учится выводить детальную температуру моря из грубых значений климатической модели, работая с несколькими основными образцами вместо каждой точки сетки. Поэтому он работает за минуты на обычном процессоре. Его результаты хорошо совпали с тщательно рассчитанными данными для сравнения, в том числе для климатических моделей, на которых он не обучался.",
+    "why": "Если уточнение станет дешёвым, прибрежные регионы смогут просчитать много климатических моделей и увидеть, насколько надёжны выводы, например для рыболовства или коралловых рифов.",
+    "caveat": "ИИ имитирует один конкретный расчёт и хорош лишь настолько, насколько он. Точные цифры ошибок и применимость в других районах океана ещё предстоит проверить."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01545-y/MediaObjects/41612_2026_1545_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+    "link": "https://doi.org/10.1038/s41612-026-01545-y"
+   },
+   "id": "2026-12-11-sst-downscaling-minuten",
+   "date": "2026-12-11",
+   "category": "klima"
+  },
+  {
+   "published": "2026-09-22",
+   "countries": [
+    "CN",
+    "US"
+   ],
+   "institution": "Alibaba DAMO Academy, Chinese Academy of Medical Sciences u. a.",
+   "maturity": "clinical",
+   "source": {
+    "name": "Nature Medicine",
+    "url": "https://www.nature.com/articles/s41591-026-04656-4"
+   },
+   "more": [],
+   "de": {
+    "title": "KI findet Speiseröhrenkrebs auf gewöhnlichen CT-Bildern der Brust, auch ohne Kontrastmittel",
+    "summary": "Speiseröhrenkrebs wird oft spät entdeckt, weil man dafür bisher eine Spiegelung braucht, die kaum jemand ohne Beschwerden machen lässt. Ein Team aus China und den USA hat eine KI trainiert, die Krebs und Vorstufen auf Röntgen-Schichtbildern (CT) der Brust erkennt, bei denen kein Kontrastmittel gespritzt wurde. Solche Bilder entstehen ohnehin millionenfach, etwa bei der Früherkennung von Lungenkrebs. Die KI lernte an gut 6.800 Patienten und wurde dann an mehr als 80.000 Menschen in zwölf Kliniken in drei Ländern geprüft. Bei vorhandenen Aufnahmen erkannte sie rund 90 Prozent der Krebsfälle und schlug bei knapp 98,5 Prozent der Gesunden zu Recht keinen Alarm. Vorstufen fand sie deutlich seltener, in etwa der Hälfte der Fälle.",
+    "why": "Wenn ohnehin gemachte Aufnahmen nebenbei Hinweise auf Speiseröhrenkrebs liefern, könnten Betroffene früher zur Spiegelung geschickt werden, ohne dass jemand extra untersucht werden muss.",
+    "caveat": "Ein Teil der Prüfung lief auf bereits vorhandenen Aufnahmen. Bei Vorstufen ist die Trefferquote deutlich niedriger, und auch bei einem guten Wert bleiben bei vielen Untersuchten einzelne Fehlalarme. Ob Menschen dadurch länger leben, wurde nicht gezeigt."
+   },
+   "en": {
+    "title": "AI finds oesophageal cancer on ordinary chest CT scans, even without contrast dye",
+    "summary": "Cancer of the oesophagus, the tube between throat and stomach, is often found late, because it normally takes an endoscopy, a camera examination that hardly anyone without symptoms agrees to. A team from China and the USA trained an AI to spot cancer and its early stages on chest CT scans, which are detailed X-ray slice images, taken without contrast dye. Such scans are made in huge numbers anyway, for example to screen for lung cancer. The AI learned from just over 6,800 patients and was then tested on more than 80,000 people at twelve hospitals in three countries. On existing scans it detected about 90 percent of the cancers, and for about 98.5 percent of healthy people it rightly raised no alarm. It found early stages much less often, in roughly half of the cases.",
+    "why": "If scans taken anyway can reveal signs of oesophageal cancer on the side, people could be sent for an endoscopy earlier, without anyone needing an extra examination.",
+    "caveat": "Part of the testing ran on scans that already existed. For early stages the hit rate is clearly lower, and even with a good value some false alarms remain among many people examined. It was not shown that people live longer as a result."
+   },
+   "ru": {
+    "title": "ИИ находит рак пищевода на обычных КТ грудной клетки, даже без контраста",
+    "summary": "Рак пищевода, трубки между горлом и желудком, часто находят поздно: для этого нужна эндоскопия, то есть осмотр с камерой, на который без жалоб почти никто не соглашается. Группа из Китая и США обучила ИИ распознавать рак и его ранние стадии на КТ грудной клетки, то есть на послойных рентгеновских снимках, сделанных без контрастного вещества. Такие снимки и так делают в огромном числе, например при скрининге рака лёгких. ИИ учился примерно на 6800 пациентах, а затем его проверили более чем на 80 000 человек в двенадцати клиниках трёх стран. На уже имеющихся снимках он находил около 90 процентов случаев рака, а у примерно 98,5 процента здоровых справедливо не поднимал тревогу. Ранние стадии он находил заметно реже, примерно в половине случаев.",
+    "why": "Если уже сделанные снимки попутно подскажут о раке пищевода, людей можно раньше направить на эндоскопию, и никому не придётся проходить отдельное обследование.",
+    "caveat": "Часть проверки шла на уже имевшихся снимках. Для ранних стадий доля найденных заметно ниже, а при большом числе обследованных всё равно остаются отдельные ложные тревоги. Что люди из-за этого живут дольше, не показано."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04656-4/MediaObjects/41591_2026_4656_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Medicine",
+    "link": "https://www.nature.com/articles/s41591-026-04656-4"
+   },
+   "id": "2026-12-11-speiseroehrenkrebs-ct-eagle",
+   "date": "2026-12-11",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-12-09",
+   "countries": [
+    "CN",
+    "SG",
+    "UK",
+    "AU"
+   ],
+   "institution": "Tsinghua University, Peking Union Medical College Hospital u. a.",
+   "maturity": "clinical",
+   "source": {
+    "name": "Nature Medicine",
+    "url": "https://www.nature.com/articles/s41591-026-04765-0"
+   },
+   "more": [
+    {
+     "name": "Vorabdruck auf arXiv",
+     "url": "https://arxiv.org/abs/2606.24510"
+    }
+   ],
+   "de": {
+    "title": "KI-Assistent hilft Ärztinnen und Ärzten, seltene Krankheiten häufiger richtig zu erkennen",
+    "summary": "Wer eine seltene Krankheit hat, wartet oft viele Monate oder Jahre auf die richtige Diagnose, weil kaum ein Arzt all diese Leiden kennt. Forschende aus China, Singapur, Großbritannien und Australien haben deshalb ein Sprachmodell, also ein KI-Programm, das Texte versteht und schreibt, speziell für diese Aufgabe trainiert. Es lernte an rund 49.000 veröffentlichten Krankengeschichten und an gut 100.000 künstlich erzeugten, und es ist frei verfügbar. In einem Test per Los verglichen die Forschenden Ärztinnen und Ärzte, die das Programm nutzen durften, mit solchen, die nur im Internet suchten. Mit dem Programm lagen sie um gut 21 Prozentpunkte häufiger richtig. Außerdem sahen sich die Forschenden rückblickend Akten aus einer Klinik an: In gut 60 Prozent der Fälle hatte das Programm die spätere Diagnose unter seinen fünf ersten Vorschlägen, bevor die Ärzte sie in den Akten überhaupt erwogen. Im Schnitt wäre das fast zwei Monate früher gewesen.",
+    "why": "Bei seltenen Krankheiten zählt jeder Monat, weil Betroffene sonst unnötige Untersuchungen und falsche Behandlungen durchlaufen. Ein solches Programm könnte Ärzten als zweite Meinung dienen, die auch an Exotisches denkt. Die Entscheidung bleibt bei den Fachleuten.",
+    "caveat": "Die Zeitersparnis wurde nur rückblickend aus Akten einer Klinik berechnet, nicht im echten Praxisalltag erprobt. Der Test mit Ärzten maß, wie oft sie richtig lagen, nicht, ob es den Patienten danach besser ging. Zugelassen ist das Programm nirgends."
+   },
+   "en": {
+    "title": "AI assistant helps doctors recognise rare diseases more often",
+    "summary": "People with a rare disease often wait many months or years for the right diagnosis, because hardly any doctor knows all of these conditions. Researchers from China, Singapore, the UK and Australia therefore trained a language model, an AI program that reads and writes text, specifically for this task. It learned from about 49,000 published case histories and more than 100,000 artificially generated ones, and it is freely available. In a test where participants were assigned by lot, doctors who could use the program were compared with doctors who only searched the internet. With the program they were right more than 21 percentage points more often. The researchers also looked back at records from one hospital: in just over 60 percent of cases, the program had the eventual diagnosis among its first five suggestions before the doctors had even considered it in the records. On average, that would have been almost two months earlier.",
+    "why": "With rare diseases every month counts, because patients otherwise go through needless tests and wrong treatments. A program like this could serve doctors as a second opinion that thinks of the unusual. The decision stays with the experts.",
+    "caveat": "The time gain was only calculated in hindsight from one hospital's records, not tried in everyday practice. The test with doctors measured how often they were right, not whether patients did better afterwards. The program is not approved anywhere."
+   },
+   "ru": {
+    "title": "ИИ-помощник помогает врачам чаще распознавать редкие болезни",
+    "summary": "Людям с редким заболеванием часто приходится месяцами или годами ждать верного диагноза, ведь почти ни один врач не знает все такие болезни. Поэтому исследователи из Китая, Сингапура, Великобритании и Австралии обучили для этой задачи языковую модель, то есть ИИ-программу, которая понимает и пишет текст. Она училась примерно на 49 000 опубликованных историй болезни и более чем на 100 000 искусственно созданных, и она находится в свободном доступе. В тесте, где участников распределили по жребию, врачей, которые могли пользоваться программой, сравнили с врачами, которые только искали в интернете. С программой они ошибались реже: верных ответов стало больше более чем на 21 процентный пункт. Кроме того, исследователи ретроспективно изучили записи одной клиники: чуть более чем в 60 процентах случаев программа ставила будущий диагноз среди первых пяти предположений ещё до того, как врачи вообще рассматривали его в записях. В среднем это было бы почти на два месяца раньше.",
+    "why": "При редких болезнях важен каждый месяц, иначе люди проходят лишние обследования и получают неверное лечение. Такая программа могла бы служить врачам вторым мнением, которое думает и о необычном. Решение остаётся за специалистами.",
+    "caveat": "Выигрыш во времени подсчитан лишь задним числом по записям одной клиники и не проверялся в повседневной практике. Тест с врачами измерял, как часто они правы, а не стало ли пациентам потом лучше. Нигде программа не одобрена."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Medicine",
+    "link": "https://www.nature.com/articles/s41591-026-04765-0"
+   },
+   "id": "2026-12-11-seltene-krankheiten-radar-sprachmodell",
+   "date": "2026-12-11",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-12-09",
+   "countries": [
+    "DE",
+    "GA"
+   ],
+   "institution": "Universität Osnabrück",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2612.14438"
+   },
+   "more": [],
+   "de": {
+    "title": "KI erkennt männliche Schimpansen an ihren Rufen, aber nur in sechs von zehn Fällen",
+    "summary": "Schimpansen leben in Gruppen, die sich ständig teilen und wieder zusammenfinden. Deshalb ist es nützlich, wenn man schon von weitem hören kann, wer ruft. Forschende aus Osnabrück wollten wissen, ob ein Computerprogramm einzelne Männchen an ihrem „Pant-Hoot“ erkennen kann, einem lauten, langen Ruf, der über weite Strecken trägt. Sie nutzten gut 500 Aufnahmen von elf Männchen aus einem Nationalpark in Gabun, aufgenommen an 85 verschiedenen Tagen. Ein Programm, das zuvor mit vielen Vogel- und Tierlauten vortrainiert worden war, ordnete die Rufe an neuen Tagen in etwa 6 von 10 Fällen dem richtigen Männchen zu. Ein herkömmlicher Ansatz mit klassischen Klangmerkmalen kam nur auf etwa 4 von 10. Dabei schien vor allem zu zählen, wie sich die Klangenergie auf hohe und tiefe Töne verteilt.",
+    "why": "Die Studie ist ein Schritt, um Tierstimmen für die Forschung nutzbar zu machen: Wer weiß, welches Tier ruft, kann Gruppen und Wanderungen verfolgen, ohne die Tiere zu stören. Sie zeigt auch, dass Schimpansen sich tatsächlich in ihren Stimmen unterscheiden.",
+    "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es sind nur elf Männchen, und eine Trefferquote von rund 60 Prozent ist weit von sicherer Erkennung entfernt. Der Abstand zum Mikrofon und Hintergrundgeräusche könnten die Unterschiede mit beeinflusst haben. Ob Schimpansen selbst auf diese Merkmale achten, wurde nicht getestet."
+   },
+   "en": {
+    "title": "AI recognises male chimpanzees by their calls, but only in about six out of ten cases",
+    "summary": "Chimpanzees live in groups that keep splitting up and coming back together, so it helps to hear from a distance who is calling. Researchers from Osnabrück in Germany wanted to know whether a computer program can recognise individual males by their pant-hoot, a loud, long call that carries far. They used just over 500 recordings of eleven males from a national park in Gabon, made on 85 different days. A program that had been pre-trained on many bird and animal sounds assigned calls from new days to the right male in about 6 out of 10 cases. A conventional approach using classic sound features managed only about 4 out of 10. What seemed to matter most was how the sound energy was spread across high and low tones.",
+    "why": "The study is a step towards making animal voices useful for research: knowing which animal is calling lets scientists follow groups and movements without disturbing them. It also suggests that chimpanzees really do differ in their voices.",
+    "caveat": "This is a preprint that other experts have not yet reviewed. There are only eleven males, and a hit rate of about 60 percent is far from reliable recognition. Distance to the microphone and background noise may have contributed to the differences. Whether chimpanzees themselves pay attention to these features was not tested."
+   },
+   "ru": {
+    "title": "ИИ узнаёт самцов шимпанзе по крикам, но лишь примерно в шести случаях из десяти",
+    "summary": "Шимпанзе живут группами, которые постоянно распадаются и снова собираются, поэтому полезно уже издали слышать, кто кричит. Исследователи из Оснабрюка в Германии хотели узнать, может ли компьютерная программа различать отдельных самцов по «пант-хуту» — громкому длинному крику, слышному далеко. Они взяли чуть больше 500 записей одиннадцати самцов из национального парка в Габоне, сделанных в 85 разных дней. Программа, заранее обученная на множестве звуков птиц и животных, в записях новых дней относила крик к правильному самцу примерно в 6 случаях из 10. Обычный подход с классическими признаками звука дал лишь около 4 из 10. Важнее всего, судя по всему, было распределение энергии звука между высокими и низкими тонами.",
+    "why": "Исследование — шаг к тому, чтобы голоса животных стали полезны науке: зная, кто кричит, можно следить за группами и перемещениями, не беспокоя животных. Оно также говорит о том, что голоса шимпанзе действительно различаются.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. Самцов всего одиннадцать, а доля верных ответов около 60 процентов далека от надёжного узнавания. На различия могли повлиять расстояние до микрофона и фоновые шумы. Обращают ли сами шимпанзе внимание на эти признаки, не проверялось."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2612.14438v1/graphics/xai-figure-1-pant-hoot.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2612.14438"
+   },
+   "id": "2026-12-11-schimpansen-pant-hoot-individuen",
+   "date": "2026-12-11",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-06-21",
+   "countries": [
+    "DE",
+    "HU",
+    "EC"
+   ],
+   "institution": "Universität Stuttgart, Eötvös-Loránd-Universität Budapest, Max-Planck-Institut für Intelligente Systeme",
+   "maturity": "study",
+   "source": {
+    "name": "Methods in Ecology and Evolution (via Universität Stuttgart / Phys.org)",
+    "url": "https://phys.org/news/2026-06-ai-tool-wild-animals-unique.html"
+   },
+   "more": [
+    {
+     "name": "Methods in Ecology and Evolution",
+     "url": "https://doi.org/10.1111/2041-210x.70332"
+    }
+   ],
+   "de": {
+    "title": "Zebras und Jaguare am Fellmuster einzeln erkennen: Ein kostenloses Programm läuft sogar auf einem kleinen Feldgerät",
+    "summary": "Wer wissen will, wie viele Tiere in einem Gebiet leben und wie es einzelnen Tieren geht, muss sie voneinander unterscheiden können. Bei Zebras, Jaguaren oder Tigern geht das über das Fellmuster, denn es ist bei jedem Tier anders, ähnlich wie ein Fingerabdruck. Forschende aus Deutschland, Ungarn und anderen Ländern haben ein frei verfügbares Programm entwickelt, das ein Foto eines Tieres mit bekannten Tieren vergleicht und sagt, wer es ist. Das Besondere: Es braucht keine teure Grafikkarte, schafft auf einem normalen Computer rund 40 bis 60 Bilder pro Sekunde und etwa 10 auf einem günstigen Kleingerät, wie man es in eine Drohne oder Kamerafalle einbauen könnte. Getestet wurde es an sechs Fotosammlungen, darunter neue Aufnahmen von Zebras aus Kenia und Jaguaren aus Ecuador. Auf den bereits bekannten Sammlungen erkannte es 89 bis 99 von 100 Tieren richtig, bei den Jaguaren 93 von 100, bei den Zebras 80 von 100.",
+    "why": "Wenn Kamerafallen oder Drohnen Tiere schon vor Ort erkennen können, müssen Forschende nicht mehr Tausende Fotos von Hand durchsehen. Das macht Bestandszählungen und die Beobachtung einzelner Tiere für kleine Naturschutzteams erschwinglicher.",
+    "caveat": "Es funktioniert nur bei Tieren mit Fellmuster, zum Beispiel nicht bei Elefanten. Außerdem erkennt das Programm nur Tiere, die schon mit Foto in der Vergleichssammlung stehen; ein neues Tier kann es nicht als neu melden. Bei den neuen Zebra-Fotos lag die Trefferquote mit 80 von 100 deutlich niedriger als bei den Vergleichssammlungen."
+   },
+   "en": {
+    "title": "Recognising individual zebras and jaguars by their coat pattern: a free program that even runs on a small field device",
+    "summary": "To know how many animals live in an area and how individuals are doing, researchers must tell animals apart. For zebras, jaguars or tigers this works through the coat pattern, which is different for every animal, a bit like a fingerprint. Researchers from Germany, Hungary and other countries built a freely available program that compares a photo of an animal with known animals and says who it is. The special part: it needs no expensive graphics card, handles about 40 to 60 images per second on an ordinary computer and about 10 on a cheap small device of the kind you could build into a drone or camera trap. It was tested on six photo collections, including new pictures of zebras from Kenya and jaguars from Ecuador. On the already known collections it identified 89 to 99 out of 100 animals correctly, 93 out of 100 for the jaguars and 80 out of 100 for the zebras.",
+    "why": "If camera traps or drones can recognise animals on the spot, researchers no longer have to go through thousands of photos by hand. That makes population counts and tracking of individual animals more affordable for small conservation teams.",
+    "caveat": "It only works for animals with a coat pattern, not for elephants, for example. It also only recognises animals that are already in the reference collection with a photo; it cannot report a new animal as new. On the new zebra photos the hit rate was 80 out of 100, clearly lower than on the established collections."
+   },
+   "ru": {
+    "title": "Отдельных зебр и ягуаров узнают по узору шерсти: бесплатная программа работает даже на маленьком полевом устройстве",
+    "summary": "Чтобы знать, сколько животных живёт в районе и как дела у отдельных особей, их нужно различать. У зебр, ягуаров и тигров это возможно по узору шкуры: у каждого животного он свой, как отпечаток пальца. Исследователи из Германии, Венгрии и других стран создали свободно доступную программу, которая сравнивает фото животного с известными особями и говорит, кто это. Особенность в том, что ей не нужна дорогая видеокарта: на обычном компьютере она обрабатывает около 40–60 снимков в секунду, на дешёвом маленьком устройстве, которое можно встроить в дрон или фотоловушку, около 10. Её проверили на шести наборах фотографий, включая новые снимки зебр из Кении и ягуаров из Эквадора. На уже известных наборах она правильно узнавала от 89 до 99 животных из 100, ягуаров 93 из 100, зебр 80 из 100.",
+    "why": "Если фотоловушки и дроны смогут узнавать животных прямо на месте, исследователям не придётся вручную просматривать тысячи снимков. Это делает подсчёт и наблюдение за отдельными животными доступнее для небольших природоохранных команд.",
+    "caveat": "Программа работает только с животными, у которых есть узор на шкуре, например, не со слонами. Кроме того, она узнаёт лишь тех, кто уже есть в эталонной коллекции с фото, и не может сообщить, что животное новое. На новых снимках зебр доля верных ответов была 80 из 100, заметно ниже, чем на устоявшихся наборах."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Three_zebras_in_Masai_Mara_National_Park%2C_Kenya.jpg/960px-Three_zebras_in_Masai_Mara_National_Park%2C_Kenya.jpg",
+    "kind": "photo",
+    "credit": "Foto: Volodymyr Burdiak, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Three_zebras_in_Masai_Mara_National_Park,_Kenya.jpg"
+   },
+   "id": "2026-12-11-rapid-tiere-musterung-edge",
+   "date": "2026-12-11",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-07-17",
+   "countries": [
+    "US"
+   ],
+   "institution": "Rensselaer Polytechnic Institute (RPI), USA",
+   "maturity": "study",
+   "source": {
+    "name": "RPI News (zur PNAS-Studie)",
+    "url": "https://news.rpi.edu/2026/07/24/ai-growing-pains-reach-scientific-labs-new-rpi-study-finds"
+   },
+   "more": [
+    {
+     "name": "PNAS",
+     "url": "https://doi.org/10.1073/pnas.2609610123"
+    }
+   ],
+   "de": {
+    "title": "KI-Programme, die Eiweißformen vorhersagen, liefern oft Strukturen, die es physikalisch gar nicht geben kann",
+    "summary": "Eiweiße, auch Proteine genannt, sind die Bausteine und Maschinen unseres Körpers, und ihre Form entscheidet darüber, was sie tun. Moderne KI-Programme, darunter AlphaFold, das dafür 2024 den Chemie-Nobelpreis mitgewonnen hat, sagen aus der Abfolge der Bausteine voraus, wie sich ein Eiweiß faltet. Ein Forscher aus den USA hat verbreitete Programme dieser Art darauf geprüft, ob ihre Ergebnisse mit den Naturgesetzen der Faltung vereinbar sind. Das Ergebnis: Zwei der Programme lieferten für abgewandelte Eiweiße immer wieder Formen, die physikalisch kaum möglich sind, weil sie eher Muster aus ihren Trainingsdaten nachahmen, als die Kräfte zu berücksichtigen, die ein Eiweiß in Form bringen. Bei zwei anderen Programmen, die nur mit den Buchstabenfolgen arbeiten, waren solche Unmöglichkeiten seltener. Alle getesteten Programme schätzten ihre eigene Genauigkeit höher ein, als die Ergebnisse es hergaben. Besonders schwer taten sich beide Gruppen mit Bausteinen, die je nach Umgebung eine elektrische Ladung aufnehmen oder abgeben können.",
+    "why": "Wenn in einer Meldung steht, eine KI habe die Struktur eines Eiweißes „berechnet“, ist das ein sehr guter Hinweis, aber noch kein Beweis. Forschende prüfen solche Vorhersagen deshalb zusätzlich mit physikalischen Computersimulationen, und das ist eine Vorsichtsmaßnahme, die man ernst nehmen sollte.",
+    "caveat": "Die Pressemitteilung nennt keine genauen Zahlen, etwa wie viele Eiweiße getestet wurden oder wie oft die Programme danebenlagen. Es ist die Arbeit eines einzelnen Forschers, und sie sagt nicht, dass die Programme insgesamt schlecht sind. AlphaFold gilt weiterhin als sehr leistungsfähig."
+   },
+   "en": {
+    "title": "AI tools that predict protein shapes often produce structures that are physically impossible",
+    "summary": "Proteins are the building blocks and machines of our bodies, and their shape decides what they do. Modern AI programs, including AlphaFold, which shared the 2024 Nobel Prize in Chemistry, predict from the sequence of building blocks how a protein folds. A researcher in the USA tested widely used programs of this kind to see whether their results fit the laws of physics that govern folding. Two of the programs repeatedly produced shapes for altered proteins that are hardly possible physically, because they seem to imitate patterns from their training data rather than account for the forces that shape a protein. Two other programs, which work only from the letter sequence, produced such impossibilities less often. Every tool tested rated its own accuracy higher than its results justified. Both groups struggled most with building blocks that can pick up or give off an electric charge depending on their surroundings.",
+    "why": "When a news item says an AI has \"calculated\" a protein's structure, that is a very good hint, but not yet proof. Researchers therefore check such predictions with physics-based computer simulations as well, a precaution worth taking seriously.",
+    "caveat": "The press release gives no exact numbers, such as how many proteins were tested or how often the programs were wrong. It is the work of a single researcher, and it does not say the programs are bad overall. AlphaFold is still considered very capable."
+   },
+   "ru": {
+    "title": "ИИ-программы, предсказывающие форму белков, часто выдают структуры, которых физически не может быть",
+    "summary": "Белки — это строительные блоки и «машины» нашего организма, и от их формы зависит, что они делают. Современные ИИ-программы, в том числе AlphaFold, получивший в 2024 году часть Нобелевской премии по химии, по последовательности «кирпичиков» предсказывают, как белок сворачивается. Исследователь из США проверил широко используемые программы такого рода: согласуются ли их результаты с физическими законами сворачивания. Две программы для измененных белков снова и снова выдавали формы, которые физически вряд ли возможны, потому что они скорее повторяют закономерности из обучающих данных, чем учитывают силы, придающие белку форму. У двух других программ, работающих только с последовательностью букв, такие невозможные результаты встречались реже. Все проверенные программы оценивали свою точность выше, чем позволяли результаты. Труднее всего обеим группам давались «кирпичики», которые в зависимости от окружения могут принимать или отдавать электрический заряд.",
+    "why": "Если в новости сказано, что ИИ «рассчитал» структуру белка, это очень хорошая подсказка, но ещё не доказательство. Поэтому исследователи дополнительно проверяют такие предсказания физическими компьютерными симуляциями — меру предосторожности стоит воспринимать всерьёз.",
+    "caveat": "В пресс-релизе нет точных цифр, например, сколько белков проверили и как часто программы ошибались. Это работа одного исследователя, и она не говорит, что программы в целом плохие. AlphaFold по-прежнему считается очень мощным."
+   },
+   "image": {
+    "src": "https://news.rpi.edu/sites/default/files/styles/sixteen_by_nine_medium/public/2026-07/Untitled%20design%20%2812%29.png",
+    "kind": "press",
+    "credit": "Bild: Rensselaer Polytechnic Institute",
+    "link": "https://news.rpi.edu/2026/07/24/ai-growing-pains-reach-scientific-labs-new-rpi-study-finds"
+   },
+   "id": "2026-12-11-proteinvorhersage-physik-pnas",
+   "date": "2026-12-11",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-11-23",
+   "countries": [
+    "NO",
+    "DK",
+    "SE"
+   ],
+   "institution": "Drei skandinavische Geburtsjahrgangs-Studien aus Norwegen, Dänemark und Schweden (Gut)",
+   "maturity": "study",
+   "source": {
+    "name": "Gut (BMJ-Pressemitteilung)",
+    "url": "https://www.eurekalert.org/news-releases/1152831"
+   },
+   "more": [
+    {
+     "name": "Gut (DOI)",
+     "url": "https://doi.org/10.1136/gutjnl-2026-339600"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm"
+    }
+   ],
+   "evidence": "cohort",
+   "verdict": "open",
+   "image": {
+    "src": "https://www.sciencedaily.com/images/1920/asian-woman-eating-potato-chips.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily / Shutterstock",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm"
+   },
+   "de": {
+    "title": "Chips und Co. im Teenageralter: Wer viel davon aß, bekam später etwas häufiger eine chronische Darmentzündung, bewiesen ist das nicht",
+    "myth": "Was Kinder und Jugendliche essen, hat mit späteren Darmerkrankungen nichts zu tun.",
+    "summary": "Chronisch-entzündliche Darmerkrankungen wie Morbus Crohn und Colitis ulcerosa beginnen oft in jungen Jahren, und niemand weiß genau, warum. Forschende aus Skandinavien haben deshalb Daten von rund 112.000 Kindern aus Norwegen, Dänemark und Schweden zusammengelegt. Die Kinder und Jugendlichen hatten per Fragebogen angegeben, wie oft sie bestimmte Lebensmittel essen, und wurden danach mehr als ein Jahrzehnt lang begleitet, ohne dass die Forschenden etwas veränderten. In dieser Zeit erkrankten gut 650 von ihnen. Wer als Teenager viel salzige Snacks wie Chips aß, hatte ein um etwa ein Drittel höheres Risiko für eine solche Darmentzündung. Viel Obst und Fisch in der Kindheit ging dagegen mit einem niedrigeren Risiko für Morbus Crohn einher. Bei anderen Lebensmitteln wie Gemüse, Milchprodukten oder Fleisch fiel nichts Klares auf.",
+    "why": "Es gibt Hinweise, dass das Essen in jungen Jahren eine Rolle spielen könnte, aber keinen Grund zur Panik wegen einer Tüte Chips. Mehr Obst und Fisch im Speiseplan von Kindern ist ohnehin sinnvoll.",
+    "caveat": "Das ist eine reine Beobachtung, die nicht zeigt, dass Chips die Krankheit auslösen. Die Forschenden konnten nicht berücksichtigen, wie viel sich die Jugendlichen später bewegten oder ob sie Antibiotika nahmen, und sie haben nur einzelne Lebensmittelgruppen betrachtet, nicht die ganze Ernährung. Auch das Ergebnis zu Obst ist widersprüchlich: In der Kindheit ging viel Obst mit einem höheren Risiko für Colitis ulcerosa einher. Die Befunde müssen erst von anderen Gruppen bestätigt werden."
+   },
+   "en": {
+    "title": "Crisps and snacks in the teenage years: heavy eaters later had slightly more chronic bowel inflammation, but this is not proven",
+    "myth": "What children and teenagers eat has nothing to do with bowel disease later on.",
+    "summary": "Chronic inflammatory bowel diseases such as Crohn's disease and ulcerative colitis often start young, and nobody knows exactly why. Researchers in Scandinavia therefore pooled data on about 112,000 children from Norway, Denmark and Sweden. The children and teenagers had reported by questionnaire how often they ate certain foods, and were then followed for more than a decade without the researchers changing anything. During that time a little over 650 of them fell ill. Those who ate a lot of salty snacks such as crisps as teenagers had an about one-third higher risk of such a bowel inflammation. A lot of fruit and fish in childhood, on the other hand, went with a lower risk of Crohn's disease. For other foods such as vegetables, dairy or meat, nothing clear stood out.",
+    "why": "There are hints that food in early life may play a role, but no reason to panic over a bag of crisps. More fruit and fish on children's plates makes sense anyway.",
+    "caveat": "This is purely observational and does not show that crisps cause the disease. The researchers could not account for how much the teenagers exercised later or whether they took antibiotics, and they looked only at single food groups, not the whole diet. The fruit result is also contradictory: in childhood, a lot of fruit went with a higher risk of ulcerative colitis. Other groups still need to confirm the findings."
+   },
+   "ru": {
+    "title": "Чипсы и снеки в подростковом возрасте: любителей этой еды позже чуть чаще настигало хроническое воспаление кишечника, но это не доказано",
+    "myth": "То, что едят дети и подростки, не связано с болезнями кишечника в будущем.",
+    "summary": "Хронические воспалительные болезни кишечника, такие как болезнь Крона и язвенный колит, часто начинаются в молодости, и никто точно не знает почему. Поэтому исследователи из Скандинавии объединили данные примерно 112 000 детей из Норвегии, Дании и Швеции. Дети и подростки в анкетах указывали, как часто едят те или иные продукты, а затем больше десяти лет за ними наблюдали, ничего не меняя. За это время заболели чуть более 650 человек. Кто в подростковом возрасте много ел солёных снеков вроде чипсов, у того риск такого воспаления был примерно на треть выше. Много фруктов и рыбы в детстве, напротив, сопровождалось более низким риском болезни Крона. По другим продуктам, например овощам, молочным продуктам и мясу, ничего явного не нашли.",
+    "why": "Есть намёки, что питание в юном возрасте может играть роль, но паниковать из-за пачки чипсов не стоит. Больше фруктов и рыбы в рационе детей полезно и так.",
+    "caveat": "Это лишь наблюдение, оно не показывает, что чипсы вызывают болезнь. Исследователи не смогли учесть, сколько подростки позже двигались и принимали ли антибиотики, и рассматривали только отдельные группы продуктов, а не всё питание. Результат по фруктам тоже противоречив: в детстве много фруктов сопровождалось более высоким риском язвенного колита. Другим группам ещё предстоит подтвердить эти выводы."
+   },
+   "id": "2026-12-11-mythos-salzige-snacks-darm",
+   "date": "2026-12-11",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-11-16",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Shenyang Sport University (China), Übersichtsarbeit in Frontiers in Nutrition",
+   "maturity": "review",
+   "source": {
+    "name": "Frontiers in Nutrition",
+    "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1936501/full"
+   },
+   "more": [
+    {
+     "name": "News-Medical",
+     "url": "https://www.news-medical.net/news/20261210/Rising-from-a-chair-gets-harder-with-age-Could-creatine-help.aspx"
+    }
+   ],
+   "evidence": "meta",
+   "verdict": "partly",
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Creatine_monohydrate_powder.jpg/960px-Creatine_monohydrate_powder.jpg",
+    "kind": "photo",
+    "credit": "Foto: Awkwafaba, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Creatine_monohydrate_powder.jpg"
+   },
+   "de": {
+    "title": "Kreatin plus Krafttraining: Ältere stehen etwas leichter vom Stuhl auf, bei Gehen und Sturzrisiko bleibt vieles offen",
+    "myth": "Kreatin ist nur etwas für junge Kraftsportler und bringt älteren Menschen nichts.",
+    "summary": "Kreatin ist ein Pulver, das vor allem Kraftsportler kennen. Es soll den Muskeln helfen, kurzfristig mehr Leistung abzurufen. Aber nützt es auch Menschen mittleren und höheren Alters im Alltag, etwa beim Aufstehen vom Stuhl? Forschende aus China haben dazu acht Studien zusammengetragen, in denen Teilnehmende per Los entweder Kreatin oder ein Scheinpulver bekamen und alle zusätzlich Krafttraining machten. Insgesamt ging es um gut 400 Menschen. Beim Test, wie oft man in kurzer Zeit von einem Stuhl aufstehen kann, schnitten die Kreatin-Gruppen mit Krafttraining im Mittel spürbar besser ab als die Gruppen mit Scheinpulver. Bei Gehen, Treppensteigen, Gleichgewicht und Stürzen zeigte sich dagegen kein klares Bild.",
+    "why": "Wer im höheren Alter ohnehin Krafttraining macht, könnte mit Kreatin einen kleinen Zusatznutzen haben. Das Pulver ersetzt das Training aber nicht, und bei Nierenproblemen oder vielen Medikamenten sollte man vorher mit der Ärztin oder dem Arzt sprechen.",
+    "caveat": "Die Datenlage ist dünn: nur acht Studien, die sich in Dauer, Training und Teilnehmenden stark unterscheiden, und nur fünf davon flossen in den Stuhl-Test ein. Ob die Studien Verzerrungen enthalten, ist nicht ganz klar, und ein Teil des Muskelzuwachses kann auch einfach zusätzliches Wasser im Gewebe sein. Dass Kreatin Stürze oder Knochenbrüche verhindert, belegt die Auswertung nicht."
+   },
+   "en": {
+    "title": "Creatine plus strength training: older adults rise from a chair a little more easily, but walking and fall risk remain unclear",
+    "myth": "Creatine is only for young weightlifters and does nothing for older people.",
+    "summary": "Creatine is a powder best known among strength athletes. It is meant to help muscles deliver more effort in short bursts. But does it also help middle-aged and older people in everyday tasks, such as getting up from a chair? Researchers from China gathered eight studies in which participants were assigned by lot to take either creatine or a dummy powder, and everyone also did strength training. In total this covered a little over 400 people. In the test of how often you can stand up from a chair in a short time, the creatine groups with strength training did noticeably better on average than the dummy-powder groups. For walking, climbing stairs, balance and falls, there was no clear picture.",
+    "why": "If you already do strength training in later life, creatine might add a small extra benefit. But the powder does not replace the training, and with kidney problems or many medications you should talk to your doctor first.",
+    "caveat": "The evidence is thin: only eight studies that differ a lot in length, training and participants, and only five of them went into the chair test. It is not entirely clear how biased the studies are, and part of the muscle gain may simply be extra water in the tissue. The analysis does not show that creatine prevents falls or broken bones."
+   },
+   "ru": {
+    "title": "Креатин и силовые тренировки: пожилые чуть легче встают со стула, но по ходьбе и риску падений картина неясна",
+    "myth": "Креатин — только для молодых атлетов, пожилым он ничего не даёт.",
+    "summary": "Креатин — порошок, известный в основном силовым атлетам. Считается, что он помогает мышцам кратковременно выдавать больше усилия. Но полезен ли он людям среднего и старшего возраста в повседневных делах, например при вставании со стула? Исследователи из Китая собрали восемь исследований, где участников по жребию делили на тех, кто принимал креатин, и тех, кто получал порошок-пустышку, а силовые тренировки делали все. Всего это чуть более 400 человек. В тесте на то, сколько раз за короткое время можно встать со стула, группы с креатином и тренировками в среднем показали заметно лучший результат, чем группы с пустышкой. По ходьбе, подъёму по лестнице, равновесию и падениям чёткой картины нет.",
+    "why": "Если вы и так занимаетесь силовыми тренировками в зрелом возрасте, креатин, возможно, даст небольшую добавку. Но порошок не заменяет тренировки, а при проблемах с почками или многих лекарствах стоит сначала поговорить с врачом.",
+    "caveat": "Данных мало: всего восемь исследований, сильно различающихся по длительности, тренировкам и участникам, и лишь пять вошли в тест со стулом. Насколько исследования искажены, не совсем ясно, а часть прироста мышц может быть просто лишней водой в тканях. Что креатин предотвращает падения или переломы, анализ не доказывает."
+   },
+   "id": "2026-12-11-mythos-kreatin-aeltere",
+   "date": "2026-12-11",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-09-21",
+   "countries": [
+    "DK"
+   ],
+   "institution": "University of Copenhagen (Dänemark)",
+   "maturity": "study",
+   "source": {
+    "name": "Gut Microbiology (EurekAlert-Pressemitteilung)",
+    "url": "https://www.eurekalert.org/news-releases/1151101"
+   },
+   "more": [
+    {
+     "name": "Gut Microbiology (DOI)",
+     "url": "https://doi.org/10.1016/j.gutmic.2026.100018"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm"
+    }
+   ],
+   "evidence": "cohort",
+   "verdict": "open",
+   "image": {
+    "src": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily / Shutterstock",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm"
+   },
+   "de": {
+    "title": "Kaffee und Darm: Bei regelmäßigen Kaffeetrinkern sah der Darm anders aus, ob der Kaffee der Grund ist, bleibt offen",
+    "myth": "Kaffee schadet dem Darm.",
+    "summary": "Viele merken, dass Kaffee „auf den Darm schlägt“, und manche halten ihn deshalb für schädlich. Forschende aus Dänemark haben das bei 61 gesunden Erwachsenen genauer angeschaut. Alle führten acht Tage lang Protokoll über Essen und Trinken, und im Urin wurde gemessen, wie viel Koffein ihr Körper abgebaut hatte. Fünfzig von ihnen schluckten außerdem eine kleine Messkapsel, die auf ihrem Weg durch den Verdauungstrakt neun Tage lang Säuregrad, Druck und Bewegungen aufzeichnete. Wer täglich ein bis fünf Tassen trank, hatte im Stuhl eine vielfältigere Darmflora, einen etwas saureren Dünndarm und mehr Zusammenziehungen des Dickdarms, also mehr Bewegung, die den Inhalt weiterschiebt. Dass etwas davon schädlich wäre, zeigte die Studie nicht.",
+    "why": "Für gesunde Menschen gibt es hier keinen Hinweis, dass normaler Kaffeekonsum dem Darm schadet. Dass Kaffee die Verdauung anregt, passt zu dem, was viele ohnehin bemerken.",
+    "caveat": "Es waren nur 61 Menschen, und die Studie hat sie nur beobachtet. Vielleicht unterscheiden sich Kaffeetrinker auch sonst in ihrem Leben vom Rest. Ob der etwas saurere Dünndarm gut, schlecht oder egal ist, ist unklar, und dass Kaffee gegen Verstopfung hilft, wurde nicht geprüft. Die Forschenden wünschen sich einen Versuch, in dem Menschen zeitweise Kaffee trinken und zeitweise nicht."
+   },
+   "en": {
+    "title": "Coffee and the gut: regular coffee drinkers had a differently behaving gut, but whether coffee is the reason remains open",
+    "myth": "Coffee is bad for your gut.",
+    "summary": "Many people notice that coffee 'gets the bowels moving', and some therefore think it is harmful. Researchers in Denmark took a closer look in 61 healthy adults. Everyone kept a diary of food and drink for eight days, and urine was tested to measure how much caffeine their body had processed. Fifty of them also swallowed a small measuring capsule that recorded acidity, pressure and movements on its way through the digestive tract for nine days. Those who drank one to five cups a day had a more varied gut flora in their stool, a slightly more acidic small intestine and more contractions of the large intestine, meaning more movement that pushes the contents along. The study did not show that any of this is harmful.",
+    "why": "For healthy people there is no sign here that normal coffee drinking harms the gut. That coffee stimulates digestion fits what many people notice anyway.",
+    "caveat": "There were only 61 people, and the study merely observed them. Coffee drinkers may also differ from others in other parts of life. Whether the slightly more acidic small intestine is good, bad or irrelevant is unclear, and whether coffee helps against constipation was not tested. The researchers want a trial in which people drink coffee for some periods and none for others."
+   },
+   "ru": {
+    "title": "Кофе и кишечник: у регулярно пьющих кофе кишечник работал иначе, но причина ли в кофе, неясно",
+    "myth": "Кофе вредит кишечнику.",
+    "summary": "Многие замечают, что кофе «запускает кишечник», и потому считают его вредным. Исследователи из Дании присмотрелись к этому на 61 здоровом взрослом. Все восемь дней вели дневник еды и питья, а по моче измеряли, сколько кофеина переработал организм. Пятьдесят из них ещё проглотили маленькую измерительную капсулу, которая девять дней по пути через пищеварительный тракт записывала кислотность, давление и движения. У тех, кто пил от одной до пяти чашек в день, кишечная флора была разнообразнее, тонкая кишка чуть кислее, а толстая кишка сокращалась чаще, то есть больше движения, продвигающего содержимое. Что-то из этого вредно, исследование не показало.",
+    "why": "Для здоровых людей нет признаков, что обычное употребление кофе вредит кишечнику. То, что кофе стимулирует пищеварение, совпадает с тем, что многие и так замечают.",
+    "caveat": "Людей было всего 61, и за ними только наблюдали. Любители кофе могут отличаться от остальных и другими сторонами жизни. Хорошо, плохо или безразлично, что тонкая кишка чуть кислее, неясно, а помогает ли кофе от запоров, не проверяли. Исследователи хотят эксперимент, в котором люди то пьют кофе, то нет."
+   },
+   "id": "2026-12-11-mythos-kaffee-darm",
+   "date": "2026-12-11",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-08-04",
+   "countries": [
+    "US",
+    "AU",
+    "HR"
+   ],
+   "institution": "Universität von Kalifornien Santa Cruz, Happywhale, Australian Antarctic Division, Universität Zagreb, Curtin-Universität, Edith-Cowan-Universität",
+   "maturity": "review",
+   "source": {
+    "name": "Marine Mammal Science",
+    "url": "https://doi.org/10.1111/mms.70238"
+   },
+   "more": [],
+   "de": {
+    "title": "KI in der Walforschung: Manches wird 1000-mal schneller, aber Menschen sollen die Fragen und Ziele festlegen",
+    "summary": "Wer Wale und Robben erforscht, hat Berge von Fotos und Unterwasseraufnahmen. Forschende aus den USA, Australien und Kroatien beschreiben in einem Übersichtsartikel, was KI hier inzwischen leistet. Nach ihrer Darstellung ist das Erkennen einzelner Tiere auf Fotos mit KI etwa 1000-mal schneller geworden, und beim Aufspüren von Rufen in Unterwasseraufnahmen sind die Ergebnisse um ein Vielfaches besser. Manche Systeme sind besser als menschliche Fachleute. Die Autoren warnen aber: Entscheidend ist weniger, wie raffiniert das Rechenverfahren ist, sondern wie gut die Daten und Abläufe drumherum organisiert sind. Sie fordern, dass Forschende die Entwicklung selbst steuern, wie ein Kapitän und nicht wie Besatzung. Muster erkennen kann die KI gut. Abwägen, was etwas bedeutet oder was wichtig ist, soll bei Menschen bleiben.",
+    "why": "Die Meldung „KI ist besser als Menschen“ stimmt oft nur für eine eng umrissene Aufgabe. Für den Schutz der Meeressäuger zählt, dass Fachleute die Systeme verstehen, kontrollieren und nachprüfen können.",
+    "caveat": "Das ist ein Meinungs- und Übersichtsartikel, keine neue Messung. Die Zahlen sind Beispiele der Autoren aus bestehenden Anwendungen und gelten nicht für jede Art oder jedes Gewässer."
+   },
+   "en": {
+    "title": "AI in whale research: some tasks are 1,000 times faster, but humans should set the questions and goals",
+    "summary": "Anyone studying whales and seals ends up with mountains of photos and underwater recordings. Researchers from the US, Australia and Croatia describe in a review article what AI now achieves here. According to them, recognising individual animals in photos has become about 1,000 times faster with AI, and in finding calls in underwater recordings the results are many times better. Some systems beat human experts. But the authors warn that what matters most is not how clever the calculation method is but how well the data and workflows around it are organised. They call for researchers to steer the development themselves, like a captain rather than the crew. AI is good at spotting patterns; judging what something means or what matters should stay with people.",
+    "why": "The headline 'AI beats humans' is often true only for one narrowly defined task. For protecting marine mammals it matters that experts can understand, control and check the systems.",
+    "caveat": "This is an opinion and review article, not a new measurement. The numbers are examples the authors give from existing applications and do not hold for every species or every body of water."
+   },
+   "ru": {
+    "title": "ИИ в изучении китов: часть задач решается в 1000 раз быстрее, но цели и вопросы должны ставить люди",
+    "summary": "Тот, кто изучает китов и тюленей, получает горы фотографий и подводных записей. Исследователи из США, Австралии и Хорватии в обзорной статье описывают, чего ИИ здесь уже достиг. По их данным, узнавание отдельных животных на фото с помощью ИИ ускорилось примерно в 1000 раз, а поиск криков в подводных записях стал работать во много раз лучше. Некоторые системы превосходят специалистов-людей. Но авторы предупреждают: важнее не изощрённость метода расчёта, а то, насколько хорошо организованы данные и процессы вокруг него. Они призывают учёных самим управлять разработкой, как капитан, а не как экипаж. Находить закономерности ИИ умеет хорошо, а решать, что это значит и что важно, должны люди.",
+    "why": "Заголовок «ИИ лучше людей» часто верен лишь для узко заданной задачи. Для защиты морских млекопитающих важно, чтобы специалисты понимали системы, контролировали и проверяли их.",
+    "caveat": "Это мнение и обзор, а не новое измерение. Цифры — примеры авторов из существующих применений, и они не верны для каждого вида и каждого водоёма."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg/960px-001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg",
+    "kind": "photo",
+    "credit": "Foto: Giles Laurent, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "id": "2026-12-11-meeressaeuger-ki-kapitaen-nicht-crew",
+   "date": "2026-12-11",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-11-27",
+   "countries": [
+    "DE"
+   ],
+   "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg, Universitätsklinikum Aachen u. a.",
+   "maturity": "lab",
+   "source": {
+    "name": "npj Digital Medicine",
+    "url": "https://www.nature.com/articles/s41746-026-03455-y"
+   },
+   "more": [],
+   "de": {
+    "title": "Ein größeres KI-Modell ist nicht automatisch sicherer: Entscheidend sind gute Quellen",
+    "summary": "Oft heißt es: Je größer und leistungsfähiger ein KI-Sprachmodell, desto besser und damit auch sicherer in der Medizin. Forschende aus Deutschland wollten wissen, ob das stimmt. Sie stellten 34 Sprachmodelle, die man auf eigenen Rechnern betreiben kann, 200 Wissensfragen aus der Röntgenmedizin und prüften nicht nur, wie oft die Antwort stimmte, sondern auch, wie oft gefährlich falsch und dabei sehr selbstsicher geantwortet wurde. Das Ganze testeten sie unter sechs Bedingungen, zum Beispiel mit und ohne nachgeschlagene Texte. Am meisten half es, wenn dem Modell ein sauberer, von Ärzten geschriebener Text zur Frage mitgegeben wurde: Die Trefferquote stieg im Schnitt von gut 73 auf gut 94 Prozent, und gefährliche Fehlantworten sanken von 12 auf unter 3 Prozent. Die üblichen Tricks, etwa automatisch im Internet oder in Dokumenten nachschlagen zu lassen oder dem Modell mehr Rechenzeit zu geben, brachten diese Sicherheit nicht im gleichen Maß.",
+    "why": "Wenn Kliniken oder Apps KI-Antworten nutzen, kommt es nicht nur auf das Modell an, sondern darauf, womit es gefüttert wird. Wer auf Sicherheit achtet, sollte verlässliche Quellen einbauen und nicht allein auf Größe vertrauen.",
+    "caveat": "Es waren nur 200 Textfragen mit Auswahlantworten aus einem Fachgebiet, keine echten Patientinnen und Patienten. Das beste Ergebnis galt für ideale, von Ärzten vorbereitete Texte, die im Alltag nicht immer vorliegen."
+   },
+   "en": {
+    "title": "A bigger AI model is not automatically safer: good sources matter most",
+    "summary": "It is often said that the bigger and more powerful an AI language model is, the better and therefore the safer it is in medicine. Researchers from Germany wanted to know whether that is true. They gave 34 language models that can be run on a hospital's own computers 200 knowledge questions from radiology, and checked not only how often the answer was right but also how often it was dangerously wrong while sounding very sure. They tested this under six conditions, for example with and without looked-up texts. It helped most when the model was given a clean text written by doctors along with the question: the hit rate rose on average from just over 73 to just over 94 percent, and dangerous wrong answers fell from 12 to under 3 percent. The usual tricks, such as letting the model automatically search the internet or documents, or giving it more computing time, did not deliver this safety to the same extent.",
+    "why": "When hospitals or apps use AI answers, it is not only the model that matters but what it is fed. Anyone who cares about safety should build in reliable sources rather than trust size alone.",
+    "caveat": "It was only 200 text questions with multiple-choice answers from one field, not real patients. The best result applied to ideal texts prepared by doctors, which are not always available in daily practice."
+   },
+   "ru": {
+    "title": "Более крупная ИИ-модель не обязательно безопаснее: главное — хорошие источники",
+    "summary": "Часто говорят: чем крупнее и мощнее языковая модель ИИ, тем она лучше, а значит и безопаснее в медицине. Исследователи из Германии захотели проверить, так ли это. Они задали 34 языковым моделям, которые можно запускать на собственных компьютерах, 200 вопросов по рентгенологии и проверяли не только, как часто ответ верен, но и как часто он опасно неверен и при этом звучит очень уверенно. Всё это испытали в шести условиях, например с найденными текстами и без них. Больше всего помогло, когда к вопросу прилагался чистый текст, написанный врачами: доля верных ответов выросла в среднем с чуть более 73 до чуть более 94 процентов, а опасные ошибки снизились с 12 до менее чем 3 процентов. Обычные приёмы, например автоматический поиск в интернете или документах либо больше времени на вычисления, не давали такой безопасности в той же мере.",
+    "why": "Когда клиники или приложения используют ответы ИИ, важна не только модель, но и то, чем её «кормят». Кто заботится о безопасности, должен подключать надёжные источники, а не полагаться только на размер.",
+    "caveat": "Это были лишь 200 текстовых вопросов с выбором ответа из одной области, а не настоящие пациенты. Лучший результат относился к идеальным текстам, подготовленным врачами, которых в повседневной практике не всегда хватает."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03455-y/MediaObjects/41746_2026_3455_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+    "link": "https://www.nature.com/articles/s41746-026-03455-y"
+   },
+   "id": "2026-12-11-medizin-ki-sicherheit-nicht-groesse",
+   "date": "2026-12-11",
+   "category": "gesundheit"
+  },
+  {
+   "id": "2026-12-11-mandschu-wortbilder-datensatz",
+   "date": "2026-12-11",
+   "published": "2026-12-01",
+   "category": "archaeologie",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Vorabdruck auf arXiv (Bilder aus der Staatsbibliothek zu Berlin)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2612.08137"
+   },
+   "more": [],
+   "de": {
+    "title": "Eine Million Wörter aus alten mandschurischen Büchern per Computer erfasst, etwa jedes hundertste davon aber falsch beschriftet",
+    "summary": "Die Mandschu waren das Herrscherhaus des letzten chinesischen Kaiserreichs, und ihre Schrift ist heute nur noch wenigen Menschen vertraut. Viele alte Bücher in dieser Schrift sind eingescannt, aber niemand kann sie durchsuchen, weil der Computer die Wörter nicht lesen kann. Ein Forschungsteam hat deshalb Seiten aus 15 Titeln der Staatsbibliothek zu Berlin, meist Holzdruckbücher aus dem 17. bis 19. Jahrhundert, in einzelne Wortbilder zerlegt. Drei verschiedene Leseprogramme haben jedes Wort unabhängig gelesen, und nur wenn alle drei übereinstimmten, wurde die Lesung als Beschriftung übernommen. So entstanden gut eine Million Wortbilder mit Umschrift in lateinische Buchstaben. Ein Stichproben-Check ergab, dass etwa 99 von 100 Beschriftungen stimmen. Ein darauf trainiertes Programm las Wörter aus anderen Quellen, etwa Berichten an den Kaiserhof, zu rund 98 Prozent richtig. Die Daten sind frei verfügbar, sodass andere damit eigene Lesehilfen bauen können.",
+    "why": "Wer solche Bücher bisher nur Seite für Seite durchblättern konnte, bekommt so die Chance, sie nach Wörtern zu durchsuchen. Das hilft vor allem bei Schriften, die kaum jemand liest.",
+    "caveat": "Die Beschriftungen stammen fast nur von Computern, nicht von Menschen. Wenn alle drei Programme denselben Fehler machen, bleibt er unentdeckt. Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und fast alle Texte sind Holzdrucke, kaum Handschriften."
+   },
+   "en": {
+    "title": "A million words from old Manchu books captured by computer, though about one in 100 is labeled wrongly",
+    "summary": "The Manchu were the ruling house of China's last empire, and their script is familiar to only a few people today. Many old books in this script have been scanned, but nobody can search them because computers cannot read the words. A research team therefore cut pages from 15 titles held by the Berlin State Library, mostly woodblock-printed books from the 17th to 19th century, into single word images. Three different reading programs read each word independently, and a reading was only accepted as the label if all three agreed. This produced just over a million word images with a transcription in Latin letters. A spot check suggested that about 99 out of 100 labels are right. A program trained on the data then read words from other sources, such as reports to the imperial court, with about 98 percent correct. The data are freely available, so others can build their own reading aids.",
+    "why": "Books that could only be leafed through page by page may become searchable by word. This matters most for scripts that hardly anyone reads.",
+    "caveat": "The labels come almost entirely from computers, not people. If all three programs make the same mistake, it goes unnoticed. This is a preprint that other experts have not yet checked, and almost all texts are woodblock prints, with few handwritten ones."
+   },
+   "ru": {
+    "title": "Миллион слов из старых маньчжурских книг распознан компьютером, но примерно каждое сотое подписано неверно",
+    "summary": "Маньчжуры были правящим домом последней китайской империи, и их письмо сегодня знакомо лишь немногим. Многие старые книги на нём отсканированы, но искать в них нельзя, потому что компьютер не умеет читать эти слова. Поэтому исследователи разрезали страницы из 15 изданий Государственной библиотеки Берлина, в основном ксилографических книг XVII–XIX веков, на изображения отдельных слов. Три разные программы прочитали каждое слово независимо, и чтение принималось как подпись, только если совпали все три. Получилось чуть больше миллиона изображений слов с транскрипцией латиницей. Выборочная проверка показала, что верны примерно 99 подписей из 100. Обученная на этих данных программа затем читала слова из других источников, например донесений императорскому двору, примерно на 98 процентов верно. Данные находятся в открытом доступе, и другие могут строить на них свои программы-помощники.",
+    "why": "Книги, которые раньше можно было только листать страница за страницей, могут стать доступными для поиска по словам. Это особенно важно для письменностей, которые почти никто не читает.",
+    "caveat": "Подписи почти целиком получены от компьютеров, а не от людей. Если все три программы ошибаются одинаково, ошибка останется незамеченной. Это препринт, который другие специалисты ещё не проверили, и почти все тексты — печатные, рукописей мало."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Manuscript_Edition_of_Romance_of_the_West_Chamber_in_Manchu_and_Chinese_Languages_WDL4686.jpg/960px-Manuscript_Edition_of_Romance_of_the_West_Chamber_in_Manchu_and_Chinese_Languages_WDL4686.jpg",
+    "kind": "photo",
+    "credit": "Foto: Handschrift in Mandschu und Chinesisch (Weltdigitalbibliothek), gemeinfrei, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Manuscript_Edition_of_Romance_of_the_West_Chamber_in_Manchu_and_Chinese_Languages_WDL4686.jpg"
+   }
+  },
+  {
+   "published": "2026-12-07",
+   "countries": [
+    "US"
+   ],
+   "institution": "Princeton University, USA",
+   "maturity": "preprint",
+   "source": {
+    "name": "Princeton Engineering",
+    "url": "https://engineering.princeton.edu/news/2026/12/07/ai-tools-have-limits-when-interpreting-medical-research"
+   },
+   "more": [
+    {
+     "name": "SciConBench (Testergebnisse)",
+     "url": "https://sciconbench.cs.princeton.edu/"
+    }
+   ],
+   "de": {
+    "title": "KI-Programme fassen medizinische Forschung nur in etwa zwei von drei Fällen verlässlich zusammen",
+    "summary": "Immer mehr Ärztinnen und Ärzte lassen sich von KI-Programmen zusammenfassen, was die Forschung zu einer Behandlung sagt. Forschende aus den USA wollten wissen, ob das verlässlich klappt. Dafür bauten sie einen Test aus über 9.000 Zusammenfassungen der Cochrane-Datenbank, in der Fachleute die Studienlage zu medizinischen Fragen sorgfältig bewerten. Aus den Zusammenfassungen entstanden Fragen mit bekannter Antwort, die Mediziner und Medizinstudierende geprüft haben. Elf KI-Programme mussten diese beantworten, darunter bekannte Chatbots und spezielle Suchhilfen für Ärzte. Selbst die besten trafen das Urteil der Fachleute nur in etwa zwei von drei Fällen, die schwächsten in nur etwa einem von fünf. Bei einem getesteten Programm lag die Trefferquote bei knapp 48 Prozent, und ohne Zugriff auf die Originalberichte sank sie auf gut 40 Prozent. Ein auf Ärzte zugeschnittenes Programm widersprach selbst bei vollem Zugriff den Fachleuten sachlich in etwa der Hälfte der Fälle.",
+    "why": "Wer sich von einem Chatbot oder einer KI-Suche erklären lässt, was die Forschung zu einer Behandlung sagt, bekommt eine brauchbare, aber oft unvollständige oder sogar falsche Antwort. Bei Gesundheitsfragen lohnt sich der Blick in verlässliche Originalquellen oder das Gespräch mit der Ärztin.",
+    "caveat": "Die Fragen wurden zunächst von einer KI aus den Zusammenfassungen erzeugt und dann von Menschen geprüft. Es ist ein Vorabdruck für eine Fachtagung, noch ohne unabhängige Begutachtung. Die Programme ändern sich laufend, die Ergebnisse gelten für die getesteten Versionen."
+   },
+   "en": {
+    "title": "AI tools summarize medical research reliably in only about two out of three cases",
+    "summary": "More and more doctors let AI programs summarize what research says about a treatment. Researchers in the USA wanted to know whether that works reliably. They built a test from over 9,000 summaries in the Cochrane database, where experts carefully assess the evidence on medical questions. The summaries were turned into questions with known answers, which medical professionals and medical students checked. Eleven AI programs had to answer them, including well-known chatbots and special search tools for doctors. Even the best matched the experts' conclusions in only about two out of three cases, the weakest in only about one out of five. One tested program matched just under 48 percent, and without access to the original reports it fell to a little over 40 percent. A tool made for doctors factually contradicted the experts in about half of the cases, even with full access.",
+    "why": "If you ask a chatbot or an AI search what research says about a treatment, you get a useful but often incomplete or even wrong answer. For health questions it is worth looking at reliable original sources or talking to your doctor.",
+    "caveat": "The questions were first generated by an AI from the summaries and then checked by people. It is a preprint for a conference, not yet independently reviewed. The programs change constantly, so the results apply to the versions tested."
+   },
+   "ru": {
+    "title": "ИИ-программы надёжно пересказывают медицинские исследования лишь примерно в двух случаях из трёх",
+    "summary": "Всё больше врачей просят ИИ-программы кратко пересказать, что говорят исследования о лечении. Исследователи из США хотели узнать, надёжно ли это работает. Они составили тест из более чем 9000 обзоров базы Cochrane, где эксперты тщательно оценивают доказательства по медицинским вопросам. Из обзоров получились вопросы с известными ответами, которые проверили медики и студенты-медики. Одиннадцать ИИ-программ должны были на них ответить, среди них известные чат-боты и специальные поисковые помощники для врачей. Даже лучшие совпадали с выводами экспертов лишь примерно в двух случаях из трёх, самые слабые — примерно в одном из пяти. Одна из программ совпала чуть меньше чем в 48 процентах случаев, а без доступа к исходным обзорам — чуть больше чем в 40. Инструмент для врачей даже при полном доступе фактически противоречил экспертам примерно в половине случаев.",
+    "why": "Если спросить чат-бота или ИИ-поиск, что говорят исследования о лечении, ответ будет полезным, но часто неполным или даже неверным. В вопросах здоровья стоит заглянуть в надёжные первоисточники или поговорить с врачом.",
+    "caveat": "Вопросы сначала создал ИИ по обзорам, а затем проверили люди. Это препринт для конференции, пока без независимой рецензии. Программы постоянно меняются, поэтому результаты относятся к проверенным версиям."
+   },
+   "image": {
+    "src": "https://engineering.princeton.edu/wp-content/uploads/2026/12/AdobeStock_hospital-hallway_16x9-scaled.jpeg",
+    "kind": "press",
+    "credit": "Bild: Princeton Engineering (Adobe Stock)",
+    "link": "https://engineering.princeton.edu/news/2026/12/07/ai-tools-have-limits-when-interpreting-medical-research"
+   },
+   "id": "2026-12-11-ki-medizinforschung-zusammenfassen-cochrane",
+   "date": "2026-12-11",
+   "category": "grenzen"
+  },
+  {
+   "id": "2026-12-11-handschrift-bilder-sortieren",
+   "date": "2026-12-11",
+   "published": "2026-09-27",
+   "category": "archaeologie",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Vorabdruck auf arXiv",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2609.33449"
+   },
+   "more": [],
+   "de": {
+    "title": "KI sortiert 15.000 Bilder aus mittelalterlichen Handschriften in 22 Gruppen, rund jedes neunte ordnet sie falsch ein",
+    "summary": "Alte Handschriften enthalten nicht nur Text, sondern auch Zeichnungen von Tieren, Heiligen, Schiffen oder Sternen. Wer in Archiven nach einem bestimmten Bildmotiv suchen will, muss bisher meist Seite für Seite blättern. Ein Forschungsteam hat deshalb 15.000 solcher Bilder von Hand in 22 Themengruppen eingeteilt und damit verschiedene Bilderkennungsprogramme trainiert und getestet. Das beste Programm ordnete etwa 89 von 100 Bildern der richtigen Gruppe zu. Programme, die ohne solche Übung einfach nach Beschreibung sortieren sollten, schnitten deutlich schlechter ab. Viele Fehler entstanden, weil ein Bild zu mehreren Gruppen passen kann.",
+    "why": "Archive könnten ihre Bilderschätze damit nach Motiven durchsuchbar machen, etwa „alle Darstellungen von Schiffen“. Das hilft Forschenden und Interessierten, Dinge zu finden, die sonst verborgen bleiben.",
+    "caveat": "Rund jedes neunte Bild wird falsch eingeordnet, und manche Gruppen überschneiden sich. Es ist ein Vorabdruck, den andere Fachleute noch nicht begutachtet haben."
+   },
+   "en": {
+    "title": "AI sorts 15,000 images from medieval manuscripts into 22 groups, getting about one in nine wrong",
+    "summary": "Old manuscripts contain not only text but also drawings of animals, saints, ships or stars. Anyone who wants to search archives for a particular picture motif has usually had to leaf through page by page. A research team therefore sorted 15,000 such images by hand into 22 topic groups and used them to train and test several image recognition programs. The best program put about 89 out of 100 images in the right group. Programs that were simply asked to sort by description, without such practice, did much worse. Many errors arose because one image can fit several groups.",
+    "why": "Archives could make their picture treasures searchable by motif, for example \"all depictions of ships\". That helps researchers and curious people find things that would otherwise stay hidden.",
+    "caveat": "About one image in nine is put in the wrong group, and some groups overlap. It is a preprint that other experts have not yet reviewed."
+   },
+   "ru": {
+    "title": "ИИ сортирует 15 000 изображений из средневековых рукописей на 22 группы, но примерно каждое девятое относит неверно",
+    "summary": "Старые рукописи содержат не только текст, но и рисунки животных, святых, кораблей или звёзд. Кто хотел найти в архивах определённый мотив, обычно должен был листать страницу за страницей. Поэтому исследователи вручную разделили 15 000 таких изображений на 22 тематические группы и использовали их, чтобы обучить и проверить несколько программ распознавания изображений. Лучшая программа относила к верной группе примерно 89 изображений из 100. Программы, которым просто предлагали сортировать по описанию без такой тренировки, справлялись заметно хуже. Многие ошибки возникали потому, что одно изображение может подходить к нескольким группам.",
+    "why": "Архивы смогут сделать свои собрания рисунков доступными для поиска по мотиву, например «все изображения кораблей». Это помогает исследователям и любознательным людям находить то, что иначе осталось бы скрытым.",
+    "caveat": "Примерно каждое девятое изображение попадает не в ту группу, а некоторые группы пересекаются. Это препринт, который другие специалисты ещё не проверили."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ashmole_unicorn.png/960px-Ashmole_unicorn.png",
+    "kind": "photo",
+    "credit": "Foto: Ashmole-Bestiarium (mittelalterliche Handschrift), gemeinfrei, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Ashmole_unicorn.png"
+   }
+  },
+  {
+   "published": "2026-09-28",
+   "countries": [
+    "US"
+   ],
+   "institution": "California Institute of Technology und Google Research",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Machine Intelligence",
+    "url": "https://doi.org/10.1038/s42256-026-01308-7"
+   },
+   "more": [
+    {
+     "name": "Google Research Blog",
+     "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+    }
+   ],
+   "de": {
+    "title": "KI macht grobe Klimaprojektionen scharf genug für Hitzewellen und Hurrikane vor Ort",
+    "summary": "Globale Klimamodelle rechnen mit Rasterfeldern von rund 150 Kilometern Kantenlänge, viel zu grob, um zu sagen, wie heiß es in einer bestimmten Region wird oder wie viele Hurrikane dort ankommen. Ein Team aus den USA hat eine KI entwickelt, die aus diesen groben Daten feines Wetter auf etwa 25 Kilometer genau erzeugt. Das Besondere: Sie braucht beim Lernen keine passenden Paare aus Simulation und Beobachtung, die es für künftige Klimaläufe gar nicht gibt. Die KI wurde mit Daten von 1980 bis 1999 trainiert und dann an den Jahren 2010 bis 2019 geprüft. Bei der Hitze an den heißesten Tagen lag sie etwa ein Drittel näher an der Wirklichkeit als gängige statistische Verfahren. Im Nordatlantik erzeugte sie 80 Hurrikane, beobachtet wurden 78, die grobe Simulation selbst enthielt nur 17.",
+    "why": "Wer Hochwasserschutz, Stromnetze oder Hitzewarnungen für die kommenden Jahrzehnte plant, braucht Zahlen für den eigenen Ort und nicht nur für die ganze Erde. Solche KI-Verfahren machen das viel billiger als Superrechner.",
+    "caveat": "Die KI übersetzt nur, was das grobe Klimamodell vorgibt. Ist dieses falsch, wird auch das feine Ergebnis falsch. Geprüft wurde sie an einer Simulation mit Daten aus der jüngeren Vergangenheit, nicht an der echten Zukunft."
+   },
+   "en": {
+    "title": "AI sharpens coarse climate projections enough to show local heatwaves and hurricanes",
+    "summary": "Global climate models work on grid squares of around 150 kilometres, far too coarse to say how hot a particular region will get or how many hurricanes will arrive there. A team in the USA built an AI that turns these coarse data into fine-grained weather at about 25 kilometres. The special part: while learning, it does not need matching pairs of simulation and observation, which do not exist for future climate runs. The AI was trained on data from 1980 to 1999 and then tested on the years 2010 to 2019. For the heat on the hottest days it came about a third closer to reality than common statistical methods. In the North Atlantic it generated 80 hurricanes while 78 were observed; the coarse simulation itself contained only 17.",
+    "why": "Anyone planning flood protection, power grids or heat warnings for the coming decades needs numbers for their own location, not just for the whole planet. AI methods like this make that far cheaper than supercomputers.",
+    "caveat": "The AI only translates what the coarse climate model provides. If that model is wrong, the fine result is wrong too. It was tested on a simulation of the recent past, not on the real future."
+   },
+   "ru": {
+    "title": "ИИ делает грубые климатические прогнозы достаточно чёткими для местных волн жары и ураганов",
+    "summary": "Глобальные климатические модели считают на ячейках примерно в 150 километров, это слишком грубо, чтобы сказать, насколько жарко станет в конкретном регионе или сколько ураганов туда дойдёт. Команда из США создала ИИ, который превращает эти грубые данные в детальную погоду с точностью около 25 километров. Особенность в том, что при обучении ему не нужны подходящие пары «симуляция и наблюдение», которых для будущего климата просто нет. ИИ обучили на данных 1980–1999 годов и проверили на 2010–2019 годах. По жаре в самые горячие дни он оказался примерно на треть ближе к реальности, чем обычные статистические методы. В Северной Атлантике он создал 80 ураганов при 78 наблюдённых, а в самой грубой симуляции их было только 17.",
+    "why": "Тем, кто планирует защиту от наводнений, электросети или предупреждения о жаре на десятилетия вперёд, нужны цифры для своего места, а не для всей планеты. Такие методы ИИ делают это намного дешевле, чем суперкомпьютеры.",
+    "caveat": "ИИ лишь переводит то, что даёт грубая климатическая модель. Если она ошибается, ошибётся и детальный результат. Проверка шла на симуляции недавнего прошлого, а не на настоящем будущем."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01308-7/MediaObjects/42256_2026_1308_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Machine Intelligence",
+    "link": "https://doi.org/10.1038/s42256-026-01308-7"
+   },
+   "id": "2026-12-11-genfocal-klimarisiko-regional",
+   "date": "2026-12-11",
+   "category": "klima"
+  },
+  {
+   "published": "2026-12-05",
+   "countries": [
+    "US",
+    "CN"
+   ],
+   "institution": "Emory University, Qilu Hospital der Shandong University u. a.",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Communications",
+    "url": "https://www.nature.com/articles/s41467-026-79748-3"
+   },
+   "more": [],
+   "de": {
+    "title": "KI hilft weniger erfahrenen Pathologen, Brustkrebs im Gewebe genauer einzuordnen",
+    "summary": "Wenn bei Verdacht auf Brustkrebs Gewebe entnommen wird, schauen Fachärzte unter dem Mikroskop, um welche Art von Tumor es sich handelt und wie aggressiv er aussieht. Das ist schwierig, und gerade bei jüngeren Fachleuten oder in Kliniken ohne Spezialisten gehen die Einschätzungen auseinander. Ein Team aus den USA und China hat eine KI entwickelt, die Gewebebilder liest, die Tumorart bestimmt und den Grad der Aggressivität einschätzt. Sie wurde an knapp 1.000 Patientinnen trainiert und an sieben weiteren Datensätzen aus Ost und West mit gut 1.500 Fällen geprüft. Die Tumorart bestimmte sie sehr zuverlässig, die Aggressivität deutlich schwächer. Mit ihrer Hilfe wurden Einschätzungen von Pathologen mit weniger als zehn Jahren Erfahrung einheitlicher, und es gab weniger Fehldiagnosen.",
+    "why": "Wo erfahrene Spezialisten fehlen, könnte eine solche KI eine zweite Meinung liefern, damit Patientinnen vergleichbar eingeschätzt und behandelt werden.",
+    "caveat": "Die Einschätzung der Aggressivität war nur mäßig gut, und die Fehldiagnosen sanken nur um wenige Prozentpunkte. Getestet wurde an gespeicherten Bildern, nicht im laufenden Klinikalltag."
+   },
+   "en": {
+    "title": "AI helps less experienced pathologists classify breast cancer tissue more accurately",
+    "summary": "When tissue is taken because of suspected breast cancer, specialist doctors look at it under the microscope to decide what kind of tumour it is and how aggressive it looks. That is hard, and especially among younger specialists or in hospitals without experts, assessments differ. A team from the USA and China developed an AI that reads tissue images, determines the tumour type and estimates how aggressive it is. It was trained on almost 1,000 patients and tested on seven further datasets from East and West with just over 1,500 cases. It identified the tumour type very reliably, the aggressiveness much less so. With its help, assessments by pathologists with under ten years of experience became more consistent, and there were fewer misdiagnoses.",
+    "why": "Where experienced specialists are scarce, such an AI could offer a second opinion, so that patients are assessed and treated more comparably.",
+    "caveat": "The assessment of aggressiveness was only moderately good, and misdiagnoses fell by only a few percentage points. It was tested on stored images, not in running hospital routine."
+   },
+   "ru": {
+    "title": "ИИ помогает менее опытным патологам точнее оценивать ткань при раке груди",
+    "summary": "Когда при подозрении на рак груди берут образец ткани, врачи-специалисты рассматривают его под микроскопом, чтобы определить вид опухоли и её агрессивность. Это трудно, и особенно у молодых специалистов или в клиниках без экспертов оценки расходятся. Группа из США и Китая создала ИИ, который читает снимки ткани, определяет вид опухоли и оценивает степень агрессивности. Его обучили почти на 1000 пациенток и проверили ещё на семи наборах данных с Востока и Запада, всего чуть более 1500 случаев. Вид опухоли он определял очень надёжно, агрессивность заметно хуже. С его помощью оценки патологов с опытом менее десяти лет стали более согласованными, а ошибочных диагнозов стало меньше.",
+    "why": "Там, где мало опытных специалистов, такой ИИ мог бы давать второе мнение, чтобы пациенток оценивали и лечили сопоставимо.",
+    "caveat": "Оценка агрессивности была лишь умеренно хорошей, а ошибочных диагнозов стало меньше всего на несколько процентных пунктов. Проверяли на сохранённых снимках, а не в повседневной работе клиники."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79748-3/MediaObjects/41467_2026_79748_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Communications",
+    "link": "https://www.nature.com/articles/s41467-026-79748-3"
+   },
+   "id": "2026-12-11-brustkrebs-pathologie-bcacad",
+   "date": "2026-12-11",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-09-16",
+   "countries": [
+    "CN",
+    "GB"
+   ],
+   "institution": "Chinese Academy of Meteorological Sciences, Fudan-Universität, Met Office Hadley Centre",
+   "maturity": "study",
+   "source": {
+    "name": "npj Climate and Atmospheric Science",
+    "url": "https://doi.org/10.1038/s41612-026-01546-x"
+   },
+   "more": [],
+   "de": {
+    "title": "KI sagt die Meerestemperatur im Nordatlantik acht statt sieben Monate voraus, wenn man ihre Lernbeispiele klug auswählt",
+    "summary": "Wie warm das Wasser im tropischen Nordatlantik im Frühjahr ist, beeinflusst Wetterextreme in vielen Weltgegenden, doch Vorhersagen darüber sind schwierig. Forschende aus China und Großbritannien haben eine KI darauf trainiert, die mit Simulationen von Klimamodellen übt, weil es nicht genug echte Messjahre gibt. Der Trick: Sie nahmen nicht alle Klimamodelle, sondern nur jene, die einen bekannten Zusammenhang zwischen dem pazifischen El Niño und dem Atlantik realistisch nachbilden. Mit dieser Auswahl konnte die KI die Wassertemperatur bis zu acht Monate im Voraus brauchbar vorhersagen, eine Gruppe herkömmlicher Rechenmodelle schaffte sieben Monate. Bei extremen Frühjahren war sie nur ein wenig besser.",
+    "why": "Es zeigt, dass bei KI nicht nur die Menge der Trainingsdaten zählt, sondern auch, ob sie die richtige Physik enthalten. Das kann langfristig Vorhersagen für Hurrikansaison oder Regen helfen.",
+    "caveat": "Der Vorsprung beträgt nur einen Monat und gilt nur für eine Meeresregion. Bei den extremsten Ereignissen ist der Gewinn klein."
+   },
+   "en": {
+    "title": "AI predicts North Atlantic sea temperature eight instead of seven months ahead when its practice examples are chosen wisely",
+    "summary": "How warm the water in the tropical North Atlantic is in spring influences weather extremes in many parts of the world, yet predicting it is hard. Researchers from China and Britain trained an AI on simulations from climate models, because there are not enough real years of measurements. The trick: they did not use all climate models, only those that realistically reproduce a known link between the Pacific El Niño and the Atlantic. With this selection, the AI could usefully predict the water temperature up to eight months ahead, while a group of conventional computer models managed seven months. For extreme springs it was only slightly better.",
+    "why": "It shows that for AI, not only the amount of training data counts but also whether it contains the right physics. In the long run this may help forecasts for hurricane season or rainfall.",
+    "caveat": "The lead is only one month and applies to a single ocean region. For the most extreme events the gain is small."
+   },
+   "ru": {
+    "title": "ИИ предсказывает температуру воды в Северной Атлантике на восемь месяцев вместо семи, если умно выбрать учебные примеры",
+    "summary": "Насколько тепла вода в тропической Северной Атлантике весной, влияет на экстремальную погоду во многих частях мира, но предсказать это трудно. Исследователи из Китая и Великобритании обучили ИИ на симуляциях климатических моделей, потому что реальных лет измерений мало. Хитрость в том, что они взяли не все климатические модели, а только те, что реалистично воспроизводят известную связь между тихоокеанским Эль-Ниньо и Атлантикой. С таким отбором ИИ мог полезно предсказывать температуру воды до восьми месяцев вперёд, а группа обычных расчётных моделей справлялась на семь. В экстремальные весны он был лишь немного лучше.",
+    "why": "Это показывает, что для ИИ важно не только количество обучающих данных, но и то, содержат ли они правильную физику. В будущем это может помочь прогнозам сезона ураганов или осадков.",
+    "caveat": "Выигрыш составляет всего месяц и относится к одному району океана. Для самых экстремальных событий он невелик."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01546-x/MediaObjects/41612_2026_1546_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+    "link": "https://doi.org/10.1038/s41612-026-01546-x"
+   },
+   "id": "2026-12-11-atlantik-sst-ki-physik-auswahl",
+   "date": "2026-12-11",
+   "category": "klima"
+  },
+  {
+   "published": "2026-06-25",
+   "countries": [
+    "US"
+   ],
+   "institution": "Fred Hutchinson Cancer Center, USA",
+   "maturity": "study",
+   "source": {
+    "name": "Fred Hutch Science Spotlight (zur Studie in Nucleic Acids Research)",
+    "url": "https://www.fredhutch.org/en/news/spotlight/2026/09/bs-esler-nuc-acid-res.html"
+   },
+   "more": [
+    {
+     "name": "Nucleic Acids Research",
+     "url": "https://doi.org/10.1093/nar/gkag608"
+    }
+   ],
+   "de": {
+    "title": "AlphaFold3 liegt bei Eiweißen, die an Erbgut andocken, oft daneben, und zeigt sich trotzdem sicher",
+    "summary": "Viele Eiweiße arbeiten, indem sie an einen bestimmten Abschnitt der Erbsubstanz DNA andocken, etwa um ein Gen an- oder auszuschalten. Forschende aus den USA wollten wissen, wie gut die KI AlphaFold3 solche Paarungen vorhersagt. Dafür verglichen sie ihre Vorhersagen mit Strukturen, die im Labor mit einer Röntgenmethode genau vermessen worden waren. Dabei nahmen sie ein DNA-schneidendes Eiweiß samt mehrerer leicht abgewandelter Varianten und ein weiteres Eiweiß, dessen DNA-Bindung noch nicht beschrieben war. Das Gesamtbild des Eiweißes traf die KI gut. An der Kontaktstelle zur DNA aber lag sie falsch: Sie verschob Bausteine, bildete die Form der DNA nicht richtig ab und drehte in einem Fall das Eiweiß auf der DNA sogar um. Wassermoleküle, die an der Kontaktstelle wichtig sind, fehlten ganz. Dabei meldete das Programm für die ganzen Komplexe hohe Sicherheit.",
+    "why": "Eine KI-Vorhersage kann sehr überzeugend aussehen und trotzdem falsch sein, vor allem dann, wenn das Programm keine Unsicherheit anzeigt. Für die Entwicklung von Medikamenten oder Gen-Werkzeugen heißt das: Vorhersagen sollten im Labor oder mit klassischen Rechenverfahren gegengeprüft werden.",
+    "caveat": "Die Studie zeigt nur wenige Beispiele und nennt keine Fehlerquoten. Getestet wurde nur AlphaFold3, nicht andere Programme. Die Forschenden warnen aber, dass künftige Programme auch mit fehlerhaften Vorhersagen trainiert werden könnten und die Fehler dann weitergeben."
+   },
+   "en": {
+    "title": "AlphaFold3 often gets it wrong for proteins that dock onto DNA, yet reports high confidence",
+    "summary": "Many proteins do their job by docking onto a specific stretch of DNA, for example to switch a gene on or off. Researchers in the USA wanted to know how well the AI AlphaFold3 predicts such pairings. They compared its predictions with structures that had been measured precisely in the lab using an X-ray method. They used a DNA-cutting protein and several slightly altered versions of it, plus another protein whose DNA binding had not been described before. The AI got the overall shape of the protein right. At the contact point with the DNA, however, it was wrong: it shifted building blocks, did not reproduce the shape of the DNA correctly and, in one case, even turned the protein around on the DNA. Water molecules that matter at the contact point were missing entirely. Even so, the program reported high confidence for the whole complexes.",
+    "why": "An AI prediction can look very convincing and still be wrong, especially when the program shows no uncertainty. For developing medicines or gene tools, that means predictions should be checked in the lab or with classical calculation methods.",
+    "caveat": "The study shows only a few examples and gives no error rates. Only AlphaFold3 was tested, not other programs. The researchers do warn that future programs might be trained on flawed predictions and pass the errors on."
+   },
+   "ru": {
+    "title": "AlphaFold3 часто ошибается для белков, связывающихся с ДНК, но показывает высокую уверенность",
+    "summary": "Многие белки работают, присоединяясь к определённому участку ДНК, например, чтобы включить или выключить ген. Исследователи из США хотели узнать, насколько хорошо ИИ AlphaFold3 предсказывает такие пары. Они сравнили его предсказания со структурами, которые в лаборатории точно измерили рентгеновским методом. Взяли белок, разрезающий ДНК, и несколько его слегка изменённых вариантов, а также ещё один белок, связывание которого с ДНК раньше не описывали. Общую форму белка ИИ определил хорошо. Но в месте контакта с ДНК он ошибался: сдвигал «кирпичики», неверно передавал форму ДНК, а в одном случае даже развернул белок на ДНК задом наперёд. Молекул воды, важных в месте контакта, не было вовсе. При этом программа сообщала о высокой уверенности для всех комплексов.",
+    "why": "Предсказание ИИ может выглядеть очень убедительно и всё равно быть неверным, особенно когда программа не показывает неуверенность. Для разработки лекарств или генных инструментов это значит, что предсказания нужно проверять в лаборатории или классическими методами расчёта.",
+    "caveat": "В исследовании лишь несколько примеров, а частота ошибок не приведена. Проверяли только AlphaFold3, не другие программы. Авторы предупреждают, что будущие программы могут обучаться на ошибочных предсказаниях и повторять эти ошибки."
+   },
+   "image": {
+    "src": "https://www.fredhutch.org/content/dam/www/science-spotlight/2026/09/bs-esler-nuc-acid-res-image.png",
+    "kind": "press",
+    "credit": "Bild: Fred Hutchinson Cancer Center",
+    "link": "https://www.fredhutch.org/en/news/spotlight/2026/09/bs-esler-nuc-acid-res.html"
+   },
+   "id": "2026-12-11-alphafold3-protein-dna",
+   "date": "2026-12-11",
+   "category": "grenzen"
+  },
   {
    "published": "2026-12-08",
    "countries": [

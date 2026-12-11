@@ -1,0 +1,56 @@
+{
+ "published": "2026-11-23",
+ "countries": [
+  "NO",
+  "DK",
+  "SE"
+ ],
+ "institution": "Drei skandinavische Geburtsjahrgangs-Studien aus Norwegen, Dänemark und Schweden (Gut)",
+ "maturity": "study",
+ "source": {
+  "name": "Gut (BMJ-Pressemitteilung)",
+  "url": "https://www.eurekalert.org/news-releases/1152831"
+ },
+ "more": [
+  {
+   "name": "Gut (DOI)",
+   "url": "https://doi.org/10.1136/gutjnl-2026-339600"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm"
+  }
+ ],
+ "evidence": "cohort",
+ "verdict": "open",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/asian-woman-eating-potato-chips.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily / Shutterstock",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm"
+ },
+ "de": {
+  "title": "Chips und Co. im Teenageralter: Wer viel davon aß, bekam später etwas häufiger eine chronische Darmentzündung, bewiesen ist das nicht",
+  "myth": "Was Kinder und Jugendliche essen, hat mit späteren Darmerkrankungen nichts zu tun.",
+  "summary": "Chronisch-entzündliche Darmerkrankungen wie Morbus Crohn und Colitis ulcerosa beginnen oft in jungen Jahren, und niemand weiß genau, warum. Forschende aus Skandinavien haben deshalb Daten von rund 112.000 Kindern aus Norwegen, Dänemark und Schweden zusammengelegt. Die Kinder und Jugendlichen hatten per Fragebogen angegeben, wie oft sie bestimmte Lebensmittel essen, und wurden danach mehr als ein Jahrzehnt lang begleitet, ohne dass die Forschenden etwas veränderten. In dieser Zeit erkrankten gut 650 von ihnen. Wer als Teenager viel salzige Snacks wie Chips aß, hatte ein um etwa ein Drittel höheres Risiko für eine solche Darmentzündung. Viel Obst und Fisch in der Kindheit ging dagegen mit einem niedrigeren Risiko für Morbus Crohn einher. Bei anderen Lebensmitteln wie Gemüse, Milchprodukten oder Fleisch fiel nichts Klares auf.",
+  "why": "Es gibt Hinweise, dass das Essen in jungen Jahren eine Rolle spielen könnte, aber keinen Grund zur Panik wegen einer Tüte Chips. Mehr Obst und Fisch im Speiseplan von Kindern ist ohnehin sinnvoll.",
+  "caveat": "Das ist eine reine Beobachtung, die nicht zeigt, dass Chips die Krankheit auslösen. Die Forschenden konnten nicht berücksichtigen, wie viel sich die Jugendlichen später bewegten oder ob sie Antibiotika nahmen, und sie haben nur einzelne Lebensmittelgruppen betrachtet, nicht die ganze Ernährung. Auch das Ergebnis zu Obst ist widersprüchlich: In der Kindheit ging viel Obst mit einem höheren Risiko für Colitis ulcerosa einher. Die Befunde müssen erst von anderen Gruppen bestätigt werden."
+ },
+ "en": {
+  "title": "Crisps and snacks in the teenage years: heavy eaters later had slightly more chronic bowel inflammation, but this is not proven",
+  "myth": "What children and teenagers eat has nothing to do with bowel disease later on.",
+  "summary": "Chronic inflammatory bowel diseases such as Crohn's disease and ulcerative colitis often start young, and nobody knows exactly why. Researchers in Scandinavia therefore pooled data on about 112,000 children from Norway, Denmark and Sweden. The children and teenagers had reported by questionnaire how often they ate certain foods, and were then followed for more than a decade without the researchers changing anything. During that time a little over 650 of them fell ill. Those who ate a lot of salty snacks such as crisps as teenagers had an about one-third higher risk of such a bowel inflammation. A lot of fruit and fish in childhood, on the other hand, went with a lower risk of Crohn's disease. For other foods such as vegetables, dairy or meat, nothing clear stood out.",
+  "why": "There are hints that food in early life may play a role, but no reason to panic over a bag of crisps. More fruit and fish on children's plates makes sense anyway.",
+  "caveat": "This is purely observational and does not show that crisps cause the disease. The researchers could not account for how much the teenagers exercised later or whether they took antibiotics, and they looked only at single food groups, not the whole diet. The fruit result is also contradictory: in childhood, a lot of fruit went with a higher risk of ulcerative colitis. Other groups still need to confirm the findings."
+ },
+ "ru": {
+  "title": "Чипсы и снеки в подростковом возрасте: любителей этой еды позже чуть чаще настигало хроническое воспаление кишечника, но это не доказано",
+  "myth": "То, что едят дети и подростки, не связано с болезнями кишечника в будущем.",
+  "summary": "Хронические воспалительные болезни кишечника, такие как болезнь Крона и язвенный колит, часто начинаются в молодости, и никто точно не знает почему. Поэтому исследователи из Скандинавии объединили данные примерно 112 000 детей из Норвегии, Дании и Швеции. Дети и подростки в анкетах указывали, как часто едят те или иные продукты, а затем больше десяти лет за ними наблюдали, ничего не меняя. За это время заболели чуть более 650 человек. Кто в подростковом возрасте много ел солёных снеков вроде чипсов, у того риск такого воспаления был примерно на треть выше. Много фруктов и рыбы в детстве, напротив, сопровождалось более низким риском болезни Крона. По другим продуктам, например овощам, молочным продуктам и мясу, ничего явного не нашли.",
+  "why": "Есть намёки, что питание в юном возрасте может играть роль, но паниковать из-за пачки чипсов не стоит. Больше фруктов и рыбы в рационе детей полезно и так.",
+  "caveat": "Это лишь наблюдение, оно не показывает, что чипсы вызывают болезнь. Исследователи не смогли учесть, сколько подростки позже двигались и принимали ли антибиотики, и рассматривали только отдельные группы продуктов, а не всё питание. Результат по фруктам тоже противоречив: в детстве много фруктов сопровождалось более высоким риском язвенного колита. Другим группам ещё предстоит подтвердить эти выводы."
+ },
+ "id": "2026-12-11-mythos-salzige-snacks-darm",
+ "date": "2026-12-11",
+ "category": "mythen"
+}

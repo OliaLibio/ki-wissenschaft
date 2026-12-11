@@ -1,0 +1,54 @@
+{
+ "published": "2026-09-21",
+ "countries": [
+  "DK"
+ ],
+ "institution": "University of Copenhagen (Dänemark)",
+ "maturity": "study",
+ "source": {
+  "name": "Gut Microbiology (EurekAlert-Pressemitteilung)",
+  "url": "https://www.eurekalert.org/news-releases/1151101"
+ },
+ "more": [
+  {
+   "name": "Gut Microbiology (DOI)",
+   "url": "https://doi.org/10.1016/j.gutmic.2026.100018"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm"
+  }
+ ],
+ "evidence": "cohort",
+ "verdict": "open",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily / Shutterstock",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm"
+ },
+ "de": {
+  "title": "Kaffee und Darm: Bei regelmäßigen Kaffeetrinkern sah der Darm anders aus, ob der Kaffee der Grund ist, bleibt offen",
+  "myth": "Kaffee schadet dem Darm.",
+  "summary": "Viele merken, dass Kaffee „auf den Darm schlägt“, und manche halten ihn deshalb für schädlich. Forschende aus Dänemark haben das bei 61 gesunden Erwachsenen genauer angeschaut. Alle führten acht Tage lang Protokoll über Essen und Trinken, und im Urin wurde gemessen, wie viel Koffein ihr Körper abgebaut hatte. Fünfzig von ihnen schluckten außerdem eine kleine Messkapsel, die auf ihrem Weg durch den Verdauungstrakt neun Tage lang Säuregrad, Druck und Bewegungen aufzeichnete. Wer täglich ein bis fünf Tassen trank, hatte im Stuhl eine vielfältigere Darmflora, einen etwas saureren Dünndarm und mehr Zusammenziehungen des Dickdarms, also mehr Bewegung, die den Inhalt weiterschiebt. Dass etwas davon schädlich wäre, zeigte die Studie nicht.",
+  "why": "Für gesunde Menschen gibt es hier keinen Hinweis, dass normaler Kaffeekonsum dem Darm schadet. Dass Kaffee die Verdauung anregt, passt zu dem, was viele ohnehin bemerken.",
+  "caveat": "Es waren nur 61 Menschen, und die Studie hat sie nur beobachtet. Vielleicht unterscheiden sich Kaffeetrinker auch sonst in ihrem Leben vom Rest. Ob der etwas saurere Dünndarm gut, schlecht oder egal ist, ist unklar, und dass Kaffee gegen Verstopfung hilft, wurde nicht geprüft. Die Forschenden wünschen sich einen Versuch, in dem Menschen zeitweise Kaffee trinken und zeitweise nicht."
+ },
+ "en": {
+  "title": "Coffee and the gut: regular coffee drinkers had a differently behaving gut, but whether coffee is the reason remains open",
+  "myth": "Coffee is bad for your gut.",
+  "summary": "Many people notice that coffee 'gets the bowels moving', and some therefore think it is harmful. Researchers in Denmark took a closer look in 61 healthy adults. Everyone kept a diary of food and drink for eight days, and urine was tested to measure how much caffeine their body had processed. Fifty of them also swallowed a small measuring capsule that recorded acidity, pressure and movements on its way through the digestive tract for nine days. Those who drank one to five cups a day had a more varied gut flora in their stool, a slightly more acidic small intestine and more contractions of the large intestine, meaning more movement that pushes the contents along. The study did not show that any of this is harmful.",
+  "why": "For healthy people there is no sign here that normal coffee drinking harms the gut. That coffee stimulates digestion fits what many people notice anyway.",
+  "caveat": "There were only 61 people, and the study merely observed them. Coffee drinkers may also differ from others in other parts of life. Whether the slightly more acidic small intestine is good, bad or irrelevant is unclear, and whether coffee helps against constipation was not tested. The researchers want a trial in which people drink coffee for some periods and none for others."
+ },
+ "ru": {
+  "title": "Кофе и кишечник: у регулярно пьющих кофе кишечник работал иначе, но причина ли в кофе, неясно",
+  "myth": "Кофе вредит кишечнику.",
+  "summary": "Многие замечают, что кофе «запускает кишечник», и потому считают его вредным. Исследователи из Дании присмотрелись к этому на 61 здоровом взрослом. Все восемь дней вели дневник еды и питья, а по моче измеряли, сколько кофеина переработал организм. Пятьдесят из них ещё проглотили маленькую измерительную капсулу, которая девять дней по пути через пищеварительный тракт записывала кислотность, давление и движения. У тех, кто пил от одной до пяти чашек в день, кишечная флора была разнообразнее, тонкая кишка чуть кислее, а толстая кишка сокращалась чаще, то есть больше движения, продвигающего содержимое. Что-то из этого вредно, исследование не показало.",
+  "why": "Для здоровых людей нет признаков, что обычное употребление кофе вредит кишечнику. То, что кофе стимулирует пищеварение, совпадает с тем, что многие и так замечают.",
+  "caveat": "Людей было всего 61, и за ними только наблюдали. Любители кофе могут отличаться от остальных и другими сторонами жизни. Хорошо, плохо или безразлично, что тонкая кишка чуть кислее, неясно, а помогает ли кофе от запоров, не проверяли. Исследователи хотят эксперимент, в котором люди то пьют кофе, то нет."
+ },
+ "id": "2026-12-11-mythos-kaffee-darm",
+ "date": "2026-12-11",
+ "category": "mythen"
+}
