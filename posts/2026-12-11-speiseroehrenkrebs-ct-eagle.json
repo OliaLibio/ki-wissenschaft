@@ -1,0 +1,41 @@
+{
+ "published": "2026-09-22",
+ "countries": [
+  "CN",
+  "US"
+ ],
+ "institution": "Alibaba DAMO Academy, Chinese Academy of Medical Sciences u. a.",
+ "maturity": "clinical",
+ "source": {
+  "name": "Nature Medicine",
+  "url": "https://www.nature.com/articles/s41591-026-04656-4"
+ },
+ "more": [],
+ "de": {
+  "title": "KI findet Speiseröhrenkrebs auf gewöhnlichen CT-Bildern der Brust, auch ohne Kontrastmittel",
+  "summary": "Speiseröhrenkrebs wird oft spät entdeckt, weil man dafür bisher eine Spiegelung braucht, die kaum jemand ohne Beschwerden machen lässt. Ein Team aus China und den USA hat eine KI trainiert, die Krebs und Vorstufen auf Röntgen-Schichtbildern (CT) der Brust erkennt, bei denen kein Kontrastmittel gespritzt wurde. Solche Bilder entstehen ohnehin millionenfach, etwa bei der Früherkennung von Lungenkrebs. Die KI lernte an gut 6.800 Patienten und wurde dann an mehr als 80.000 Menschen in zwölf Kliniken in drei Ländern geprüft. Bei vorhandenen Aufnahmen erkannte sie rund 90 Prozent der Krebsfälle und schlug bei knapp 98,5 Prozent der Gesunden zu Recht keinen Alarm. Vorstufen fand sie deutlich seltener, in etwa der Hälfte der Fälle.",
+  "why": "Wenn ohnehin gemachte Aufnahmen nebenbei Hinweise auf Speiseröhrenkrebs liefern, könnten Betroffene früher zur Spiegelung geschickt werden, ohne dass jemand extra untersucht werden muss.",
+  "caveat": "Ein Teil der Prüfung lief auf bereits vorhandenen Aufnahmen. Bei Vorstufen ist die Trefferquote deutlich niedriger, und auch bei einem guten Wert bleiben bei vielen Untersuchten einzelne Fehlalarme. Ob Menschen dadurch länger leben, wurde nicht gezeigt."
+ },
+ "en": {
+  "title": "AI finds oesophageal cancer on ordinary chest CT scans, even without contrast dye",
+  "summary": "Cancer of the oesophagus, the tube between throat and stomach, is often found late, because it normally takes an endoscopy, a camera examination that hardly anyone without symptoms agrees to. A team from China and the USA trained an AI to spot cancer and its early stages on chest CT scans, which are detailed X-ray slice images, taken without contrast dye. Such scans are made in huge numbers anyway, for example to screen for lung cancer. The AI learned from just over 6,800 patients and was then tested on more than 80,000 people at twelve hospitals in three countries. On existing scans it detected about 90 percent of the cancers, and for about 98.5 percent of healthy people it rightly raised no alarm. It found early stages much less often, in roughly half of the cases.",
+  "why": "If scans taken anyway can reveal signs of oesophageal cancer on the side, people could be sent for an endoscopy earlier, without anyone needing an extra examination.",
+  "caveat": "Part of the testing ran on scans that already existed. For early stages the hit rate is clearly lower, and even with a good value some false alarms remain among many people examined. It was not shown that people live longer as a result."
+ },
+ "ru": {
+  "title": "ИИ находит рак пищевода на обычных КТ грудной клетки, даже без контраста",
+  "summary": "Рак пищевода, трубки между горлом и желудком, часто находят поздно: для этого нужна эндоскопия, то есть осмотр с камерой, на который без жалоб почти никто не соглашается. Группа из Китая и США обучила ИИ распознавать рак и его ранние стадии на КТ грудной клетки, то есть на послойных рентгеновских снимках, сделанных без контрастного вещества. Такие снимки и так делают в огромном числе, например при скрининге рака лёгких. ИИ учился примерно на 6800 пациентах, а затем его проверили более чем на 80 000 человек в двенадцати клиниках трёх стран. На уже имеющихся снимках он находил около 90 процентов случаев рака, а у примерно 98,5 процента здоровых справедливо не поднимал тревогу. Ранние стадии он находил заметно реже, примерно в половине случаев.",
+  "why": "Если уже сделанные снимки попутно подскажут о раке пищевода, людей можно раньше направить на эндоскопию, и никому не придётся проходить отдельное обследование.",
+  "caveat": "Часть проверки шла на уже имевшихся снимках. Для ранних стадий доля найденных заметно ниже, а при большом числе обследованных всё равно остаются отдельные ложные тревоги. Что люди из-за этого живут дольше, не показано."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04656-4/MediaObjects/41591_2026_4656_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Medicine",
+  "link": "https://www.nature.com/articles/s41591-026-04656-4"
+ },
+ "id": "2026-12-11-speiseroehrenkrebs-ct-eagle",
+ "date": "2026-12-11",
+ "category": "gesundheit"
+}

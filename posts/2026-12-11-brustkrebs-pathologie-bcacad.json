@@ -1,0 +1,41 @@
+{
+ "published": "2026-12-05",
+ "countries": [
+  "US",
+  "CN"
+ ],
+ "institution": "Emory University, Qilu Hospital der Shandong University u. a.",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Communications",
+  "url": "https://www.nature.com/articles/s41467-026-79748-3"
+ },
+ "more": [],
+ "de": {
+  "title": "KI hilft weniger erfahrenen Pathologen, Brustkrebs im Gewebe genauer einzuordnen",
+  "summary": "Wenn bei Verdacht auf Brustkrebs Gewebe entnommen wird, schauen Fachärzte unter dem Mikroskop, um welche Art von Tumor es sich handelt und wie aggressiv er aussieht. Das ist schwierig, und gerade bei jüngeren Fachleuten oder in Kliniken ohne Spezialisten gehen die Einschätzungen auseinander. Ein Team aus den USA und China hat eine KI entwickelt, die Gewebebilder liest, die Tumorart bestimmt und den Grad der Aggressivität einschätzt. Sie wurde an knapp 1.000 Patientinnen trainiert und an sieben weiteren Datensätzen aus Ost und West mit gut 1.500 Fällen geprüft. Die Tumorart bestimmte sie sehr zuverlässig, die Aggressivität deutlich schwächer. Mit ihrer Hilfe wurden Einschätzungen von Pathologen mit weniger als zehn Jahren Erfahrung einheitlicher, und es gab weniger Fehldiagnosen.",
+  "why": "Wo erfahrene Spezialisten fehlen, könnte eine solche KI eine zweite Meinung liefern, damit Patientinnen vergleichbar eingeschätzt und behandelt werden.",
+  "caveat": "Die Einschätzung der Aggressivität war nur mäßig gut, und die Fehldiagnosen sanken nur um wenige Prozentpunkte. Getestet wurde an gespeicherten Bildern, nicht im laufenden Klinikalltag."
+ },
+ "en": {
+  "title": "AI helps less experienced pathologists classify breast cancer tissue more accurately",
+  "summary": "When tissue is taken because of suspected breast cancer, specialist doctors look at it under the microscope to decide what kind of tumour it is and how aggressive it looks. That is hard, and especially among younger specialists or in hospitals without experts, assessments differ. A team from the USA and China developed an AI that reads tissue images, determines the tumour type and estimates how aggressive it is. It was trained on almost 1,000 patients and tested on seven further datasets from East and West with just over 1,500 cases. It identified the tumour type very reliably, the aggressiveness much less so. With its help, assessments by pathologists with under ten years of experience became more consistent, and there were fewer misdiagnoses.",
+  "why": "Where experienced specialists are scarce, such an AI could offer a second opinion, so that patients are assessed and treated more comparably.",
+  "caveat": "The assessment of aggressiveness was only moderately good, and misdiagnoses fell by only a few percentage points. It was tested on stored images, not in running hospital routine."
+ },
+ "ru": {
+  "title": "ИИ помогает менее опытным патологам точнее оценивать ткань при раке груди",
+  "summary": "Когда при подозрении на рак груди берут образец ткани, врачи-специалисты рассматривают его под микроскопом, чтобы определить вид опухоли и её агрессивность. Это трудно, и особенно у молодых специалистов или в клиниках без экспертов оценки расходятся. Группа из США и Китая создала ИИ, который читает снимки ткани, определяет вид опухоли и оценивает степень агрессивности. Его обучили почти на 1000 пациенток и проверили ещё на семи наборах данных с Востока и Запада, всего чуть более 1500 случаев. Вид опухоли он определял очень надёжно, агрессивность заметно хуже. С его помощью оценки патологов с опытом менее десяти лет стали более согласованными, а ошибочных диагнозов стало меньше.",
+  "why": "Там, где мало опытных специалистов, такой ИИ мог бы давать второе мнение, чтобы пациенток оценивали и лечили сопоставимо.",
+  "caveat": "Оценка агрессивности была лишь умеренно хорошей, а ошибочных диагнозов стало меньше всего на несколько процентных пунктов. Проверяли на сохранённых снимках, а не в повседневной работе клиники."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79748-3/MediaObjects/41467_2026_79748_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Communications",
+  "link": "https://www.nature.com/articles/s41467-026-79748-3"
+ },
+ "id": "2026-12-11-brustkrebs-pathologie-bcacad",
+ "date": "2026-12-11",
+ "category": "gesundheit"
+}

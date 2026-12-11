@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-27",
+ "countries": [
+  "DE"
+ ],
+ "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg, Universitätsklinikum Aachen u. a.",
+ "maturity": "lab",
+ "source": {
+  "name": "npj Digital Medicine",
+  "url": "https://www.nature.com/articles/s41746-026-03455-y"
+ },
+ "more": [],
+ "de": {
+  "title": "Ein größeres KI-Modell ist nicht automatisch sicherer: Entscheidend sind gute Quellen",
+  "summary": "Oft heißt es: Je größer und leistungsfähiger ein KI-Sprachmodell, desto besser und damit auch sicherer in der Medizin. Forschende aus Deutschland wollten wissen, ob das stimmt. Sie stellten 34 Sprachmodelle, die man auf eigenen Rechnern betreiben kann, 200 Wissensfragen aus der Röntgenmedizin und prüften nicht nur, wie oft die Antwort stimmte, sondern auch, wie oft gefährlich falsch und dabei sehr selbstsicher geantwortet wurde. Das Ganze testeten sie unter sechs Bedingungen, zum Beispiel mit und ohne nachgeschlagene Texte. Am meisten half es, wenn dem Modell ein sauberer, von Ärzten geschriebener Text zur Frage mitgegeben wurde: Die Trefferquote stieg im Schnitt von gut 73 auf gut 94 Prozent, und gefährliche Fehlantworten sanken von 12 auf unter 3 Prozent. Die üblichen Tricks, etwa automatisch im Internet oder in Dokumenten nachschlagen zu lassen oder dem Modell mehr Rechenzeit zu geben, brachten diese Sicherheit nicht im gleichen Maß.",
+  "why": "Wenn Kliniken oder Apps KI-Antworten nutzen, kommt es nicht nur auf das Modell an, sondern darauf, womit es gefüttert wird. Wer auf Sicherheit achtet, sollte verlässliche Quellen einbauen und nicht allein auf Größe vertrauen.",
+  "caveat": "Es waren nur 200 Textfragen mit Auswahlantworten aus einem Fachgebiet, keine echten Patientinnen und Patienten. Das beste Ergebnis galt für ideale, von Ärzten vorbereitete Texte, die im Alltag nicht immer vorliegen."
+ },
+ "en": {
+  "title": "A bigger AI model is not automatically safer: good sources matter most",
+  "summary": "It is often said that the bigger and more powerful an AI language model is, the better and therefore the safer it is in medicine. Researchers from Germany wanted to know whether that is true. They gave 34 language models that can be run on a hospital's own computers 200 knowledge questions from radiology, and checked not only how often the answer was right but also how often it was dangerously wrong while sounding very sure. They tested this under six conditions, for example with and without looked-up texts. It helped most when the model was given a clean text written by doctors along with the question: the hit rate rose on average from just over 73 to just over 94 percent, and dangerous wrong answers fell from 12 to under 3 percent. The usual tricks, such as letting the model automatically search the internet or documents, or giving it more computing time, did not deliver this safety to the same extent.",
+  "why": "When hospitals or apps use AI answers, it is not only the model that matters but what it is fed. Anyone who cares about safety should build in reliable sources rather than trust size alone.",
+  "caveat": "It was only 200 text questions with multiple-choice answers from one field, not real patients. The best result applied to ideal texts prepared by doctors, which are not always available in daily practice."
+ },
+ "ru": {
+  "title": "Более крупная ИИ-модель не обязательно безопаснее: главное — хорошие источники",
+  "summary": "Часто говорят: чем крупнее и мощнее языковая модель ИИ, тем она лучше, а значит и безопаснее в медицине. Исследователи из Германии захотели проверить, так ли это. Они задали 34 языковым моделям, которые можно запускать на собственных компьютерах, 200 вопросов по рентгенологии и проверяли не только, как часто ответ верен, но и как часто он опасно неверен и при этом звучит очень уверенно. Всё это испытали в шести условиях, например с найденными текстами и без них. Больше всего помогло, когда к вопросу прилагался чистый текст, написанный врачами: доля верных ответов выросла в среднем с чуть более 73 до чуть более 94 процентов, а опасные ошибки снизились с 12 до менее чем 3 процентов. Обычные приёмы, например автоматический поиск в интернете или документах либо больше времени на вычисления, не давали такой безопасности в той же мере.",
+  "why": "Когда клиники или приложения используют ответы ИИ, важна не только модель, но и то, чем её «кормят». Кто заботится о безопасности, должен подключать надёжные источники, а не полагаться только на размер.",
+  "caveat": "Это были лишь 200 текстовых вопросов с выбором ответа из одной области, а не настоящие пациенты. Лучший результат относился к идеальным текстам, подготовленным врачами, которых в повседневной практике не всегда хватает."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03455-y/MediaObjects/41746_2026_3455_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+  "link": "https://www.nature.com/articles/s41746-026-03455-y"
+ },
+ "id": "2026-12-11-medizin-ki-sicherheit-nicht-groesse",
+ "date": "2026-12-11",
+ "category": "gesundheit"
+}

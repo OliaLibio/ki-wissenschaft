@@ -1,0 +1,48 @@
+{
+ "published": "2026-12-09",
+ "countries": [
+  "CN",
+  "SG",
+  "UK",
+  "AU"
+ ],
+ "institution": "Tsinghua University, Peking Union Medical College Hospital u. a.",
+ "maturity": "clinical",
+ "source": {
+  "name": "Nature Medicine",
+  "url": "https://www.nature.com/articles/s41591-026-04765-0"
+ },
+ "more": [
+  {
+   "name": "Vorabdruck auf arXiv",
+   "url": "https://arxiv.org/abs/2606.24510"
+  }
+ ],
+ "de": {
+  "title": "KI-Assistent hilft Ärztinnen und Ärzten, seltene Krankheiten häufiger richtig zu erkennen",
+  "summary": "Wer eine seltene Krankheit hat, wartet oft viele Monate oder Jahre auf die richtige Diagnose, weil kaum ein Arzt all diese Leiden kennt. Forschende aus China, Singapur, Großbritannien und Australien haben deshalb ein Sprachmodell, also ein KI-Programm, das Texte versteht und schreibt, speziell für diese Aufgabe trainiert. Es lernte an rund 49.000 veröffentlichten Krankengeschichten und an gut 100.000 künstlich erzeugten, und es ist frei verfügbar. In einem Test per Los verglichen die Forschenden Ärztinnen und Ärzte, die das Programm nutzen durften, mit solchen, die nur im Internet suchten. Mit dem Programm lagen sie um gut 21 Prozentpunkte häufiger richtig. Außerdem sahen sich die Forschenden rückblickend Akten aus einer Klinik an: In gut 60 Prozent der Fälle hatte das Programm die spätere Diagnose unter seinen fünf ersten Vorschlägen, bevor die Ärzte sie in den Akten überhaupt erwogen. Im Schnitt wäre das fast zwei Monate früher gewesen.",
+  "why": "Bei seltenen Krankheiten zählt jeder Monat, weil Betroffene sonst unnötige Untersuchungen und falsche Behandlungen durchlaufen. Ein solches Programm könnte Ärzten als zweite Meinung dienen, die auch an Exotisches denkt. Die Entscheidung bleibt bei den Fachleuten.",
+  "caveat": "Die Zeitersparnis wurde nur rückblickend aus Akten einer Klinik berechnet, nicht im echten Praxisalltag erprobt. Der Test mit Ärzten maß, wie oft sie richtig lagen, nicht, ob es den Patienten danach besser ging. Zugelassen ist das Programm nirgends."
+ },
+ "en": {
+  "title": "AI assistant helps doctors recognise rare diseases more often",
+  "summary": "People with a rare disease often wait many months or years for the right diagnosis, because hardly any doctor knows all of these conditions. Researchers from China, Singapore, the UK and Australia therefore trained a language model, an AI program that reads and writes text, specifically for this task. It learned from about 49,000 published case histories and more than 100,000 artificially generated ones, and it is freely available. In a test where participants were assigned by lot, doctors who could use the program were compared with doctors who only searched the internet. With the program they were right more than 21 percentage points more often. The researchers also looked back at records from one hospital: in just over 60 percent of cases, the program had the eventual diagnosis among its first five suggestions before the doctors had even considered it in the records. On average, that would have been almost two months earlier.",
+  "why": "With rare diseases every month counts, because patients otherwise go through needless tests and wrong treatments. A program like this could serve doctors as a second opinion that thinks of the unusual. The decision stays with the experts.",
+  "caveat": "The time gain was only calculated in hindsight from one hospital's records, not tried in everyday practice. The test with doctors measured how often they were right, not whether patients did better afterwards. The program is not approved anywhere."
+ },
+ "ru": {
+  "title": "ИИ-помощник помогает врачам чаще распознавать редкие болезни",
+  "summary": "Людям с редким заболеванием часто приходится месяцами или годами ждать верного диагноза, ведь почти ни один врач не знает все такие болезни. Поэтому исследователи из Китая, Сингапура, Великобритании и Австралии обучили для этой задачи языковую модель, то есть ИИ-программу, которая понимает и пишет текст. Она училась примерно на 49 000 опубликованных историй болезни и более чем на 100 000 искусственно созданных, и она находится в свободном доступе. В тесте, где участников распределили по жребию, врачей, которые могли пользоваться программой, сравнили с врачами, которые только искали в интернете. С программой они ошибались реже: верных ответов стало больше более чем на 21 процентный пункт. Кроме того, исследователи ретроспективно изучили записи одной клиники: чуть более чем в 60 процентах случаев программа ставила будущий диагноз среди первых пяти предположений ещё до того, как врачи вообще рассматривали его в записях. В среднем это было бы почти на два месяца раньше.",
+  "why": "При редких болезнях важен каждый месяц, иначе люди проходят лишние обследования и получают неверное лечение. Такая программа могла бы служить врачам вторым мнением, которое думает и о необычном. Решение остаётся за специалистами.",
+  "caveat": "Выигрыш во времени подсчитан лишь задним числом по записям одной клиники и не проверялся в повседневной практике. Тест с врачами измерял, как часто они правы, а не стало ли пациентам потом лучше. Нигде программа не одобрена."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Medicine",
+  "link": "https://www.nature.com/articles/s41591-026-04765-0"
+ },
+ "id": "2026-12-11-seltene-krankheiten-radar-sprachmodell",
+ "date": "2026-12-11",
+ "category": "gesundheit"
+}
