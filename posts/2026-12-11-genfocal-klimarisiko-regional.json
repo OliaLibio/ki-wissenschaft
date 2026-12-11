@@ -1,0 +1,45 @@
+{
+ "published": "2026-09-28",
+ "countries": [
+  "US"
+ ],
+ "institution": "California Institute of Technology und Google Research",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Machine Intelligence",
+  "url": "https://doi.org/10.1038/s42256-026-01308-7"
+ },
+ "more": [
+  {
+   "name": "Google Research Blog",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+  }
+ ],
+ "de": {
+  "title": "KI macht grobe Klimaprojektionen scharf genug für Hitzewellen und Hurrikane vor Ort",
+  "summary": "Globale Klimamodelle rechnen mit Rasterfeldern von rund 150 Kilometern Kantenlänge, viel zu grob, um zu sagen, wie heiß es in einer bestimmten Region wird oder wie viele Hurrikane dort ankommen. Ein Team aus den USA hat eine KI entwickelt, die aus diesen groben Daten feines Wetter auf etwa 25 Kilometer genau erzeugt. Das Besondere: Sie braucht beim Lernen keine passenden Paare aus Simulation und Beobachtung, die es für künftige Klimaläufe gar nicht gibt. Die KI wurde mit Daten von 1980 bis 1999 trainiert und dann an den Jahren 2010 bis 2019 geprüft. Bei der Hitze an den heißesten Tagen lag sie etwa ein Drittel näher an der Wirklichkeit als gängige statistische Verfahren. Im Nordatlantik erzeugte sie 80 Hurrikane, beobachtet wurden 78, die grobe Simulation selbst enthielt nur 17.",
+  "why": "Wer Hochwasserschutz, Stromnetze oder Hitzewarnungen für die kommenden Jahrzehnte plant, braucht Zahlen für den eigenen Ort und nicht nur für die ganze Erde. Solche KI-Verfahren machen das viel billiger als Superrechner.",
+  "caveat": "Die KI übersetzt nur, was das grobe Klimamodell vorgibt. Ist dieses falsch, wird auch das feine Ergebnis falsch. Geprüft wurde sie an einer Simulation mit Daten aus der jüngeren Vergangenheit, nicht an der echten Zukunft."
+ },
+ "en": {
+  "title": "AI sharpens coarse climate projections enough to show local heatwaves and hurricanes",
+  "summary": "Global climate models work on grid squares of around 150 kilometres, far too coarse to say how hot a particular region will get or how many hurricanes will arrive there. A team in the USA built an AI that turns these coarse data into fine-grained weather at about 25 kilometres. The special part: while learning, it does not need matching pairs of simulation and observation, which do not exist for future climate runs. The AI was trained on data from 1980 to 1999 and then tested on the years 2010 to 2019. For the heat on the hottest days it came about a third closer to reality than common statistical methods. In the North Atlantic it generated 80 hurricanes while 78 were observed; the coarse simulation itself contained only 17.",
+  "why": "Anyone planning flood protection, power grids or heat warnings for the coming decades needs numbers for their own location, not just for the whole planet. AI methods like this make that far cheaper than supercomputers.",
+  "caveat": "The AI only translates what the coarse climate model provides. If that model is wrong, the fine result is wrong too. It was tested on a simulation of the recent past, not on the real future."
+ },
+ "ru": {
+  "title": "ИИ делает грубые климатические прогнозы достаточно чёткими для местных волн жары и ураганов",
+  "summary": "Глобальные климатические модели считают на ячейках примерно в 150 километров, это слишком грубо, чтобы сказать, насколько жарко станет в конкретном регионе или сколько ураганов туда дойдёт. Команда из США создала ИИ, который превращает эти грубые данные в детальную погоду с точностью около 25 километров. Особенность в том, что при обучении ему не нужны подходящие пары «симуляция и наблюдение», которых для будущего климата просто нет. ИИ обучили на данных 1980–1999 годов и проверили на 2010–2019 годах. По жаре в самые горячие дни он оказался примерно на треть ближе к реальности, чем обычные статистические методы. В Северной Атлантике он создал 80 ураганов при 78 наблюдённых, а в самой грубой симуляции их было только 17.",
+  "why": "Тем, кто планирует защиту от наводнений, электросети или предупреждения о жаре на десятилетия вперёд, нужны цифры для своего места, а не для всей планеты. Такие методы ИИ делают это намного дешевле, чем суперкомпьютеры.",
+  "caveat": "ИИ лишь переводит то, что даёт грубая климатическая модель. Если она ошибается, ошибётся и детальный результат. Проверка шла на симуляции недавнего прошлого, а не на настоящем будущем."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42256-026-01308-7/MediaObjects/42256_2026_1308_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Machine Intelligence",
+  "link": "https://doi.org/10.1038/s42256-026-01308-7"
+ },
+ "id": "2026-12-11-genfocal-klimarisiko-regional",
+ "date": "2026-12-11",
+ "category": "klima"
+}

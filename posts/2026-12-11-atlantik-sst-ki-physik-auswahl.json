@@ -1,0 +1,41 @@
+{
+ "published": "2026-09-16",
+ "countries": [
+  "CN",
+  "GB"
+ ],
+ "institution": "Chinese Academy of Meteorological Sciences, Fudan-Universität, Met Office Hadley Centre",
+ "maturity": "study",
+ "source": {
+  "name": "npj Climate and Atmospheric Science",
+  "url": "https://doi.org/10.1038/s41612-026-01546-x"
+ },
+ "more": [],
+ "de": {
+  "title": "KI sagt die Meerestemperatur im Nordatlantik acht statt sieben Monate voraus, wenn man ihre Lernbeispiele klug auswählt",
+  "summary": "Wie warm das Wasser im tropischen Nordatlantik im Frühjahr ist, beeinflusst Wetterextreme in vielen Weltgegenden, doch Vorhersagen darüber sind schwierig. Forschende aus China und Großbritannien haben eine KI darauf trainiert, die mit Simulationen von Klimamodellen übt, weil es nicht genug echte Messjahre gibt. Der Trick: Sie nahmen nicht alle Klimamodelle, sondern nur jene, die einen bekannten Zusammenhang zwischen dem pazifischen El Niño und dem Atlantik realistisch nachbilden. Mit dieser Auswahl konnte die KI die Wassertemperatur bis zu acht Monate im Voraus brauchbar vorhersagen, eine Gruppe herkömmlicher Rechenmodelle schaffte sieben Monate. Bei extremen Frühjahren war sie nur ein wenig besser.",
+  "why": "Es zeigt, dass bei KI nicht nur die Menge der Trainingsdaten zählt, sondern auch, ob sie die richtige Physik enthalten. Das kann langfristig Vorhersagen für Hurrikansaison oder Regen helfen.",
+  "caveat": "Der Vorsprung beträgt nur einen Monat und gilt nur für eine Meeresregion. Bei den extremsten Ereignissen ist der Gewinn klein."
+ },
+ "en": {
+  "title": "AI predicts North Atlantic sea temperature eight instead of seven months ahead when its practice examples are chosen wisely",
+  "summary": "How warm the water in the tropical North Atlantic is in spring influences weather extremes in many parts of the world, yet predicting it is hard. Researchers from China and Britain trained an AI on simulations from climate models, because there are not enough real years of measurements. The trick: they did not use all climate models, only those that realistically reproduce a known link between the Pacific El Niño and the Atlantic. With this selection, the AI could usefully predict the water temperature up to eight months ahead, while a group of conventional computer models managed seven months. For extreme springs it was only slightly better.",
+  "why": "It shows that for AI, not only the amount of training data counts but also whether it contains the right physics. In the long run this may help forecasts for hurricane season or rainfall.",
+  "caveat": "The lead is only one month and applies to a single ocean region. For the most extreme events the gain is small."
+ },
+ "ru": {
+  "title": "ИИ предсказывает температуру воды в Северной Атлантике на восемь месяцев вместо семи, если умно выбрать учебные примеры",
+  "summary": "Насколько тепла вода в тропической Северной Атлантике весной, влияет на экстремальную погоду во многих частях мира, но предсказать это трудно. Исследователи из Китая и Великобритании обучили ИИ на симуляциях климатических моделей, потому что реальных лет измерений мало. Хитрость в том, что они взяли не все климатические модели, а только те, что реалистично воспроизводят известную связь между тихоокеанским Эль-Ниньо и Атлантикой. С таким отбором ИИ мог полезно предсказывать температуру воды до восьми месяцев вперёд, а группа обычных расчётных моделей справлялась на семь. В экстремальные весны он был лишь немного лучше.",
+  "why": "Это показывает, что для ИИ важно не только количество обучающих данных, но и то, содержат ли они правильную физику. В будущем это может помочь прогнозам сезона ураганов или осадков.",
+  "caveat": "Выигрыш составляет всего месяц и относится к одному району океана. Для самых экстремальных событий он невелик."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01546-x/MediaObjects/41612_2026_1546_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+  "link": "https://doi.org/10.1038/s41612-026-01546-x"
+ },
+ "id": "2026-12-11-atlantik-sst-ki-physik-auswahl",
+ "date": "2026-12-11",
+ "category": "klima"
+}

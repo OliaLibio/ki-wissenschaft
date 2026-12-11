@@ -1,0 +1,40 @@
+{
+ "published": "2026-09-24",
+ "countries": [
+  "KR"
+ ],
+ "institution": "DI Lab Inc. und Yonsei-Universität, Seoul",
+ "maturity": "study",
+ "source": {
+  "name": "npj Climate and Atmospheric Science",
+  "url": "https://doi.org/10.1038/s41612-026-01545-y"
+ },
+ "more": [],
+ "de": {
+  "title": "KI rechnet scharfe Meerestemperaturen für die Zukunft in Minuten auf einem normalen Computer aus",
+  "summary": "Wer wissen will, wie warm das Meer vor einer Küste in einigen Jahrzehnten ist, braucht bisher sehr aufwendige Rechnungen auf Supercomputern, denn die globalen Klimamodelle sind dafür zu grob. Forschende aus Südkorea haben eine schlanke KI gebaut, die diese Verfeinerung übernimmt. Sie lernt, aus den groben Werten eines Klimamodells die feine Meerestemperatur abzuleiten, und arbeitet dabei mit wenigen Grundmustern statt mit jedem einzelnen Rasterpunkt. Dadurch läuft sie in Minuten auf einem gewöhnlichen Prozessor. Ihre Ergebnisse stimmten gut mit den aufwendig berechneten Vergleichsdaten überein, auch für Klimamodelle, mit denen sie nicht trainiert wurde.",
+  "why": "Wenn die Verfeinerung billig wird, können Küstenregionen viele Klimamodelle durchrechnen und sehen, wie sicher oder unsicher die Aussagen sind, etwa für Fischerei oder Korallenriffe.",
+  "caveat": "Die KI ahmt eine bestimmte Rechnung nach und ist nur so gut wie diese. Genaue Fehlerzahlen und die Gültigkeit in anderen Meeresregionen bleiben zu prüfen."
+ },
+ "en": {
+  "title": "AI computes sharp future sea temperatures in minutes on an ordinary computer",
+  "summary": "Anyone who wants to know how warm the sea off a coast will be in a few decades has needed very costly calculations on supercomputers, because global climate models are too coarse for that. Researchers in South Korea built a lightweight AI that takes over this refinement. It learns to derive fine sea temperatures from the coarse values of a climate model, working with a few basic patterns instead of every single grid point. This lets it run in minutes on an ordinary processor. Its results matched the laboriously computed comparison data well, including for climate models it was not trained on.",
+  "why": "If the refinement becomes cheap, coastal regions can run many climate models and see how certain or uncertain the statements are, for example for fisheries or coral reefs.",
+  "caveat": "The AI imitates one particular calculation and is only as good as that. Exact error figures and validity in other ocean regions remain to be checked."
+ },
+ "ru": {
+  "title": "ИИ за минуты на обычном компьютере рассчитывает детальную температуру моря в будущем",
+  "summary": "Чтобы узнать, насколько тёплым будет море у берега через несколько десятилетий, раньше требовались очень дорогие расчёты на суперкомпьютерах, ведь глобальные климатические модели для этого слишком грубы. Исследователи из Южной Кореи создали лёгкий ИИ, который берёт на себя это уточнение. Он учится выводить детальную температуру моря из грубых значений климатической модели, работая с несколькими основными образцами вместо каждой точки сетки. Поэтому он работает за минуты на обычном процессоре. Его результаты хорошо совпали с тщательно рассчитанными данными для сравнения, в том числе для климатических моделей, на которых он не обучался.",
+  "why": "Если уточнение станет дешёвым, прибрежные регионы смогут просчитать много климатических моделей и увидеть, насколько надёжны выводы, например для рыболовства или коралловых рифов.",
+  "caveat": "ИИ имитирует один конкретный расчёт и хорош лишь настолько, насколько он. Точные цифры ошибок и применимость в других районах океана ещё предстоит проверить."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01545-y/MediaObjects/41612_2026_1545_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+  "link": "https://doi.org/10.1038/s41612-026-01545-y"
+ },
+ "id": "2026-12-11-sst-downscaling-minuten",
+ "date": "2026-12-11",
+ "category": "klima"
+}
