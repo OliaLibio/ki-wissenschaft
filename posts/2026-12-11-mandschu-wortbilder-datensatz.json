@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-11-mandschu-wortbilder-datensatz",
+ "date": "2026-12-11",
+ "published": "2026-12-01",
+ "category": "archaeologie",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck auf arXiv (Bilder aus der Staatsbibliothek zu Berlin)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2612.08137"
+ },
+ "more": [],
+ "de": {
+  "title": "Eine Million Wörter aus alten mandschurischen Büchern per Computer erfasst, etwa jedes hundertste davon aber falsch beschriftet",
+  "summary": "Die Mandschu waren das Herrscherhaus des letzten chinesischen Kaiserreichs, und ihre Schrift ist heute nur noch wenigen Menschen vertraut. Viele alte Bücher in dieser Schrift sind eingescannt, aber niemand kann sie durchsuchen, weil der Computer die Wörter nicht lesen kann. Ein Forschungsteam hat deshalb Seiten aus 15 Titeln der Staatsbibliothek zu Berlin, meist Holzdruckbücher aus dem 17. bis 19. Jahrhundert, in einzelne Wortbilder zerlegt. Drei verschiedene Leseprogramme haben jedes Wort unabhängig gelesen, und nur wenn alle drei übereinstimmten, wurde die Lesung als Beschriftung übernommen. So entstanden gut eine Million Wortbilder mit Umschrift in lateinische Buchstaben. Ein Stichproben-Check ergab, dass etwa 99 von 100 Beschriftungen stimmen. Ein darauf trainiertes Programm las Wörter aus anderen Quellen, etwa Berichten an den Kaiserhof, zu rund 98 Prozent richtig. Die Daten sind frei verfügbar, sodass andere damit eigene Lesehilfen bauen können.",
+  "why": "Wer solche Bücher bisher nur Seite für Seite durchblättern konnte, bekommt so die Chance, sie nach Wörtern zu durchsuchen. Das hilft vor allem bei Schriften, die kaum jemand liest.",
+  "caveat": "Die Beschriftungen stammen fast nur von Computern, nicht von Menschen. Wenn alle drei Programme denselben Fehler machen, bleibt er unentdeckt. Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und fast alle Texte sind Holzdrucke, kaum Handschriften."
+ },
+ "en": {
+  "title": "A million words from old Manchu books captured by computer, though about one in 100 is labeled wrongly",
+  "summary": "The Manchu were the ruling house of China's last empire, and their script is familiar to only a few people today. Many old books in this script have been scanned, but nobody can search them because computers cannot read the words. A research team therefore cut pages from 15 titles held by the Berlin State Library, mostly woodblock-printed books from the 17th to 19th century, into single word images. Three different reading programs read each word independently, and a reading was only accepted as the label if all three agreed. This produced just over a million word images with a transcription in Latin letters. A spot check suggested that about 99 out of 100 labels are right. A program trained on the data then read words from other sources, such as reports to the imperial court, with about 98 percent correct. The data are freely available, so others can build their own reading aids.",
+  "why": "Books that could only be leafed through page by page may become searchable by word. This matters most for scripts that hardly anyone reads.",
+  "caveat": "The labels come almost entirely from computers, not people. If all three programs make the same mistake, it goes unnoticed. This is a preprint that other experts have not yet checked, and almost all texts are woodblock prints, with few handwritten ones."
+ },
+ "ru": {
+  "title": "Миллион слов из старых маньчжурских книг распознан компьютером, но примерно каждое сотое подписано неверно",
+  "summary": "Маньчжуры были правящим домом последней китайской империи, и их письмо сегодня знакомо лишь немногим. Многие старые книги на нём отсканированы, но искать в них нельзя, потому что компьютер не умеет читать эти слова. Поэтому исследователи разрезали страницы из 15 изданий Государственной библиотеки Берлина, в основном ксилографических книг XVII–XIX веков, на изображения отдельных слов. Три разные программы прочитали каждое слово независимо, и чтение принималось как подпись, только если совпали все три. Получилось чуть больше миллиона изображений слов с транскрипцией латиницей. Выборочная проверка показала, что верны примерно 99 подписей из 100. Обученная на этих данных программа затем читала слова из других источников, например донесений императорскому двору, примерно на 98 процентов верно. Данные находятся в открытом доступе, и другие могут строить на них свои программы-помощники.",
+  "why": "Книги, которые раньше можно было только листать страница за страницей, могут стать доступными для поиска по словам. Это особенно важно для письменностей, которые почти никто не читает.",
+  "caveat": "Подписи почти целиком получены от компьютеров, а не от людей. Если все три программы ошибаются одинаково, ошибка останется незамеченной. Это препринт, который другие специалисты ещё не проверили, и почти все тексты — печатные, рукописей мало."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Manuscript_Edition_of_Romance_of_the_West_Chamber_in_Manchu_and_Chinese_Languages_WDL4686.jpg/960px-Manuscript_Edition_of_Romance_of_the_West_Chamber_in_Manchu_and_Chinese_Languages_WDL4686.jpg",
+  "kind": "photo",
+  "credit": "Foto: Handschrift in Mandschu und Chinesisch (Weltdigitalbibliothek), gemeinfrei, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Manuscript_Edition_of_Romance_of_the_West_Chamber_in_Manchu_and_Chinese_Languages_WDL4686.jpg"
+ }
+}

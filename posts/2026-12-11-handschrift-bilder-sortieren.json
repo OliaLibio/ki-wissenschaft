@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-11-handschrift-bilder-sortieren",
+ "date": "2026-12-11",
+ "published": "2026-09-27",
+ "category": "archaeologie",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck auf arXiv",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2609.33449"
+ },
+ "more": [],
+ "de": {
+  "title": "KI sortiert 15.000 Bilder aus mittelalterlichen Handschriften in 22 Gruppen, rund jedes neunte ordnet sie falsch ein",
+  "summary": "Alte Handschriften enthalten nicht nur Text, sondern auch Zeichnungen von Tieren, Heiligen, Schiffen oder Sternen. Wer in Archiven nach einem bestimmten Bildmotiv suchen will, muss bisher meist Seite für Seite blättern. Ein Forschungsteam hat deshalb 15.000 solcher Bilder von Hand in 22 Themengruppen eingeteilt und damit verschiedene Bilderkennungsprogramme trainiert und getestet. Das beste Programm ordnete etwa 89 von 100 Bildern der richtigen Gruppe zu. Programme, die ohne solche Übung einfach nach Beschreibung sortieren sollten, schnitten deutlich schlechter ab. Viele Fehler entstanden, weil ein Bild zu mehreren Gruppen passen kann.",
+  "why": "Archive könnten ihre Bilderschätze damit nach Motiven durchsuchbar machen, etwa „alle Darstellungen von Schiffen“. Das hilft Forschenden und Interessierten, Dinge zu finden, die sonst verborgen bleiben.",
+  "caveat": "Rund jedes neunte Bild wird falsch eingeordnet, und manche Gruppen überschneiden sich. Es ist ein Vorabdruck, den andere Fachleute noch nicht begutachtet haben."
+ },
+ "en": {
+  "title": "AI sorts 15,000 images from medieval manuscripts into 22 groups, getting about one in nine wrong",
+  "summary": "Old manuscripts contain not only text but also drawings of animals, saints, ships or stars. Anyone who wants to search archives for a particular picture motif has usually had to leaf through page by page. A research team therefore sorted 15,000 such images by hand into 22 topic groups and used them to train and test several image recognition programs. The best program put about 89 out of 100 images in the right group. Programs that were simply asked to sort by description, without such practice, did much worse. Many errors arose because one image can fit several groups.",
+  "why": "Archives could make their picture treasures searchable by motif, for example \"all depictions of ships\". That helps researchers and curious people find things that would otherwise stay hidden.",
+  "caveat": "About one image in nine is put in the wrong group, and some groups overlap. It is a preprint that other experts have not yet reviewed."
+ },
+ "ru": {
+  "title": "ИИ сортирует 15 000 изображений из средневековых рукописей на 22 группы, но примерно каждое девятое относит неверно",
+  "summary": "Старые рукописи содержат не только текст, но и рисунки животных, святых, кораблей или звёзд. Кто хотел найти в архивах определённый мотив, обычно должен был листать страницу за страницей. Поэтому исследователи вручную разделили 15 000 таких изображений на 22 тематические группы и использовали их, чтобы обучить и проверить несколько программ распознавания изображений. Лучшая программа относила к верной группе примерно 89 изображений из 100. Программы, которым просто предлагали сортировать по описанию без такой тренировки, справлялись заметно хуже. Многие ошибки возникали потому, что одно изображение может подходить к нескольким группам.",
+  "why": "Архивы смогут сделать свои собрания рисунков доступными для поиска по мотиву, например «все изображения кораблей». Это помогает исследователям и любознательным людям находить то, что иначе осталось бы скрытым.",
+  "caveat": "Примерно каждое девятое изображение попадает не в ту группу, а некоторые группы пересекаются. Это препринт, который другие специалисты ещё не проверили."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ashmole_unicorn.png/960px-Ashmole_unicorn.png",
+  "kind": "photo",
+  "credit": "Foto: Ashmole-Bestiarium (mittelalterliche Handschrift), gemeinfrei, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Ashmole_unicorn.png"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-11-terrassen-lidar-uebertragung",
+ "date": "2026-12-11",
+ "published": "2026-11-13",
+ "category": "archaeologie",
+ "countries": [
+  "CO"
+ ],
+ "institution": "Vorabdruck auf arXiv (Lidar-Daten aus der Sierra Nevada de Santa Marta, Kolumbien)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2611.18033"
+ },
+ "more": [],
+ "de": {
+  "title": "KI findet alte Ackerterrassen im Urwald von Kolumbien, aber an einem neuen Ort wird sie deutlich schlechter",
+  "summary": "Im Bergwald Kolumbiens liegen die Reste alter Siedlungen, darunter Terrassen, auf denen Menschen früher gebaut und Felder angelegt haben. Aus dem Flugzeug lassen sie sich mit Lidar aufspüren, einem Laserverfahren, das aus den Echos ein dreidimensionales Bild des Bodens unter den Bäumen erzeugt. Ein Computerprogramm kann solche Terrassen in den Laserdaten markieren, wurde aber meist nur für ein Gebiet eingerichtet und wird an einem anderen Ort, wo Gelände und Bewuchs anders sind, deutlich schlechter. Ein Forschungsteam hat deshalb ein Verfahren getestet, das sich ohne neue Beispiele von Hand an das neue Gebiet anpasst. Dafür nutzt es dessen Laserdaten, bei denen niemand die Terrassen eingezeichnet hat. Zwischen zwei Gebieten, die beide in der Sierra Nevada de Santa Marta liegen, stieg die Trefferquote in einer Richtung von 0,40 auf 0,54, wobei 1,0 perfekt wäre. In der Gegenrichtung war der Gewinn kleiner, von 0,56 auf 0,61.",
+  "why": "Archäologen müssen so nicht für jedes neue Waldgebiet erst wochenlang Terrassen von Hand einzeichnen, damit die KI loslegen kann. Das könnte die Suche nach alten Siedlungen unter dichtem Wald beschleunigen.",
+  "caveat": "Selbst mit dem neuen Verfahren liegt die Trefferquote nur bei etwa 0,5 bis 0,6, es wird also noch viel übersehen oder falsch markiert. Getestet wurde nur zwischen zwei Gebieten derselben Region, und es ist ein Vorabdruck ohne Begutachtung durch andere Fachleute."
+ },
+ "en": {
+  "title": "AI finds ancient farming terraces in Colombian rainforest, but at a new site it gets much worse",
+  "summary": "In the mountain forests of Colombia lie the remains of old settlements, including terraces where people once built and made fields. From the air they can be tracked down with lidar, a laser method that uses echoes to build a three-dimensional picture of the ground beneath the trees. A computer program can mark such terraces in the laser data, but it is usually set up for one area and gets much worse at another place, where terrain and vegetation differ. A research team therefore tested a method that adapts to the new area without new hand-marked examples. It uses the laser data of that area, in which nobody has marked the terraces. Between two areas in the Sierra Nevada de Santa Marta, the hit rate in one direction rose from 0.40 to 0.54, where 1.0 would be perfect. In the other direction the gain was smaller, from 0.56 to 0.61.",
+  "why": "Archaeologists would not have to spend weeks marking terraces by hand in every new forest area before the AI can start. That could speed up the search for old settlements under dense forest.",
+  "caveat": "Even with the new method the hit rate is only about 0.5 to 0.6, so a lot is still missed or wrongly marked. It was tested only between two areas of the same region, and it is a preprint that other experts have not yet reviewed."
+ },
+ "ru": {
+  "title": "ИИ находит древние земледельческие террасы в лесах Колумбии, но на новом месте работает заметно хуже",
+  "summary": "В горных лесах Колумбии лежат остатки старых поселений, в том числе террасы, на которых люди когда-то строили и разбивали поля. С воздуха их можно найти с помощью лидара — лазерного метода, который по эху строит трёхмерную картину земли под деревьями. Компьютерная программа умеет отмечать такие террасы в лазерных данных, но обычно настроена на один район и на другом месте, где рельеф и растительность иные, работает заметно хуже. Поэтому исследователи испытали метод, который подстраивается под новый район без новых размеченных вручную примеров. Он использует лазерные данные этого района, где никто террасы не отмечал. Между двумя районами в Сьерра-Невада-де-Санта-Марта доля попаданий в одном направлении выросла с 0,40 до 0,54, где 1,0 было бы идеально. В обратном направлении прирост был меньше: с 0,56 до 0,61.",
+  "why": "Археологам не придётся для каждого нового лесного района неделями размечать террасы вручную, прежде чем ИИ сможет начать работу. Это может ускорить поиск старых поселений под густым лесом.",
+  "caveat": "Даже с новым методом доля попаданий лишь около 0,5–0,6, то есть многое всё ещё пропускается или отмечается ошибочно. Проверка шла только между двумя районами одного региона, и это препринт, который другие специалисты ещё не оценили."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cienaga%2C_Magdalena%2C_Colombia_-_Ciudad_Perdida_trek_78.jpg/960px-Cienaga%2C_Magdalena%2C_Colombia_-_Ciudad_Perdida_trek_78.jpg",
+  "kind": "photo",
+  "credit": "Foto: McKay Savage, CC BY 2.0, Wikimedia Commons (Steinpfad im Bergwald der Sierra Nevada de Santa Marta)",
+  "link": "https://commons.wikimedia.org/wiki/File:Cienaga,_Magdalena,_Colombia_-_Ciudad_Perdida_trek_78.jpg"
+ }
+}
