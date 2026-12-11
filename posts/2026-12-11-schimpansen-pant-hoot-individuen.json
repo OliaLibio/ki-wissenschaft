@@ -1,0 +1,41 @@
+{
+ "published": "2026-12-09",
+ "countries": [
+  "DE",
+  "GA"
+ ],
+ "institution": "Universität Osnabrück",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2612.14438"
+ },
+ "more": [],
+ "de": {
+  "title": "KI erkennt männliche Schimpansen an ihren Rufen, aber nur in sechs von zehn Fällen",
+  "summary": "Schimpansen leben in Gruppen, die sich ständig teilen und wieder zusammenfinden. Deshalb ist es nützlich, wenn man schon von weitem hören kann, wer ruft. Forschende aus Osnabrück wollten wissen, ob ein Computerprogramm einzelne Männchen an ihrem „Pant-Hoot“ erkennen kann, einem lauten, langen Ruf, der über weite Strecken trägt. Sie nutzten gut 500 Aufnahmen von elf Männchen aus einem Nationalpark in Gabun, aufgenommen an 85 verschiedenen Tagen. Ein Programm, das zuvor mit vielen Vogel- und Tierlauten vortrainiert worden war, ordnete die Rufe an neuen Tagen in etwa 6 von 10 Fällen dem richtigen Männchen zu. Ein herkömmlicher Ansatz mit klassischen Klangmerkmalen kam nur auf etwa 4 von 10. Dabei schien vor allem zu zählen, wie sich die Klangenergie auf hohe und tiefe Töne verteilt.",
+  "why": "Die Studie ist ein Schritt, um Tierstimmen für die Forschung nutzbar zu machen: Wer weiß, welches Tier ruft, kann Gruppen und Wanderungen verfolgen, ohne die Tiere zu stören. Sie zeigt auch, dass Schimpansen sich tatsächlich in ihren Stimmen unterscheiden.",
+  "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es sind nur elf Männchen, und eine Trefferquote von rund 60 Prozent ist weit von sicherer Erkennung entfernt. Der Abstand zum Mikrofon und Hintergrundgeräusche könnten die Unterschiede mit beeinflusst haben. Ob Schimpansen selbst auf diese Merkmale achten, wurde nicht getestet."
+ },
+ "en": {
+  "title": "AI recognises male chimpanzees by their calls, but only in about six out of ten cases",
+  "summary": "Chimpanzees live in groups that keep splitting up and coming back together, so it helps to hear from a distance who is calling. Researchers from Osnabrück in Germany wanted to know whether a computer program can recognise individual males by their pant-hoot, a loud, long call that carries far. They used just over 500 recordings of eleven males from a national park in Gabon, made on 85 different days. A program that had been pre-trained on many bird and animal sounds assigned calls from new days to the right male in about 6 out of 10 cases. A conventional approach using classic sound features managed only about 4 out of 10. What seemed to matter most was how the sound energy was spread across high and low tones.",
+  "why": "The study is a step towards making animal voices useful for research: knowing which animal is calling lets scientists follow groups and movements without disturbing them. It also suggests that chimpanzees really do differ in their voices.",
+  "caveat": "This is a preprint that other experts have not yet reviewed. There are only eleven males, and a hit rate of about 60 percent is far from reliable recognition. Distance to the microphone and background noise may have contributed to the differences. Whether chimpanzees themselves pay attention to these features was not tested."
+ },
+ "ru": {
+  "title": "ИИ узнаёт самцов шимпанзе по крикам, но лишь примерно в шести случаях из десяти",
+  "summary": "Шимпанзе живут группами, которые постоянно распадаются и снова собираются, поэтому полезно уже издали слышать, кто кричит. Исследователи из Оснабрюка в Германии хотели узнать, может ли компьютерная программа различать отдельных самцов по «пант-хуту» — громкому длинному крику, слышному далеко. Они взяли чуть больше 500 записей одиннадцати самцов из национального парка в Габоне, сделанных в 85 разных дней. Программа, заранее обученная на множестве звуков птиц и животных, в записях новых дней относила крик к правильному самцу примерно в 6 случаях из 10. Обычный подход с классическими признаками звука дал лишь около 4 из 10. Важнее всего, судя по всему, было распределение энергии звука между высокими и низкими тонами.",
+  "why": "Исследование — шаг к тому, чтобы голоса животных стали полезны науке: зная, кто кричит, можно следить за группами и перемещениями, не беспокоя животных. Оно также говорит о том, что голоса шимпанзе действительно различаются.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Самцов всего одиннадцать, а доля верных ответов около 60 процентов далека от надёжного узнавания. На различия могли повлиять расстояние до микрофона и фоновые шумы. Обращают ли сами шимпанзе внимание на эти признаки, не проверялось."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2612.14438v1/graphics/xai-figure-1-pant-hoot.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2612.14438"
+ },
+ "id": "2026-12-11-schimpansen-pant-hoot-individuen",
+ "date": "2026-12-11",
+ "category": "tiere"
+}

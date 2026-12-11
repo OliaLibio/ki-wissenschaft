@@ -1,0 +1,47 @@
+{
+ "published": "2026-06-21",
+ "countries": [
+  "DE",
+  "HU",
+  "EC"
+ ],
+ "institution": "Universität Stuttgart, Eötvös-Loránd-Universität Budapest, Max-Planck-Institut für Intelligente Systeme",
+ "maturity": "study",
+ "source": {
+  "name": "Methods in Ecology and Evolution (via Universität Stuttgart / Phys.org)",
+  "url": "https://phys.org/news/2026-06-ai-tool-wild-animals-unique.html"
+ },
+ "more": [
+  {
+   "name": "Methods in Ecology and Evolution",
+   "url": "https://doi.org/10.1111/2041-210x.70332"
+  }
+ ],
+ "de": {
+  "title": "Zebras und Jaguare am Fellmuster einzeln erkennen: Ein kostenloses Programm läuft sogar auf einem kleinen Feldgerät",
+  "summary": "Wer wissen will, wie viele Tiere in einem Gebiet leben und wie es einzelnen Tieren geht, muss sie voneinander unterscheiden können. Bei Zebras, Jaguaren oder Tigern geht das über das Fellmuster, denn es ist bei jedem Tier anders, ähnlich wie ein Fingerabdruck. Forschende aus Deutschland, Ungarn und anderen Ländern haben ein frei verfügbares Programm entwickelt, das ein Foto eines Tieres mit bekannten Tieren vergleicht und sagt, wer es ist. Das Besondere: Es braucht keine teure Grafikkarte, schafft auf einem normalen Computer rund 40 bis 60 Bilder pro Sekunde und etwa 10 auf einem günstigen Kleingerät, wie man es in eine Drohne oder Kamerafalle einbauen könnte. Getestet wurde es an sechs Fotosammlungen, darunter neue Aufnahmen von Zebras aus Kenia und Jaguaren aus Ecuador. Auf den bereits bekannten Sammlungen erkannte es 89 bis 99 von 100 Tieren richtig, bei den Jaguaren 93 von 100, bei den Zebras 80 von 100.",
+  "why": "Wenn Kamerafallen oder Drohnen Tiere schon vor Ort erkennen können, müssen Forschende nicht mehr Tausende Fotos von Hand durchsehen. Das macht Bestandszählungen und die Beobachtung einzelner Tiere für kleine Naturschutzteams erschwinglicher.",
+  "caveat": "Es funktioniert nur bei Tieren mit Fellmuster, zum Beispiel nicht bei Elefanten. Außerdem erkennt das Programm nur Tiere, die schon mit Foto in der Vergleichssammlung stehen; ein neues Tier kann es nicht als neu melden. Bei den neuen Zebra-Fotos lag die Trefferquote mit 80 von 100 deutlich niedriger als bei den Vergleichssammlungen."
+ },
+ "en": {
+  "title": "Recognising individual zebras and jaguars by their coat pattern: a free program that even runs on a small field device",
+  "summary": "To know how many animals live in an area and how individuals are doing, researchers must tell animals apart. For zebras, jaguars or tigers this works through the coat pattern, which is different for every animal, a bit like a fingerprint. Researchers from Germany, Hungary and other countries built a freely available program that compares a photo of an animal with known animals and says who it is. The special part: it needs no expensive graphics card, handles about 40 to 60 images per second on an ordinary computer and about 10 on a cheap small device of the kind you could build into a drone or camera trap. It was tested on six photo collections, including new pictures of zebras from Kenya and jaguars from Ecuador. On the already known collections it identified 89 to 99 out of 100 animals correctly, 93 out of 100 for the jaguars and 80 out of 100 for the zebras.",
+  "why": "If camera traps or drones can recognise animals on the spot, researchers no longer have to go through thousands of photos by hand. That makes population counts and tracking of individual animals more affordable for small conservation teams.",
+  "caveat": "It only works for animals with a coat pattern, not for elephants, for example. It also only recognises animals that are already in the reference collection with a photo; it cannot report a new animal as new. On the new zebra photos the hit rate was 80 out of 100, clearly lower than on the established collections."
+ },
+ "ru": {
+  "title": "Отдельных зебр и ягуаров узнают по узору шерсти: бесплатная программа работает даже на маленьком полевом устройстве",
+  "summary": "Чтобы знать, сколько животных живёт в районе и как дела у отдельных особей, их нужно различать. У зебр, ягуаров и тигров это возможно по узору шкуры: у каждого животного он свой, как отпечаток пальца. Исследователи из Германии, Венгрии и других стран создали свободно доступную программу, которая сравнивает фото животного с известными особями и говорит, кто это. Особенность в том, что ей не нужна дорогая видеокарта: на обычном компьютере она обрабатывает около 40–60 снимков в секунду, на дешёвом маленьком устройстве, которое можно встроить в дрон или фотоловушку, около 10. Её проверили на шести наборах фотографий, включая новые снимки зебр из Кении и ягуаров из Эквадора. На уже известных наборах она правильно узнавала от 89 до 99 животных из 100, ягуаров 93 из 100, зебр 80 из 100.",
+  "why": "Если фотоловушки и дроны смогут узнавать животных прямо на месте, исследователям не придётся вручную просматривать тысячи снимков. Это делает подсчёт и наблюдение за отдельными животными доступнее для небольших природоохранных команд.",
+  "caveat": "Программа работает только с животными, у которых есть узор на шкуре, например, не со слонами. Кроме того, она узнаёт лишь тех, кто уже есть в эталонной коллекции с фото, и не может сообщить, что животное новое. На новых снимках зебр доля верных ответов была 80 из 100, заметно ниже, чем на устоявшихся наборах."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Three_zebras_in_Masai_Mara_National_Park%2C_Kenya.jpg/960px-Three_zebras_in_Masai_Mara_National_Park%2C_Kenya.jpg",
+  "kind": "photo",
+  "credit": "Foto: Volodymyr Burdiak, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Three_zebras_in_Masai_Mara_National_Park,_Kenya.jpg"
+ },
+ "id": "2026-12-11-rapid-tiere-musterung-edge",
+ "date": "2026-12-11",
+ "category": "tiere"
+}

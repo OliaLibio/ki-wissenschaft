@@ -1,0 +1,42 @@
+{
+ "published": "2026-08-04",
+ "countries": [
+  "US",
+  "AU",
+  "HR"
+ ],
+ "institution": "Universität von Kalifornien Santa Cruz, Happywhale, Australian Antarctic Division, Universität Zagreb, Curtin-Universität, Edith-Cowan-Universität",
+ "maturity": "review",
+ "source": {
+  "name": "Marine Mammal Science",
+  "url": "https://doi.org/10.1111/mms.70238"
+ },
+ "more": [],
+ "de": {
+  "title": "KI in der Walforschung: Manches wird 1000-mal schneller, aber Menschen sollen die Fragen und Ziele festlegen",
+  "summary": "Wer Wale und Robben erforscht, hat Berge von Fotos und Unterwasseraufnahmen. Forschende aus den USA, Australien und Kroatien beschreiben in einem Übersichtsartikel, was KI hier inzwischen leistet. Nach ihrer Darstellung ist das Erkennen einzelner Tiere auf Fotos mit KI etwa 1000-mal schneller geworden, und beim Aufspüren von Rufen in Unterwasseraufnahmen sind die Ergebnisse um ein Vielfaches besser. Manche Systeme sind besser als menschliche Fachleute. Die Autoren warnen aber: Entscheidend ist weniger, wie raffiniert das Rechenverfahren ist, sondern wie gut die Daten und Abläufe drumherum organisiert sind. Sie fordern, dass Forschende die Entwicklung selbst steuern, wie ein Kapitän und nicht wie Besatzung. Muster erkennen kann die KI gut. Abwägen, was etwas bedeutet oder was wichtig ist, soll bei Menschen bleiben.",
+  "why": "Die Meldung „KI ist besser als Menschen“ stimmt oft nur für eine eng umrissene Aufgabe. Für den Schutz der Meeressäuger zählt, dass Fachleute die Systeme verstehen, kontrollieren und nachprüfen können.",
+  "caveat": "Das ist ein Meinungs- und Übersichtsartikel, keine neue Messung. Die Zahlen sind Beispiele der Autoren aus bestehenden Anwendungen und gelten nicht für jede Art oder jedes Gewässer."
+ },
+ "en": {
+  "title": "AI in whale research: some tasks are 1,000 times faster, but humans should set the questions and goals",
+  "summary": "Anyone studying whales and seals ends up with mountains of photos and underwater recordings. Researchers from the US, Australia and Croatia describe in a review article what AI now achieves here. According to them, recognising individual animals in photos has become about 1,000 times faster with AI, and in finding calls in underwater recordings the results are many times better. Some systems beat human experts. But the authors warn that what matters most is not how clever the calculation method is but how well the data and workflows around it are organised. They call for researchers to steer the development themselves, like a captain rather than the crew. AI is good at spotting patterns; judging what something means or what matters should stay with people.",
+  "why": "The headline 'AI beats humans' is often true only for one narrowly defined task. For protecting marine mammals it matters that experts can understand, control and check the systems.",
+  "caveat": "This is an opinion and review article, not a new measurement. The numbers are examples the authors give from existing applications and do not hold for every species or every body of water."
+ },
+ "ru": {
+  "title": "ИИ в изучении китов: часть задач решается в 1000 раз быстрее, но цели и вопросы должны ставить люди",
+  "summary": "Тот, кто изучает китов и тюленей, получает горы фотографий и подводных записей. Исследователи из США, Австралии и Хорватии в обзорной статье описывают, чего ИИ здесь уже достиг. По их данным, узнавание отдельных животных на фото с помощью ИИ ускорилось примерно в 1000 раз, а поиск криков в подводных записях стал работать во много раз лучше. Некоторые системы превосходят специалистов-людей. Но авторы предупреждают: важнее не изощрённость метода расчёта, а то, насколько хорошо организованы данные и процессы вокруг него. Они призывают учёных самим управлять разработкой, как капитан, а не как экипаж. Находить закономерности ИИ умеет хорошо, а решать, что это значит и что важно, должны люди.",
+  "why": "Заголовок «ИИ лучше людей» часто верен лишь для узко заданной задачи. Для защиты морских млекопитающих важно, чтобы специалисты понимали системы, контролировали и проверяли их.",
+  "caveat": "Это мнение и обзор, а не новое измерение. Цифры — примеры авторов из существующих применений, и они не верны для каждого вида и каждого водоёма."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg/960px-001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg",
+  "kind": "photo",
+  "credit": "Foto: Giles Laurent, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ "id": "2026-12-11-meeressaeuger-ki-kapitaen-nicht-crew",
+ "date": "2026-12-11",
+ "category": "tiere"
+}
