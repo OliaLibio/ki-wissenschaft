@@ -1,0 +1,45 @@
+{
+ "published": "2026-06-25",
+ "countries": [
+  "US"
+ ],
+ "institution": "Fred Hutchinson Cancer Center, USA",
+ "maturity": "study",
+ "source": {
+  "name": "Fred Hutch Science Spotlight (zur Studie in Nucleic Acids Research)",
+  "url": "https://www.fredhutch.org/en/news/spotlight/2026/09/bs-esler-nuc-acid-res.html"
+ },
+ "more": [
+  {
+   "name": "Nucleic Acids Research",
+   "url": "https://doi.org/10.1093/nar/gkag608"
+  }
+ ],
+ "de": {
+  "title": "AlphaFold3 liegt bei Eiweißen, die an Erbgut andocken, oft daneben, und zeigt sich trotzdem sicher",
+  "summary": "Viele Eiweiße arbeiten, indem sie an einen bestimmten Abschnitt der Erbsubstanz DNA andocken, etwa um ein Gen an- oder auszuschalten. Forschende aus den USA wollten wissen, wie gut die KI AlphaFold3 solche Paarungen vorhersagt. Dafür verglichen sie ihre Vorhersagen mit Strukturen, die im Labor mit einer Röntgenmethode genau vermessen worden waren. Dabei nahmen sie ein DNA-schneidendes Eiweiß samt mehrerer leicht abgewandelter Varianten und ein weiteres Eiweiß, dessen DNA-Bindung noch nicht beschrieben war. Das Gesamtbild des Eiweißes traf die KI gut. An der Kontaktstelle zur DNA aber lag sie falsch: Sie verschob Bausteine, bildete die Form der DNA nicht richtig ab und drehte in einem Fall das Eiweiß auf der DNA sogar um. Wassermoleküle, die an der Kontaktstelle wichtig sind, fehlten ganz. Dabei meldete das Programm für die ganzen Komplexe hohe Sicherheit.",
+  "why": "Eine KI-Vorhersage kann sehr überzeugend aussehen und trotzdem falsch sein, vor allem dann, wenn das Programm keine Unsicherheit anzeigt. Für die Entwicklung von Medikamenten oder Gen-Werkzeugen heißt das: Vorhersagen sollten im Labor oder mit klassischen Rechenverfahren gegengeprüft werden.",
+  "caveat": "Die Studie zeigt nur wenige Beispiele und nennt keine Fehlerquoten. Getestet wurde nur AlphaFold3, nicht andere Programme. Die Forschenden warnen aber, dass künftige Programme auch mit fehlerhaften Vorhersagen trainiert werden könnten und die Fehler dann weitergeben."
+ },
+ "en": {
+  "title": "AlphaFold3 often gets it wrong for proteins that dock onto DNA, yet reports high confidence",
+  "summary": "Many proteins do their job by docking onto a specific stretch of DNA, for example to switch a gene on or off. Researchers in the USA wanted to know how well the AI AlphaFold3 predicts such pairings. They compared its predictions with structures that had been measured precisely in the lab using an X-ray method. They used a DNA-cutting protein and several slightly altered versions of it, plus another protein whose DNA binding had not been described before. The AI got the overall shape of the protein right. At the contact point with the DNA, however, it was wrong: it shifted building blocks, did not reproduce the shape of the DNA correctly and, in one case, even turned the protein around on the DNA. Water molecules that matter at the contact point were missing entirely. Even so, the program reported high confidence for the whole complexes.",
+  "why": "An AI prediction can look very convincing and still be wrong, especially when the program shows no uncertainty. For developing medicines or gene tools, that means predictions should be checked in the lab or with classical calculation methods.",
+  "caveat": "The study shows only a few examples and gives no error rates. Only AlphaFold3 was tested, not other programs. The researchers do warn that future programs might be trained on flawed predictions and pass the errors on."
+ },
+ "ru": {
+  "title": "AlphaFold3 часто ошибается для белков, связывающихся с ДНК, но показывает высокую уверенность",
+  "summary": "Многие белки работают, присоединяясь к определённому участку ДНК, например, чтобы включить или выключить ген. Исследователи из США хотели узнать, насколько хорошо ИИ AlphaFold3 предсказывает такие пары. Они сравнили его предсказания со структурами, которые в лаборатории точно измерили рентгеновским методом. Взяли белок, разрезающий ДНК, и несколько его слегка изменённых вариантов, а также ещё один белок, связывание которого с ДНК раньше не описывали. Общую форму белка ИИ определил хорошо. Но в месте контакта с ДНК он ошибался: сдвигал «кирпичики», неверно передавал форму ДНК, а в одном случае даже развернул белок на ДНК задом наперёд. Молекул воды, важных в месте контакта, не было вовсе. При этом программа сообщала о высокой уверенности для всех комплексов.",
+  "why": "Предсказание ИИ может выглядеть очень убедительно и всё равно быть неверным, особенно когда программа не показывает неуверенность. Для разработки лекарств или генных инструментов это значит, что предсказания нужно проверять в лаборатории или классическими методами расчёта.",
+  "caveat": "В исследовании лишь несколько примеров, а частота ошибок не приведена. Проверяли только AlphaFold3, не другие программы. Авторы предупреждают, что будущие программы могут обучаться на ошибочных предсказаниях и повторять эти ошибки."
+ },
+ "image": {
+  "src": "https://www.fredhutch.org/content/dam/www/science-spotlight/2026/09/bs-esler-nuc-acid-res-image.png",
+  "kind": "press",
+  "credit": "Bild: Fred Hutchinson Cancer Center",
+  "link": "https://www.fredhutch.org/en/news/spotlight/2026/09/bs-esler-nuc-acid-res.html"
+ },
+ "id": "2026-12-11-alphafold3-protein-dna",
+ "date": "2026-12-11",
+ "category": "grenzen"
+}
