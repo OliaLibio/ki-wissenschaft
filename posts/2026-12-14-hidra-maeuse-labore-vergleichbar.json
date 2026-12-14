@@ -1,0 +1,45 @@
+{
+ "published": "2026-10-20",
+ "countries": [
+  "US"
+ ],
+ "institution": "Scripps Research (mit Salk Institute und University of Washington)",
+ "maturity": "preprint",
+ "source": {
+  "name": "bioRxiv (Vorabdruck)",
+  "url": "https://doi.org/10.64898/2026.10.18.758876"
+ },
+ "more": [
+  {
+   "name": "The Transmitter",
+   "url": "https://www.thetransmitter.org/spectrum/machine-learning-tool-decodes-social-behaviors-in-mice/"
+  }
+ ],
+ "de": {
+  "title": "Ein Wettbewerb unter 15 Laboren bringt eine KI hervor, die Mäuse-Verhalten über Labor-Grenzen hinweg erkennt",
+  "summary": "Jedes Labor, das Mäuse beobachtet, hat bisher seine eigenen Programme und seine eigene Art, Verhalten zu benennen. Dadurch lassen sich Ergebnisse schwer vergleichen. Ein US-Forschungsteam hat deshalb gemeinsam mit 15 Laboren eine große Sammlung von Videos aufgebaut, in der Menschen 33 Verhaltensweisen per Hand markiert haben, darunter soziale und solitäre. Auf dieser Grundlage wurde ein offener Wettbewerb veranstaltet, bei dem Teilnehmende ihre besten Programme einreichten. Aus den Siegerlösungen entstand eine KI, die das Verhalten von Mäusen anhand ihrer Körperhaltung erkennt. Sie funktionierte auch in Laboren, die beim Lernen nicht dabei waren, und erkannte in neuen Versuchen Unterschiede zwischen Mäusestämmen und zwischen inneren Zuständen der Tiere. Sammlung und Programm sind für alle frei verfügbar.",
+  "why": "Damit bekommen Labore weltweit ein gemeinsames Maß für Mäuseverhalten. Das hilft, Befunde zu den Folgen von Stress, Erkrankungen oder Medikamenten besser zu vergleichen und zu überprüfen, ob ein Ergebnis auch anderswo wiederholt werden kann.",
+  "caveat": "Es ist ein Vorabdruck ohne Begutachtung durch andere Fachleute. Laut einem Bericht der Fachzeitschrift The Transmitter erfasst das Programm vor allem Bewegungen des ganzen Körpers, aber feine Bewegungen wie das Greifen mit den Pfoten erkennt es nicht."
+ },
+ "en": {
+  "title": "A contest among 15 labs produces an AI that recognises mouse behaviour across lab boundaries",
+  "summary": "Every lab that watches mice has so far had its own software and its own way of naming behaviour, so results are hard to compare. A US research team therefore worked with 15 labs to build a large collection of videos in which people marked 33 behaviours by hand, both social and solitary. On this basis an open contest was held in which participants submitted their best programs. The winning solutions were turned into an AI that recognises what mice are doing from their body posture. It also worked in labs that were not part of the training, and in new experiments it picked up differences between mouse strains and between inner states of the animals. The collection and the program are free for anyone to use.",
+  "why": "This gives labs around the world a shared yardstick for mouse behaviour. It helps to compare findings on the effects of stress, illness or drugs, and to check whether a result can be repeated elsewhere.",
+  "caveat": "It is a preprint that other experts have not yet reviewed. According to a report in The Transmitter, the program captures whole-body movements well but misses fine movements such as grasping with the paws."
+ },
+ "ru": {
+  "title": "Конкурс среди 15 лабораторий породил ИИ, который узнаёт поведение мышей в любой лаборатории",
+  "summary": "У каждой лаборатории, наблюдающей за мышами, до сих пор были свои программы и свои названия для поведения, поэтому результаты трудно сравнивать. Американская команда вместе с 15 лабораториями собрала большую коллекцию видео, где люди вручную отметили 33 вида поведения, как социальные, так и одиночные. На этой основе провели открытый конкурс, участники которого присылали свои лучшие программы. Из победивших решений создали ИИ, который узнаёт, что делают мыши, по позе их тела. Он работал и в лабораториях, которых не было в обучении, а в новых опытах заметил различия между линиями мышей и между внутренними состояниями животных. Коллекция и программа свободно доступны всем.",
+  "why": "Лаборатории по всему миру получают общую мерку поведения мышей. Это помогает сравнивать данные о влиянии стресса, болезней или лекарств и проверять, повторится ли результат в другом месте.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. По сообщению журнала The Transmitter, программа хорошо описывает движения всего тела, но не замечает тонких движений, например хватания лапами."
+ },
+ "image": {
+  "src": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-HiDRA.png",
+  "kind": "press",
+  "credit": "Bild: The Transmitter",
+  "link": "https://www.thetransmitter.org/spectrum/machine-learning-tool-decodes-social-behaviors-in-mice/"
+ },
+ "id": "2026-12-14-hidra-maeuse-labore-vergleichbar",
+ "date": "2026-12-14",
+ "category": "tiere"
+}

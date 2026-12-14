@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-08",
+ "countries": [
+  "US"
+ ],
+ "institution": "Georgia Institute of Technology",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck), NeurIPS 2026",
+  "url": "https://arxiv.org/abs/2611.11644"
+ },
+ "more": [
+  {
+   "name": "Georgia Tech, Pressemitteilung",
+   "url": "https://cc.gatech.edu/news/new-model-teaches-ai-understand-animal-social-behavior"
+  }
+ ],
+ "de": {
+  "title": "Eine KI lernt, wie sich Mäuse in Gruppen verhalten – ganz ohne Beschriftung durch Menschen",
+  "summary": "Wer wissen will, wie Mäuse miteinander umgehen, etwa ob sie sich streiten, umwerben oder gegenseitig putzen, muss bisher stundenlang Videos anschauen und jede Szene von Hand beschriften. Forschende aus den USA haben dafür eine KI entwickelt, die das Verhalten aus den Körperpunkten der Tiere lernt, also aus Linien, die Kopf, Pfoten und Schwanz im Video nachzeichnen. Sie kommt ohne vorgegebene Verhaltensnamen aus und schaut sich gezielt an, wie ein Tier auf die anderen reagiert. Dieselbe KI funktioniert für ein bis vier Mäuse im Käfig, man muss sie nicht für jede Gruppengröße neu anlernen. In sechs Datensätzen schnitt sie so gut ab wie frühere Verfahren oder besser, und in einem Test erreichte sie mit nur einem Prozent der von Hand beschrifteten Beispiele die Leistung eines etablierten Modells, das alle Beschriftungen bekam. Dabei ist sie rund siebenmal kleiner als das größte Vergleichsmodell.",
+  "why": "Mäuse sind das wichtigste Versuchstier der Hirn- und Medikamentenforschung, und ihr Sozialverhalten verrät viel über Stress, Krankheiten oder die Wirkung eines Mittels. Wenn weniger Handarbeit nötig ist, werden Auswertungen schneller, billiger und für verschiedene Labore besser vergleichbar. Das kann auch helfen, die Tiere genauer zu beobachten, statt mehr Versuche zu machen.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und er zeigt Ergebnisse an Daten aus Laboren. Ob die KI auch bei anderen Tierarten, in der freien Natur oder mit ganz anderen Kameraaufbauten ebenso gut funktioniert, ist offen."
+ },
+ "en": {
+  "title": "An AI learns how mice behave in groups, without humans labelling the footage",
+  "summary": "To find out how mice treat each other, for example whether they fight, court or groom one another, researchers have had to watch hours of video and label every scene by hand. A team in the US built an AI that learns behaviour from the animals' body points, meaning lines that trace the head, paws and tail in a video. It does not need behaviour names given in advance, and it looks specifically at how one animal reacts to the others. The same AI works for one to four mice in a cage, so it does not have to be retrained for each group size. On six datasets it did as well as earlier methods or better, and in one test it matched an established model that had all its labels while using only one percent of the hand-labelled examples. It is also about seven times smaller than the largest model it was compared with.",
+  "why": "Mice are the most important lab animal in brain and drug research, and their social behaviour reveals a lot about stress, disease or the effect of a treatment. With less manual work, analyses become faster, cheaper and easier to compare between labs. It can also help to observe the animals more precisely rather than run more experiments.",
+  "caveat": "This is a preprint that other experts have not yet reviewed, and the results come from lab data. Whether the AI works equally well for other species, in the wild, or with very different camera setups is an open question."
+ },
+ "ru": {
+  "title": "ИИ учится понимать, как мыши ведут себя в группе, без ручной разметки видео",
+  "summary": "Чтобы узнать, как мыши общаются друг с другом, например дерутся ли они, ухаживают или чистят друг друга, исследователям приходилось часами смотреть видео и вручную подписывать каждую сцену. Команда из США создала ИИ, который учится поведению по точкам на теле животных, то есть по линиям, повторяющим голову, лапы и хвост на видео. Ему не нужны заранее заданные названия поведения, и он смотрит именно на то, как одно животное реагирует на остальных. Один и тот же ИИ работает для одной-четырёх мышей в клетке, его не нужно переобучать под каждый размер группы. На шести наборах данных он справился не хуже прежних методов или лучше, а в одном тесте с одним процентом вручную размеченных примеров достиг уровня проверенной модели, которой дали все метки. При этом он примерно в семь раз меньше самой крупной модели для сравнения.",
+  "why": "Мыши — главное лабораторное животное в исследованиях мозга и лекарств, а их социальное поведение многое говорит о стрессе, болезнях и действии препарата. Чем меньше ручной работы, тем быстрее и дешевле анализ и тем легче сравнивать результаты разных лабораторий. Это может помочь точнее наблюдать за животными, а не ставить больше опытов.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили, а результаты получены на лабораторных данных. Будет ли ИИ так же хорошо работать с другими видами, в дикой природе или при совсем другой съёмке, пока неясно."
+ },
+ "image": {
+  "src": "https://www.cc.gatech.edu/sites/default/files/styles/main_850x478_/public/images/news/2026-12/MICE2.jpeg",
+  "kind": "press",
+  "credit": "Bild: Georgia Tech, College of Computing",
+  "link": "https://cc.gatech.edu/news/new-model-teaches-ai-understand-animal-social-behavior"
+ },
+ "id": "2026-12-14-maeuse-sozialverhalten-mice-modell",
+ "date": "2026-12-14",
+ "category": "tiere"
+}

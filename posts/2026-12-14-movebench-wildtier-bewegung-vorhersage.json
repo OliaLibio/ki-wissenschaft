@@ -1,0 +1,45 @@
+{
+ "published": "2026-09-14",
+ "countries": [
+  "INT"
+ ],
+ "institution": "MIT und weitere Institute",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck)",
+  "url": "https://arxiv.org/abs/2609.15780"
+ },
+ "more": [
+  {
+   "name": "MoveBench, Daten und Code",
+   "url": "https://data.csail.mit.edu/movebench"
+  }
+ ],
+ "de": {
+  "title": "Wohin zieht ein Wildtier als Nächstes? Ein Testfeld zeigt: Komplizierte KI ist nicht automatisch besser",
+  "summary": "Wo sich ein Tier als Nächstes aufhält, ist für den Naturschutz wichtig, etwa um Wanderwege freizuhalten. Bisher wurden solche Vorhersagen aber in jeder Studie anders getestet, sodass man Verfahren kaum vergleichen konnte. Ein internationales Forschungsteam hat deshalb ein gemeinsames Testfeld namens MoveBench aufgebaut. Es enthält 2,6 Millionen GPS-Standorte von 800 einzelnen Tieren aus 110 Arten in 127 Ländern, dazu Karten mit 160 Umweltmerkmalen wie Bewuchs oder Gelände. Das Team prüfte vier Verfahrensfamilien, von einfachen Faustregeln bis zu tiefen neuronalen Netzen, also KI, die in vielen Schichten aus Beispielen lernt. Weil Tierbewegungen vom Zufall geprägt sind, bewerteten sie nicht nur den einen besten Tipp, sondern die ganze Spannbreite möglicher Wege. Drei Befunde: Die Verfahren sagen Zukünftiges für bekannte Tiere besser voraus als das Verhalten ganz neuer Tiere, tiefe KI schlägt einfache Verfahren nicht durchgehend, und die Auswahl der Umweltmerkmale macht einen deutlichen Unterschied.",
+  "why": "Wenn man Tierwanderungen künftig besser vorhersagen will, braucht es erst einmal faire Vergleiche. Das Testfeld ist offen verfügbar, sodass andere Gruppen ihre Verfahren daran messen können. Für Laien lehrt es auch: Mehr KI heißt nicht automatisch bessere Vorhersage.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht abschließend geprüft haben. Das Testfeld misst nur, wie gut Verfahren auf diesen GPS-Daten abschneiden, und noch ist keine Methode gut genug, um zuverlässig vorherzusagen, wohin ein bisher unbekanntes Tier ziehen wird."
+ },
+ "en": {
+  "title": "Where will a wild animal go next? A new test bed shows that complicated AI is not automatically better",
+  "summary": "Knowing where an animal will be next matters for conservation, for example to keep migration routes free. So far, however, every study has tested such predictions in its own way, so methods were hard to compare. An international research team has therefore built a shared test bed called MoveBench. It holds 2.6 million GPS locations from 800 individual animals of 110 species in 127 countries, plus maps with 160 environmental features such as vegetation or terrain. The team tested four families of methods, from simple rules of thumb to deep neural networks, meaning AI that learns from examples through many layers. Because animal movement involves a lot of chance, they judged not just one best guess but the whole range of possible paths. They found three things: methods predict the future of known animals better than the behaviour of completely new animals, deep AI does not consistently beat simple methods, and the choice of environmental features makes a clear difference.",
+  "why": "To predict animal movements better in future, fair comparisons come first. The test bed is openly available, so other groups can measure their methods against it. It also shows laypeople that more AI does not automatically mean better predictions.",
+  "caveat": "This is a preprint that other experts have not finally reviewed. The test bed only measures how methods do on these GPS data, and no method is yet good enough to reliably predict where a previously unknown animal will go."
+ },
+ "ru": {
+  "title": "Куда дикое животное пойдёт дальше? Новый полигон показал: сложный ИИ не всегда лучше",
+  "summary": "Знать, где окажется животное, важно для охраны природы, например чтобы не перекрывать пути миграции. Но до сих пор каждая работа проверяла такие прогнозы по-своему, и методы было трудно сравнивать. Международная команда создала общий полигон MoveBench. В нём 2,6 миллиона GPS-координат 800 отдельных животных 110 видов из 127 стран, а также карты со 160 признаками среды, такими как растительность и рельеф. Команда проверила четыре семейства методов, от простых правил до глубоких нейросетей, то есть ИИ, который учится на примерах через много слоёв. Поскольку в движении животных много случайности, оценивали не один лучший прогноз, а весь диапазон возможных путей. Выводов три: методы лучше предсказывают будущее знакомых животных, чем поведение совершенно новых, глубокий ИИ не всегда обгоняет простые методы, а выбор признаков среды заметно влияет на результат.",
+  "why": "Чтобы в будущем лучше предсказывать передвижения животных, сначала нужны честные сравнения. Полигон открыт, и другие группы могут проверять на нём свои методы. Он же напоминает: больше ИИ не значит лучший прогноз.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили окончательно. Полигон измеряет только качество методов на этих GPS-данных, и пока ни один метод не достаточно хорош, чтобы надёжно предсказать, куда пойдёт совсем незнакомое животное."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2609.15780v3/figs/MoveBench-0505.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2609.15780"
+ },
+ "id": "2026-12-14-movebench-wildtier-bewegung-vorhersage",
+ "date": "2026-12-14",
+ "category": "tiere"
+}
