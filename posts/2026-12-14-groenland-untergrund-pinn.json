@@ -1,0 +1,46 @@
+{
+ "published": "2026-06-19",
+ "countries": [
+  "US",
+  "CN"
+ ],
+ "institution": "Dartmouth College, Tongji University",
+ "maturity": "study",
+ "source": {
+  "name": "The Cryosphere",
+  "url": "https://tc.copernicus.org/articles/20/3533/2026/"
+ },
+ "more": [
+  {
+   "name": "DOI",
+   "url": "https://doi.org/10.5194/tc-20-3533-2026"
+  }
+ ],
+ "de": {
+  "title": "KI mit eingebauten Physikgesetzen erkennt unter Grönlands Eis Täler, die bisherige Karten übersehen",
+  "summary": "Wie schnell Grönlands Eis ins Meer rutscht, hängt stark vom Gelände darunter ab: Täler lassen das Eis fließen, Hügel bremsen es. Dieses Gelände unter dem Eis ist aber schwer zu messen, und bisherige Karten stützen sich auf wenige Radarmessungen. Ein Forschungsteam aus den USA und China hat deshalb ein neuronales Netz, also ein lernendes Rechenprogramm, mit zwei Naturgesetzen ausgestattet. Es muss die Erhaltung der Eismasse und ein Gleichgewicht der wirkenden Kräfte beachten. Aus Daten zur Eisgeschwindigkeit, Oberflächenhöhe und zum Eiszuwachs schätzt es, wie dick das Eis ist und wie das Gelände darunter aussieht. In drei Regionen Grönlands stimmten die Eisdicken mit Radarmessungen in dünn vermessenen Gebieten überein. In langsamer fließenden, zerklüfteten Gebieten fand das Verfahren Geländeformen, die in der bisher besten Karte fehlen.",
+  "why": "Wie stark der Meeresspiegel steigt, hängt auch davon ab, wie schnell Grönlands Eis abfließt. Bessere Karten des Untergrunds machen solche Berechnungen verlässlicher.",
+  "caveat": "Wo es keine Radardaten gibt, kann die KI Merkmale verpassen, zum Beispiel übersah sie in einem Fall ein durchgehendes Tal. Feine Strukturen unter etwa 500 Metern löst sie nicht auf, und in schnell fließenden Gebieten fallen die Täler zu flach aus. Die Ergebnisse schwanken auch je nach Zufallsstart, deshalb wurde der Mittelwert aus fünf Läufen genommen."
+ },
+ "en": {
+  "title": "AI with built-in laws of physics finds valleys under Greenland's ice that earlier maps missed",
+  "summary": "How fast Greenland's ice slides into the sea depends a lot on the terrain beneath it: valleys let ice flow, hills slow it down. But that ground under the ice is hard to measure, and earlier maps rely on few radar measurements. A team from the USA and China therefore equipped a neural network, a learning computer program, with two laws of nature. It has to respect the conservation of ice mass and a balance of the forces at work. From data on ice speed, surface height and snow gain, it estimates how thick the ice is and what the terrain below looks like. In three regions of Greenland, the ice thickness matched radar measurements in sparsely surveyed areas. In slower-flowing, rugged areas, the method found landforms that are missing from the best previous map.",
+  "why": "How much sea level rises also depends on how fast Greenland's ice drains. Better maps of the ground beneath make such calculations more reliable.",
+  "caveat": "Where there is no radar data, the AI can miss features; in one case it missed a continuous valley. It does not resolve fine structures below about 500 metres, and in fast-flowing areas valleys come out too shallow. Results also vary with the random starting point, so the average of five runs was used."
+ },
+ "ru": {
+  "title": "ИИ со встроенными законами физики находит под льдом Гренландии долины, которых нет на прежних картах",
+  "summary": "Как быстро лёд Гренландии сползает в море, сильно зависит от рельефа под ним: долины пропускают лёд, холмы его тормозят. Но этот рельеф подо льдом трудно измерить, а прежние карты опираются на немного радарных измерений. Поэтому команда из США и Китая снабдила нейросеть, то есть обучающуюся компьютерную программу, двумя законами природы. Она должна соблюдать сохранение массы льда и баланс действующих сил. По данным о скорости льда, высоте поверхности и приросте снега она оценивает толщину льда и рельеф под ним. В трёх районах Гренландии толщина льда совпала с радарными измерениями в слабо изученных местах. В медленнее текущих, изрезанных районах метод нашёл формы рельефа, которых нет на лучшей прежней карте.",
+  "why": "Насколько поднимется уровень моря, зависит и от того, как быстро стекает лёд Гренландии. Более точные карты основания делают такие расчёты надёжнее.",
+  "caveat": "Где нет радарных данных, ИИ может пропустить детали, в одном случае он не заметил сплошную долину. Детали мельче примерно 500 метров он не различает, а в быстро текущих районах долины получаются слишком мелкими. Результаты также зависят от случайного старта, поэтому взято среднее из пяти запусков."
+ },
+ "image": {
+  "src": "https://tc.copernicus.org/articles/20/3533/2026/tc-20-3533-2026-f01-web.jpg",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, The Cryosphere (CC BY 4.0)",
+  "link": "https://tc.copernicus.org/articles/20/3533/2026/"
+ },
+ "id": "2026-12-14-groenland-untergrund-pinn",
+ "date": "2026-12-14",
+ "category": "klima"
+}

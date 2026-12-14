@@ -1,0 +1,39 @@
+{
+ "published": "2026-06-23",
+ "countries": [
+  "INT"
+ ],
+ "institution": "ECMWF (Europäisches Zentrum für mittelfristige Wettervorhersage)",
+ "maturity": "study",
+ "source": {
+  "name": "ECMWF / Destination Earth Blog",
+  "url": "https://destine.ecmwf.int/news/destine-blog-towards-an-ml-based-earth-system-model-oceans/"
+ },
+ "de": {
+  "title": "KI-Ozeanmodell sagt Meerestemperatur und Strömungen 15 Tage voraus und schlägt bei der Oberflächentemperatur das Physikmodell",
+  "summary": "Das Meer bestimmt mit, wie warm oder stürmisch das Wetter wird, doch Ozeanvorhersagen brauchen bisher große Rechenzentren. Das europäische Wetterzentrum hat deshalb eine KI für den Ozean gebaut. Sie hat aus fast 30 Jahren Messdaten und Rückrechnungen gelernt, wie sich Temperatur, Salzgehalt und Strömungen vom Meeresspiegel bis in mehr als sechs Kilometer Tiefe verändern, und liefert Tageswerte für die nächsten bis zu 15 Tage. Im Vergleich mit einem etablierten Physikmodell des Ozeans sagte die KI die Wassertemperatur an der Oberfläche besser voraus, vor allem bei längeren Vorhersagezeiten. Bei den Strömungen war sie ungefähr gleich gut. Gegen Messungen in den obersten 500 Metern hatte sie bei Temperatur und Salzgehalt kleinere Fehler. Das Modell kann auch mit einer Wetter-KI gekoppelt werden, sodass Atmosphäre und Meer zusammen vorhergesagt werden.",
+  "why": "Wenn Wetter- und Meeresvorhersagen schneller und billiger werden, können sie in mehr Ländern genutzt werden, zum Beispiel für Schifffahrt, Fischerei oder Warnungen vor Meereshitze.",
+  "caveat": "Das ist ein Blogbeitrag des Zentrums, keine begutachtete Studie, und genaue Fehlerwerte nennt er nur in Grafiken. Verglichen wurde mit den bestmöglichen Wetterdaten, im echten Betrieb sind die Eingaben schlechter. Bisher reicht die Vorhersage nur 15 Tage, Wochen bis Monate sollen später folgen."
+ },
+ "en": {
+  "title": "AI ocean model forecasts sea temperature and currents 15 days ahead and beats the physics model on surface temperature",
+  "summary": "The sea helps decide how warm or stormy the weather gets, yet ocean forecasts have so far needed huge computing centres. Europe's weather centre has therefore built an AI for the ocean. It learned from almost 30 years of measurements and reconstructions how temperature, salinity and currents change from the surface down to more than six kilometres, and it gives daily values for up to the next 15 days. Compared with an established physics-based ocean model, the AI predicted surface water temperature better, especially at longer lead times. For currents it was about equally good. Against measurements in the top 500 metres, it had smaller errors for temperature and salinity. It can also be coupled to a weather AI so that atmosphere and ocean are forecast together.",
+  "why": "When weather and ocean forecasts become faster and cheaper, more countries can use them, for example for shipping, fishing or warnings about marine heatwaves.",
+  "caveat": "This is a blog post from the centre, not a peer-reviewed study, and exact error values appear only in charts. The comparison used the best possible weather input data, which is better than what is available in daily operation. For now the forecast only reaches 15 days; weeks to months are planned for later."
+ },
+ "ru": {
+  "title": "ИИ-модель океана предсказывает температуру воды и течения на 15 дней и обходит физическую модель по температуре поверхности",
+  "summary": "Море влияет на то, будет ли погода теплой или штормовой, но прогнозы для океана до сих пор требовали огромных вычислительных центров. Европейский метеоцентр поэтому создал ИИ для океана. Он учился почти на 30 годах измерений и реконструкций, как меняются температура, соленость и течения от поверхности до глубины больше шести километров, и выдает ежедневные значения на срок до 15 дней. В сравнении с прежней физической моделью океана ИИ точнее предсказал температуру воды у поверхности, особенно на больших сроках. По течениям он был примерно так же хорош. По измерениям в верхних 500 метрах у него были меньшие ошибки по температуре и солености. Его можно соединить с погодным ИИ, чтобы прогнозировать атмосферу и океан вместе.",
+  "why": "Когда прогнозы погоды и океана становятся быстрее и дешевле, ими могут пользоваться больше стран, например для судоходства, рыболовства или предупреждений о морских волнах жары.",
+  "caveat": "Это блог центра, а не рецензируемое исследование, точные значения ошибок есть только на графиках. Сравнение шло с лучшими возможными погодными данными, в реальной работе они хуже. Пока прогноз доходит лишь до 15 дней, недели и месяцы запланированы на потом."
+ },
+ "image": {
+  "src": "https://destine.ecmwf.int/wp-content/uploads/2026/06/Screenshot-2026-06-23-at-10.46.55-1024x583.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 des Blogbeitrags, Bild: ECMWF",
+  "link": "https://destine.ecmwf.int/news/destine-blog-towards-an-ml-based-earth-system-model-oceans/"
+ },
+ "id": "2026-12-14-ml-ocean-ecmwf",
+ "date": "2026-12-14",
+ "category": "klima"
+}

@@ -1,0 +1,45 @@
+{
+ "published": "2026-11-11",
+ "countries": [
+  "US"
+ ],
+ "institution": "Cornell University, Planet Labs",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv / NeurIPS 2026",
+  "url": "https://arxiv.org/abs/2611.16000"
+ },
+ "more": [
+  {
+   "name": "Cornell Chronicle",
+   "url": "https://news.cornell.edu/node/334049"
+  }
+ ],
+ "de": {
+  "title": "KI findet auf Satellitenbildern der ganzen Erde Veränderungen wie Rodung oder Bauprojekte und sagt voraus, wann sie fertig sind",
+  "summary": "Satelliten fotografieren die Erde fast täglich, doch niemand kann diese Bilderflut von Hand durchsehen, um etwa neue Rodungen oder Baustellen zu entdecken. Ein US-Team hat dafür eine KI gebaut, die Satellitenbilder desselben Orts im Abstand eines Jahres vergleicht. Man kann ihr in normalen Worten sagen, wonach sie suchen soll, etwa nach neuen Wohngebieten, und sie muss dafür nicht eigens trainiert werden. Zum Lernen diente eine Sammlung von mehr als 21.000 Orten auf sechs Kontinenten mit 64 Arten von Veränderungen und rund zwei Millionen Bildern. Nach Angaben der Forschenden waren über neun von zehn gefundenen Veränderungen echt. Bei der Frage, wann ein Projekt fertig wird, lag die KI im Mittel nur drei Tage daneben, sogar wenn die Fertigstellung noch neun Monate entfernt war.",
+  "why": "So ein Werkzeug könnte helfen, Eingriffe in Wälder und Landschaften früher zu bemerken, statt erst, wenn sie abgeschlossen sind.",
+  "caveat": "Das ist ein Vorabdruck für eine Fachtagung und noch nicht von unabhängigen Fachleuten geprüft. Die Firma Planet Labs, deren Bilder verwendet wurden, hat die Arbeit mitfinanziert. Getestet wurde an Veränderungen, die lange dauern, etwa Bauprojekte; für plötzliche Ereignisse ist das nicht gedacht."
+ },
+ "en": {
+  "title": "AI spots changes such as clearing or construction on satellite images of the whole Earth and predicts when they will be finished",
+  "summary": "Satellites photograph the Earth almost daily, but nobody can look through this flood of images by hand to find, for example, new clearings or building sites. A US team built an AI that compares satellite images of the same place taken a year apart. You can tell it in ordinary words what to look for, such as new housing areas, without training it specially for that. It learned from a collection of more than 21,000 places on six continents with 64 kinds of change and about two million images. According to the researchers, over nine in ten of the changes it found were real. When asked when a project would be finished, the AI was off by only three days on average, even when completion was still nine months away.",
+  "why": "Such a tool could help notice interventions in forests and landscapes earlier, instead of only after they are complete.",
+  "caveat": "This is a preprint for a conference and has not yet been checked by independent experts. The company Planet Labs, whose images were used, co-funded the work. It was tested on slow changes such as construction projects; it is not meant for sudden events."
+ },
+ "ru": {
+  "title": "ИИ находит на спутниковых снимках всей Земли такие изменения, как вырубка или стройка, и предсказывает, когда они завершатся",
+  "summary": "Спутники снимают Землю почти каждый день, но никто не может просмотреть этот поток снимков вручную, чтобы найти, например, новые вырубки или стройки. Команда из США создала ИИ, который сравнивает спутниковые снимки одного и того же места с разницей в год. Ему можно сказать обычными словами, что искать, например новые жилые районы, и специально обучать его для этого не нужно. Учился он на коллекции из более чем 21 000 мест на шести континентах с 64 видами изменений и примерно двумя миллионами снимков. По данным исследователей, больше девяти из десяти найденных изменений были настоящими. На вопрос, когда проект будет закончен, ИИ ошибался в среднем всего на три дня, даже если до завершения оставалось девять месяцев.",
+  "why": "Такой инструмент мог бы помочь раньше замечать вмешательства в леса и ландшафты, а не только после их завершения.",
+  "caveat": "Это препринт для конференции, независимые эксперты его ещё не проверили. Компания Planet Labs, чьи снимки использовались, частично финансировала работу. Проверяли на медленных изменениях вроде строек, для внезапных событий метод не предназначен."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2611.16000v1/images/title_fig.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 des Vorabdrucks, arXiv",
+  "link": "https://arxiv.org/abs/2611.16000"
+ },
+ "id": "2026-12-14-satelliten-bauprojekte-vorhersage",
+ "date": "2026-12-14",
+ "category": "klima"
+}
