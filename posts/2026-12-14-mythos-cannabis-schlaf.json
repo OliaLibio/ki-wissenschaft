@@ -1,0 +1,55 @@
+{
+ "published": "2026-10-13",
+ "countries": [
+  "AR",
+  "CA"
+ ],
+ "institution": "Cochrane-Zentrum am Hospital Italiano in Buenos Aires (Argentinien) und University of Manitoba (Kanada)",
+ "maturity": "review",
+ "source": {
+  "name": "Cochrane (Pressemitteilung)",
+  "url": "https://www.cochrane.org/about-us/news/insufficient-evidence-back-medical-cannabis-insomnia"
+ },
+ "more": [
+  {
+   "name": "Cochrane Database of Systematic Reviews (DOI)",
+   "url": "https://doi.org/10.1002/14651858.CD016216.pub2"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/10/261031221157.htm"
+  }
+ ],
+ "evidence": "meta",
+ "verdict": "open",
+ "image": {
+  "src": "https://www.cochrane.org/sites/default/files/styles/news_2_1/public/uploads/media/images/iStock-2176214723.jpg.webp",
+  "kind": "press",
+  "credit": "Bild: Cochrane / iStock",
+  "link": "https://www.cochrane.org/about-us/news/insufficient-evidence-back-medical-cannabis-insomnia"
+ },
+ "de": {
+  "title": "Medizinisches Cannabis bei Schlafproblemen: Für einen echten Nutzen reichen die bisherigen Belege nicht",
+  "myth": "Medizinisches Cannabis hilft bei Schlafstörungen.",
+  "summary": "Viele Menschen mit Einschlafproblemen hoffen auf Cannabis aus der Apotheke, und manche Produkte werden genau dafür beworben. Ein internationales Forschungsteam hat deshalb alle bisherigen sorgfältigen Tests zusammengetragen und gemeinsam ausgewertet. Es fanden neun Studien mit zusammen gut 500 Erwachsenen, die unter Schlaflosigkeit litten. In den meisten Studien bekam ein Teil der Menschen per Los echtes medizinisches Cannabis und ein anderer Teil ein Scheinmittel, ohne dass jemand wusste, wer was erhielt. Das Ergebnis: Bei Schlafqualität, Schlafdauer und Fitness am Tag zeigte sich wenig bis kein spürbarer Unterschied. Leichte Nebenwirkungen wie Schwindel und trockener Mund kamen mit Cannabis häufiger vor.",
+  "why": "Wer auf Cannabis gegen Schlafprobleme hofft, hat dafür bisher keinen verlässlichen Beleg. Bei anhaltender Schlaflosigkeit lohnt sich ein Gespräch mit einer Ärztin oder einem Arzt über Methoden, deren Wirkung besser belegt ist.",
+  "caveat": "Die Belege sind dünn: Die Studien waren klein, dauerten höchstens zwölf Wochen, und die Produkte waren sehr unterschiedlich. Rund drei Viertel der Teilnehmenden waren Frauen. Die Forschenden betonen, dass das nicht beweist, dass Cannabis wirkungslos ist. Es ist schlicht noch nicht gut genug untersucht."
+ },
+ "en": {
+  "title": "Medical cannabis for sleep problems: the evidence so far is not enough to show a real benefit",
+  "myth": "Medical cannabis helps with sleep problems.",
+  "summary": "Many people who struggle to sleep hope for cannabis from the pharmacy, and some products are promoted for exactly that. An international research team therefore gathered all careful tests so far and analysed them together. They found nine studies with a little over 500 adults who suffered from insomnia. In most studies some people were assigned by lot to real medical cannabis and others to a dummy treatment, without anyone knowing who got what. The result: for sleep quality, sleep length and how fit people felt during the day, there was little to no noticeable difference. Mild side effects such as dizziness and dry mouth were more common with cannabis.",
+  "why": "Anyone hoping that cannabis will fix sleep problems has no reliable evidence for it so far. For lasting insomnia it is worth talking to a doctor about approaches whose effect is better documented.",
+  "caveat": "The evidence is thin: the studies were small, lasted at most twelve weeks, and the products differed a lot. About three quarters of the participants were women. The researchers stress that this does not prove cannabis is useless. It simply has not been studied well enough."
+ },
+ "ru": {
+  "title": "Медицинский каннабис при проблемах со сном: имеющихся данных недостаточно, чтобы показать реальную пользу",
+  "myth": "Медицинский каннабис помогает при расстройствах сна.",
+  "summary": "Многие, кто плохо спит, надеются на каннабис из аптеки, и некоторые продукты рекламируют именно для этого. Международная группа исследователей собрала все тщательные испытания и проанализировала их вместе. Нашлось девять исследований, в которых участвовало чуть более 500 взрослых с бессонницей. В большинстве из них одних людей по жребию лечили настоящим медицинским каннабисом, а других пустышкой, и никто не знал, кто что получил. Итог: по качеству сна, его длительности и бодрости днём заметной разницы почти не было. Лёгкие побочные эффекты, такие как головокружение и сухость во рту, при каннабисе встречались чаще.",
+  "why": "Тем, кто надеется, что каннабис наладит сон, надёжных доказательств пока нет. При затяжной бессоннице стоит обсудить с врачом методы, действие которых подтверждено лучше.",
+  "caveat": "Данных мало: исследования были небольшими, длились не дольше двенадцати недель, а продукты сильно различались. Около трёх четвертей участников были женщинами. Исследователи подчёркивают, что это не доказывает бесполезность каннабиса. Его просто ещё недостаточно изучили."
+ },
+ "id": "2026-12-14-mythos-cannabis-schlaf",
+ "date": "2026-12-14",
+ "category": "mythen"
+}

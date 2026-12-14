@@ -1,0 +1,54 @@
+{
+ "published": "2026-09-16",
+ "countries": [
+  "US"
+ ],
+ "institution": "Columbia University Irving Medical Center (USA)",
+ "maturity": "clinical",
+ "source": {
+  "name": "JAMA (Fachartikel)",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/2854196"
+ },
+ "more": [
+  {
+   "name": "Pressemitteilung Columbia University",
+   "url": "https://www.cuimc.columbia.edu/news/unclogging-carotid-artery-fails-improve-cognition"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
+  }
+ ],
+ "evidence": "rct",
+ "verdict": "busted",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/brain-blood-flow-decline-vascular-dementia.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily / Shutterstock",
+  "link": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
+ },
+ "de": {
+  "title": "Verengte Halsschlagader öffnen, damit das Denken wieder besser wird: In einem Los-Versuch half das nicht",
+  "myth": "Wenn man eine verengte Halsschlagader öffnet, bessert sich die nachlassende Denkleistung.",
+  "summary": "Die Halsschlagadern im Nacken versorgen das Gehirn mit Blut. Sind sie stark verengt, liegt der Gedanke nahe, dass das Gehirn schlechter arbeitet und dass sich das Denken bessert, wenn man die Engstelle per Operation oder Stütze öffnet. Ein US-Team hat das in einem Versuch mit 291 Menschen geprüft, die eine stark verengte Halsschlagader hatten, aber noch keinen Schlaganfall. Per Los bekamen die einen zusätzlich zur Behandlung mit Medikamenten einen Eingriff, die anderen nur Medikamente. Nach einem Jahr testeten die Forschenden das Denken. Die Gruppe mit Eingriff schnitt nicht besser ab als die Gruppe mit reinen Medikamenten. In beiden Gruppen verbesserten sich die Werte sogar leicht.",
+  "why": "Eine Halsschlagader-Operation kann aus anderen Gründen sinnvoll sein, etwa um Schlaganfälle zu verhindern. Gegen nachlassendes Denken sollte man sich davon aber keine Besserung versprechen.",
+  "caveat": "Nur ein Jahr Beobachtung, und es ging um Menschen ohne bisherigen Schlaganfall. Bei nur 51 Teilnehmenden war das Denken zu Beginn bereits spürbar schlechter, deshalb ist die Aussage für diese Gruppe ungenau. Die Studie wurde von staatlicher Seite bezahlt, ein Pharmaunternehmen stellte nur ein Cholesterinmittel bereit."
+ },
+ "en": {
+  "title": "Opening a narrowed neck artery to improve thinking: in a trial with random assignment, it did not help",
+  "myth": "Opening a narrowed neck artery improves declining thinking ability.",
+  "summary": "The carotid arteries in the neck supply the brain with blood. When they are badly narrowed, it seems plausible that the brain works worse and that thinking would improve if the narrowing were opened by surgery or a stent. A US team tested this in a trial with 291 people who had a badly narrowed neck artery but had not yet had a stroke. By lot, some received a procedure on top of medication, the others medication only. After one year the researchers tested thinking. The group with the procedure did not do better than the medication-only group. In both groups scores even improved slightly.",
+  "why": "Surgery on the neck artery can make sense for other reasons, such as preventing strokes. But you should not expect it to improve declining thinking.",
+  "caveat": "There was only one year of follow-up, and it was about people without a previous stroke. Only 51 participants had clearly worse thinking at the start, so the statement is imprecise for that group. The study was publicly funded; a drug company only supplied a cholesterol medicine."
+ },
+ "ru": {
+  "title": "Открыть суженную сонную артерию, чтобы улучшить мышление: в испытании с жеребьёвкой это не помогло",
+  "myth": "Если открыть суженную сонную артерию, ухудшающееся мышление улучшится.",
+  "summary": "Сонные артерии на шее снабжают мозг кровью. Если они сильно сужены, кажется логичным, что мозг работает хуже и что мышление улучшится, если сужение устранить операцией или стентом. Американская группа проверила это в испытании с 291 человеком, у которых была сильно суженная сонная артерия, но ещё не было инсульта. По жребию одним сделали вмешательство в дополнение к лекарствам, другим дали только лекарства. Через год исследователи проверили мышление. Группа с вмешательством справилась не лучше группы только с лекарствами. В обеих группах результаты даже слегка улучшились.",
+  "why": "Операция на сонной артерии может быть оправданна по другим причинам, например для предотвращения инсультов. Но улучшения ухудшающегося мышления от неё ждать не стоит.",
+  "caveat": "Наблюдение длилось всего год, и речь шла о людях без инсульта в прошлом. Лишь у 51 участника мышление в начале было заметно хуже, поэтому для этой группы вывод неточен. Исследование оплачено государством, фармкомпания лишь предоставила средство от холестерина."
+ },
+ "id": "2026-12-14-mythos-halsschlagader-denken",
+ "date": "2026-12-14",
+ "category": "mythen"
+}

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T05:09:57Z",
- "count": 229,
+ "generated": "2026-12-14T05:10:22Z",
+ "count": 232,
  "posts": [
   {
    "published": "2026-07-13",
@@ -137,6 +137,165 @@
    "id": "2026-12-14-pankreas-bluttest-panxeon",
    "date": "2026-12-14",
    "category": "gesundheit"
+  },
+  {
+   "published": "2026-12-04",
+   "countries": [
+    "DK"
+   ],
+   "institution": "Cochrane Dänemark und Zentrum für evidenzbasierte Medizin Odense (Dänemark)",
+   "maturity": "review",
+   "source": {
+    "name": "Cochrane (Pressemitteilung)",
+    "url": "https://www.cochrane.org/about-us/news/vaginal-laser-devices-menopause-symptoms-show-no-clear-benefit"
+   },
+   "more": [
+    {
+     "name": "Cochrane Database of Systematic Reviews (DOI)",
+     "url": "https://doi.org/10.1002/14651858.CD014743.pub2"
+    }
+   ],
+   "evidence": "meta",
+   "verdict": "busted",
+   "image": {
+    "src": "https://www.cochrane.org/sites/default/files/styles/news_2_1/public/uploads/media/images/iStock-1197995241%20%281%29.jpg.webp",
+    "kind": "press",
+    "credit": "Bild: Cochrane / iStock",
+    "link": "https://www.cochrane.org/about-us/news/vaginal-laser-devices-menopause-symptoms-show-no-clear-benefit"
+   },
+   "de": {
+    "title": "Laserbehandlung gegen Beschwerden nach den Wechseljahren: Gegenüber einer Scheinbehandlung brachte sie kaum etwas",
+    "myth": "Ein Laser kann Scheidentrockenheit und andere Beschwerden nach den Wechseljahren lindern.",
+    "summary": "Nach den Wechseljahren leiden viele Frauen unter trockener, empfindlicher Scheide, Schmerzen beim Sex oder Beschwerden beim Wasserlassen. Kliniken bieten dagegen Laser- und ähnliche Geräte an, die das Gewebe anregen sollen. Ein dänisches Team hat alle Tests gesammelt und gemeinsam ausgewertet: 28 Studien mit gut 1.300 Frauen. In diesen Studien wurden die Frauen per Los entweder richtig behandelt oder mit einem Gerät, das nur so tat, als wirke es. Das Ergebnis: Bei Trockenheit, Schmerzen beim Sex, Reizungen und Harnproblemen machte der echte Laser wahrscheinlich kaum einen Unterschied zur Scheinbehandlung. Die Zufriedenheit war allerdings bei den Frauen mit echter Behandlung eher höher, woran das liegt, ist unklar.",
+    "why": "Wer überlegt, für eine Laserbehandlung viel Geld auszugeben, sollte wissen, dass ihr Nutzen nicht belegt ist. Es lohnt sich, mit der Frauenärztin über bewährte Mittel wie Gleitmittel oder örtliche Hormoncremes zu sprechen.",
+    "caveat": "Die Studien dauerten nur etwa drei bis sechs Monate. Seltene oder späte Schäden kann man so nicht erkennen, deshalb ist die Sicherheit nicht abschließend geklärt. Deutliche Schäden fanden sich nicht. Ob der Laser besser oder schlechter als Hormoncremes oder Gleitmittel ist, lässt sich aus den Daten nicht sagen."
+   },
+   "en": {
+    "title": "Laser treatment for symptoms after menopause: compared with a sham treatment, it did little",
+    "myth": "A laser can relieve vaginal dryness and other symptoms after menopause.",
+    "summary": "After menopause many women suffer from a dry, sensitive vagina, pain during sex or problems when urinating. Clinics offer laser and similar devices that are meant to stimulate the tissue. A Danish team collected all the tests and analysed them together: 28 studies with a little over 1,300 women. In these studies women were assigned by lot to either real treatment or a device that only pretended to work. The result: for dryness, pain during sex, irritation and urinary problems, the real laser probably made little to no difference compared with the sham treatment. Satisfaction was somewhat higher among women with real treatment, though why is unclear.",
+    "why": "Anyone thinking about spending a lot of money on laser treatment should know that its benefit is not proven. It is worth talking to a gynaecologist about established options such as lubricants or local hormone creams.",
+    "caveat": "The studies lasted only about three to six months. Rare or late harms cannot be spotted that way, so safety is not settled. No clear harms were found. Whether the laser is better or worse than hormone creams or lubricants cannot be told from these data."
+   },
+   "ru": {
+    "title": "Лазерное лечение жалоб после менопаузы: по сравнению с имитацией лечения оно почти ничего не дало",
+    "myth": "Лазер может облегчить сухость влагалища и другие жалобы после менопаузы.",
+    "summary": "После менопаузы многие женщины страдают от сухости и чувствительности влагалища, боли при близости или проблем с мочеиспусканием. Клиники предлагают лазерные и похожие аппараты, которые должны стимулировать ткани. Датская группа собрала все испытания и проанализировала их вместе: 28 исследований, около 1300 женщин. В них женщин по жребию либо лечили по-настоящему, либо использовали аппарат, лишь изображавший работу. Итог: при сухости, боли при близости, раздражении и проблемах с мочеиспусканием настоящий лазер, вероятно, почти не отличался от имитации. Удовлетворённость у получавших настоящее лечение была несколько выше, но почему, неясно.",
+    "why": "Тем, кто думает потратить на лазер много денег, стоит знать, что польза не доказана. Имеет смысл обсудить с гинекологом проверенные средства, например лубриканты или местные гормональные кремы.",
+    "caveat": "Исследования длились лишь около трёх-шести месяцев. Редкий или поздний вред так не заметить, поэтому безопасность до конца не выяснена. Явного вреда не нашли. Лучше ли лазер гормональных кремов или лубрикантов, по этим данным сказать нельзя."
+   },
+   "id": "2026-12-14-mythos-vaginallaser-wechseljahre",
+   "date": "2026-12-14",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-09-16",
+   "countries": [
+    "US"
+   ],
+   "institution": "Columbia University Irving Medical Center (USA)",
+   "maturity": "clinical",
+   "source": {
+    "name": "JAMA (Fachartikel)",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2854196"
+   },
+   "more": [
+    {
+     "name": "Pressemitteilung Columbia University",
+     "url": "https://www.cuimc.columbia.edu/news/unclogging-carotid-artery-fails-improve-cognition"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
+    }
+   ],
+   "evidence": "rct",
+   "verdict": "busted",
+   "image": {
+    "src": "https://www.sciencedaily.com/images/1920/brain-blood-flow-decline-vascular-dementia.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily / Shutterstock",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm"
+   },
+   "de": {
+    "title": "Verengte Halsschlagader öffnen, damit das Denken wieder besser wird: In einem Los-Versuch half das nicht",
+    "myth": "Wenn man eine verengte Halsschlagader öffnet, bessert sich die nachlassende Denkleistung.",
+    "summary": "Die Halsschlagadern im Nacken versorgen das Gehirn mit Blut. Sind sie stark verengt, liegt der Gedanke nahe, dass das Gehirn schlechter arbeitet und dass sich das Denken bessert, wenn man die Engstelle per Operation oder Stütze öffnet. Ein US-Team hat das in einem Versuch mit 291 Menschen geprüft, die eine stark verengte Halsschlagader hatten, aber noch keinen Schlaganfall. Per Los bekamen die einen zusätzlich zur Behandlung mit Medikamenten einen Eingriff, die anderen nur Medikamente. Nach einem Jahr testeten die Forschenden das Denken. Die Gruppe mit Eingriff schnitt nicht besser ab als die Gruppe mit reinen Medikamenten. In beiden Gruppen verbesserten sich die Werte sogar leicht.",
+    "why": "Eine Halsschlagader-Operation kann aus anderen Gründen sinnvoll sein, etwa um Schlaganfälle zu verhindern. Gegen nachlassendes Denken sollte man sich davon aber keine Besserung versprechen.",
+    "caveat": "Nur ein Jahr Beobachtung, und es ging um Menschen ohne bisherigen Schlaganfall. Bei nur 51 Teilnehmenden war das Denken zu Beginn bereits spürbar schlechter, deshalb ist die Aussage für diese Gruppe ungenau. Die Studie wurde von staatlicher Seite bezahlt, ein Pharmaunternehmen stellte nur ein Cholesterinmittel bereit."
+   },
+   "en": {
+    "title": "Opening a narrowed neck artery to improve thinking: in a trial with random assignment, it did not help",
+    "myth": "Opening a narrowed neck artery improves declining thinking ability.",
+    "summary": "The carotid arteries in the neck supply the brain with blood. When they are badly narrowed, it seems plausible that the brain works worse and that thinking would improve if the narrowing were opened by surgery or a stent. A US team tested this in a trial with 291 people who had a badly narrowed neck artery but had not yet had a stroke. By lot, some received a procedure on top of medication, the others medication only. After one year the researchers tested thinking. The group with the procedure did not do better than the medication-only group. In both groups scores even improved slightly.",
+    "why": "Surgery on the neck artery can make sense for other reasons, such as preventing strokes. But you should not expect it to improve declining thinking.",
+    "caveat": "There was only one year of follow-up, and it was about people without a previous stroke. Only 51 participants had clearly worse thinking at the start, so the statement is imprecise for that group. The study was publicly funded; a drug company only supplied a cholesterol medicine."
+   },
+   "ru": {
+    "title": "Открыть суженную сонную артерию, чтобы улучшить мышление: в испытании с жеребьёвкой это не помогло",
+    "myth": "Если открыть суженную сонную артерию, ухудшающееся мышление улучшится.",
+    "summary": "Сонные артерии на шее снабжают мозг кровью. Если они сильно сужены, кажется логичным, что мозг работает хуже и что мышление улучшится, если сужение устранить операцией или стентом. Американская группа проверила это в испытании с 291 человеком, у которых была сильно суженная сонная артерия, но ещё не было инсульта. По жребию одним сделали вмешательство в дополнение к лекарствам, другим дали только лекарства. Через год исследователи проверили мышление. Группа с вмешательством справилась не лучше группы только с лекарствами. В обеих группах результаты даже слегка улучшились.",
+    "why": "Операция на сонной артерии может быть оправданна по другим причинам, например для предотвращения инсультов. Но улучшения ухудшающегося мышления от неё ждать не стоит.",
+    "caveat": "Наблюдение длилось всего год, и речь шла о людях без инсульта в прошлом. Лишь у 51 участника мышление в начале было заметно хуже, поэтому для этой группы вывод неточен. Исследование оплачено государством, фармкомпания лишь предоставила средство от холестерина."
+   },
+   "id": "2026-12-14-mythos-halsschlagader-denken",
+   "date": "2026-12-14",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-10-13",
+   "countries": [
+    "AR",
+    "CA"
+   ],
+   "institution": "Cochrane-Zentrum am Hospital Italiano in Buenos Aires (Argentinien) und University of Manitoba (Kanada)",
+   "maturity": "review",
+   "source": {
+    "name": "Cochrane (Pressemitteilung)",
+    "url": "https://www.cochrane.org/about-us/news/insufficient-evidence-back-medical-cannabis-insomnia"
+   },
+   "more": [
+    {
+     "name": "Cochrane Database of Systematic Reviews (DOI)",
+     "url": "https://doi.org/10.1002/14651858.CD016216.pub2"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/10/261031221157.htm"
+    }
+   ],
+   "evidence": "meta",
+   "verdict": "open",
+   "image": {
+    "src": "https://www.cochrane.org/sites/default/files/styles/news_2_1/public/uploads/media/images/iStock-2176214723.jpg.webp",
+    "kind": "press",
+    "credit": "Bild: Cochrane / iStock",
+    "link": "https://www.cochrane.org/about-us/news/insufficient-evidence-back-medical-cannabis-insomnia"
+   },
+   "de": {
+    "title": "Medizinisches Cannabis bei Schlafproblemen: Für einen echten Nutzen reichen die bisherigen Belege nicht",
+    "myth": "Medizinisches Cannabis hilft bei Schlafstörungen.",
+    "summary": "Viele Menschen mit Einschlafproblemen hoffen auf Cannabis aus der Apotheke, und manche Produkte werden genau dafür beworben. Ein internationales Forschungsteam hat deshalb alle bisherigen sorgfältigen Tests zusammengetragen und gemeinsam ausgewertet. Es fanden neun Studien mit zusammen gut 500 Erwachsenen, die unter Schlaflosigkeit litten. In den meisten Studien bekam ein Teil der Menschen per Los echtes medizinisches Cannabis und ein anderer Teil ein Scheinmittel, ohne dass jemand wusste, wer was erhielt. Das Ergebnis: Bei Schlafqualität, Schlafdauer und Fitness am Tag zeigte sich wenig bis kein spürbarer Unterschied. Leichte Nebenwirkungen wie Schwindel und trockener Mund kamen mit Cannabis häufiger vor.",
+    "why": "Wer auf Cannabis gegen Schlafprobleme hofft, hat dafür bisher keinen verlässlichen Beleg. Bei anhaltender Schlaflosigkeit lohnt sich ein Gespräch mit einer Ärztin oder einem Arzt über Methoden, deren Wirkung besser belegt ist.",
+    "caveat": "Die Belege sind dünn: Die Studien waren klein, dauerten höchstens zwölf Wochen, und die Produkte waren sehr unterschiedlich. Rund drei Viertel der Teilnehmenden waren Frauen. Die Forschenden betonen, dass das nicht beweist, dass Cannabis wirkungslos ist. Es ist schlicht noch nicht gut genug untersucht."
+   },
+   "en": {
+    "title": "Medical cannabis for sleep problems: the evidence so far is not enough to show a real benefit",
+    "myth": "Medical cannabis helps with sleep problems.",
+    "summary": "Many people who struggle to sleep hope for cannabis from the pharmacy, and some products are promoted for exactly that. An international research team therefore gathered all careful tests so far and analysed them together. They found nine studies with a little over 500 adults who suffered from insomnia. In most studies some people were assigned by lot to real medical cannabis and others to a dummy treatment, without anyone knowing who got what. The result: for sleep quality, sleep length and how fit people felt during the day, there was little to no noticeable difference. Mild side effects such as dizziness and dry mouth were more common with cannabis.",
+    "why": "Anyone hoping that cannabis will fix sleep problems has no reliable evidence for it so far. For lasting insomnia it is worth talking to a doctor about approaches whose effect is better documented.",
+    "caveat": "The evidence is thin: the studies were small, lasted at most twelve weeks, and the products differed a lot. About three quarters of the participants were women. The researchers stress that this does not prove cannabis is useless. It simply has not been studied well enough."
+   },
+   "ru": {
+    "title": "Медицинский каннабис при проблемах со сном: имеющихся данных недостаточно, чтобы показать реальную пользу",
+    "myth": "Медицинский каннабис помогает при расстройствах сна.",
+    "summary": "Многие, кто плохо спит, надеются на каннабис из аптеки, и некоторые продукты рекламируют именно для этого. Международная группа исследователей собрала все тщательные испытания и проанализировала их вместе. Нашлось девять исследований, в которых участвовало чуть более 500 взрослых с бессонницей. В большинстве из них одних людей по жребию лечили настоящим медицинским каннабисом, а других пустышкой, и никто не знал, кто что получил. Итог: по качеству сна, его длительности и бодрости днём заметной разницы почти не было. Лёгкие побочные эффекты, такие как головокружение и сухость во рту, при каннабисе встречались чаще.",
+    "why": "Тем, кто надеется, что каннабис наладит сон, надёжных доказательств пока нет. При затяжной бессоннице стоит обсудить с врачом методы, действие которых подтверждено лучше.",
+    "caveat": "Данных мало: исследования были небольшими, длились не дольше двенадцати недель, а продукты сильно различались. Около трёх четвертей участников были женщинами. Исследователи подчёркивают, что это не доказывает бесполезность каннабиса. Его просто ещё недостаточно изучили."
+   },
+   "id": "2026-12-14-mythos-cannabis-schlaf",
+   "date": "2026-12-14",
+   "category": "mythen"
   },
   {
    "published": "2026-06-23",
