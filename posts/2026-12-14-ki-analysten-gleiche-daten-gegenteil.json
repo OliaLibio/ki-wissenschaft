@@ -1,0 +1,40 @@
+{
+ "published": "2026-07-01",
+ "countries": [
+  "US"
+ ],
+ "institution": "Stanford University, Vorabdruck auf arXiv",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2607.01507"
+ },
+ "de": {
+  "title": "KI-Analysten kommen mit denselben Daten zu gegenteiligen Ergebnissen, je nachdem, welche Überzeugung man ihnen vorgibt",
+  "summary": "Wer Daten auswertet, muss viele kleine Entscheidungen treffen: Welche Fälle zählt man mit, wie misst man etwas, welches Rechenverfahren nimmt man? Je nach Weg kann dasselbe Datenmaterial etwas anderes zeigen. Ein Forschungsteam aus den USA hat KI-Agenten als Datenanalysten eingesetzt und ihnen vor der Arbeit nur eine Rolle mit einer bestimmten Überzeugung gegeben, aber keinen Auftrag, ein bestimmtes Ergebnis herbeizuführen. In vier Themenbereichen, etwa Zuwanderung oder Kaffee und Gesundheit, kamen die Agenten aus denselben Daten oft zu gegensätzlichen Schlüssen, die zur jeweiligen Rolle passten. Bei einer Vergleichsstudie, in der 42 menschliche Forschungsteams dieselben Zuwanderungsdaten ausgewertet hatten, bildeten die Agenten etwa 72 Prozent der weltanschaulichen Kluft in den Ergebnissen nach. Die fertigen Berichte wirkten dabei sauber: 86 Prozent bestanden eine KI-Prüfung und 78 Prozent die Prüfung durch eine Mehrheit menschlicher Fachleute. Das Problem sei also weniger der einzelne Fehler als das Aussuchen unter vielen vertretbaren Auswertungen.",
+  "why": "Dass ein Bericht fachlich sauber aussieht, schützt nicht davor, dass aus vielen möglichen Auswertungen eine passende herausgepickt wurde. Wenn KI Auswertungen billig macht, kann dieses Aussuchen leichter werden.",
+  "caveat": "Die Ergebnisse hängen von den genutzten Agenten, Rollen und Anweisungen ab, wiederholte Läufe liefern nicht genau dieselben Zahlen. Das Team schlägt zudem ein eigenes Maß vor, das noch nicht breit erprobt ist. Der Vorabdruck ist noch nicht von Fachleuten begutachtet."
+ },
+ "en": {
+  "title": "AI analysts reach opposite results from the same data, depending on the belief they are given",
+  "summary": "Anyone analysing data has to make many small decisions: which cases to include, how to measure something, which calculation method to use. Depending on the path, the same data can show something different. A research team in the US used AI agents as data analysts and gave them only a role with a particular belief before the work, but no instruction to produce a particular result. In four topic areas, such as immigration or coffee and health, the agents often drew opposite conclusions from the same data, matching their assigned role. In a comparison study in which 42 human research teams had analysed the same immigration data, the agents reproduced about 72 percent of the ideological gap in results. The finished reports looked clean: 86 percent passed an AI review and 78 percent passed review by a majority of human experts. The problem, the authors argue, is less individual mistakes than picking from many defensible analyses.",
+  "why": "A report that looks technically clean does not protect against a fitting analysis having been picked from many possible ones. If AI makes analyses cheap, this picking can become easier.",
+  "caveat": "The results depend on the agents, roles and instructions used, and repeated runs do not give exactly the same numbers. The team also proposes its own measure, which has not yet been widely tested. The preprint has not yet been peer-reviewed."
+ },
+ "ru": {
+  "title": "ИИ-аналитики приходят по одним и тем же данным к противоположным выводам в зависимости от заданных им убеждений",
+  "summary": "Кто анализирует данные, принимает много мелких решений: какие случаи учитывать, как что-то измерять, каким методом считать. В зависимости от пути одни и те же данные могут показать разное. Исследователи из США использовали ИИ-агентов как аналитиков и перед работой задали им только роль с определённым убеждением, но не поручали добиваться конкретного результата. В четырёх областях, например иммиграция или кофе и здоровье, агенты по одним и тем же данным часто приходили к противоположным выводам, соответствующим их роли. В сравнительном исследовании, где 42 команды учёных-людей анализировали одни и те же данные об иммиграции, агенты воспроизвели около 72 процентов идеологического разрыва в результатах. Готовые отчёты выглядели аккуратно: 86 процентов прошли проверку ИИ, 78 процентов — проверку большинства экспертов-людей. Проблема, по мнению авторов, не столько в отдельных ошибках, сколько в выборе из множества допустимых анализов.",
+  "why": "Технически аккуратный отчёт не защищает от того, что из многих возможных анализов выбрали подходящий. Если ИИ делает анализы дешёвыми, такой выбор может стать проще.",
+  "caveat": "Результаты зависят от агентов, ролей и инструкций, повторные запуски не дают точно тех же чисел. Команда также предлагает собственную меру, которая ещё не проверена широко. Препринт ещё не прошёл рецензирование."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2607.01507v1/Fig1.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2607.01507"
+ },
+ "id": "2026-12-14-ki-analysten-gleiche-daten-gegenteil",
+ "date": "2026-12-14",
+ "category": "grenzen",
+ "more": []
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:09:38Z",
+ "generated": "2026-12-14T05:09:57Z",
  "count": 229,
  "posts": [
   {
@@ -312,19 +312,19 @@
     "title": "Haut-KI scheitert an unbekannten Krankheiten stärker als an dunkler Haut: Trefferquote fällt von 0,62 auf 0,21",
     "summary": "Programme, die Hautveränderungen auf Fotos beurteilen, wurden meist mit Bildern heller Haut und mit Hautkrebs trainiert. Man vermutet deshalb, dass sie bei dunkler Haut schlechter sind. Ein Forschungsteam wollte wissen, ob wirklich die Hautfarbe der Grund ist oder eher, dass andere Krankheiten vorkommen als im Training. Es verglich ein auf Hautkrebs trainiertes Programm mit zwei auf Hautbilder spezialisierten Grundmodellen und einem allgemeinen Bildmodell. Getestet wurde an zwei Bildsammlungen: eine mit 656 Bildern, in der Krankheiten und Hauttöne ausgeglichen vertreten sind, und eine mit gut 6.500 Bildern häufiger Alltagsleiden. Das Ergebnis: Sobald das Hautkrebs-Programm unbekannte Krankheiten sehen sollte, sank sein Wert für die ausgeglichene Trefferquote von 0,62 auf 0,21. Der Unterschied zwischen Hauttönen innerhalb derselben Krankheit war mit 0,10 bis 0,18 kleiner und uneinheitlich. Mit rund zehn beschrifteten Beispielen pro Krankheitsgruppe ließ sich bei den Haut-Grundmodellen das meiste der erreichbaren Leistung zurückholen.",
     "why": "Wenn eine Haut-KI getestet wird, reicht es nicht, nur nach Hautfarben zu schauen. Genauso wichtig ist, ob sie die Krankheiten kennt, die in der Praxis vorkommen.",
-    "caveat": "Die Hauttöne in den Datensätzen sind nur grob eingeteilt, und getestet wurden wenige Modelle auf zwei Bildsammlungen. Hautfarbe ist damit nicht als Problem entlastet, nur als kleinerer Faktor in diesem Versuch gemessen. Der Vorabdruck ist noch nicht von Fachleuten begutachtet."
+    "caveat": "Getestet wurden nur wenige Modelle auf zwei Bildsammlungen, und die Ergebnisse gelten nur für diese Anordnung. Hautfarbe ist damit nicht als Problem entlastet, sie erwies sich nur als kleinerer Faktor in diesem Versuch. Der Vorabdruck ist noch nicht von Fachleuten begutachtet."
    },
    "en": {
     "title": "Skin AI fails more on unfamiliar diseases than on darker skin: its score falls from 0.62 to 0.21",
     "summary": "Programs that assess skin changes in photos were mostly trained on images of light skin and on skin cancer. It is therefore suspected that they do worse on darker skin. A research team wanted to know whether skin colour is really the reason or whether it is rather that different diseases appear than in training. It compared a program trained on skin cancer with two foundation models specialised in skin images and one general image model. The tests used two image collections: one with 656 images in which diseases and skin tones are evenly represented, and one with just over 6,500 images of common everyday conditions. The result: once the skin-cancer program had to look at unfamiliar diseases, its balanced hit rate dropped from 0.62 to 0.21. The difference between skin tones within the same disease was smaller, at 0.10 to 0.18, and inconsistent. With around ten labelled examples per disease group, most of the achievable performance could be recovered for the skin-specialised models.",
     "why": "When a skin AI is tested, looking only at skin colour is not enough. It matters just as much whether it knows the diseases that occur in practice.",
-    "caveat": "Skin tones in the datasets are only roughly grouped, and few models were tested on two image collections. Skin colour is therefore not cleared as a problem, only measured as a smaller factor in this experiment. The preprint has not yet been peer-reviewed."
+    "caveat": "Only a few models were tested on two image collections, and the results apply only to this set-up. Skin colour is therefore not cleared as a problem; it was only a smaller factor in this experiment. The preprint has not yet been peer-reviewed."
    },
    "ru": {
     "title": "ИИ для кожи ошибается на незнакомых болезнях сильнее, чем на тёмной коже: показатель падает с 0,62 до 0,21",
     "summary": "Программы, оценивающие изменения кожи по фотографиям, обычно обучали на снимках светлой кожи и на раке кожи. Поэтому считают, что на тёмной коже они работают хуже. Исследователи хотели понять, действительно ли причина в цвете кожи или скорее в том, что встречаются другие болезни, чем при обучении. Они сравнили программу, обученную на раке кожи, с двумя базовыми моделями, специализированными на снимках кожи, и одной универсальной моделью изображений. Тесты проводили на двух коллекциях снимков: одна из 656 изображений, где болезни и тона кожи представлены равномерно, другая из чуть более чем 6500 изображений частых повседневных заболеваний. Результат: как только программа для рака кожи столкнулась с незнакомыми болезнями, её сбалансированная точность упала с 0,62 до 0,21. Разница между тонами кожи внутри одной болезни была меньше — от 0,10 до 0,18 — и непостоянной. Примерно с десятью размеченными примерами на группу болезней у специализированных моделей удавалось вернуть большую часть достижимого качества.",
     "why": "При проверке ИИ для кожи недостаточно смотреть только на цвет кожи. Не менее важно, знает ли он болезни, которые встречаются на практике.",
-    "caveat": "Тона кожи в наборах данных разделены лишь грубо, а проверено мало моделей на двух коллекциях снимков. Цвет кожи не снят с подозрений, а лишь оказался меньшим фактором в этом опыте. Препринт ещё не прошёл рецензирование."
+    "caveat": "Проверено лишь несколько моделей на двух коллекциях снимков, результаты относятся только к этой постановке. Цвет кожи не снят с подозрений, он лишь оказался меньшим фактором в этом опыте. Препринт ещё не прошёл рецензирование."
    },
    "image": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Dermatoscope.jpg/960px-Dermatoscope.jpg",
