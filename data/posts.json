@@ -1,7 +1,138 @@
 {
- "generated": "2026-12-11T05:09:22Z",
- "count": 220,
+ "generated": "2026-12-14T05:08:26Z",
+ "count": 223,
  "posts": [
+  {
+   "published": "2026-07-13",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Queen Mary University of London (Barts Cancer Institute) und University of Cambridge",
+   "maturity": "study",
+   "source": {
+    "name": "Queen Mary University of London",
+    "url": "https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/ai-combines-multiple-dna-clues-to-improve-cancer-detection-from-blood.html"
+   },
+   "more": [
+    {
+     "name": "Cancer Research UK Cambridge Institute, Publikationseintrag",
+     "url": "https://www.cruk.cam.ac.uk/publications/a-scalable-deeplearning-framework-for-cancer-detection-using-cellfree-dna-shallow-wholegenome-sequencing/"
+    }
+   ],
+   "de": {
+    "title": "KI kombiniert mehrere Spuren im Blut, findet aber im Frühstadium erst knapp jeden dritten Krebs",
+    "summary": "Tumore geben winzige Erbgut-Bruchstücke ins Blut ab. Daraus einen Krebstest zu machen, ist schwer, weil jedes einzelne Anzeichen schwach ist. Ein britisches Team hat deshalb eine KI namens UNITE entwickelt, die mehrere Hinweise zugleich auswertet: wie lang die Bruchstücke sind, wie sich das über das Erbgut verteilt, welche Bausteine an ihren Enden sitzen und ob ganze Abschnitte zu oft oder zu selten vorkommen. Dafür genügt eine vergleichsweise günstige, grobe Erbgut-Analyse. Trainiert und getestet wurde mit mehr als 2.000 Blutproben von Menschen mit 26 verschiedenen Krebsarten und von Menschen ohne Krebs. Bei 95 von 100 Gesunden gab der Test richtig Entwarnung. Über alle Stadien hinweg fand er 47 Prozent der Krebsfälle, im Frühstadium (Stadium I und II) 31 Prozent.",
+    "why": "Der Ansatz zeigt, dass mehrere schwache Hinweise zusammen mehr sagen als jeder allein. Langfristig könnten solche Tests bestehende Vorsorge ergänzen, ersetzen sollen sie sie nicht.",
+    "caveat": "Das ist eine Machbarkeitsstudie. Der Test verpasst noch viele Krebsfälle, gerade frühe, die man am dringendsten finden will. Ob er Veränderungen im Zeitverlauf verfolgen kann, wurde nicht geprüft. Vor einem Einsatz in der Praxis braucht es weitere Tests."
+   },
+   "en": {
+    "title": "AI combines several clues in blood, but still finds only about one in three early cancers",
+    "summary": "Tumours shed tiny pieces of DNA into the blood. Turning that into a cancer test is hard because each individual sign is weak. A British team therefore developed an AI called UNITE that reads several clues at once: how long the fragments are, how that varies across the genome, which building blocks sit at their ends, and whether whole sections appear too often or too rarely. A fairly cheap, coarse DNA analysis is enough for this. It was trained and tested on more than 2,000 blood samples from people with 26 different cancer types and from people without cancer. In 95 of 100 healthy people the test correctly gave the all-clear. Across all stages it found 47 percent of cancers, and in early stages (stage I and II) 31 percent.",
+    "why": "The approach shows that several weak clues together say more than any one alone. In the long run, such tests could complement existing screening; they are not meant to replace it.",
+    "caveat": "This is a proof of concept. The test still misses many cancers, especially early ones, which are the ones we most want to find. Whether it can track changes over time was not tested. More testing is needed before use in healthcare."
+   },
+   "ru": {
+    "title": "ИИ объединяет несколько следов в крови, но пока находит лишь около трети ранних раков",
+    "summary": "Опухоли выбрасывают в кровь крошечные обрывки ДНК. Сделать из этого тест на рак трудно, потому что каждый отдельный признак слаб. Британская команда создала ИИ под названием UNITE, который читает сразу несколько подсказок: какой длины обрывки, как это меняется по геному, какие «буквы» стоят на их концах и не встречаются ли целые участки слишком часто или слишком редко. Для этого хватает сравнительно дешёвого, грубого анализа ДНК. Обучение и проверку провели на более чем 2000 образцах крови людей с 26 видами рака и людей без рака. У 95 из 100 здоровых тест правильно дал отбой. По всем стадиям он нашёл 47 процентов случаев рака, на ранних стадиях (I и II) 31 процент.",
+    "why": "Подход показывает, что несколько слабых подсказок вместе говорят больше, чем каждая по отдельности. В перспективе такие тесты могут дополнить существующий скрининг, но не заменить его.",
+    "caveat": "Это доказательство принципа. Тест пока пропускает много случаев рака, особенно ранних, которые важнее всего найти. Умеет ли он отслеживать изменения во времени, не проверяли. Перед применением в медицине нужны дальнейшие проверки."
+   },
+   "image": {
+    "src": "https://pxl-qmulacuk.terminalfour.net/filters:quality(80)/filters:format(webp)/prod01/channel_262/queen-mary-university-of-london/media/qmul/media/news/items/fmd/DNA-640.png",
+    "kind": "press",
+    "credit": "Bild: Queen Mary University of London",
+    "link": "https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/ai-combines-multiple-dna-clues-to-improve-cancer-detection-from-blood.html"
+   },
+   "id": "2026-12-14-unite-bluttest-erbgut-fragmente",
+   "date": "2026-12-14",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-09-16",
+   "countries": [
+    "US",
+    "INT"
+   ],
+   "institution": "City of Hope (USA) mit Partnern in Europa und Asien",
+   "maturity": "study",
+   "source": {
+    "name": "City of Hope via EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1143614"
+   },
+   "more": [
+    {
+     "name": "Nature Medicine",
+     "url": "https://doi.org/10.1038/s41591-026-04625-x"
+    }
+   ],
+   "de": {
+    "title": "Bluttest mit KI findet Bauchspeicheldrüsenkrebs im Frühstadium in 87 von 100 Fällen",
+    "summary": "Bauchspeicheldrüsenkrebs wird bei etwa neun von zehn Betroffenen erst spät entdeckt, deshalb überleben nur rund 14 Prozent die ersten fünf Jahre. Ein Forschungsteam aus den USA hat nun einen Bluttest entwickelt, der früher Alarm schlagen soll. Er misst drei Dinge im Blut: zwei Arten winziger Erbgut-Schnipsel, sogenannte microRNAs (kleine Moleküle, die in Zellen Gene ein- und ausschalten), und einen schon länger bekannten Eiweißwert namens CA19-9. Eine KI verrechnet alle drei Messwerte zu einer einzigen Risikozahl. Getestet wurde das bei knapp 1.800 Menschen in den USA, Europa und Asien, auch bei Menschen mit erblich erhöhtem Risiko, mit Zysten oder chronischer Entzündung der Bauchspeicheldrüse. Im Frühstadium (Stadium 1 und 2) erkannte der Test den Krebs in etwa 87 Prozent der Fälle.",
+    "why": "Wer erblich vorbelastet ist, wird heute meist mit Bildgebung überwacht, was aufwendig ist. Ein Bluttest könnte diese Kontrollen ergänzen und anzeigen, bei wem sich eine genauere Untersuchung lohnt. Für die allgemeine Bevölkerung ist er noch nicht gedacht.",
+    "caveat": "Der Test ist noch nicht zugelassen. Bei Menschen mit hohem Risiko schlug er in 16 von 100 Fällen fälschlich an, bei Menschen mit niedrigem Risiko in 3 von 100. Die Ergebnisse zu Zysten beruhen auf einer kleinen Gruppe. Der Leiter der Studie berät eine Firma, die die Rechte an dem Test erwerben kann."
+   },
+   "en": {
+    "title": "AI blood test finds early pancreatic cancer in 87 of 100 cases",
+    "summary": "About nine in ten people with pancreatic cancer are diagnosed late, which is why only around 14 percent survive five years. A US research team has now developed a blood test meant to raise the alarm earlier. It measures three things in the blood: two kinds of tiny genetic snippets called microRNAs (small molecules that switch genes on and off in cells) and a long-known protein level called CA19-9. An AI combines all three values into one risk score. The test was tried in almost 1,800 people in the US, Europe and Asia, including people with an inherited higher risk, with cysts, or with long-term inflammation of the pancreas. For early-stage cancer (stage 1 and 2), the test found about 87 percent of cases.",
+    "why": "People with a family risk are usually monitored with imaging, which is laborious. A blood test could complement those checks and show who should get a closer look. It is not meant for the general public yet.",
+    "caveat": "The test is not approved. In high-risk people it raised a false alarm in 16 of 100 cases, in low-risk people in 3 of 100. The results on cysts rest on a small group. The study's senior author advises a company that has an option to acquire the rights to the test."
+   },
+   "ru": {
+    "title": "Анализ крови с ИИ находит ранний рак поджелудочной железы в 87 случаях из 100",
+    "summary": "Рак поджелудочной железы примерно у девяти из десяти больных обнаруживают поздно, поэтому пять лет переживают лишь около 14 процентов. Исследователи из США разработали анализ крови, который должен подавать сигнал раньше. Он измеряет три вещества: два вида крошечных фрагментов генетического материала, микроРНК (маленькие молекулы, включающие и выключающие гены в клетках), и давно известный белок CA19-9. ИИ объединяет все три показателя в одну оценку риска. Тест проверили почти на 1800 людях в США, Европе и Азии, в том числе с наследственным риском, кистами или длительным воспалением поджелудочной железы. На ранних стадиях (1 и 2) тест выявлял рак примерно в 87 процентах случаев.",
+    "why": "Людей с семейным риском сегодня обычно наблюдают с помощью томографии, что трудоёмко. Анализ крови мог бы дополнить такие проверки и показать, кому нужно более тщательное обследование. Для всех подряд он пока не предназначен.",
+    "caveat": "Тест не одобрен. У людей с высоким риском он ложно срабатывал в 16 случаях из 100, у людей с низким риском в 3 из 100. Результаты по кистам основаны на небольшой группе. Руководитель исследования консультирует компанию, имеющую опцион на права на тест."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04625-x/MediaObjects/41591_2026_4625_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Medicine",
+    "link": "https://doi.org/10.1038/s41591-026-04625-x"
+   },
+   "id": "2026-12-14-pankreas-bluttest-panxeon",
+   "date": "2026-12-14",
+   "category": "gesundheit"
+  },
+  {
+   "published": "2026-10-26",
+   "countries": [
+    "DE",
+    "INT"
+   ],
+   "institution": "Else Kröner Fresenius Zentrum für Digitale Gesundheit, TU Dresden",
+   "maturity": "preprint",
+   "source": {
+    "name": "ESMO Congress 2026 via EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1149149"
+   },
+   "de": {
+    "title": "KI schätzt aus Routinedaten das Risiko für 20 häufige Krebsarten, aber nicht für alle gleich gut",
+    "summary": "Wer wird in den nächsten Jahren an Krebs erkranken? Forschende aus Dresden haben dafür rund 500 Rechenmodelle entwickelt, die für 20 häufige Krebsarten das Risiko abschätzen. Sie nutzten Daten von etwa 460.000 Menschen aus Großbritannien, die über rund 18 Jahre begleitet wurden: Blutwerte, Krankengeschichte, Lebensstil und teils auch Erbgut. Krebsfälle in den ersten zwölf Monaten wurden ausgeklammert, damit nicht schon bestehende, unentdeckte Tumore das Bild verzerren. Anschließend prüfte das Team die Modelle an Daten aus Schottland und Wales, aus den USA (etwa 42.000 Menschen) und aus Japan (über 3 Millionen). Die Modelle schnitten besser ab als herkömmliche Rechenverfahren. Besonders gut klappte es bei Lungen-, Speiseröhren- und Leberkrebs.",
+    "why": "Wenn solche Modelle einmal in der Praxis geprüft sind, könnten sie helfen, Vorsorge gezielter denen anzubieten, die sie am meisten brauchen, statt alle gleich zu untersuchen.",
+    "caveat": "Das ist eine Vorstellung auf einem Fachkongress, noch keine fertig begutachtete Veröffentlichung. Für Eierstock-, Brust- und Gebärmutterhalskrebs waren die Modelle schwächer. Viele Menschen, die als gefährdet markiert werden, erkranken nie. Ob das Vorgehen Krebs wirklich früher findet oder Leben rettet, muss erst eine Studie mit Menschen im Voraus zeigen."
+   },
+   "en": {
+    "title": "AI estimates risk of 20 common cancers from routine data, but not equally well for all",
+    "summary": "Who will develop cancer in the coming years? Researchers in Dresden built around 500 computer models that estimate the risk of 20 common cancers. They used data from about 460,000 people in the UK who were followed for roughly 18 years: blood values, medical history, lifestyle and in part genetic data. Cancers found within the first twelve months were left out so that tumours already present but undiscovered would not distort the picture. The team then checked the models on data from Scotland and Wales, from the US (about 42,000 people) and from Japan (over 3 million). The models beat traditional calculation methods. They worked especially well for lung, oesophageal and liver cancer.",
+    "why": "Once such models are tested in practice, they could help offer screening more precisely to those who need it most, instead of examining everyone the same way.",
+    "caveat": "This was presented at a medical congress and is not yet a fully peer-reviewed publication. The models were weaker for ovarian, breast and cervical cancer. Many people flagged as at risk never get cancer. Whether the approach really finds cancer earlier or saves lives has to be shown by a study that follows people forward in time."
+   },
+   "ru": {
+    "title": "ИИ оценивает по обычным данным риск 20 частых видов рака, но не одинаково хорошо",
+    "summary": "Кто заболеет раком в ближайшие годы? Исследователи из Дрездена создали около 500 компьютерных моделей, оценивающих риск 20 частых видов рака. Они использовали данные примерно 460 000 жителей Великобритании, за которыми наблюдали около 18 лет: показатели крови, истории болезни, образ жизни, отчасти и генетические данные. Случаи рака в первые двенадцать месяцев исключили, чтобы уже существующие, но не найденные опухоли не искажали картину. Затем модели проверили на данных из Шотландии и Уэльса, из США (около 42 000 человек) и из Японии (более 3 миллионов). Модели оказались лучше традиционных методов расчёта. Особенно хорошо они работали для рака лёгкого, пищевода и печени.",
+    "why": "Когда такие модели проверят на практике, они смогут помочь точнее предлагать обследования тем, кому они нужнее всего, вместо одинаковой проверки для всех.",
+    "caveat": "Это доклад на медицинском конгрессе, а не полностью рецензированная публикация. Для рака яичников, молочной железы и шейки матки модели работали слабее. Многие из тех, кого отметили как группу риска, никогда не заболеют. Находит ли метод рак раньше и спасает ли жизни, должно показать исследование, которое наблюдает за людьми вперёд во времени."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2026_-_Blood_test_samples.jpg/960px-2026_-_Blood_test_samples.jpg",
+    "kind": "photo",
+    "credit": "Foto: Oleg Yunakov, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:2026_-_Blood_test_samples.jpg"
+   },
+   "id": "2026-12-14-krebsrisiko-routinedaten-esmo",
+   "date": "2026-12-14",
+   "category": "gesundheit"
+  },
   {
    "id": "2026-12-11-terrassen-lidar-uebertragung",
    "date": "2026-12-11",

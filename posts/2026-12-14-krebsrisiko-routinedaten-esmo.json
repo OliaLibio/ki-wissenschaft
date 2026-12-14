@@ -1,0 +1,40 @@
+{
+ "published": "2026-10-26",
+ "countries": [
+  "DE",
+  "INT"
+ ],
+ "institution": "Else Kröner Fresenius Zentrum für Digitale Gesundheit, TU Dresden",
+ "maturity": "preprint",
+ "source": {
+  "name": "ESMO Congress 2026 via EurekAlert",
+  "url": "https://www.eurekalert.org/news-releases/1149149"
+ },
+ "de": {
+  "title": "KI schätzt aus Routinedaten das Risiko für 20 häufige Krebsarten, aber nicht für alle gleich gut",
+  "summary": "Wer wird in den nächsten Jahren an Krebs erkranken? Forschende aus Dresden haben dafür rund 500 Rechenmodelle entwickelt, die für 20 häufige Krebsarten das Risiko abschätzen. Sie nutzten Daten von etwa 460.000 Menschen aus Großbritannien, die über rund 18 Jahre begleitet wurden: Blutwerte, Krankengeschichte, Lebensstil und teils auch Erbgut. Krebsfälle in den ersten zwölf Monaten wurden ausgeklammert, damit nicht schon bestehende, unentdeckte Tumore das Bild verzerren. Anschließend prüfte das Team die Modelle an Daten aus Schottland und Wales, aus den USA (etwa 42.000 Menschen) und aus Japan (über 3 Millionen). Die Modelle schnitten besser ab als herkömmliche Rechenverfahren. Besonders gut klappte es bei Lungen-, Speiseröhren- und Leberkrebs.",
+  "why": "Wenn solche Modelle einmal in der Praxis geprüft sind, könnten sie helfen, Vorsorge gezielter denen anzubieten, die sie am meisten brauchen, statt alle gleich zu untersuchen.",
+  "caveat": "Das ist eine Vorstellung auf einem Fachkongress, noch keine fertig begutachtete Veröffentlichung. Für Eierstock-, Brust- und Gebärmutterhalskrebs waren die Modelle schwächer. Viele Menschen, die als gefährdet markiert werden, erkranken nie. Ob das Vorgehen Krebs wirklich früher findet oder Leben rettet, muss erst eine Studie mit Menschen im Voraus zeigen."
+ },
+ "en": {
+  "title": "AI estimates risk of 20 common cancers from routine data, but not equally well for all",
+  "summary": "Who will develop cancer in the coming years? Researchers in Dresden built around 500 computer models that estimate the risk of 20 common cancers. They used data from about 460,000 people in the UK who were followed for roughly 18 years: blood values, medical history, lifestyle and in part genetic data. Cancers found within the first twelve months were left out so that tumours already present but undiscovered would not distort the picture. The team then checked the models on data from Scotland and Wales, from the US (about 42,000 people) and from Japan (over 3 million). The models beat traditional calculation methods. They worked especially well for lung, oesophageal and liver cancer.",
+  "why": "Once such models are tested in practice, they could help offer screening more precisely to those who need it most, instead of examining everyone the same way.",
+  "caveat": "This was presented at a medical congress and is not yet a fully peer-reviewed publication. The models were weaker for ovarian, breast and cervical cancer. Many people flagged as at risk never get cancer. Whether the approach really finds cancer earlier or saves lives has to be shown by a study that follows people forward in time."
+ },
+ "ru": {
+  "title": "ИИ оценивает по обычным данным риск 20 частых видов рака, но не одинаково хорошо",
+  "summary": "Кто заболеет раком в ближайшие годы? Исследователи из Дрездена создали около 500 компьютерных моделей, оценивающих риск 20 частых видов рака. Они использовали данные примерно 460 000 жителей Великобритании, за которыми наблюдали около 18 лет: показатели крови, истории болезни, образ жизни, отчасти и генетические данные. Случаи рака в первые двенадцать месяцев исключили, чтобы уже существующие, но не найденные опухоли не искажали картину. Затем модели проверили на данных из Шотландии и Уэльса, из США (около 42 000 человек) и из Японии (более 3 миллионов). Модели оказались лучше традиционных методов расчёта. Особенно хорошо они работали для рака лёгкого, пищевода и печени.",
+  "why": "Когда такие модели проверят на практике, они смогут помочь точнее предлагать обследования тем, кому они нужнее всего, вместо одинаковой проверки для всех.",
+  "caveat": "Это доклад на медицинском конгрессе, а не полностью рецензированная публикация. Для рака яичников, молочной железы и шейки матки модели работали слабее. Многие из тех, кого отметили как группу риска, никогда не заболеют. Находит ли метод рак раньше и спасает ли жизни, должно показать исследование, которое наблюдает за людьми вперёд во времени."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2026_-_Blood_test_samples.jpg/960px-2026_-_Blood_test_samples.jpg",
+  "kind": "photo",
+  "credit": "Foto: Oleg Yunakov, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:2026_-_Blood_test_samples.jpg"
+ },
+ "id": "2026-12-14-krebsrisiko-routinedaten-esmo",
+ "date": "2026-12-14",
+ "category": "gesundheit"
+}

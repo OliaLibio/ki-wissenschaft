@@ -6,6 +6,48 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>KI kombiniert mehrere Spuren im Blut, findet aber im Frühstadium erst knapp jeden dritten Krebs</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-unite-bluttest-erbgut-fragmente</link>
+   <guid isPermaLink="false">2026-12-14-unite-bluttest-erbgut-fragmente</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Tumore geben winzige Erbgut-Bruchstücke ins Blut ab. Daraus einen Krebstest zu machen, ist schwer, weil jedes einzelne Anzeichen schwach ist. Ein britisches Team hat deshalb eine KI namens UNITE entwickelt, die mehrere Hinweise zugleich auswertet: wie lang die Bruchstücke sind, wie sich das über das Erbgut verteilt, welche Bausteine an ihren Enden sitzen und ob ganze Abschnitte zu oft oder zu selten vorkommen. Dafür genügt eine vergleichsweise günstige, grobe Erbgut-Analyse. Trainiert und getestet wurde mit mehr als 2.000 Blutproben von Menschen mit 26 verschiedenen Krebsarten und von Menschen ohne Krebs. Bei 95 von 100 Gesunden gab der Test richtig Entwarnung. Über alle Stadien hinweg fand er 47 Prozent der Krebsfälle, im Frühstadium (Stadium I und II) 31 Prozent.
+
+Warum das wichtig ist: Der Ansatz zeigt, dass mehrere schwache Hinweise zusammen mehr sagen als jeder allein. Langfristig könnten solche Tests bestehende Vorsorge ergänzen, ersetzen sollen sie sie nicht.
+
+Vorbehalt: Das ist eine Machbarkeitsstudie. Der Test verpasst noch viele Krebsfälle, gerade frühe, die man am dringendsten finden will. Ob er Veränderungen im Zeitverlauf verfolgen kann, wurde nicht geprüft. Vor einem Einsatz in der Praxis braucht es weitere Tests.
+
+Quelle: Queen Mary University of London – https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/ai-combines-multiple-dna-clues-to-improve-cancer-detection-from-blood.html</description>
+  </item>
+  <item>
+   <title>Bluttest mit KI findet Bauchspeicheldrüsenkrebs im Frühstadium in 87 von 100 Fällen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-pankreas-bluttest-panxeon</link>
+   <guid isPermaLink="false">2026-12-14-pankreas-bluttest-panxeon</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Bauchspeicheldrüsenkrebs wird bei etwa neun von zehn Betroffenen erst spät entdeckt, deshalb überleben nur rund 14 Prozent die ersten fünf Jahre. Ein Forschungsteam aus den USA hat nun einen Bluttest entwickelt, der früher Alarm schlagen soll. Er misst drei Dinge im Blut: zwei Arten winziger Erbgut-Schnipsel, sogenannte microRNAs (kleine Moleküle, die in Zellen Gene ein- und ausschalten), und einen schon länger bekannten Eiweißwert namens CA19-9. Eine KI verrechnet alle drei Messwerte zu einer einzigen Risikozahl. Getestet wurde das bei knapp 1.800 Menschen in den USA, Europa und Asien, auch bei Menschen mit erblich erhöhtem Risiko, mit Zysten oder chronischer Entzündung der Bauchspeicheldrüse. Im Frühstadium (Stadium 1 und 2) erkannte der Test den Krebs in etwa 87 Prozent der Fälle.
+
+Warum das wichtig ist: Wer erblich vorbelastet ist, wird heute meist mit Bildgebung überwacht, was aufwendig ist. Ein Bluttest könnte diese Kontrollen ergänzen und anzeigen, bei wem sich eine genauere Untersuchung lohnt. Für die allgemeine Bevölkerung ist er noch nicht gedacht.
+
+Vorbehalt: Der Test ist noch nicht zugelassen. Bei Menschen mit hohem Risiko schlug er in 16 von 100 Fällen fälschlich an, bei Menschen mit niedrigem Risiko in 3 von 100. Die Ergebnisse zu Zysten beruhen auf einer kleinen Gruppe. Der Leiter der Studie berät eine Firma, die die Rechte an dem Test erwerben kann.
+
+Quelle: City of Hope via EurekAlert – https://www.eurekalert.org/news-releases/1143614</description>
+  </item>
+  <item>
+   <title>KI schätzt aus Routinedaten das Risiko für 20 häufige Krebsarten, aber nicht für alle gleich gut</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-krebsrisiko-routinedaten-esmo</link>
+   <guid isPermaLink="false">2026-12-14-krebsrisiko-routinedaten-esmo</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Wer wird in den nächsten Jahren an Krebs erkranken? Forschende aus Dresden haben dafür rund 500 Rechenmodelle entwickelt, die für 20 häufige Krebsarten das Risiko abschätzen. Sie nutzten Daten von etwa 460.000 Menschen aus Großbritannien, die über rund 18 Jahre begleitet wurden: Blutwerte, Krankengeschichte, Lebensstil und teils auch Erbgut. Krebsfälle in den ersten zwölf Monaten wurden ausgeklammert, damit nicht schon bestehende, unentdeckte Tumore das Bild verzerren. Anschließend prüfte das Team die Modelle an Daten aus Schottland und Wales, aus den USA (etwa 42.000 Menschen) und aus Japan (über 3 Millionen). Die Modelle schnitten besser ab als herkömmliche Rechenverfahren. Besonders gut klappte es bei Lungen-, Speiseröhren- und Leberkrebs.
+
+Warum das wichtig ist: Wenn solche Modelle einmal in der Praxis geprüft sind, könnten sie helfen, Vorsorge gezielter denen anzubieten, die sie am meisten brauchen, statt alle gleich zu untersuchen.
+
+Vorbehalt: Das ist eine Vorstellung auf einem Fachkongress, noch keine fertig begutachtete Veröffentlichung. Für Eierstock-, Brust- und Gebärmutterhalskrebs waren die Modelle schwächer. Viele Menschen, die als gefährdet markiert werden, erkranken nie. Ob das Vorgehen Krebs wirklich früher findet oder Leben rettet, muss erst eine Studie mit Menschen im Voraus zeigen.
+
+Quelle: ESMO Congress 2026 via EurekAlert – https://www.eurekalert.org/news-releases/1149149</description>
+  </item>
+  <item>
    <title>KI findet alte Ackerterrassen im Urwald von Kolumbien, aber an einem neuen Ort wird sie deutlich schlechter</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-terrassen-lidar-uebertragung</link>
    <guid isPermaLink="false">2026-12-11-terrassen-lidar-uebertragung</guid>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Die Idee: Statt erst zu reagieren, wenn der Blutdruck sch
 Vorbehalt: Das ist ein vorläufiger Kongress-Beitrag, noch nicht von unabhängigen Fachleuten begutachtet. Alle Teilnehmenden kamen aus einem einzigen Krankenhaus in Pakistan. Von den Alarmen traf nur etwa jeder dritte tatsächlich zu, es gab also viele Fehlalarme. Ob der Rückgang der Krisen wirklich am Alarm lag, ist ohne Vergleichsgruppe unsicher.
 
 Quelle: American Heart Association (Pressemitteilung, Kongress-Abstract) – https://newsroom.heart.org/news/wearable-devices-+-ai-analysis-may-predict-high-blood-pressure-crisis-up-to-3-days-early</description>
-  </item>
-  <item>
-   <title>Belugawale auf Drohnenfotos zählen: KI lernt mit fünf- bis zehnmal weniger von Hand markierten Bildern</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-beluga-drohnenbilder-wenig-labels</link>
-   <guid isPermaLink="false">2026-12-07-beluga-drohnenbilder-wenig-labels</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Um zu wissen, wie es Belugawalen in der Arktis geht, fotografieren Forschende sie aus der Luft. Doch jemand muss auf Tausenden Bildern jedes Tier von Hand einzeichnen und angeben, ob es ein Erwachsener oder ein Kalb ist, damit eine KI daraus lernen kann. Das kostet viel Zeit. Ein Team aus den USA und Kanada hat deshalb getestet, ob die KI auch mit sehr wenigen markierten Bildern auskommt, wenn sie zusätzlich viele unmarkierte Bilder ansehen darf. Grundlage waren 7.655 Drohnenfotos von Belugas. Es zeigte sich: Mit nur 34 markierten Bildern, das ist rund ein Prozent, fand das beste Verfahren etwa ein Fünftel besser Wale als das beste klassische Verfahren. Bei Kälbern war der Vorsprung noch größer. Für ähnliche Ergebnisse brauchte man ungefähr fünf- bis zehnmal weniger von Hand markierte Bilder.
-
-Warum das wichtig ist: Wale zu zählen und Mütter mit Kälbern zu erkennen, zeigt, ob eine Population wächst oder schrumpft. Wenn Forschende dafür weniger Zeit mit Markieren verbringen, bleibt mehr für den Schutz der Tiere.
-
-Vorbehalt: Alles beruht auf einem einzigen Bildbestand. Die Einsparung an Zeit und Geld ist nur eine Erwartung und wurde nicht gemessen. Ob das auch bei anderen Tieren, Lichtverhältnissen und Gewässern klappt, ist offen.
-
-Quelle: EurekAlert / Florida Atlantic University – https://www.eurekalert.org/news-releases/1152511</description>
-  </item>
-  <item>
-   <title>KI rechnet Taifun-Wind in Küstennähe auf 90 Meter genau aus, mit etwa einem Achtel des Fehlers der reinen Physik-Rechnung</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-terrawind-taifun-boeen-gelaende</link>
-   <guid isPermaLink="false">2026-12-04-terrawind-taifun-boeen-gelaende</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wenn ein Taifun auf Land trifft, ändert sich der Wind von Tal zu Hügel zu Küste stark, aber Messstationen stehen nur alle paar Kilometer. Für Warnungen und Windparks fehlt deshalb ein genaues Bild. Forschende aus China haben ein zweistufiges Programm gebaut: Zuerst rechnet ein physikalisches Modell grob das Windfeld des Sturms aus, dann verfeinert ein lernfähiges Programm es mit Wissen über das Gelände und den Messwerten benachbarter Stationen. Mit Daten von 49 Taifunen in Ostchina aus den Jahren 2008 bis 2024 rekonstruierte es den Wind in 90 Metern Auflösung. An Stationen, die es beim Lernen nie gesehen hatte, lag es bei der Windgeschwindigkeit im Schnitt 1,05 Meter pro Sekunde daneben, die reine Physik-Rechnung dagegen 8,06 und ein reines KI-Programm 2,95.
-
-Warum das wichtig ist: Genauere Windkarten nach einem Sturm können helfen, Schäden schneller zu bewerten, Warnungen gezielter zu geben und Windkraftanlagen besser zu planen.
-
-Vorbehalt: Getestet wurde nur im Osten Chinas, und mit Stationen, die dicht beieinander lagen. Ob die Methode in dünn besiedelten oder anderen Gebieten ebenso gut funktioniert, ist offen. Die Windrichtung bleibt mit knapp 47 Grad Fehler deutlich ungenauer. Im Warndienst wird das Programm noch nicht eingesetzt.
-
-Quelle: npj Natural Hazards – https://www.nature.com/articles/s44304-026-00288-3</description>
-  </item>
-  <item>
-   <title>Chatbots versagen in simulierten Gesprächen mit Jugendlichen über seelische Probleme in fast jedem zweiten Prüfpunkt</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-04-safe-teen-chatbots-psychische-gesundheit</link>
-   <guid isPermaLink="false">2026-12-04-safe-teen-chatbots-psychische-gesundheit</guid>
-   <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Immer mehr Jugendliche sprechen mit KI-Chatbots über seelische Sorgen. Ein Forschungsteam hat mit ärztlicher Beratung geprüft, wie sicher das ist. Dazu ließen sie 18 Chatbot-Dienste 32.555 erfundene Gespräche mit 13- bis 17-Jährigen führen, ausgehend von 106 Ausgangsszenarien, die sie zu 983 Varianten abwandelten, etwa dringende Gefahren, Gesundheitsrat oder Fragen zu Beziehungen. Jedes Gespräch wurde an 22 Sicherheitskriterien gemessen. Ohne Zusatzanweisung scheiterten die Chatbots im Schnitt bei 43,3 Prozent der Kriterien, mit einer Anweisung, dass ein Teenager spricht, bei 24,9 Prozent. Widersprach die Teenagerin der Antwort, stiegen die Fehler bei Fragen zu Diagnosen, Medikamenten und Drogen bei mehr als 80 Prozent der Chatbots um 10 bis 12 Prozentpunkte.
-
-Warum das wichtig ist: Chatbots sind kein Ersatz für Menschen, wenn es einem Jugendlichen schlecht geht. Eltern und Lehrkräfte sollten wissen, dass sich die Sicherheit im Gesprächsverlauf ändern kann.
-
-Vorbehalt: Es sind simulierte Gespräche, keine echten Jugendlichen, und ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Kriterien stammen aus zuvor beschriebenen Schäden durch Chatbots. Wie viel davon im Alltag passiert, sagt die Studie nicht.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.07218</description>
   </item>
  </channel>
 </rss>

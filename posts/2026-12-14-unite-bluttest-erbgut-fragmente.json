@@ -1,0 +1,45 @@
+{
+ "published": "2026-07-13",
+ "countries": [
+  "GB"
+ ],
+ "institution": "Queen Mary University of London (Barts Cancer Institute) und University of Cambridge",
+ "maturity": "study",
+ "source": {
+  "name": "Queen Mary University of London",
+  "url": "https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/ai-combines-multiple-dna-clues-to-improve-cancer-detection-from-blood.html"
+ },
+ "more": [
+  {
+   "name": "Cancer Research UK Cambridge Institute, Publikationseintrag",
+   "url": "https://www.cruk.cam.ac.uk/publications/a-scalable-deeplearning-framework-for-cancer-detection-using-cellfree-dna-shallow-wholegenome-sequencing/"
+  }
+ ],
+ "de": {
+  "title": "KI kombiniert mehrere Spuren im Blut, findet aber im Frühstadium erst knapp jeden dritten Krebs",
+  "summary": "Tumore geben winzige Erbgut-Bruchstücke ins Blut ab. Daraus einen Krebstest zu machen, ist schwer, weil jedes einzelne Anzeichen schwach ist. Ein britisches Team hat deshalb eine KI namens UNITE entwickelt, die mehrere Hinweise zugleich auswertet: wie lang die Bruchstücke sind, wie sich das über das Erbgut verteilt, welche Bausteine an ihren Enden sitzen und ob ganze Abschnitte zu oft oder zu selten vorkommen. Dafür genügt eine vergleichsweise günstige, grobe Erbgut-Analyse. Trainiert und getestet wurde mit mehr als 2.000 Blutproben von Menschen mit 26 verschiedenen Krebsarten und von Menschen ohne Krebs. Bei 95 von 100 Gesunden gab der Test richtig Entwarnung. Über alle Stadien hinweg fand er 47 Prozent der Krebsfälle, im Frühstadium (Stadium I und II) 31 Prozent.",
+  "why": "Der Ansatz zeigt, dass mehrere schwache Hinweise zusammen mehr sagen als jeder allein. Langfristig könnten solche Tests bestehende Vorsorge ergänzen, ersetzen sollen sie sie nicht.",
+  "caveat": "Das ist eine Machbarkeitsstudie. Der Test verpasst noch viele Krebsfälle, gerade frühe, die man am dringendsten finden will. Ob er Veränderungen im Zeitverlauf verfolgen kann, wurde nicht geprüft. Vor einem Einsatz in der Praxis braucht es weitere Tests."
+ },
+ "en": {
+  "title": "AI combines several clues in blood, but still finds only about one in three early cancers",
+  "summary": "Tumours shed tiny pieces of DNA into the blood. Turning that into a cancer test is hard because each individual sign is weak. A British team therefore developed an AI called UNITE that reads several clues at once: how long the fragments are, how that varies across the genome, which building blocks sit at their ends, and whether whole sections appear too often or too rarely. A fairly cheap, coarse DNA analysis is enough for this. It was trained and tested on more than 2,000 blood samples from people with 26 different cancer types and from people without cancer. In 95 of 100 healthy people the test correctly gave the all-clear. Across all stages it found 47 percent of cancers, and in early stages (stage I and II) 31 percent.",
+  "why": "The approach shows that several weak clues together say more than any one alone. In the long run, such tests could complement existing screening; they are not meant to replace it.",
+  "caveat": "This is a proof of concept. The test still misses many cancers, especially early ones, which are the ones we most want to find. Whether it can track changes over time was not tested. More testing is needed before use in healthcare."
+ },
+ "ru": {
+  "title": "ИИ объединяет несколько следов в крови, но пока находит лишь около трети ранних раков",
+  "summary": "Опухоли выбрасывают в кровь крошечные обрывки ДНК. Сделать из этого тест на рак трудно, потому что каждый отдельный признак слаб. Британская команда создала ИИ под названием UNITE, который читает сразу несколько подсказок: какой длины обрывки, как это меняется по геному, какие «буквы» стоят на их концах и не встречаются ли целые участки слишком часто или слишком редко. Для этого хватает сравнительно дешёвого, грубого анализа ДНК. Обучение и проверку провели на более чем 2000 образцах крови людей с 26 видами рака и людей без рака. У 95 из 100 здоровых тест правильно дал отбой. По всем стадиям он нашёл 47 процентов случаев рака, на ранних стадиях (I и II) 31 процент.",
+  "why": "Подход показывает, что несколько слабых подсказок вместе говорят больше, чем каждая по отдельности. В перспективе такие тесты могут дополнить существующий скрининг, но не заменить его.",
+  "caveat": "Это доказательство принципа. Тест пока пропускает много случаев рака, особенно ранних, которые важнее всего найти. Умеет ли он отслеживать изменения во времени, не проверяли. Перед применением в медицине нужны дальнейшие проверки."
+ },
+ "image": {
+  "src": "https://pxl-qmulacuk.terminalfour.net/filters:quality(80)/filters:format(webp)/prod01/channel_262/queen-mary-university-of-london/media/qmul/media/news/items/fmd/DNA-640.png",
+  "kind": "press",
+  "credit": "Bild: Queen Mary University of London",
+  "link": "https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/ai-combines-multiple-dna-clues-to-improve-cancer-detection-from-blood.html"
+ },
+ "id": "2026-12-14-unite-bluttest-erbgut-fragmente",
+ "date": "2026-12-14",
+ "category": "gesundheit"
+}

@@ -1,0 +1,46 @@
+{
+ "published": "2026-09-16",
+ "countries": [
+  "US",
+  "INT"
+ ],
+ "institution": "City of Hope (USA) mit Partnern in Europa und Asien",
+ "maturity": "study",
+ "source": {
+  "name": "City of Hope via EurekAlert",
+  "url": "https://www.eurekalert.org/news-releases/1143614"
+ },
+ "more": [
+  {
+   "name": "Nature Medicine",
+   "url": "https://doi.org/10.1038/s41591-026-04625-x"
+  }
+ ],
+ "de": {
+  "title": "Bluttest mit KI findet Bauchspeicheldrüsenkrebs im Frühstadium in 87 von 100 Fällen",
+  "summary": "Bauchspeicheldrüsenkrebs wird bei etwa neun von zehn Betroffenen erst spät entdeckt, deshalb überleben nur rund 14 Prozent die ersten fünf Jahre. Ein Forschungsteam aus den USA hat nun einen Bluttest entwickelt, der früher Alarm schlagen soll. Er misst drei Dinge im Blut: zwei Arten winziger Erbgut-Schnipsel, sogenannte microRNAs (kleine Moleküle, die in Zellen Gene ein- und ausschalten), und einen schon länger bekannten Eiweißwert namens CA19-9. Eine KI verrechnet alle drei Messwerte zu einer einzigen Risikozahl. Getestet wurde das bei knapp 1.800 Menschen in den USA, Europa und Asien, auch bei Menschen mit erblich erhöhtem Risiko, mit Zysten oder chronischer Entzündung der Bauchspeicheldrüse. Im Frühstadium (Stadium 1 und 2) erkannte der Test den Krebs in etwa 87 Prozent der Fälle.",
+  "why": "Wer erblich vorbelastet ist, wird heute meist mit Bildgebung überwacht, was aufwendig ist. Ein Bluttest könnte diese Kontrollen ergänzen und anzeigen, bei wem sich eine genauere Untersuchung lohnt. Für die allgemeine Bevölkerung ist er noch nicht gedacht.",
+  "caveat": "Der Test ist noch nicht zugelassen. Bei Menschen mit hohem Risiko schlug er in 16 von 100 Fällen fälschlich an, bei Menschen mit niedrigem Risiko in 3 von 100. Die Ergebnisse zu Zysten beruhen auf einer kleinen Gruppe. Der Leiter der Studie berät eine Firma, die die Rechte an dem Test erwerben kann."
+ },
+ "en": {
+  "title": "AI blood test finds early pancreatic cancer in 87 of 100 cases",
+  "summary": "About nine in ten people with pancreatic cancer are diagnosed late, which is why only around 14 percent survive five years. A US research team has now developed a blood test meant to raise the alarm earlier. It measures three things in the blood: two kinds of tiny genetic snippets called microRNAs (small molecules that switch genes on and off in cells) and a long-known protein level called CA19-9. An AI combines all three values into one risk score. The test was tried in almost 1,800 people in the US, Europe and Asia, including people with an inherited higher risk, with cysts, or with long-term inflammation of the pancreas. For early-stage cancer (stage 1 and 2), the test found about 87 percent of cases.",
+  "why": "People with a family risk are usually monitored with imaging, which is laborious. A blood test could complement those checks and show who should get a closer look. It is not meant for the general public yet.",
+  "caveat": "The test is not approved. In high-risk people it raised a false alarm in 16 of 100 cases, in low-risk people in 3 of 100. The results on cysts rest on a small group. The study's senior author advises a company that has an option to acquire the rights to the test."
+ },
+ "ru": {
+  "title": "Анализ крови с ИИ находит ранний рак поджелудочной железы в 87 случаях из 100",
+  "summary": "Рак поджелудочной железы примерно у девяти из десяти больных обнаруживают поздно, поэтому пять лет переживают лишь около 14 процентов. Исследователи из США разработали анализ крови, который должен подавать сигнал раньше. Он измеряет три вещества: два вида крошечных фрагментов генетического материала, микроРНК (маленькие молекулы, включающие и выключающие гены в клетках), и давно известный белок CA19-9. ИИ объединяет все три показателя в одну оценку риска. Тест проверили почти на 1800 людях в США, Европе и Азии, в том числе с наследственным риском, кистами или длительным воспалением поджелудочной железы. На ранних стадиях (1 и 2) тест выявлял рак примерно в 87 процентах случаев.",
+  "why": "Людей с семейным риском сегодня обычно наблюдают с помощью томографии, что трудоёмко. Анализ крови мог бы дополнить такие проверки и показать, кому нужно более тщательное обследование. Для всех подряд он пока не предназначен.",
+  "caveat": "Тест не одобрен. У людей с высоким риском он ложно срабатывал в 16 случаях из 100, у людей с низким риском в 3 из 100. Результаты по кистам основаны на небольшой группе. Руководитель исследования консультирует компанию, имеющую опцион на права на тест."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04625-x/MediaObjects/41591_2026_4625_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Medicine",
+  "link": "https://doi.org/10.1038/s41591-026-04625-x"
+ },
+ "id": "2026-12-14-pankreas-bluttest-panxeon",
+ "date": "2026-12-14",
+ "category": "gesundheit"
+}
