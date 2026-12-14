@@ -1,0 +1,39 @@
+{
+ "published": "2026-10-07",
+ "countries": [
+  "IN"
+ ],
+ "institution": "Vorabdruck auf arXiv (Autorenteam laut Quelle ohne Institutsangabe)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2610.09439"
+ },
+ "de": {
+  "title": "KI soll die Felsen- und Säuleninschriften des Kaisers Ashoka lesen und ins Englische übersetzen",
+  "summary": "Vor mehr als 2.000 Jahren ließ der indische Kaiser Ashoka Erlasse in Felsen und Säulen meißeln, geschrieben in der Brahmi-Schrift. Heute sind viele dieser Steine verwittert, und es gibt kaum digitale Hilfsmittel, um die Schrift zu lesen. Ein Forschungsteam hat deshalb eine ganze Kette gebaut: Das Foto wird zuerst aufgebessert, dann liest die KI die Zeichen, überträgt sie in lateinische Buchstaben und übersetzt den Text am Ende ins Englische. Dafür wurde ein offener Übungsdatensatz mit über 200.000 Bildern einzelner Zeichen aus rund 600 Zeichenformen aufgebaut, dazu über 2.000 Satzpaare aus der alten Sprache Prakrit und Englisch. Die Autoren nennen das den bisher größten frei nutzbaren Datensatz für diese Schrift.",
+  "why": "Solche offenen Sammlungen sind die Grundlage dafür, dass auch andere Forschende ihre Programme für seltene alte Schriften testen und verbessern können.",
+  "caveat": "Das ist ein Vorabdruck ohne unabhängige Begutachtung, und dass der Datensatz der größte seiner Art ist, behaupten die Autoren selbst. Eine verlässliche Übersetzung echter, stark verwitterter Steine ist damit noch nicht gezeigt."
+ },
+ "en": {
+  "title": "AI is meant to read and translate the rock and pillar inscriptions of Emperor Ashoka into English",
+  "summary": "More than 2,000 years ago the Indian emperor Ashoka had edicts carved into rocks and pillars, written in the Brahmi script. Many of these stones are weathered today, and there are few digital tools for reading the script. A research team has built a whole chain: the photo is first improved, then the AI reads the characters, converts them into Latin letters and finally translates the text into English. For this they built an open training set of over 200,000 images of single characters from about 600 character shapes, plus over 2,000 sentence pairs of the ancient language Prakrit and English. The authors call it the largest freely usable dataset for this script so far.",
+  "why": "Open collections like this are the basis for other researchers to test and improve their own programs for rare ancient scripts.",
+  "caveat": "This is a preprint without independent review, and the claim that the dataset is the largest of its kind comes from the authors themselves. A reliable translation of real, badly weathered stones has not yet been shown."
+ },
+ "ru": {
+  "title": "ИИ должен читать и переводить на английский надписи императора Ашоки на скалах и колоннах",
+  "summary": "Более 2000 лет назад индийский император Ашока велел высечь указы на скалах и колоннах письмом брахми. Сегодня многие камни выветрились, а цифровых средств для чтения этого письма почти нет. Исследовательская группа построила целую цепочку: сначала фотографию улучшают, затем ИИ читает знаки, переводит их в латинские буквы и в конце переводит текст на английский. Для этого создали открытый обучающий набор из более чем 200 000 изображений отдельных знаков примерно 600 форм, а также более 2000 пар предложений на древнем языке пракрит и английском. Авторы называют его крупнейшим свободно доступным набором для этого письма.",
+  "why": "Такие открытые наборы нужны, чтобы другие исследователи могли проверять и улучшать свои программы для редких древних письменностей.",
+  "caveat": "Это препринт без независимой рецензии, а утверждение о самом крупном наборе принадлежит самим авторам. Надёжный перевод настоящих, сильно выветрившихся камней пока не показан."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2610.09439v1/Images/figures/Updated_Data_Overview.png",
+  "kind": "figure",
+  "credit": "Abbildung aus dem Vorabdruck, arXiv",
+  "link": "https://arxiv.org/abs/2610.09439"
+ },
+ "id": "2026-12-14-brahmi-inschriften-ashoka-ocr",
+ "date": "2026-12-14",
+ "category": "archaeologie"
+}

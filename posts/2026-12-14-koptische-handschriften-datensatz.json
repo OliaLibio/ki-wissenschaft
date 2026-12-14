@@ -1,0 +1,39 @@
+{
+ "published": "2026-06-14",
+ "countries": [
+  "IT"
+ ],
+ "institution": "Vorabdruck auf arXiv (Autorenteam laut Quelle ohne Institutsangabe)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2606.15987"
+ },
+ "de": {
+  "title": "Warum KI alte koptische Handschriften noch schlecht liest, zeigt ein neuer Übungsdatensatz",
+  "summary": "Programme, die Handschrift erkennen, funktionieren bei moderner Schrift schon ziemlich gut. Bei sehr alten Handschriften sieht das anders aus. Ein Forschungsteam hat deshalb Zeile für Zeile Bilder von Handschriften auf Sahidisch-Koptisch zusammengestellt, einer alten Sprache aus Ägypten, mit dem passenden Text dazu. Die Bilder stammen aus mehreren Bibliotheken und sind unterschiedlich gut: Tinte ist verblasst, auf der Rückseite scheint die Schrift durch, das Material ist zerfallen. Das Team ließ mehrere aktuelle Erkennungsprogramme auf den Daten antreten. Das Ergebnis: Die Programme sind bei solchen seltenen, historischen Schriften deutlich schlechter als bei moderner Handschrift.",
+  "why": "Der Datensatz ist eine Art Prüfstand. An ihm lässt sich messen, ob neue Programme für alte Handschriften wirklich besser werden.",
+  "caveat": "Die Zusammenfassung nennt keine Zahlen zur Fehlerrate, und der Vorabdruck ist nicht von unabhängigen Fachleuten begutachtet. Es ist ein Werkzeug für die Forschung, noch keine Lösung."
+ },
+ "en": {
+  "title": "A new training dataset shows why AI still reads ancient Coptic manuscripts poorly",
+  "summary": "Programs that recognise handwriting already work quite well on modern script. With very old manuscripts it looks different. A research team therefore put together line-by-line images of manuscripts in Sahidic Coptic, an ancient language of Egypt, together with the matching text. The images come from several libraries and vary in quality: ink has faded, writing shows through from the back, the material has decayed. The team let several current recognition programs compete on the data. The result: on such rare, historical scripts the programs are clearly worse than on modern handwriting.",
+  "why": "The dataset works like a test bench. It lets researchers measure whether new programs for old manuscripts really get better.",
+  "caveat": "The abstract gives no figures for error rates, and the preprint has not been reviewed by independent experts. It is a tool for research, not yet a solution."
+ },
+ "ru": {
+  "title": "Новый обучающий набор показывает, почему ИИ пока плохо читает древние коптские рукописи",
+  "summary": "Программы, распознающие рукописный текст, уже неплохо работают с современным почерком. С очень старыми рукописями дело обстоит иначе. Исследовательская группа собрала изображения строк рукописей на саидском диалекте коптского языка, древнего языка Египта, вместе с соответствующим текстом. Изображения взяты из нескольких библиотек и разного качества: чернила выцвели, письмо просвечивает с обратной стороны, материал разрушается. Команда прогнала на этих данных несколько современных программ распознавания. Результат: на таких редких исторических письменностях программы заметно хуже, чем на современном почерке.",
+  "why": "Набор служит испытательным стендом: по нему можно измерить, действительно ли новые программы для старых рукописей становятся лучше.",
+  "caveat": "В аннотации нет цифр об ошибках, а препринт не рецензирован независимыми специалистами. Это инструмент для исследований, а не готовое решение."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2606.15987v1/images/coptic_samples/c_14_016.png",
+  "kind": "figure",
+  "credit": "Beispielzeile aus dem Datensatz, Vorabdruck auf arXiv",
+  "link": "https://arxiv.org/abs/2606.15987"
+ },
+ "id": "2026-12-14-koptische-handschriften-datensatz",
+ "date": "2026-12-14",
+ "category": "archaeologie"
+}

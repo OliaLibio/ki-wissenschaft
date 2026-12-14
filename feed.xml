@@ -90,6 +90,20 @@ Vorbehalt: Die Belege sind dünn: Die Studien waren klein, dauerten höchstens z
 Quelle: Cochrane (Pressemitteilung) – https://www.cochrane.org/about-us/news/insufficient-evidence-back-medical-cannabis-insomnia</description>
   </item>
   <item>
+   <title>Wohin zieht ein Wildtier als Nächstes? Ein Testfeld zeigt: Komplizierte KI ist nicht automatisch besser</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-movebench-wildtier-bewegung-vorhersage</link>
+   <guid isPermaLink="false">2026-12-14-movebench-wildtier-bewegung-vorhersage</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wo sich ein Tier als Nächstes aufhält, ist für den Naturschutz wichtig, etwa um Wanderwege freizuhalten. Bisher wurden solche Vorhersagen aber in jeder Studie anders getestet, sodass man Verfahren kaum vergleichen konnte. Ein internationales Forschungsteam hat deshalb ein gemeinsames Testfeld namens MoveBench aufgebaut. Es enthält 2,6 Millionen GPS-Standorte von 800 einzelnen Tieren aus 110 Arten in 127 Ländern, dazu Karten mit 160 Umweltmerkmalen wie Bewuchs oder Gelände. Das Team prüfte vier Verfahrensfamilien, von einfachen Faustregeln bis zu tiefen neuronalen Netzen, also KI, die in vielen Schichten aus Beispielen lernt. Weil Tierbewegungen vom Zufall geprägt sind, bewerteten sie nicht nur den einen besten Tipp, sondern die ganze Spannbreite möglicher Wege. Drei Befunde: Die Verfahren sagen Zukünftiges für bekannte Tiere besser voraus als das Verhalten ganz neuer Tiere, tiefe KI schlägt einfache Verfahren nicht durchgehend, und die Auswahl der Umweltmerkmale macht einen deutlichen Unterschied.
+
+Warum das wichtig ist: Wenn man Tierwanderungen künftig besser vorhersagen will, braucht es erst einmal faire Vergleiche. Das Testfeld ist offen verfügbar, sodass andere Gruppen ihre Verfahren daran messen können. Für Laien lehrt es auch: Mehr KI heißt nicht automatisch bessere Vorhersage.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht abschließend geprüft haben. Das Testfeld misst nur, wie gut Verfahren auf diesen GPS-Daten abschneiden, und noch ist keine Methode gut genug, um zuverlässig vorherzusagen, wohin ein bisher unbekanntes Tier ziehen wird.
+
+Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2609.15780</description>
+  </item>
+  <item>
    <title>KI-Ozeanmodell sagt Meerestemperatur und Strömungen 15 Tage voraus und schlägt bei der Oberflächentemperatur das Physikmodell</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-ml-ocean-ecmwf</link>
    <guid isPermaLink="false">2026-12-14-ml-ocean-ecmwf</guid>
@@ -104,6 +118,20 @@ Vorbehalt: Das ist ein Blogbeitrag des Zentrums, keine begutachtete Studie, und 
 Quelle: ECMWF / Destination Earth Blog – https://destine.ecmwf.int/news/destine-blog-towards-an-ml-based-earth-system-model-oceans/</description>
   </item>
   <item>
+   <title>Eine KI lernt, wie sich Mäuse in Gruppen verhalten – ganz ohne Beschriftung durch Menschen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-maeuse-sozialverhalten-mice-modell</link>
+   <guid isPermaLink="false">2026-12-14-maeuse-sozialverhalten-mice-modell</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wer wissen will, wie Mäuse miteinander umgehen, etwa ob sie sich streiten, umwerben oder gegenseitig putzen, muss bisher stundenlang Videos anschauen und jede Szene von Hand beschriften. Forschende aus den USA haben dafür eine KI entwickelt, die das Verhalten aus den Körperpunkten der Tiere lernt, also aus Linien, die Kopf, Pfoten und Schwanz im Video nachzeichnen. Sie kommt ohne vorgegebene Verhaltensnamen aus und schaut sich gezielt an, wie ein Tier auf die anderen reagiert. Dieselbe KI funktioniert für ein bis vier Mäuse im Käfig, man muss sie nicht für jede Gruppengröße neu anlernen. In sechs Datensätzen schnitt sie so gut ab wie frühere Verfahren oder besser, und in einem Test erreichte sie mit nur einem Prozent der von Hand beschrifteten Beispiele die Leistung eines etablierten Modells, das alle Beschriftungen bekam. Dabei ist sie rund siebenmal kleiner als das größte Vergleichsmodell.
+
+Warum das wichtig ist: Mäuse sind das wichtigste Versuchstier der Hirn- und Medikamentenforschung, und ihr Sozialverhalten verrät viel über Stress, Krankheiten oder die Wirkung eines Mittels. Wenn weniger Handarbeit nötig ist, werden Auswertungen schneller, billiger und für verschiedene Labore besser vergleichbar. Das kann auch helfen, die Tiere genauer zu beobachten, statt mehr Versuche zu machen.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und er zeigt Ergebnisse an Daten aus Laboren. Ob die KI auch bei anderen Tierarten, in der freien Natur oder mit ganz anderen Kameraaufbauten ebenso gut funktioniert, ist offen.
+
+Quelle: arXiv (Vorabdruck), NeurIPS 2026 – https://arxiv.org/abs/2611.11644</description>
+  </item>
+  <item>
    <title>KI schätzt aus Routinedaten das Risiko für 20 häufige Krebsarten, aber nicht für alle gleich gut</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-krebsrisiko-routinedaten-esmo</link>
    <guid isPermaLink="false">2026-12-14-krebsrisiko-routinedaten-esmo</guid>
@@ -116,6 +144,20 @@ Warum das wichtig ist: Wenn solche Modelle einmal in der Praxis geprüft sind, k
 Vorbehalt: Das ist eine Vorstellung auf einem Fachkongress, noch keine fertig begutachtete Veröffentlichung. Für Eierstock-, Brust- und Gebärmutterhalskrebs waren die Modelle schwächer. Viele Menschen, die als gefährdet markiert werden, erkranken nie. Ob das Vorgehen Krebs wirklich früher findet oder Leben rettet, muss erst eine Studie mit Menschen im Voraus zeigen.
 
 Quelle: ESMO Congress 2026 via EurekAlert – https://www.eurekalert.org/news-releases/1149149</description>
+  </item>
+  <item>
+   <title>Warum KI alte koptische Handschriften noch schlecht liest, zeigt ein neuer Übungsdatensatz</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-koptische-handschriften-datensatz</link>
+   <guid isPermaLink="false">2026-12-14-koptische-handschriften-datensatz</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Programme, die Handschrift erkennen, funktionieren bei moderner Schrift schon ziemlich gut. Bei sehr alten Handschriften sieht das anders aus. Ein Forschungsteam hat deshalb Zeile für Zeile Bilder von Handschriften auf Sahidisch-Koptisch zusammengestellt, einer alten Sprache aus Ägypten, mit dem passenden Text dazu. Die Bilder stammen aus mehreren Bibliotheken und sind unterschiedlich gut: Tinte ist verblasst, auf der Rückseite scheint die Schrift durch, das Material ist zerfallen. Das Team ließ mehrere aktuelle Erkennungsprogramme auf den Daten antreten. Das Ergebnis: Die Programme sind bei solchen seltenen, historischen Schriften deutlich schlechter als bei moderner Handschrift.
+
+Warum das wichtig ist: Der Datensatz ist eine Art Prüfstand. An ihm lässt sich messen, ob neue Programme für alte Handschriften wirklich besser werden.
+
+Vorbehalt: Die Zusammenfassung nennt keine Zahlen zur Fehlerrate, und der Vorabdruck ist nicht von unabhängigen Fachleuten begutachtet. Es ist ein Werkzeug für die Forschung, noch keine Lösung.
+
+Quelle: arXiv – https://arxiv.org/abs/2606.15987</description>
   </item>
   <item>
    <title>KI-Analysten kommen mit denselben Daten zu gegenteiligen Ergebnissen, je nachdem, welche Überzeugung man ihnen vorgibt</title>
@@ -146,6 +188,20 @@ Vorbehalt: Es sind nur 30 Durchläufe, und das Team hat zugleich eine eigene Pr�
 Quelle: arXiv – https://arxiv.org/abs/2608.26753</description>
   </item>
   <item>
+   <title>Ein Wettbewerb unter 15 Laboren bringt eine KI hervor, die Mäuse-Verhalten über Labor-Grenzen hinweg erkennt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-hidra-maeuse-labore-vergleichbar</link>
+   <guid isPermaLink="false">2026-12-14-hidra-maeuse-labore-vergleichbar</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Jedes Labor, das Mäuse beobachtet, hat bisher seine eigenen Programme und seine eigene Art, Verhalten zu benennen. Dadurch lassen sich Ergebnisse schwer vergleichen. Ein US-Forschungsteam hat deshalb gemeinsam mit 15 Laboren eine große Sammlung von Videos aufgebaut, in der Menschen 33 Verhaltensweisen per Hand markiert haben, darunter soziale und solitäre. Auf dieser Grundlage wurde ein offener Wettbewerb veranstaltet, bei dem Teilnehmende ihre besten Programme einreichten. Aus den Siegerlösungen entstand eine KI, die das Verhalten von Mäusen anhand ihrer Körperhaltung erkennt. Sie funktionierte auch in Laboren, die beim Lernen nicht dabei waren, und erkannte in neuen Versuchen Unterschiede zwischen Mäusestämmen und zwischen inneren Zuständen der Tiere. Sammlung und Programm sind für alle frei verfügbar.
+
+Warum das wichtig ist: Damit bekommen Labore weltweit ein gemeinsames Maß für Mäuseverhalten. Das hilft, Befunde zu den Folgen von Stress, Erkrankungen oder Medikamenten besser zu vergleichen und zu überprüfen, ob ein Ergebnis auch anderswo wiederholt werden kann.
+
+Vorbehalt: Es ist ein Vorabdruck ohne Begutachtung durch andere Fachleute. Laut einem Bericht der Fachzeitschrift The Transmitter erfasst das Programm vor allem Bewegungen des ganzen Körpers, aber feine Bewegungen wie das Greifen mit den Pfoten erkennt es nicht.
+
+Quelle: bioRxiv (Vorabdruck) – https://doi.org/10.64898/2026.10.18.758876</description>
+  </item>
+  <item>
    <title>Haut-KI scheitert an unbekannten Krankheiten stärker als an dunkler Haut: Trefferquote fällt von 0,62 auf 0,21</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-hautkrebs-ki-fremde-krankheiten</link>
    <guid isPermaLink="false">2026-12-14-hautkrebs-ki-fremde-krankheiten</guid>
@@ -172,6 +228,34 @@ Warum das wichtig ist: Wie stark der Meeresspiegel steigt, hängt auch davon ab,
 Vorbehalt: Wo es keine Radardaten gibt, kann die KI Merkmale verpassen, zum Beispiel übersah sie in einem Fall ein durchgehendes Tal. Feine Strukturen unter etwa 500 Metern löst sie nicht auf, und in schnell fließenden Gebieten fallen die Täler zu flach aus. Die Ergebnisse schwanken auch je nach Zufallsstart, deshalb wurde der Mittelwert aus fünf Läufen genommen.
 
 Quelle: The Cryosphere – https://tc.copernicus.org/articles/20/3533/2026/</description>
+  </item>
+  <item>
+   <title>KI soll die Felsen- und Säuleninschriften des Kaisers Ashoka lesen und ins Englische übersetzen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-brahmi-inschriften-ashoka-ocr</link>
+   <guid isPermaLink="false">2026-12-14-brahmi-inschriften-ashoka-ocr</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Vor mehr als 2.000 Jahren ließ der indische Kaiser Ashoka Erlasse in Felsen und Säulen meißeln, geschrieben in der Brahmi-Schrift. Heute sind viele dieser Steine verwittert, und es gibt kaum digitale Hilfsmittel, um die Schrift zu lesen. Ein Forschungsteam hat deshalb eine ganze Kette gebaut: Das Foto wird zuerst aufgebessert, dann liest die KI die Zeichen, überträgt sie in lateinische Buchstaben und übersetzt den Text am Ende ins Englische. Dafür wurde ein offener Übungsdatensatz mit über 200.000 Bildern einzelner Zeichen aus rund 600 Zeichenformen aufgebaut, dazu über 2.000 Satzpaare aus der alten Sprache Prakrit und Englisch. Die Autoren nennen das den bisher größten frei nutzbaren Datensatz für diese Schrift.
+
+Warum das wichtig ist: Solche offenen Sammlungen sind die Grundlage dafür, dass auch andere Forschende ihre Programme für seltene alte Schriften testen und verbessern können.
+
+Vorbehalt: Das ist ein Vorabdruck ohne unabhängige Begutachtung, und dass der Datensatz der größte seiner Art ist, behaupten die Autoren selbst. Eine verlässliche Übersetzung echter, stark verwitterter Steine ist damit noch nicht gezeigt.
+
+Quelle: arXiv – https://arxiv.org/abs/2610.09439</description>
+  </item>
+  <item>
+   <title>Rund 7.600 armenische Inschriften werden mit KI aus gedruckten Büchern in eine durchsuchbare Sammlung verwandelt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-armenische-inschriften-korpus</link>
+   <guid isPermaLink="false">2026-12-14-armenische-inschriften-korpus</guid>
+   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Armenische Inschriften, etwa auf Kirchenwänden und Steinkreuzen, wurden zwischen 1960 und 2017 in zehn dicken Bänden gesammelt und gedruckt. Durchsuchen kann man diese Bücher am Computer bisher nicht. Ein Forschungsteam aus Frankreich hat deshalb ein Verfahren gebaut, das die Seiten Stück für Stück verarbeitet: Zuerst erkennt es, wo auf der Seite welche Angaben stehen, dann liest es die Schrift automatisch ab, und ein KI-Modell, das Bilder und Text zugleich versteht, ordnet daraus einen ersten Eintrag pro Inschrift. Danach prüfen Fachleute jeden Eintrag auf einer Korrektur-Plattform. Die ersten Korrekturen zeigen, dass die Buchstaben meist richtig gelesen werden. Die meisten Fehler stecken in den Zeichen, mit denen Herausgeber Lücken oder Ergänzungen markieren.
+
+Warum das wichtig ist: Wenn alte Quellen erst einmal durchsuchbar sind, können Forschende in Minuten Muster finden, für die man früher Jahre in Bibliotheken brauchte. Das gilt auch für Sprachen, für die es kaum digitale Texte gibt.
+
+Vorbehalt: Die Einträge sind bisher maschinelle Erstlesungen und noch nicht alle von Fachleuten geprüft. Genaue Fehlerquoten nennt die Zusammenfassung nicht, der Vorabdruck ist noch nicht begutachtet.
+
+Quelle: arXiv – https://arxiv.org/abs/2611.30603</description>
   </item>
   <item>
    <title>KI findet alte Ackerterrassen im Urwald von Kolumbien, aber an einem neuen Ort wird sie deutlich schlechter</title>
@@ -760,90 +844,6 @@ Warum das wichtig ist: Meeresböden sind riesig, und Wracks sind Zeugnisse der G
 Vorbehalt: Die Werte sind noch niedrig. Stark reflektierende Felsen werden manchmal für Wracks gehalten, und mit Sand bedeckte oder zerfallene Wracks werden übersehen. Das Programm ist nicht veröffentlicht, andere können es also nicht testen. Die Studie erschien vor etwas mehr als sechs Monaten.
 
 Quelle: Sensors (MDPI) – https://doi.org/10.3390/s26113483</description>
-  </item>
-  <item>
-   <title>KI verfolgt rund 100 Tierarten in Videos und zeichnet jedes Tier Bild für Bild nach</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-sa-fari-100-arten-video</link>
-   <guid isPermaLink="false">2026-12-07-sa-fari-100-arten-video</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Wer wilde Tiere schützen will, muss wissen, wo sie sind und wie viele es gibt. Dafür werden riesige Mengen Videos aufgenommen, die kaum jemand ansehen kann. Ein Team der Universität Bristol hat gemeinsam mit einer Naturschutz-Organisation ein System gebaut, das Tiere im Video erkennt, benennt und von Bild zu Bild verfolgt. Dabei umrandet es jedes Tier genau, wie mit einem Stift. Als Lernmaterial dient eine frei herunterladbare Sammlung von mehr als 11.000 Wildtier-Videos mit rund 100 Arten. Die Arbeit wurde auf einer großen Fachtagung für Computersehen vorgestellt.
-
-Warum das wichtig ist: Solche Werkzeuge könnten künftig helfen, Tierbestände aus Kamera- und Drohnenvideos schneller auszuzählen. Weil die Daten frei verfügbar sind, können auch andere Gruppen darauf aufbauen.
-
-Vorbehalt: In der Pressemitteilung stehen keine Trefferquoten, wie zuverlässig das System ist, bleibt also offen. Es handelt sich um einen Fachtagungsbeitrag und um eine Grundlage für weitere Forschung, nicht um ein fertiges Naturschutz-Werkzeug.
-
-Quelle: University of Bristol – https://www.bristol.ac.uk/news/2026/june/how-bristol-researchers-are-using-visual-ai-to-improve-wildlife-conservation.html</description>
-  </item>
-  <item>
-   <title>KI macht grobe Klimarechnungen scharf genug, um Hitzewellen in Paris zu zeigen, die es noch nie gab</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-paris-hitzewellen-downscaling</link>
-   <guid isPermaLink="false">2026-12-07-paris-hitzewellen-downscaling</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Klimamodelle rechnen oft mit sehr groben Karten, auf denen eine ganze Großstadt nur ein Kästchen ist. Feinere Rechnungen würden die Computer für Jahrzehnte beschäftigen. Besonders schwer ist das bei Hitzewellen, wie es sie noch nie gab: Solche Fälle sind selten, man müsste also sehr viele Simulationen laufen lassen, um sie zu erwischen. Ein Forschungsteam hat deshalb eine KI trainiert, die aus groben Rechnungen feine Wetterbilder erzeugt. Zuerst zeigten sie, dass die von der KI erzeugten Hitzewellen über Paris physikalisch plausibel aussehen. Dann nutzten sie die KI, um besonders extreme Fälle aus groben Klimarechnungen nachträglich zu verfeinern. So lassen sich auch seltene Extremereignisse mit Stadtdetails betrachten.
-
-Warum das wichtig ist: Wie heiß es in einer Stadt im schlimmsten Fall werden kann, ist wichtig für Krankenhäuser, Stromnetze und Stadtplanung. Solche Verfahren könnten künftig helfen, sich auf Hitze vorzubereiten, die es bisher nicht gab.
-
-Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Gezeigt wurde es nur für Hitzewellen über Paris. Ob die KI wirklich Hitze erzeugt, die kein Modell je gesehen hat, lässt sich schwer überprüfen, und im Kurztext der Studie stehen keine Genauigkeitszahlen.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.15284</description>
-  </item>
-  <item>
-   <title>KI füllt beschädigte Schriftzeichen auf 3.000 Jahre alten Orakelknochen auf, getestet an wenigen Bildern</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-orakelknochen-bruchstuecke-ergaenzen</link>
-   <guid isPermaLink="false">2026-12-07-orakelknochen-bruchstuecke-ergaenzen</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Die ältesten chinesischen Schriftzeichen wurden vor rund 3.000 Jahren in Knochen und Schildkrötenpanzer geritzt. Viele davon sind heute angebrochen oder verwittert, sodass man sie schlecht lesen kann. Forschende aus China haben ein Computerprogramm gebaut, das solche Lücken in den Zeichen auffüllen soll. Es lernt dabei im Wechselspiel zweier Teile: Der eine malt fehlende Striche nach, der andere prüft, ob das Ergebnis echt aussieht. Außerdem schaut es sich ähnliche, unbeschädigte Zeichen als Vorbild an. Getestet wurde mit nur 100 Fotos, aus denen durch Drehen und Verändern 2.000 Bilder gemacht wurden. Das Programm traf nach Angaben des Teams bei rund 98 von 100 Zeichen die richtige Ergänzung und erkannte danach etwa 90 bis 95 Prozent der Zeichen richtig, je besser das Foto war.
-
-Warum das wichtig ist: Wenn Computer helfen, zerbrochene Schriftzeichen lesbar zu machen, können Fachleute mehr alte Knochen schneller auswerten. So könnte mehr über das Leben im alten China ans Licht kommen.
-
-Vorbehalt: Die Grundlage waren nur 100 Fotos aus derselben Sammlung. Wie gut das Programm bei fremden Knochen oder anderem Schaden arbeitet, wurde nicht geprüft. Ob die Ergänzungen wirklich dem Original entsprechen, kann niemand sicher sagen.
-
-Quelle: Discover Artificial Intelligence – https://doi.org/10.1007/s44163-026-02773-0</description>
-  </item>
-  <item>
-   <title>KI findet Nierenkrebs auf CT-Bildern ohne Kontrastmittel, übersieht aber kleine Auffälligkeiten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-nierenkrebs-ct-screening-radar</link>
-   <guid isPermaLink="false">2026-12-07-nierenkrebs-ct-screening-radar</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Nierenkrebs bleibt oft lange unbemerkt, weil er kaum Beschwerden macht. Als Vorsorge für Risikogruppen kommt eine Computertomografie in Frage, also ein Röntgenbild in Schichten. Viel aussagekräftiger ist sie, wenn den Patienten vorher ein Kontrastmittel gespritzt wird, das die Gefäße hervorhebt. Das belastet aber die Nieren und kostet Zeit und Geld. Forschende aus Cambridge haben deshalb eine KI trainiert, die Nierenkrebs auch auf Aufnahmen ohne Kontrastmittel erkennt. Zum Lernen dienten ihr 1.300 Paare von Aufnahmen mit und ohne Kontrastmittel vom selben Menschen. Getestet wurde sie an fast 4.000 Teilnehmenden einer britischen Vorsorgestudie. Alle 13 bestätigten Nierenkrebs-Fälle markierte die KI. Dazu fand sie eine 2,3 Zentimeter große Raumforderung, die in der Studie zunächst übersehen worden war.
-
-Warum das wichtig ist: Wenn solche Programme einmal zuverlässig arbeiten, könnte man bei Menschen mit höherem Risiko mit einer einfachen Aufnahme beginnen und nur bei Verdacht weitere Untersuchungen machen. Das würde Strahlung, Wartezeit und Kosten sparen. Nach Simulationen der Forschenden etwa 29 Prozent weniger Strahlung und 44 Prozent weniger Kosten.
-
-Vorbehalt: Nur 13 Krebsfälle sind eine kleine Zahl. Von den acht Auffälligkeiten, die weiter abgeklärt werden mussten, fand die KI nur vier; die übersehenen waren alle höchstens 18 Millimeter groß. Die Einsparungen stammen aus Computersimulationen, nicht aus einer echten Anwendung. Vor dem Alltagseinsatz sind weitere Prüfungen nötig.
-
-Quelle: EurekAlert (Pressemitteilung Universität Cambridge) – https://www.eurekalert.org/news-releases/1153831</description>
-  </item>
-  <item>
-   <title>Neun Stunden Schlaf oder mehr: Wer über 50 so lange schläft, arbeitet im Schnitt kürzer</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-mythos-viel-schlaf-arbeitsleben</link>
-   <guid isPermaLink="false">2026-12-07-mythos-viel-schlaf-arbeitsleben</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Dass zu wenig Schlaf krank macht, ist bekannt. Aber ist sehr viel Schlaf automatisch gut? Forschende aus Finnland haben die Daten von rund 76.000 Menschen ausgewertet, die über viele Jahre befragt worden waren, und die Schlafdauer mit den späteren Arbeitsjahren verglichen. Sie haben die Menschen nur beobachtet und nichts verändert. Wer ab 50 regelmäßig neun Stunden oder länger schlief, kam bis zum Alter von 68 auf etwa neun Monate weniger Arbeitszeit als Menschen mit 7 bis 8,5 Stunden Schlaf, in der kleineren der beiden Gruppen sogar auf gut zweieinhalb Jahre weniger. Auch stark gestörter Schlaf hing mit rund acht Monaten kürzerer Berufstätigkeit zusammen.
-
-Warum das wichtig ist: Viel Schlaf ist kein Gütesiegel. Wer dauerhaft neun Stunden und mehr braucht oder schlecht schläft, sollte das als mögliches Zeichen für eine Erkrankung oder Belastung ernst nehmen und ärztlich ansehen lassen, statt sich mit ‚Ich schlafe halt viel‘ zu beruhigen.
-
-Vorbehalt: Das ist nur ein Zusammenhang. Es ist gut möglich, dass Krankheiten oder seelische Belastung gleichzeitig zu langem Schlaf und zu früherem Berufsende führen, nicht der Schlaf selbst. Solche Faktoren wurden nicht vollständig erfasst, auch nicht Schichtarbeit. Die Schlafdauer beruhte auf Selbstauskunft.
-
-Quelle: Occupational and Environmental Medicine (BMJ Group) – https://doi.org/10.1136/oemed-2025-110766</description>
-  </item>
-  <item>
-   <title>Glucosamin-Tabletten fürs Gelenk: Bei Gedächtnisschwäche möglicher Hinweis auf schnelleren Abbau, aber nicht bewiesen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-mythos-glucosamin-demenz</link>
-   <guid isPermaLink="false">2026-12-07-mythos-glucosamin-demenz</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Glucosamin schlucken viele Menschen zur Gelenkpflege, ohne sich Gedanken über das Gehirn zu machen. Forschende aus den USA wollten wissen, ob es dort etwas bewirkt. Sie werteten Krankenakten von knapp 4.650 Menschen aus, die entweder an Demenz erkrankt waren oder eine leichte Gedächtnisschwäche hatten, und fanden bei etwa jedem Zwölften Hinweise auf Glucosamin-Einnahme. Von den Menschen mit leichter Gedächtnisschwäche entwickelten Glucosamin-Nutzer mit rund 25 Prozent höherer Wahrscheinlichkeit eine Demenz. Zusätzlich zeigten Mäuse unter Glucosamin schlechtere soziale Erinnerung, und im Gehirn von Alzheimer-Patienten fanden sich mehr Zuckeranhängsel an Eiweißen.
-
-Warum das wichtig ist: Kein Grund zur Panik, aber auch kein Beleg für ‚völlig harmlos‘. Wer schon Gedächtnisprobleme hat und Glucosamin nimmt, kann das beim nächsten Arztbesuch ansprechen. Absetzen sollte man es nicht auf eigene Faust; die Forschenden raten nicht dazu.
-
-Vorbehalt: Das ist ein Zusammenhang aus Krankenakten, kein Beweis. Menschen, die Glucosamin nehmen, unterscheiden sich vielleicht in anderen Dingen, etwa Gelenkschmerzen oder Bewegungsmangel. Die Einnahme wurde nur in den Akten vermerkt, nicht gemessen. Die Ergebnisse sind vorläufig, und eine kontrollierte Studie am Menschen steht aus. Frühere Untersuchungen kamen zu unterschiedlichen Ergebnissen.
-
-Quelle: Nature Metabolism – https://doi.org/10.1038/s42255-026-01538-4</description>
   </item>
  </channel>
 </rss>

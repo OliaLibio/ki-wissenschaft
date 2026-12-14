@@ -1,0 +1,39 @@
+{
+ "published": "2026-11-23",
+ "countries": [
+  "FR"
+ ],
+ "institution": "Französische Forschungseinrichtungen (u. a. Inalco, Paris), Vorabdruck auf arXiv",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv",
+  "url": "https://arxiv.org/abs/2611.30603"
+ },
+ "de": {
+  "title": "Rund 7.600 armenische Inschriften werden mit KI aus gedruckten Büchern in eine durchsuchbare Sammlung verwandelt",
+  "summary": "Armenische Inschriften, etwa auf Kirchenwänden und Steinkreuzen, wurden zwischen 1960 und 2017 in zehn dicken Bänden gesammelt und gedruckt. Durchsuchen kann man diese Bücher am Computer bisher nicht. Ein Forschungsteam aus Frankreich hat deshalb ein Verfahren gebaut, das die Seiten Stück für Stück verarbeitet: Zuerst erkennt es, wo auf der Seite welche Angaben stehen, dann liest es die Schrift automatisch ab, und ein KI-Modell, das Bilder und Text zugleich versteht, ordnet daraus einen ersten Eintrag pro Inschrift. Danach prüfen Fachleute jeden Eintrag auf einer Korrektur-Plattform. Die ersten Korrekturen zeigen, dass die Buchstaben meist richtig gelesen werden. Die meisten Fehler stecken in den Zeichen, mit denen Herausgeber Lücken oder Ergänzungen markieren.",
+  "why": "Wenn alte Quellen erst einmal durchsuchbar sind, können Forschende in Minuten Muster finden, für die man früher Jahre in Bibliotheken brauchte. Das gilt auch für Sprachen, für die es kaum digitale Texte gibt.",
+  "caveat": "Die Einträge sind bisher maschinelle Erstlesungen und noch nicht alle von Fachleuten geprüft. Genaue Fehlerquoten nennt die Zusammenfassung nicht, der Vorabdruck ist noch nicht begutachtet."
+ },
+ "en": {
+  "title": "AI turns about 7,600 Armenian inscriptions from printed books into a searchable collection",
+  "summary": "Armenian inscriptions, for example on church walls and carved stone crosses, were collected and printed in ten thick volumes between 1960 and 2017. You cannot search these books on a computer. A research team in France has built a process that works through the pages step by step: first it finds where each kind of information sits on the page, then it reads the script automatically, and an AI model that understands images and text together puts together a first entry for each inscription. Specialists then check every entry on a proofreading platform. The first corrections show that the letters are mostly read correctly. Most mistakes sit in the signs editors use to mark gaps or additions.",
+  "why": "Once old sources can be searched, researchers can find patterns in minutes that used to take years in libraries. That also holds for languages with few digital texts.",
+  "caveat": "The entries are so far machine first readings and not all checked by specialists. The abstract gives no exact error rates, and the preprint has not yet been peer-reviewed."
+ },
+ "ru": {
+  "title": "ИИ превращает около 7600 армянских надписей из печатных книг в сборник с поиском",
+  "summary": "Армянские надписи, например на стенах церквей и на каменных крестах, с 1960 по 2017 год собирали и печатали в десяти толстых томах. Искать по этим книгам на компьютере нельзя. Исследовательская группа из Франции построила процесс, который обрабатывает страницы шаг за шагом: сначала находит, где на странице что написано, затем автоматически читает письмо, а модель ИИ, понимающая картинки и текст вместе, составляет первую запись для каждой надписи. После этого специалисты проверяют каждую запись на платформе для правок. Первые правки показывают, что буквы в основном читаются верно. Больше всего ошибок в знаках, которыми издатели отмечают пропуски и дополнения.",
+  "why": "Когда старые источники становятся доступными для поиска, исследователи за минуты находят закономерности, на которые раньше уходили годы в библиотеках. Это касается и языков, у которых мало цифровых текстов.",
+  "caveat": "Записи пока являются машинным первым прочтением, и не все проверены специалистами. Точные доли ошибок в аннотации не названы, препринт ещё не прошёл рецензирование."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Vatican_Museum_khachkar_plaque.jpg/960px-Vatican_Museum_khachkar_plaque.jpg",
+  "kind": "photo",
+  "credit": "Foto: Yerevantsi, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Vatican_Museum_khachkar_plaque.jpg"
+ },
+ "id": "2026-12-14-armenische-inschriften-korpus",
+ "date": "2026-12-14",
+ "category": "archaeologie"
+}

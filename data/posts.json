@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T05:10:22Z",
- "count": 232,
+ "generated": "2026-12-14T05:12:24Z",
+ "count": 238,
  "posts": [
   {
    "published": "2026-07-13",
@@ -298,6 +298,51 @@
    "category": "mythen"
   },
   {
+   "published": "2026-09-14",
+   "countries": [
+    "INT"
+   ],
+   "institution": "MIT und weitere Institute",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2609.15780"
+   },
+   "more": [
+    {
+     "name": "MoveBench, Daten und Code",
+     "url": "https://data.csail.mit.edu/movebench"
+    }
+   ],
+   "de": {
+    "title": "Wohin zieht ein Wildtier als Nächstes? Ein Testfeld zeigt: Komplizierte KI ist nicht automatisch besser",
+    "summary": "Wo sich ein Tier als Nächstes aufhält, ist für den Naturschutz wichtig, etwa um Wanderwege freizuhalten. Bisher wurden solche Vorhersagen aber in jeder Studie anders getestet, sodass man Verfahren kaum vergleichen konnte. Ein internationales Forschungsteam hat deshalb ein gemeinsames Testfeld namens MoveBench aufgebaut. Es enthält 2,6 Millionen GPS-Standorte von 800 einzelnen Tieren aus 110 Arten in 127 Ländern, dazu Karten mit 160 Umweltmerkmalen wie Bewuchs oder Gelände. Das Team prüfte vier Verfahrensfamilien, von einfachen Faustregeln bis zu tiefen neuronalen Netzen, also KI, die in vielen Schichten aus Beispielen lernt. Weil Tierbewegungen vom Zufall geprägt sind, bewerteten sie nicht nur den einen besten Tipp, sondern die ganze Spannbreite möglicher Wege. Drei Befunde: Die Verfahren sagen Zukünftiges für bekannte Tiere besser voraus als das Verhalten ganz neuer Tiere, tiefe KI schlägt einfache Verfahren nicht durchgehend, und die Auswahl der Umweltmerkmale macht einen deutlichen Unterschied.",
+    "why": "Wenn man Tierwanderungen künftig besser vorhersagen will, braucht es erst einmal faire Vergleiche. Das Testfeld ist offen verfügbar, sodass andere Gruppen ihre Verfahren daran messen können. Für Laien lehrt es auch: Mehr KI heißt nicht automatisch bessere Vorhersage.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht abschließend geprüft haben. Das Testfeld misst nur, wie gut Verfahren auf diesen GPS-Daten abschneiden, und noch ist keine Methode gut genug, um zuverlässig vorherzusagen, wohin ein bisher unbekanntes Tier ziehen wird."
+   },
+   "en": {
+    "title": "Where will a wild animal go next? A new test bed shows that complicated AI is not automatically better",
+    "summary": "Knowing where an animal will be next matters for conservation, for example to keep migration routes free. So far, however, every study has tested such predictions in its own way, so methods were hard to compare. An international research team has therefore built a shared test bed called MoveBench. It holds 2.6 million GPS locations from 800 individual animals of 110 species in 127 countries, plus maps with 160 environmental features such as vegetation or terrain. The team tested four families of methods, from simple rules of thumb to deep neural networks, meaning AI that learns from examples through many layers. Because animal movement involves a lot of chance, they judged not just one best guess but the whole range of possible paths. They found three things: methods predict the future of known animals better than the behaviour of completely new animals, deep AI does not consistently beat simple methods, and the choice of environmental features makes a clear difference.",
+    "why": "To predict animal movements better in future, fair comparisons come first. The test bed is openly available, so other groups can measure their methods against it. It also shows laypeople that more AI does not automatically mean better predictions.",
+    "caveat": "This is a preprint that other experts have not finally reviewed. The test bed only measures how methods do on these GPS data, and no method is yet good enough to reliably predict where a previously unknown animal will go."
+   },
+   "ru": {
+    "title": "Куда дикое животное пойдёт дальше? Новый полигон показал: сложный ИИ не всегда лучше",
+    "summary": "Знать, где окажется животное, важно для охраны природы, например чтобы не перекрывать пути миграции. Но до сих пор каждая работа проверяла такие прогнозы по-своему, и методы было трудно сравнивать. Международная команда создала общий полигон MoveBench. В нём 2,6 миллиона GPS-координат 800 отдельных животных 110 видов из 127 стран, а также карты со 160 признаками среды, такими как растительность и рельеф. Команда проверила четыре семейства методов, от простых правил до глубоких нейросетей, то есть ИИ, который учится на примерах через много слоёв. Поскольку в движении животных много случайности, оценивали не один лучший прогноз, а весь диапазон возможных путей. Выводов три: методы лучше предсказывают будущее знакомых животных, чем поведение совершенно новых, глубокий ИИ не всегда обгоняет простые методы, а выбор признаков среды заметно влияет на результат.",
+    "why": "Чтобы в будущем лучше предсказывать передвижения животных, сначала нужны честные сравнения. Полигон открыт, и другие группы могут проверять на нём свои методы. Он же напоминает: больше ИИ не значит лучший прогноз.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили окончательно. Полигон измеряет только качество методов на этих GPS-данных, и пока ни один метод не достаточно хорош, чтобы надёжно предсказать, куда пойдёт совсем незнакомое животное."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2609.15780v3/figs/MoveBench-0505.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2609.15780"
+   },
+   "id": "2026-12-14-movebench-wildtier-bewegung-vorhersage",
+   "date": "2026-12-14",
+   "category": "tiere"
+  },
+  {
    "published": "2026-06-23",
    "countries": [
     "INT"
@@ -335,6 +380,51 @@
    "id": "2026-12-14-ml-ocean-ecmwf",
    "date": "2026-12-14",
    "category": "klima"
+  },
+  {
+   "published": "2026-11-08",
+   "countries": [
+    "US"
+   ],
+   "institution": "Georgia Institute of Technology",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck), NeurIPS 2026",
+    "url": "https://arxiv.org/abs/2611.11644"
+   },
+   "more": [
+    {
+     "name": "Georgia Tech, Pressemitteilung",
+     "url": "https://cc.gatech.edu/news/new-model-teaches-ai-understand-animal-social-behavior"
+    }
+   ],
+   "de": {
+    "title": "Eine KI lernt, wie sich Mäuse in Gruppen verhalten – ganz ohne Beschriftung durch Menschen",
+    "summary": "Wer wissen will, wie Mäuse miteinander umgehen, etwa ob sie sich streiten, umwerben oder gegenseitig putzen, muss bisher stundenlang Videos anschauen und jede Szene von Hand beschriften. Forschende aus den USA haben dafür eine KI entwickelt, die das Verhalten aus den Körperpunkten der Tiere lernt, also aus Linien, die Kopf, Pfoten und Schwanz im Video nachzeichnen. Sie kommt ohne vorgegebene Verhaltensnamen aus und schaut sich gezielt an, wie ein Tier auf die anderen reagiert. Dieselbe KI funktioniert für ein bis vier Mäuse im Käfig, man muss sie nicht für jede Gruppengröße neu anlernen. In sechs Datensätzen schnitt sie so gut ab wie frühere Verfahren oder besser, und in einem Test erreichte sie mit nur einem Prozent der von Hand beschrifteten Beispiele die Leistung eines etablierten Modells, das alle Beschriftungen bekam. Dabei ist sie rund siebenmal kleiner als das größte Vergleichsmodell.",
+    "why": "Mäuse sind das wichtigste Versuchstier der Hirn- und Medikamentenforschung, und ihr Sozialverhalten verrät viel über Stress, Krankheiten oder die Wirkung eines Mittels. Wenn weniger Handarbeit nötig ist, werden Auswertungen schneller, billiger und für verschiedene Labore besser vergleichbar. Das kann auch helfen, die Tiere genauer zu beobachten, statt mehr Versuche zu machen.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und er zeigt Ergebnisse an Daten aus Laboren. Ob die KI auch bei anderen Tierarten, in der freien Natur oder mit ganz anderen Kameraaufbauten ebenso gut funktioniert, ist offen."
+   },
+   "en": {
+    "title": "An AI learns how mice behave in groups, without humans labelling the footage",
+    "summary": "To find out how mice treat each other, for example whether they fight, court or groom one another, researchers have had to watch hours of video and label every scene by hand. A team in the US built an AI that learns behaviour from the animals' body points, meaning lines that trace the head, paws and tail in a video. It does not need behaviour names given in advance, and it looks specifically at how one animal reacts to the others. The same AI works for one to four mice in a cage, so it does not have to be retrained for each group size. On six datasets it did as well as earlier methods or better, and in one test it matched an established model that had all its labels while using only one percent of the hand-labelled examples. It is also about seven times smaller than the largest model it was compared with.",
+    "why": "Mice are the most important lab animal in brain and drug research, and their social behaviour reveals a lot about stress, disease or the effect of a treatment. With less manual work, analyses become faster, cheaper and easier to compare between labs. It can also help to observe the animals more precisely rather than run more experiments.",
+    "caveat": "This is a preprint that other experts have not yet reviewed, and the results come from lab data. Whether the AI works equally well for other species, in the wild, or with very different camera setups is an open question."
+   },
+   "ru": {
+    "title": "ИИ учится понимать, как мыши ведут себя в группе, без ручной разметки видео",
+    "summary": "Чтобы узнать, как мыши общаются друг с другом, например дерутся ли они, ухаживают или чистят друг друга, исследователям приходилось часами смотреть видео и вручную подписывать каждую сцену. Команда из США создала ИИ, который учится поведению по точкам на теле животных, то есть по линиям, повторяющим голову, лапы и хвост на видео. Ему не нужны заранее заданные названия поведения, и он смотрит именно на то, как одно животное реагирует на остальных. Один и тот же ИИ работает для одной-четырёх мышей в клетке, его не нужно переобучать под каждый размер группы. На шести наборах данных он справился не хуже прежних методов или лучше, а в одном тесте с одним процентом вручную размеченных примеров достиг уровня проверенной модели, которой дали все метки. При этом он примерно в семь раз меньше самой крупной модели для сравнения.",
+    "why": "Мыши — главное лабораторное животное в исследованиях мозга и лекарств, а их социальное поведение многое говорит о стрессе, болезнях и действии препарата. Чем меньше ручной работы, тем быстрее и дешевле анализ и тем легче сравнивать результаты разных лабораторий. Это может помочь точнее наблюдать за животными, а не ставить больше опытов.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили, а результаты получены на лабораторных данных. Будет ли ИИ так же хорошо работать с другими видами, в дикой природе или при совсем другой съёмке, пока неясно."
+   },
+   "image": {
+    "src": "https://www.cc.gatech.edu/sites/default/files/styles/main_850x478_/public/images/news/2026-12/MICE2.jpeg",
+    "kind": "press",
+    "credit": "Bild: Georgia Tech, College of Computing",
+    "link": "https://cc.gatech.edu/news/new-model-teaches-ai-understand-animal-social-behavior"
+   },
+   "id": "2026-12-14-maeuse-sozialverhalten-mice-modell",
+   "date": "2026-12-14",
+   "category": "tiere"
   },
   {
    "published": "2026-10-26",
@@ -375,6 +465,45 @@
    "id": "2026-12-14-krebsrisiko-routinedaten-esmo",
    "date": "2026-12-14",
    "category": "gesundheit"
+  },
+  {
+   "published": "2026-06-14",
+   "countries": [
+    "IT"
+   ],
+   "institution": "Vorabdruck auf arXiv (Autorenteam laut Quelle ohne Institutsangabe)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2606.15987"
+   },
+   "de": {
+    "title": "Warum KI alte koptische Handschriften noch schlecht liest, zeigt ein neuer Übungsdatensatz",
+    "summary": "Programme, die Handschrift erkennen, funktionieren bei moderner Schrift schon ziemlich gut. Bei sehr alten Handschriften sieht das anders aus. Ein Forschungsteam hat deshalb Zeile für Zeile Bilder von Handschriften auf Sahidisch-Koptisch zusammengestellt, einer alten Sprache aus Ägypten, mit dem passenden Text dazu. Die Bilder stammen aus mehreren Bibliotheken und sind unterschiedlich gut: Tinte ist verblasst, auf der Rückseite scheint die Schrift durch, das Material ist zerfallen. Das Team ließ mehrere aktuelle Erkennungsprogramme auf den Daten antreten. Das Ergebnis: Die Programme sind bei solchen seltenen, historischen Schriften deutlich schlechter als bei moderner Handschrift.",
+    "why": "Der Datensatz ist eine Art Prüfstand. An ihm lässt sich messen, ob neue Programme für alte Handschriften wirklich besser werden.",
+    "caveat": "Die Zusammenfassung nennt keine Zahlen zur Fehlerrate, und der Vorabdruck ist nicht von unabhängigen Fachleuten begutachtet. Es ist ein Werkzeug für die Forschung, noch keine Lösung."
+   },
+   "en": {
+    "title": "A new training dataset shows why AI still reads ancient Coptic manuscripts poorly",
+    "summary": "Programs that recognise handwriting already work quite well on modern script. With very old manuscripts it looks different. A research team therefore put together line-by-line images of manuscripts in Sahidic Coptic, an ancient language of Egypt, together with the matching text. The images come from several libraries and vary in quality: ink has faded, writing shows through from the back, the material has decayed. The team let several current recognition programs compete on the data. The result: on such rare, historical scripts the programs are clearly worse than on modern handwriting.",
+    "why": "The dataset works like a test bench. It lets researchers measure whether new programs for old manuscripts really get better.",
+    "caveat": "The abstract gives no figures for error rates, and the preprint has not been reviewed by independent experts. It is a tool for research, not yet a solution."
+   },
+   "ru": {
+    "title": "Новый обучающий набор показывает, почему ИИ пока плохо читает древние коптские рукописи",
+    "summary": "Программы, распознающие рукописный текст, уже неплохо работают с современным почерком. С очень старыми рукописями дело обстоит иначе. Исследовательская группа собрала изображения строк рукописей на саидском диалекте коптского языка, древнего языка Египта, вместе с соответствующим текстом. Изображения взяты из нескольких библиотек и разного качества: чернила выцвели, письмо просвечивает с обратной стороны, материал разрушается. Команда прогнала на этих данных несколько современных программ распознавания. Результат: на таких редких исторических письменностях программы заметно хуже, чем на современном почерке.",
+    "why": "Набор служит испытательным стендом: по нему можно измерить, действительно ли новые программы для старых рукописей становятся лучше.",
+    "caveat": "В аннотации нет цифр об ошибках, а препринт не рецензирован независимыми специалистами. Это инструмент для исследований, а не готовое решение."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2606.15987v1/images/coptic_samples/c_14_016.png",
+    "kind": "figure",
+    "credit": "Beispielzeile aus dem Datensatz, Vorabdruck auf arXiv",
+    "link": "https://arxiv.org/abs/2606.15987"
+   },
+   "id": "2026-12-14-koptische-handschriften-datensatz",
+   "date": "2026-12-14",
+   "category": "archaeologie"
   },
   {
    "published": "2026-07-01",
@@ -455,6 +584,51 @@
    "date": "2026-12-14",
    "category": "grenzen",
    "more": []
+  },
+  {
+   "published": "2026-10-20",
+   "countries": [
+    "US"
+   ],
+   "institution": "Scripps Research (mit Salk Institute und University of Washington)",
+   "maturity": "preprint",
+   "source": {
+    "name": "bioRxiv (Vorabdruck)",
+    "url": "https://doi.org/10.64898/2026.10.18.758876"
+   },
+   "more": [
+    {
+     "name": "The Transmitter",
+     "url": "https://www.thetransmitter.org/spectrum/machine-learning-tool-decodes-social-behaviors-in-mice/"
+    }
+   ],
+   "de": {
+    "title": "Ein Wettbewerb unter 15 Laboren bringt eine KI hervor, die Mäuse-Verhalten über Labor-Grenzen hinweg erkennt",
+    "summary": "Jedes Labor, das Mäuse beobachtet, hat bisher seine eigenen Programme und seine eigene Art, Verhalten zu benennen. Dadurch lassen sich Ergebnisse schwer vergleichen. Ein US-Forschungsteam hat deshalb gemeinsam mit 15 Laboren eine große Sammlung von Videos aufgebaut, in der Menschen 33 Verhaltensweisen per Hand markiert haben, darunter soziale und solitäre. Auf dieser Grundlage wurde ein offener Wettbewerb veranstaltet, bei dem Teilnehmende ihre besten Programme einreichten. Aus den Siegerlösungen entstand eine KI, die das Verhalten von Mäusen anhand ihrer Körperhaltung erkennt. Sie funktionierte auch in Laboren, die beim Lernen nicht dabei waren, und erkannte in neuen Versuchen Unterschiede zwischen Mäusestämmen und zwischen inneren Zuständen der Tiere. Sammlung und Programm sind für alle frei verfügbar.",
+    "why": "Damit bekommen Labore weltweit ein gemeinsames Maß für Mäuseverhalten. Das hilft, Befunde zu den Folgen von Stress, Erkrankungen oder Medikamenten besser zu vergleichen und zu überprüfen, ob ein Ergebnis auch anderswo wiederholt werden kann.",
+    "caveat": "Es ist ein Vorabdruck ohne Begutachtung durch andere Fachleute. Laut einem Bericht der Fachzeitschrift The Transmitter erfasst das Programm vor allem Bewegungen des ganzen Körpers, aber feine Bewegungen wie das Greifen mit den Pfoten erkennt es nicht."
+   },
+   "en": {
+    "title": "A contest among 15 labs produces an AI that recognises mouse behaviour across lab boundaries",
+    "summary": "Every lab that watches mice has so far had its own software and its own way of naming behaviour, so results are hard to compare. A US research team therefore worked with 15 labs to build a large collection of videos in which people marked 33 behaviours by hand, both social and solitary. On this basis an open contest was held in which participants submitted their best programs. The winning solutions were turned into an AI that recognises what mice are doing from their body posture. It also worked in labs that were not part of the training, and in new experiments it picked up differences between mouse strains and between inner states of the animals. The collection and the program are free for anyone to use.",
+    "why": "This gives labs around the world a shared yardstick for mouse behaviour. It helps to compare findings on the effects of stress, illness or drugs, and to check whether a result can be repeated elsewhere.",
+    "caveat": "It is a preprint that other experts have not yet reviewed. According to a report in The Transmitter, the program captures whole-body movements well but misses fine movements such as grasping with the paws."
+   },
+   "ru": {
+    "title": "Конкурс среди 15 лабораторий породил ИИ, который узнаёт поведение мышей в любой лаборатории",
+    "summary": "У каждой лаборатории, наблюдающей за мышами, до сих пор были свои программы и свои названия для поведения, поэтому результаты трудно сравнивать. Американская команда вместе с 15 лабораториями собрала большую коллекцию видео, где люди вручную отметили 33 вида поведения, как социальные, так и одиночные. На этой основе провели открытый конкурс, участники которого присылали свои лучшие программы. Из победивших решений создали ИИ, который узнаёт, что делают мыши, по позе их тела. Он работал и в лабораториях, которых не было в обучении, а в новых опытах заметил различия между линиями мышей и между внутренними состояниями животных. Коллекция и программа свободно доступны всем.",
+    "why": "Лаборатории по всему миру получают общую мерку поведения мышей. Это помогает сравнивать данные о влиянии стресса, болезней или лекарств и проверять, повторится ли результат в другом месте.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. По сообщению журнала The Transmitter, программа хорошо описывает движения всего тела, но не замечает тонких движений, например хватания лапами."
+   },
+   "image": {
+    "src": "https://www.thetransmitter.org/wp-content/uploads/2026/12/cropped-525-HiDRA.png",
+    "kind": "press",
+    "credit": "Bild: The Transmitter",
+    "link": "https://www.thetransmitter.org/spectrum/machine-learning-tool-decodes-social-behaviors-in-mice/"
+   },
+   "id": "2026-12-14-hidra-maeuse-labore-vergleichbar",
+   "date": "2026-12-14",
+   "category": "tiere"
   },
   {
    "published": "2026-09-02",
@@ -541,6 +715,84 @@
    "id": "2026-12-14-groenland-untergrund-pinn",
    "date": "2026-12-14",
    "category": "klima"
+  },
+  {
+   "published": "2026-10-07",
+   "countries": [
+    "IN"
+   ],
+   "institution": "Vorabdruck auf arXiv (Autorenteam laut Quelle ohne Institutsangabe)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2610.09439"
+   },
+   "de": {
+    "title": "KI soll die Felsen- und Säuleninschriften des Kaisers Ashoka lesen und ins Englische übersetzen",
+    "summary": "Vor mehr als 2.000 Jahren ließ der indische Kaiser Ashoka Erlasse in Felsen und Säulen meißeln, geschrieben in der Brahmi-Schrift. Heute sind viele dieser Steine verwittert, und es gibt kaum digitale Hilfsmittel, um die Schrift zu lesen. Ein Forschungsteam hat deshalb eine ganze Kette gebaut: Das Foto wird zuerst aufgebessert, dann liest die KI die Zeichen, überträgt sie in lateinische Buchstaben und übersetzt den Text am Ende ins Englische. Dafür wurde ein offener Übungsdatensatz mit über 200.000 Bildern einzelner Zeichen aus rund 600 Zeichenformen aufgebaut, dazu über 2.000 Satzpaare aus der alten Sprache Prakrit und Englisch. Die Autoren nennen das den bisher größten frei nutzbaren Datensatz für diese Schrift.",
+    "why": "Solche offenen Sammlungen sind die Grundlage dafür, dass auch andere Forschende ihre Programme für seltene alte Schriften testen und verbessern können.",
+    "caveat": "Das ist ein Vorabdruck ohne unabhängige Begutachtung, und dass der Datensatz der größte seiner Art ist, behaupten die Autoren selbst. Eine verlässliche Übersetzung echter, stark verwitterter Steine ist damit noch nicht gezeigt."
+   },
+   "en": {
+    "title": "AI is meant to read and translate the rock and pillar inscriptions of Emperor Ashoka into English",
+    "summary": "More than 2,000 years ago the Indian emperor Ashoka had edicts carved into rocks and pillars, written in the Brahmi script. Many of these stones are weathered today, and there are few digital tools for reading the script. A research team has built a whole chain: the photo is first improved, then the AI reads the characters, converts them into Latin letters and finally translates the text into English. For this they built an open training set of over 200,000 images of single characters from about 600 character shapes, plus over 2,000 sentence pairs of the ancient language Prakrit and English. The authors call it the largest freely usable dataset for this script so far.",
+    "why": "Open collections like this are the basis for other researchers to test and improve their own programs for rare ancient scripts.",
+    "caveat": "This is a preprint without independent review, and the claim that the dataset is the largest of its kind comes from the authors themselves. A reliable translation of real, badly weathered stones has not yet been shown."
+   },
+   "ru": {
+    "title": "ИИ должен читать и переводить на английский надписи императора Ашоки на скалах и колоннах",
+    "summary": "Более 2000 лет назад индийский император Ашока велел высечь указы на скалах и колоннах письмом брахми. Сегодня многие камни выветрились, а цифровых средств для чтения этого письма почти нет. Исследовательская группа построила целую цепочку: сначала фотографию улучшают, затем ИИ читает знаки, переводит их в латинские буквы и в конце переводит текст на английский. Для этого создали открытый обучающий набор из более чем 200 000 изображений отдельных знаков примерно 600 форм, а также более 2000 пар предложений на древнем языке пракрит и английском. Авторы называют его крупнейшим свободно доступным набором для этого письма.",
+    "why": "Такие открытые наборы нужны, чтобы другие исследователи могли проверять и улучшать свои программы для редких древних письменностей.",
+    "caveat": "Это препринт без независимой рецензии, а утверждение о самом крупном наборе принадлежит самим авторам. Надёжный перевод настоящих, сильно выветрившихся камней пока не показан."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2610.09439v1/Images/figures/Updated_Data_Overview.png",
+    "kind": "figure",
+    "credit": "Abbildung aus dem Vorabdruck, arXiv",
+    "link": "https://arxiv.org/abs/2610.09439"
+   },
+   "id": "2026-12-14-brahmi-inschriften-ashoka-ocr",
+   "date": "2026-12-14",
+   "category": "archaeologie"
+  },
+  {
+   "published": "2026-11-23",
+   "countries": [
+    "FR"
+   ],
+   "institution": "Französische Forschungseinrichtungen (u. a. Inalco, Paris), Vorabdruck auf arXiv",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv",
+    "url": "https://arxiv.org/abs/2611.30603"
+   },
+   "de": {
+    "title": "Rund 7.600 armenische Inschriften werden mit KI aus gedruckten Büchern in eine durchsuchbare Sammlung verwandelt",
+    "summary": "Armenische Inschriften, etwa auf Kirchenwänden und Steinkreuzen, wurden zwischen 1960 und 2017 in zehn dicken Bänden gesammelt und gedruckt. Durchsuchen kann man diese Bücher am Computer bisher nicht. Ein Forschungsteam aus Frankreich hat deshalb ein Verfahren gebaut, das die Seiten Stück für Stück verarbeitet: Zuerst erkennt es, wo auf der Seite welche Angaben stehen, dann liest es die Schrift automatisch ab, und ein KI-Modell, das Bilder und Text zugleich versteht, ordnet daraus einen ersten Eintrag pro Inschrift. Danach prüfen Fachleute jeden Eintrag auf einer Korrektur-Plattform. Die ersten Korrekturen zeigen, dass die Buchstaben meist richtig gelesen werden. Die meisten Fehler stecken in den Zeichen, mit denen Herausgeber Lücken oder Ergänzungen markieren.",
+    "why": "Wenn alte Quellen erst einmal durchsuchbar sind, können Forschende in Minuten Muster finden, für die man früher Jahre in Bibliotheken brauchte. Das gilt auch für Sprachen, für die es kaum digitale Texte gibt.",
+    "caveat": "Die Einträge sind bisher maschinelle Erstlesungen und noch nicht alle von Fachleuten geprüft. Genaue Fehlerquoten nennt die Zusammenfassung nicht, der Vorabdruck ist noch nicht begutachtet."
+   },
+   "en": {
+    "title": "AI turns about 7,600 Armenian inscriptions from printed books into a searchable collection",
+    "summary": "Armenian inscriptions, for example on church walls and carved stone crosses, were collected and printed in ten thick volumes between 1960 and 2017. You cannot search these books on a computer. A research team in France has built a process that works through the pages step by step: first it finds where each kind of information sits on the page, then it reads the script automatically, and an AI model that understands images and text together puts together a first entry for each inscription. Specialists then check every entry on a proofreading platform. The first corrections show that the letters are mostly read correctly. Most mistakes sit in the signs editors use to mark gaps or additions.",
+    "why": "Once old sources can be searched, researchers can find patterns in minutes that used to take years in libraries. That also holds for languages with few digital texts.",
+    "caveat": "The entries are so far machine first readings and not all checked by specialists. The abstract gives no exact error rates, and the preprint has not yet been peer-reviewed."
+   },
+   "ru": {
+    "title": "ИИ превращает около 7600 армянских надписей из печатных книг в сборник с поиском",
+    "summary": "Армянские надписи, например на стенах церквей и на каменных крестах, с 1960 по 2017 год собирали и печатали в десяти толстых томах. Искать по этим книгам на компьютере нельзя. Исследовательская группа из Франции построила процесс, который обрабатывает страницы шаг за шагом: сначала находит, где на странице что написано, затем автоматически читает письмо, а модель ИИ, понимающая картинки и текст вместе, составляет первую запись для каждой надписи. После этого специалисты проверяют каждую запись на платформе для правок. Первые правки показывают, что буквы в основном читаются верно. Больше всего ошибок в знаках, которыми издатели отмечают пропуски и дополнения.",
+    "why": "Когда старые источники становятся доступными для поиска, исследователи за минуты находят закономерности, на которые раньше уходили годы в библиотеках. Это касается и языков, у которых мало цифровых текстов.",
+    "caveat": "Записи пока являются машинным первым прочтением, и не все проверены специалистами. Точные доли ошибок в аннотации не названы, препринт ещё не прошёл рецензирование."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Vatican_Museum_khachkar_plaque.jpg/960px-Vatican_Museum_khachkar_plaque.jpg",
+    "kind": "photo",
+    "credit": "Foto: Yerevantsi, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Vatican_Museum_khachkar_plaque.jpg"
+   },
+   "id": "2026-12-14-armenische-inschriften-korpus",
+   "date": "2026-12-14",
+   "category": "archaeologie"
   },
   {
    "id": "2026-12-11-terrassen-lidar-uebertragung",
