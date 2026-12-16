@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-16-nierenleiden-ki-datenleck",
+ "date": "2026-12-16",
+ "published": "2026-07-12",
+ "category": "grenzen",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Autorenteam einer Übersichtsarbeit (Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv: Data Leakage in Early Chronic Kidney Disease Prediction",
+  "url": "https://arxiv.org/abs/2607.11963"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Vorhersagen für Nierenleiden wirken oft zu gut, weil die Programme heimlich Antworten vorab sehen",
+  "summary": "Viele Studien melden, dass KI-Programme eine chronische Nierenerkrankung schon früh sehr treffsicher erkennen. Ein Forschungsteam hat 19 solcher Studien durchgesehen und gefragt: Wurde sauber getrennt, was das Programm zum Lernen und was es zum Prüfen bekam? Oft nicht. Dann sickern Informationen aus der Prüfung in das Training, so als hätte man vor einer Klassenarbeit schon die Lösungen gelesen. Das nennt man Datenleck. Studien mit vielen solchen Lecks gaben im Schnitt etwa 95 Prozent Treffsicherheit an, Studien ohne Lecks nur etwa 80 Prozent. Außerdem waren bei mehr als vier von fünf Merkmalen, die als wichtig galten, die Befunde zwischen den Studien nicht verlässlich.",
+  "why": "Wenn du von einer KI hörst, die eine Krankheit mit 95 Prozent erkennt, lohnt die Frage, ob sie an wirklich neuen Fällen geprüft wurde. Sonst sind die Zahlen oft zu schön.",
+  "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Es ging nur um 19 Studien zu einer einzigen Krankheit, und der Wert für die Lecks stammt aus einem eigens entwickelten Bewertungsschema."
+ },
+ "en": {
+  "title": "AI predictions for kidney disease often look too good because programs secretly see answers in advance",
+  "summary": "Many studies report that AI programs detect chronic kidney disease early with great accuracy. A research team went through 19 such studies and asked: was what the program learned from kept clearly apart from what it was tested on? Often it was not. Then information from the test leaks into the training, as if you had read the answers before an exam. This is called data leakage. Studies with a lot of such leaks reported about 95 percent accuracy on average, studies without leaks only about 80 percent. In addition, for more than four in five features considered important, the findings were not reliable across studies.",
+  "why": "When you hear about an AI that detects a disease with 95 percent accuracy, it is worth asking whether it was tested on truly new cases. Otherwise the numbers are often too good.",
+  "caveat": "This is a preprint that independent experts have not yet reviewed. It covers only 19 studies on one disease, and the leakage score comes from a scoring scheme the team developed itself."
+ },
+ "ru": {
+  "title": "Прогнозы ИИ по болезни почек часто выглядят слишком хорошо, потому что программы тайком видят ответы заранее",
+  "summary": "Во многих исследованиях сообщается, что программы ИИ очень точно распознают хроническую болезнь почек на ранней стадии. Группа исследователей просмотрела 19 таких работ и спросила: было ли чисто разделено то, на чём программа училась, и то, на чём её проверяли? Часто нет. Тогда информация из проверки просачивается в обучение, как будто перед контрольной уже прочитали ответы. Это называют утечкой данных. Работы с многочисленными утечками в среднем сообщали о точности около 95 процентов, работы без утечек лишь около 80 процентов. Кроме того, для более чем четырёх из пяти признаков, считавшихся важными, выводы разных работ не подтверждали друг друга.",
+  "why": "Услышав об ИИ, распознающем болезнь с точностью 95 процентов, стоит спросить, проверяли ли его на действительно новых случаях. Иначе цифры часто слишком хороши.",
+  "caveat": "Это препринт, который независимые специалисты ещё не проверили. Рассмотрены лишь 19 работ об одной болезни, а оценка утечек основана на схеме, которую разработала сама группа."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2607.11963v1/Figure_1.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2607.11963"
+ }
+}

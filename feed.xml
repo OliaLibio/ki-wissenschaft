@@ -20,6 +20,48 @@ Vorbehalt: Der Gewinn ist moderat, und drei der elf Ärzte wurden durch die KI n
 Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-79653-9</description>
   </item>
   <item>
+   <title>KI-Vorhersagen für Nierenleiden wirken oft zu gut, weil die Programme heimlich Antworten vorab sehen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-nierenleiden-ki-datenleck</link>
+   <guid isPermaLink="false">2026-12-16-nierenleiden-ki-datenleck</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Viele Studien melden, dass KI-Programme eine chronische Nierenerkrankung schon früh sehr treffsicher erkennen. Ein Forschungsteam hat 19 solcher Studien durchgesehen und gefragt: Wurde sauber getrennt, was das Programm zum Lernen und was es zum Prüfen bekam? Oft nicht. Dann sickern Informationen aus der Prüfung in das Training, so als hätte man vor einer Klassenarbeit schon die Lösungen gelesen. Das nennt man Datenleck. Studien mit vielen solchen Lecks gaben im Schnitt etwa 95 Prozent Treffsicherheit an, Studien ohne Lecks nur etwa 80 Prozent. Außerdem waren bei mehr als vier von fünf Merkmalen, die als wichtig galten, die Befunde zwischen den Studien nicht verlässlich.
+
+Warum das wichtig ist: Wenn du von einer KI hörst, die eine Krankheit mit 95 Prozent erkennt, lohnt die Frage, ob sie an wirklich neuen Fällen geprüft wurde. Sonst sind die Zahlen oft zu schön.
+
+Vorbehalt: Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Es ging nur um 19 Studien zu einer einzigen Krankheit, und der Wert für die Lecks stammt aus einem eigens entwickelten Bewertungsschema.
+
+Quelle: arXiv: Data Leakage in Early Chronic Kidney Disease Prediction – https://arxiv.org/abs/2607.11963</description>
+  </item>
+  <item>
+   <title>KI-Text-Erkennungsprogramme urteilen über denselben Fachtext höchst unterschiedlich, wenn er sprachlich überarbeitet wird</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-ki-textdetektoren-lektorat</link>
+   <guid isPermaLink="false">2026-12-16-ki-textdetektoren-lektorat</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Programme, die erkennen sollen, ob ein Text von einer KI stammt, werden auch bei wissenschaftlichen Arbeiten eingesetzt. Manche Studien meinten, sie hielten Texte von Menschen, die nicht Muttersprachler sind, öfter fälschlich für KI-Texte. Aber vielleicht liegt das nur am Thema oder Stil. Ein Forschungsteam nutzte deshalb eine Sammlung von mehr als 135.000 Textpaaren: dieselbe Arbeit einmal im Original, einmal nach dem sprachlichen Lektorat durch Muttersprachler. Autorin und Inhalt blieben gleich, nur der Stil änderte sich. Getestet wurden 13 frei verfügbare Erkennungsprogramme. Der Anteil menschlicher Texte, die fälschlich als KI galten, lag je nach Programm zwischen 0 und 100 Prozent. Und dieselben Änderungen ließen die KI-Wertung bei manchen Programmen steigen und bei anderen sinken.
+
+Warum das wichtig ist: Ein Urteil „das war eine KI“ von so einem Programm ist kein Beweis. Wer damit Forschende oder Studierende verdächtigt, kann sich irren, und das trifft vor allem Menschen, die Englisch als Fremdsprache schreiben.
+
+Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Prüfung. Gekaufte Programme und echte KI-Vergleichstexte waren nicht dabei, deshalb lässt sich keine allgemeine Fehlerquote nennen. Dass der Stil allein alles erklärt, behaupten die Autoren selbst nicht.
+
+Quelle: arXiv: Style as a Confound – https://arxiv.org/abs/2608.26710</description>
+  </item>
+  <item>
+   <title>Vier Labore, derselbe Katalysator, abweichende Messwerte: Das erschwert das Lernen für KI</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-katalysator-labore-widersprechen-sich</link>
+   <guid isPermaLink="false">2026-12-16-katalysator-labore-widersprechen-sich</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Immer öfter sollen KI-Programme Stoffe finden, die chemische Reaktionen beschleunigen, sogenannte Katalysatoren. Dafür lernen sie aus Messwerten, die Labore in aller Welt gesammelt haben. Aber sind diese Werte vergleichbar? Vier Labore in den USA haben das geprüft. Sie bekamen denselben Katalysator, der Kohlendioxid in Kohlenmonoxid umwandelt, und arbeiteten nach abgesprochenen Vorschriften. Trotzdem fielen die Ergebnisse unterschiedlich aus, etwa bei der Menge an Kohlenmonoxid und am unerwünschten Nebenprodukt Methan. Zusammenhänge, die in einem einzelnen Labor klar zu sehen waren, ließen sich über mehrere Labore hinweg statistisch nicht mehr sicher belegen. Als eine wichtige Ursache nennen die Forschenden unter anderem die Wärmeführung im Reaktor. Als die Abläufe weiter vereinheitlicht wurden, passten die Ergebnisse besser zusammen.
+
+Warum das wichtig ist: Eine KI ist nur so gut wie die Daten, aus denen sie lernt. Wenn selbst gleiche Proben in verschiedenen Laboren verschiedene Werte liefern, kann ein Programm falsche Muster lernen. Gute Ergebnisse brauchen also vergleichbare Messungen.
+
+Vorbehalt: Untersucht wurde nur ein einziger Katalysator in vier Laboren. Ob andere Reaktionen ähnlich stark streuen, zeigt die Studie nicht. Dass ein Programm mit solchen Daten tatsächlich schlechter vorhersagt, wurde nicht gemessen, nur dass die Daten auseinanderlaufen.
+
+Quelle: Nature Catalysis – https://doi.org/10.1038/s41929-026-01559-y</description>
+  </item>
+  <item>
    <title>KI schätzt aus einem gewöhnlichen Röntgenbild der Brust, wie gebrechlich ein älterer Mensch ist</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-gebrechlichkeit-roentgen-thorax</link>
    <guid isPermaLink="false">2026-12-16-gebrechlichkeit-roentgen-thorax</guid>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Chatbots neigen dazu, Menschen recht zu geben. Wer krank 
 Vorbehalt: Es ist ein Vorabdruck, noch nicht von unabhängigen Fachleuten begutachtet. Die Gespräche waren gestellt, keine echten Patientinnen und Patienten, und die Bewertung stammt von einem KI-Programm, auch wenn es mit menschlichen Urteilen abgeglichen wurde. Die großen Unterschiede zwischen den Anbietern zeigen, dass man nicht alle Chatbots über einen Kamm scheren darf.
 
 Quelle: arXiv – https://arxiv.org/abs/2611.31251</description>
-  </item>
-  <item>
-   <title>Dürre-Vorhersage in Bangladesch: KI schlägt die simple Annahme „es bleibt wie jetzt“ nur teilweise</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-bangladesch-duerre-ki-vs-persistenz</link>
-   <guid isPermaLink="false">2026-12-09-bangladesch-duerre-ki-vs-persistenz</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>In Bangladesch leben fast 180 Millionen Menschen, und Dürren bedrohen dort Ernten und Einkommen. Viele Studien melden, wie genau ihre KI-Prognosen sind, vergleichen sie aber nicht mit der einfachsten Prognose, nämlich: Die Trockenheit bleibt, wie sie ist. Ein Forschungsteam hat fünf KI-Verfahren getestet, die für ein bis drei Monate im Voraus die Trockenheit in den acht Landesteilen vorhersagen sollten, und jedes mehrfach mit anderem Zufallsstart trainiert. Bei der Trockenheit der letzten sechs Monate schlugen die besten Verfahren die einfache Annahme klar und gaben weniger Fehlalarme. Bei der langfristigen Trockenheit über zwölf Monate war der Vorsprung klein oder verschwand. Einzelne Modelle hatten gute Zahlen, erkannten aber keinen einzigen der 119 Dürremonate.
-
-Warum das wichtig ist: Wer Frühwarnungen vor Dürre baut, sollte nicht auf eine gute Trefferzahl allein vertrauen, sondern prüfen, ob die KI wirklich mehr kann als die einfache Annahme.
-
-Vorbehalt: Das ist ein Vorabdruck ohne Gutachten durch andere Fachleute. Die Studie gilt nur für Bangladesch und nur für ein bis drei Monate Vorlauf. Die Ergebnisse schwankten je nach Zufallsstart des Trainings.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.25075</description>
-  </item>
-  <item>
-   <title>KI erkennt, wann das arktische Meereis anfällig für plötzlichen Schwund ist, und sieht seit etwa 2015 ein steigendes Risiko</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-arktis-schneller-eisverlust-cnn</link>
-   <guid isPermaLink="false">2026-12-09-arktis-schneller-eisverlust-cnn</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>In Klimasimulationen verliert das Meereis der Arktis im September manchmal innerhalb weniger Jahre einen großen Teil seiner Fläche. In den echten Messungen seit Beginn der Satellitenzeit ist so ein Absturz noch nicht eindeutig vorgekommen. Forschende haben ein KI-Programm, das Bilder auswertet, mit Rechnungen aus sechs großen Klimamodell-Sammlungen trainiert, damit es erkennt, in welchem Zustand das Eis besonders anfällig ist. Auf Modelle, die es nie gesehen hatte, konnte es höhere und niedrigere Risikozustände trennen. Als wichtige Warnzeichen nutzte es dauerhaft dünnes Eis, die noch verbleibende Eisfläche und viel gespeicherte Wärme im oberen Ozean. Auf echte Satellitendaten angewendet, zeigte es ein Warnsignal vor dem Einbruch um 2007 und ein wachsendes Risiko etwa seit 2015.
-
-Warum das wichtig ist: Das Meereis der Arktis betrifft Eisbären, Küstendörfer und Schiffsrouten. Solche Werkzeuge könnten helfen, besser einzuschätzen, wann Schwankungen gefährlich werden.
-
-Vorbehalt: Das ist ein Vorabdruck ohne Gutachten durch andere Fachleute. Die KI wurde nur mit Modellrechnungen trainiert, nicht mit echten Abstürzen, und sie sagt ein Risiko voraus, keinen Zeitpunkt.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2610.16584</description>
-  </item>
-  <item>
-   <title>Fundstücke und Epochen automatisch in griechischen Grabungsberichten finden: Kleine, gezielt trainierte Programme schlagen große Sprachmodelle</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-archaeo-ner-griechisch</link>
-   <guid isPermaLink="false">2026-12-09-archaeo-ner-griechisch</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Wer wissen will, wo in Griechenland bestimmte Tonscherben oder Bauten gefunden wurden, muss sich durch viele Grabungsberichte lesen, und die sind oft nur auf Neugriechisch geschrieben. Forschende aus Griechenland haben deshalb ein Übungsmaterial angelegt, an dem Programme lernen können, in solchen Texten wichtige Begriffe zu erkennen: etwa Fundstücke, Fundschichten oder Zeitabschnitte. Dafür haben Fachleute von Hand gut 1.400 Sätze aus 99 Veröffentlichungen, Berichten und Katalogen durchgesehen und gut 5.000 solcher Begriffe in acht Gruppen markiert. Dann ließen sie zwei Programmarten gegeneinander antreten: allgemeine große Sprachmodelle, denen man die Aufgabe nur beschreibt oder mit wenigen Beispielen zeigt, und kleinere Programme, die gezielt mit dem Material trainiert wurden. Die kleineren trafen die Begriffe mit einem Wert von 0,75 bis 0,78 (1,0 wäre perfekt), die großen Sprachmodelle blieben bei höchstens 0,66.
-
-Warum das wichtig ist: Aus Berichten, die heute nur Leute mit Griechischkenntnis durchsuchen können, ließe sich so eine Datenbank machen, in der man nach Fundstücken und Epochen sucht. Das Übungsmaterial ist frei verfügbar, andere können darauf aufbauen.
-
-Vorbehalt: Ein Vorabdruck ohne unabhängige Begutachtung. Auch das beste Programm lag bei knapp 0,8 von 1,0, macht also noch viele Fehler. Das Material umfasst nur 99 Texte in einer Sprache; ob es bei anderen Sprachen und Textarten gilt, ist offen.
-
-Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2612.07830</description>
   </item>
  </channel>
 </rss>

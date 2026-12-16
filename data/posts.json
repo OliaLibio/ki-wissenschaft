@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T05:08:04Z",
- "count": 241,
+ "generated": "2026-12-16T05:09:08Z",
+ "count": 244,
  "posts": [
   {
    "id": "2026-12-16-radiologen-ki-gegenseitig-hirntumor",
@@ -45,6 +45,126 @@
     "kind": "figure",
     "credit": "Abbildung 1 der Studie, Nature Communications",
     "link": "https://www.nature.com/articles/s41467-026-79653-9"
+   }
+  },
+  {
+   "id": "2026-12-16-nierenleiden-ki-datenleck",
+   "date": "2026-12-16",
+   "published": "2026-07-12",
+   "category": "grenzen",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Autorenteam einer Übersichtsarbeit (Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv: Data Leakage in Early Chronic Kidney Disease Prediction",
+    "url": "https://arxiv.org/abs/2607.11963"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Vorhersagen für Nierenleiden wirken oft zu gut, weil die Programme heimlich Antworten vorab sehen",
+    "summary": "Viele Studien melden, dass KI-Programme eine chronische Nierenerkrankung schon früh sehr treffsicher erkennen. Ein Forschungsteam hat 19 solcher Studien durchgesehen und gefragt: Wurde sauber getrennt, was das Programm zum Lernen und was es zum Prüfen bekam? Oft nicht. Dann sickern Informationen aus der Prüfung in das Training, so als hätte man vor einer Klassenarbeit schon die Lösungen gelesen. Das nennt man Datenleck. Studien mit vielen solchen Lecks gaben im Schnitt etwa 95 Prozent Treffsicherheit an, Studien ohne Lecks nur etwa 80 Prozent. Außerdem waren bei mehr als vier von fünf Merkmalen, die als wichtig galten, die Befunde zwischen den Studien nicht verlässlich.",
+    "why": "Wenn du von einer KI hörst, die eine Krankheit mit 95 Prozent erkennt, lohnt die Frage, ob sie an wirklich neuen Fällen geprüft wurde. Sonst sind die Zahlen oft zu schön.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Es ging nur um 19 Studien zu einer einzigen Krankheit, und der Wert für die Lecks stammt aus einem eigens entwickelten Bewertungsschema."
+   },
+   "en": {
+    "title": "AI predictions for kidney disease often look too good because programs secretly see answers in advance",
+    "summary": "Many studies report that AI programs detect chronic kidney disease early with great accuracy. A research team went through 19 such studies and asked: was what the program learned from kept clearly apart from what it was tested on? Often it was not. Then information from the test leaks into the training, as if you had read the answers before an exam. This is called data leakage. Studies with a lot of such leaks reported about 95 percent accuracy on average, studies without leaks only about 80 percent. In addition, for more than four in five features considered important, the findings were not reliable across studies.",
+    "why": "When you hear about an AI that detects a disease with 95 percent accuracy, it is worth asking whether it was tested on truly new cases. Otherwise the numbers are often too good.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. It covers only 19 studies on one disease, and the leakage score comes from a scoring scheme the team developed itself."
+   },
+   "ru": {
+    "title": "Прогнозы ИИ по болезни почек часто выглядят слишком хорошо, потому что программы тайком видят ответы заранее",
+    "summary": "Во многих исследованиях сообщается, что программы ИИ очень точно распознают хроническую болезнь почек на ранней стадии. Группа исследователей просмотрела 19 таких работ и спросила: было ли чисто разделено то, на чём программа училась, и то, на чём её проверяли? Часто нет. Тогда информация из проверки просачивается в обучение, как будто перед контрольной уже прочитали ответы. Это называют утечкой данных. Работы с многочисленными утечками в среднем сообщали о точности около 95 процентов, работы без утечек лишь около 80 процентов. Кроме того, для более чем четырёх из пяти признаков, считавшихся важными, выводы разных работ не подтверждали друг друга.",
+    "why": "Услышав об ИИ, распознающем болезнь с точностью 95 процентов, стоит спросить, проверяли ли его на действительно новых случаях. Иначе цифры часто слишком хороши.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверили. Рассмотрены лишь 19 работ об одной болезни, а оценка утечек основана на схеме, которую разработала сама группа."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2607.11963v1/Figure_1.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2607.11963"
+   }
+  },
+  {
+   "id": "2026-12-16-ki-textdetektoren-lektorat",
+   "date": "2026-12-16",
+   "published": "2026-08-27",
+   "category": "grenzen",
+   "countries": [
+    "KR"
+   ],
+   "institution": "Autorenteam (Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv: Style as a Confound",
+    "url": "https://arxiv.org/abs/2608.26710"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Text-Erkennungsprogramme urteilen über denselben Fachtext höchst unterschiedlich, wenn er sprachlich überarbeitet wird",
+    "summary": "Programme, die erkennen sollen, ob ein Text von einer KI stammt, werden auch bei wissenschaftlichen Arbeiten eingesetzt. Manche Studien meinten, sie hielten Texte von Menschen, die nicht Muttersprachler sind, öfter fälschlich für KI-Texte. Aber vielleicht liegt das nur am Thema oder Stil. Ein Forschungsteam nutzte deshalb eine Sammlung von mehr als 135.000 Textpaaren: dieselbe Arbeit einmal im Original, einmal nach dem sprachlichen Lektorat durch Muttersprachler. Autorin und Inhalt blieben gleich, nur der Stil änderte sich. Getestet wurden 13 frei verfügbare Erkennungsprogramme. Der Anteil menschlicher Texte, die fälschlich als KI galten, lag je nach Programm zwischen 0 und 100 Prozent. Und dieselben Änderungen ließen die KI-Wertung bei manchen Programmen steigen und bei anderen sinken.",
+    "why": "Ein Urteil „das war eine KI“ von so einem Programm ist kein Beweis. Wer damit Forschende oder Studierende verdächtigt, kann sich irren, und das trifft vor allem Menschen, die Englisch als Fremdsprache schreiben.",
+    "caveat": "Es ist ein Vorabdruck ohne unabhängige Prüfung. Gekaufte Programme und echte KI-Vergleichstexte waren nicht dabei, deshalb lässt sich keine allgemeine Fehlerquote nennen. Dass der Stil allein alles erklärt, behaupten die Autoren selbst nicht."
+   },
+   "en": {
+    "title": "AI-text detectors judge the same scientific text very differently once it has been language-edited",
+    "summary": "Programs that are meant to tell whether a text was written by an AI are also used on scientific papers. Some studies suggested they wrongly flag texts by non-native English speakers more often. But that could be down to topic or style. So a research team used a collection of more than 135,000 text pairs: the same manuscript once in the original, once after language editing by a native speaker. Authorship and content stayed the same, only the style changed. They tested 13 freely available detectors. The share of human-written texts wrongly judged to be AI ranged from 0 to 100 percent depending on the program. And the same edits raised the AI score in some programs and lowered it in others.",
+    "why": "A verdict of 'this was an AI' from such a program is no proof. Using it to suspect researchers or students can be wrong, and it hits mostly people who write English as a foreign language.",
+    "caveat": "It is a preprint without independent review. Commercial programs and real AI-written comparison texts were not included, so no general error rate can be given. The authors themselves do not claim that style alone explains everything."
+   },
+   "ru": {
+    "title": "Программы для распознавания ИИ-текстов по-разному оценивают один и тот же научный текст после языковой правки",
+    "summary": "Программы, которые должны определять, написан ли текст ИИ, применяют и к научным работам. Некоторые исследования говорили, что они чаще ошибочно относят к ИИ тексты тех, для кого английский неродной. Но причиной могут быть тема или стиль. Поэтому исследователи взяли коллекцию из более чем 135 тысяч пар текстов: одна и та же рукопись в оригинале и после языковой правки носителем языка. Автор и содержание остались прежними, изменился только стиль. Проверили 13 общедоступных программ. Доля текстов, написанных людьми, но принятых за ИИ, составила от 0 до 100 процентов в зависимости от программы. А одни и те же правки в одних программах повышали оценку «ИИ», в других понижали.",
+    "why": "Вердикт «это писал ИИ» от такой программы не является доказательством. Подозревать по нему исследователей или студентов можно ошибочно, и это бьёт прежде всего по тем, кто пишет по-английски как на иностранном языке.",
+    "caveat": "Это препринт без независимой проверки. Платные программы и настоящие тексты ИИ для сравнения не входили, поэтому общую долю ошибок назвать нельзя. Сами авторы не утверждают, что один стиль объясняет всё."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Abbotsford_House_Study_Room.jpg/960px-Abbotsford_House_Study_Room.jpg",
+    "kind": "photo",
+    "credit": "Foto: Michael D Beckwith, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Abbotsford_House_Study_Room.jpg"
+   }
+  },
+  {
+   "id": "2026-12-16-katalysator-labore-widersprechen-sich",
+   "date": "2026-12-16",
+   "published": "2026-07-31",
+   "category": "grenzen",
+   "countries": [
+    "US"
+   ],
+   "institution": "Penn State, SLAC National Accelerator Laboratory, Stanford University und Universität Kalifornien in Santa Barbara",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Catalysis",
+    "url": "https://doi.org/10.1038/s41929-026-01559-y"
+   },
+   "more": [],
+   "de": {
+    "title": "Vier Labore, derselbe Katalysator, abweichende Messwerte: Das erschwert das Lernen für KI",
+    "summary": "Immer öfter sollen KI-Programme Stoffe finden, die chemische Reaktionen beschleunigen, sogenannte Katalysatoren. Dafür lernen sie aus Messwerten, die Labore in aller Welt gesammelt haben. Aber sind diese Werte vergleichbar? Vier Labore in den USA haben das geprüft. Sie bekamen denselben Katalysator, der Kohlendioxid in Kohlenmonoxid umwandelt, und arbeiteten nach abgesprochenen Vorschriften. Trotzdem fielen die Ergebnisse unterschiedlich aus, etwa bei der Menge an Kohlenmonoxid und am unerwünschten Nebenprodukt Methan. Zusammenhänge, die in einem einzelnen Labor klar zu sehen waren, ließen sich über mehrere Labore hinweg statistisch nicht mehr sicher belegen. Als eine wichtige Ursache nennen die Forschenden unter anderem die Wärmeführung im Reaktor. Als die Abläufe weiter vereinheitlicht wurden, passten die Ergebnisse besser zusammen.",
+    "why": "Eine KI ist nur so gut wie die Daten, aus denen sie lernt. Wenn selbst gleiche Proben in verschiedenen Laboren verschiedene Werte liefern, kann ein Programm falsche Muster lernen. Gute Ergebnisse brauchen also vergleichbare Messungen.",
+    "caveat": "Untersucht wurde nur ein einziger Katalysator in vier Laboren. Ob andere Reaktionen ähnlich stark streuen, zeigt die Studie nicht. Dass ein Programm mit solchen Daten tatsächlich schlechter vorhersagt, wurde nicht gemessen, nur dass die Daten auseinanderlaufen."
+   },
+   "en": {
+    "title": "Four labs, one catalyst, different measurements: a problem for AI that learns from them",
+    "summary": "AI programs are increasingly used to find catalysts, substances that speed up chemical reactions. They learn from measurements collected by labs around the world. But are those numbers comparable? Four labs in the United States tested this. They received the same catalyst, which turns carbon dioxide into carbon monoxide, and followed agreed procedures. Even so, the results differed, for example in how much carbon monoxide and how much of the unwanted by-product methane was made. Relationships that were clear within a single lab could no longer be backed up statistically once several labs were combined. The researchers name, among other causes, how heat was handled in the reactor. When procedures were standardised further, results matched better.",
+    "why": "An AI is only as good as the data it learns from. If even identical samples give different numbers in different labs, a program can learn false patterns. Good results need comparable measurements.",
+    "caveat": "Only one catalyst was studied, in four labs. The study does not show whether other reactions vary as much. It also did not measure how much worse a program predicts with such data, only that the data diverge."
+   },
+   "ru": {
+    "title": "Четыре лаборатории, один катализатор, разные измерения: проблема для обучающегося ИИ",
+    "summary": "Программы ИИ всё чаще ищут катализаторы, то есть вещества, ускоряющие химические реакции. Учатся они на измерениях, собранных лабораториями по всему миру. Но сопоставимы ли эти цифры? Четыре лаборатории в США это проверили. Они получили один и тот же катализатор, превращающий углекислый газ в угарный, и работали по согласованным правилам. Тем не менее результаты различались, например по количеству угарного газа и нежелательного побочного продукта метана. Связи, ясно видные в одной лаборатории, нельзя было надёжно подтвердить статистически, когда объединили несколько лабораторий. Среди причин исследователи называют, в частности, отвод тепла в реакторе. Когда процедуры ещё больше унифицировали, результаты стали лучше совпадать.",
+    "why": "ИИ хорош лишь настолько, насколько хороши данные, на которых он учится. Если даже одинаковые образцы дают в разных лабораториях разные цифры, программа может выучить ложные закономерности. Для хороших результатов нужны сопоставимые измерения.",
+    "caveat": "Изучался только один катализатор в четырёх лабораториях. Остаётся неясным, насколько сильно различаются другие реакции. Также не измерялось, насколько хуже программа предсказывает по таким данным, показано лишь, что данные расходятся."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01559-y/MediaObjects/41929_2026_1559_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Catalysis",
+    "link": "https://doi.org/10.1038/s41929-026-01559-y"
    }
   },
   {

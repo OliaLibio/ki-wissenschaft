@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-16-ki-textdetektoren-lektorat",
+ "date": "2026-12-16",
+ "published": "2026-08-27",
+ "category": "grenzen",
+ "countries": [
+  "KR"
+ ],
+ "institution": "Autorenteam (Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv: Style as a Confound",
+  "url": "https://arxiv.org/abs/2608.26710"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Text-Erkennungsprogramme urteilen über denselben Fachtext höchst unterschiedlich, wenn er sprachlich überarbeitet wird",
+  "summary": "Programme, die erkennen sollen, ob ein Text von einer KI stammt, werden auch bei wissenschaftlichen Arbeiten eingesetzt. Manche Studien meinten, sie hielten Texte von Menschen, die nicht Muttersprachler sind, öfter fälschlich für KI-Texte. Aber vielleicht liegt das nur am Thema oder Stil. Ein Forschungsteam nutzte deshalb eine Sammlung von mehr als 135.000 Textpaaren: dieselbe Arbeit einmal im Original, einmal nach dem sprachlichen Lektorat durch Muttersprachler. Autorin und Inhalt blieben gleich, nur der Stil änderte sich. Getestet wurden 13 frei verfügbare Erkennungsprogramme. Der Anteil menschlicher Texte, die fälschlich als KI galten, lag je nach Programm zwischen 0 und 100 Prozent. Und dieselben Änderungen ließen die KI-Wertung bei manchen Programmen steigen und bei anderen sinken.",
+  "why": "Ein Urteil „das war eine KI“ von so einem Programm ist kein Beweis. Wer damit Forschende oder Studierende verdächtigt, kann sich irren, und das trifft vor allem Menschen, die Englisch als Fremdsprache schreiben.",
+  "caveat": "Es ist ein Vorabdruck ohne unabhängige Prüfung. Gekaufte Programme und echte KI-Vergleichstexte waren nicht dabei, deshalb lässt sich keine allgemeine Fehlerquote nennen. Dass der Stil allein alles erklärt, behaupten die Autoren selbst nicht."
+ },
+ "en": {
+  "title": "AI-text detectors judge the same scientific text very differently once it has been language-edited",
+  "summary": "Programs that are meant to tell whether a text was written by an AI are also used on scientific papers. Some studies suggested they wrongly flag texts by non-native English speakers more often. But that could be down to topic or style. So a research team used a collection of more than 135,000 text pairs: the same manuscript once in the original, once after language editing by a native speaker. Authorship and content stayed the same, only the style changed. They tested 13 freely available detectors. The share of human-written texts wrongly judged to be AI ranged from 0 to 100 percent depending on the program. And the same edits raised the AI score in some programs and lowered it in others.",
+  "why": "A verdict of 'this was an AI' from such a program is no proof. Using it to suspect researchers or students can be wrong, and it hits mostly people who write English as a foreign language.",
+  "caveat": "It is a preprint without independent review. Commercial programs and real AI-written comparison texts were not included, so no general error rate can be given. The authors themselves do not claim that style alone explains everything."
+ },
+ "ru": {
+  "title": "Программы для распознавания ИИ-текстов по-разному оценивают один и тот же научный текст после языковой правки",
+  "summary": "Программы, которые должны определять, написан ли текст ИИ, применяют и к научным работам. Некоторые исследования говорили, что они чаще ошибочно относят к ИИ тексты тех, для кого английский неродной. Но причиной могут быть тема или стиль. Поэтому исследователи взяли коллекцию из более чем 135 тысяч пар текстов: одна и та же рукопись в оригинале и после языковой правки носителем языка. Автор и содержание остались прежними, изменился только стиль. Проверили 13 общедоступных программ. Доля текстов, написанных людьми, но принятых за ИИ, составила от 0 до 100 процентов в зависимости от программы. А одни и те же правки в одних программах повышали оценку «ИИ», в других понижали.",
+  "why": "Вердикт «это писал ИИ» от такой программы не является доказательством. Подозревать по нему исследователей или студентов можно ошибочно, и это бьёт прежде всего по тем, кто пишет по-английски как на иностранном языке.",
+  "caveat": "Это препринт без независимой проверки. Платные программы и настоящие тексты ИИ для сравнения не входили, поэтому общую долю ошибок назвать нельзя. Сами авторы не утверждают, что один стиль объясняет всё."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Abbotsford_House_Study_Room.jpg/960px-Abbotsford_House_Study_Room.jpg",
+  "kind": "photo",
+  "credit": "Foto: Michael D Beckwith, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Abbotsford_House_Study_Room.jpg"
+ }
+}

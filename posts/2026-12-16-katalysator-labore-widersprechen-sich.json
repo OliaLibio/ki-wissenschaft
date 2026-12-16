@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-16-katalysator-labore-widersprechen-sich",
+ "date": "2026-12-16",
+ "published": "2026-07-31",
+ "category": "grenzen",
+ "countries": [
+  "US"
+ ],
+ "institution": "Penn State, SLAC National Accelerator Laboratory, Stanford University und Universität Kalifornien in Santa Barbara",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Catalysis",
+  "url": "https://doi.org/10.1038/s41929-026-01559-y"
+ },
+ "more": [],
+ "de": {
+  "title": "Vier Labore, derselbe Katalysator, abweichende Messwerte: Das erschwert das Lernen für KI",
+  "summary": "Immer öfter sollen KI-Programme Stoffe finden, die chemische Reaktionen beschleunigen, sogenannte Katalysatoren. Dafür lernen sie aus Messwerten, die Labore in aller Welt gesammelt haben. Aber sind diese Werte vergleichbar? Vier Labore in den USA haben das geprüft. Sie bekamen denselben Katalysator, der Kohlendioxid in Kohlenmonoxid umwandelt, und arbeiteten nach abgesprochenen Vorschriften. Trotzdem fielen die Ergebnisse unterschiedlich aus, etwa bei der Menge an Kohlenmonoxid und am unerwünschten Nebenprodukt Methan. Zusammenhänge, die in einem einzelnen Labor klar zu sehen waren, ließen sich über mehrere Labore hinweg statistisch nicht mehr sicher belegen. Als eine wichtige Ursache nennen die Forschenden unter anderem die Wärmeführung im Reaktor. Als die Abläufe weiter vereinheitlicht wurden, passten die Ergebnisse besser zusammen.",
+  "why": "Eine KI ist nur so gut wie die Daten, aus denen sie lernt. Wenn selbst gleiche Proben in verschiedenen Laboren verschiedene Werte liefern, kann ein Programm falsche Muster lernen. Gute Ergebnisse brauchen also vergleichbare Messungen.",
+  "caveat": "Untersucht wurde nur ein einziger Katalysator in vier Laboren. Ob andere Reaktionen ähnlich stark streuen, zeigt die Studie nicht. Dass ein Programm mit solchen Daten tatsächlich schlechter vorhersagt, wurde nicht gemessen, nur dass die Daten auseinanderlaufen."
+ },
+ "en": {
+  "title": "Four labs, one catalyst, different measurements: a problem for AI that learns from them",
+  "summary": "AI programs are increasingly used to find catalysts, substances that speed up chemical reactions. They learn from measurements collected by labs around the world. But are those numbers comparable? Four labs in the United States tested this. They received the same catalyst, which turns carbon dioxide into carbon monoxide, and followed agreed procedures. Even so, the results differed, for example in how much carbon monoxide and how much of the unwanted by-product methane was made. Relationships that were clear within a single lab could no longer be backed up statistically once several labs were combined. The researchers name, among other causes, how heat was handled in the reactor. When procedures were standardised further, results matched better.",
+  "why": "An AI is only as good as the data it learns from. If even identical samples give different numbers in different labs, a program can learn false patterns. Good results need comparable measurements.",
+  "caveat": "Only one catalyst was studied, in four labs. The study does not show whether other reactions vary as much. It also did not measure how much worse a program predicts with such data, only that the data diverge."
+ },
+ "ru": {
+  "title": "Четыре лаборатории, один катализатор, разные измерения: проблема для обучающегося ИИ",
+  "summary": "Программы ИИ всё чаще ищут катализаторы, то есть вещества, ускоряющие химические реакции. Учатся они на измерениях, собранных лабораториями по всему миру. Но сопоставимы ли эти цифры? Четыре лаборатории в США это проверили. Они получили один и тот же катализатор, превращающий углекислый газ в угарный, и работали по согласованным правилам. Тем не менее результаты различались, например по количеству угарного газа и нежелательного побочного продукта метана. Связи, ясно видные в одной лаборатории, нельзя было надёжно подтвердить статистически, когда объединили несколько лабораторий. Среди причин исследователи называют, в частности, отвод тепла в реакторе. Когда процедуры ещё больше унифицировали, результаты стали лучше совпадать.",
+  "why": "ИИ хорош лишь настолько, насколько хороши данные, на которых он учится. Если даже одинаковые образцы дают в разных лабораториях разные цифры, программа может выучить ложные закономерности. Для хороших результатов нужны сопоставимые измерения.",
+  "caveat": "Изучался только один катализатор в четырёх лабораториях. Остаётся неясным, насколько сильно различаются другие реакции. Также не измерялось, насколько хуже программа предсказывает по таким данным, показано лишь, что данные расходятся."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41929-026-01559-y/MediaObjects/41929_2026_1559_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Catalysis",
+  "link": "https://doi.org/10.1038/s41929-026-01559-y"
+ }
+}
