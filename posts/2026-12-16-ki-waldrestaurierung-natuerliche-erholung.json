@@ -1,0 +1,45 @@
+{
+  "published": "2026-09-07",
+  "countries": [
+    "BR"
+  ],
+  "institution": "Universität São Paulo (ESALQ-USP)",
+  "maturity": "review",
+  "source": {
+    "name": "Trends in Ecology & Evolution",
+    "url": "https://doi.org/10.1016/j.tree.2026.08.008"
+  },
+  "more": [
+    {
+      "name": "Phys.org",
+      "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html"
+    }
+  ],
+  "de": {
+    "title": "Wälder wiederherstellen: KI soll der natürlichen Erholung helfen, nicht das Baumpflanzen ersetzen",
+    "summary": "Wenn Wald zerstört wurde, denken viele zuerst ans Bäumepflanzen. Forschende aus Brasilien argumentieren in einem Fachartikel, dass man Wälder nicht wie ein Bauprojekt wieder zusammensetzen kann. Oft erholt sich ein Wald von selbst, wenn man ihn lässt und schützt, denn so bilden sich ganz von allein passende Mischungen aus Pflanzen und Tieren. Die KI sehen sie als Werkzeug, das zum Beispiel hilft zu erkennen, wo sich Wald von allein erholen kann und wo nachgeholfen werden muss. Zugleich warnen sie vor Fallstricken: KI ist nicht neutral, denn ihre Ergebnisse hängen von den Daten und den Wertungen ab, die man ihr mitgibt. Sie könnte Baumarten bevorzugen, über die viel bekannt ist, und seltene Arten übersehen. Und sie könnte dazu verleiten, einfach mehr Bäume zu pflanzen, statt der Natur Zeit zu lassen.",
+    "why": "Es lohnt sich zu fragen, wer ein Wiederaufforstungsprojekt plant und wie. Mehr gepflanzte Bäume sind nicht automatisch mehr Wald.",
+    "caveat": "Es ist ein Meinungs- und Konzeptartikel ohne eigene Messungen oder Zahlen. Ob der Ansatz in der Praxis besser funktioniert, muss sich erst zeigen."
+  },
+  "en": {
+    "title": "Restoring forests: AI should support natural recovery, not replace tree planting",
+    "summary": "When forest has been destroyed, many people first think of planting trees. Researchers from Brazil argue in a scientific article that forests cannot be put back together like a building project. Often a forest recovers on its own if it is left alone and protected, because the right mix of plants and animals then forms by itself. They see AI as a tool that can help, for example, to spot where forest can recover alone and where it needs a hand. At the same time they warn of pitfalls: AI is not neutral, since its results depend on the data and the values built into it. It could favour tree species that are well documented and overlook rare ones. And it could tempt people to simply plant more trees instead of giving nature time.",
+    "why": "It is worth asking who plans a reforestation project and how. More planted trees do not automatically mean more forest.",
+    "caveat": "This is an opinion and concept article with no measurements or figures of its own. Whether the approach works better in practice remains to be shown."
+  },
+  "ru": {
+    "title": "Восстановление лесов: ИИ должен помогать естественному возобновлению, а не заменять посадку деревьев",
+    "summary": "Когда лес уничтожен, многие первым делом думают о посадке деревьев. Исследователи из Бразилии доказывают в научной статье, что лес нельзя собрать заново, как строительный проект. Часто лес восстанавливается сам, если его оставить в покое и защитить: подходящее сочетание растений и животных складывается само. ИИ они считают инструментом, который может помочь, например, понять, где лес способен восстановиться сам, а где нужна помощь. Одновременно они предупреждают о ловушках: ИИ не нейтрален, его результаты зависят от данных и ценностей, которые в него заложены. Он может отдавать предпочтение хорошо изученным породам и упускать редкие виды. И может подтолкнуть просто сажать больше деревьев, вместо того чтобы дать природе время.",
+    "why": "Стоит спрашивать, кто и как планирует проект лесовосстановления. Больше посаженных деревьев — не обязательно больше леса.",
+    "caveat": "Это концептуальная статья-мнение без собственных измерений и цифр. Лучше ли такой подход работает на практике, ещё предстоит показать."
+  },
+  "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/tree-planting.jpg",
+    "kind": "press",
+    "credit": "Bild: Unsplash (CC0), über Phys.org",
+    "link": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html"
+  },
+  "id": "2026-12-16-ki-waldrestaurierung-natuerliche-erholung",
+  "date": "2026-12-16",
+  "category": "klima"
+}

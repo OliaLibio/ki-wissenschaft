@@ -1,0 +1,46 @@
+{
+  "published": "2026-08-12",
+  "countries": [
+    "ID",
+    "GB"
+  ],
+  "institution": "Lancaster University u. a.",
+  "maturity": "study",
+  "source": {
+    "name": "Remote Sensing in Ecology and Conservation",
+    "url": "https://doi.org/10.1002/rse2.70093"
+  },
+  "more": [
+    {
+      "name": "Phys.org (Pressemitteilung Lancaster University)",
+      "url": "https://phys.org/news/2026-08-ai-exposes-devastating-impact-fishing.html"
+    }
+  ],
+  "de": {
+    "title": "Unterwassermikrofone und KI zählen die Explosionen der Dynamitfischerei: im Schnitt eine alle gut 60 Minuten",
+    "summary": "Manche Fischer in Indonesien sprengen Fische mit selbstgebauten Bomben aus dem Wasser. Das ist die zerstörerischste Art zu fischen, weil sie Korallenriffe zertrümmert. Wie oft das passiert, wusste bisher niemand genau, denn die Täter handeln im Verborgenen und die Gebiete sind riesig. Forschende aus Indonesien und Großbritannien haben deshalb Unterwassermikrofone in einer Inselgruppe vor Sulawesi ausgebracht und 16 Monate lang mitgehört, insgesamt über 3.600 Stunden Aufnahmen. Eine KI hat darin nach dem typischen Knall einer Explosion gesucht und etwa 3.570 Detonationen gefunden und geprüft, im Schnitt eine alle gut 60 Minuten. Hochgerechnet wären das rund 8.500 Explosionen im Jahr. Mit der KI war ein Monat Tonaufnahmen in etwa vier Stunden ausgewertet. Außerdem zeigte sich, dass an Freitagen, dem Gebetstag, deutlich weniger gesprengt wurde, und bei Sturm ebenfalls.",
+    "why": "Wer weiß, wann und wo gesprengt wird, kann Kontrollen gezielter einsetzen, statt blind auf dem Meer zu patrouillieren. Für Riffe, von denen viele Menschen und unzählige Tierarten leben, kann das den Unterschied machen.",
+    "caveat": "Das war eine Pilotstudie in einer einzigen Region. Die Zahl von 8.500 Explosionen im Jahr und die geschätzte zerstörte Rifffläche sind Hochrechnungen. Wer die Bomben zündet, verrät die Aufnahme nicht."
+  },
+  "en": {
+    "title": "Underwater microphones and AI count dynamite-fishing blasts: on average one every hour or so",
+    "summary": "Some fishers in Indonesia blast fish out of the water with homemade bombs. It is the most destructive way of fishing, because it shatters coral reefs. Nobody knew exactly how often it happens, since it is done in secret and the areas are huge. So researchers from Indonesia and the UK placed underwater microphones in an island group off Sulawesi and listened for 16 months, more than 3,600 hours of recordings in all. An AI searched them for the typical bang of an explosion and found and verified about 3,570 blasts, on average one every 60 minutes or so. Extrapolated, that would be around 8,500 explosions a year. With the AI, a month of recordings was analysed in about four hours. The data also showed far fewer blasts on Fridays, the day of prayer, and during stormy weather.",
+    "why": "If you know when and where blasts happen, patrols can be targeted instead of searching the sea blindly. For reefs that many people and countless species depend on, that can make a real difference.",
+    "caveat": "This was a pilot study in a single region. The figure of 8,500 blasts a year and the estimated area of destroyed reef are extrapolations. The recordings do not reveal who set off the bombs."
+  },
+  "ru": {
+    "title": "Подводные микрофоны и ИИ посчитали взрывы при динамитной рыбалке: в среднем примерно один в час",
+    "summary": "Некоторые рыбаки в Индонезии глушат рыбу самодельными бомбами. Это самый разрушительный способ ловли, потому что он разбивает коралловые рифы. Как часто это происходит, никто точно не знал: делается это тайно, а районы огромны. Поэтому исследователи из Индонезии и Великобритании установили подводные микрофоны в группе островов у Сулавеси и слушали 16 месяцев, всего более 3600 часов записей. ИИ искал в них характерный хлопок взрыва и нашёл и проверил около 3570 взрывов, в среднем один примерно каждый час. В пересчёте на год это около 8500 взрывов. С помощью ИИ месяц записей разбирался примерно за четыре часа. Кроме того, по пятницам, в день молитвы, и в шторм взрывов было заметно меньше.",
+    "why": "Кто знает, когда и где взрывают, может направлять патрули точечно, а не искать вслепую в море. Для рифов, от которых зависят многие люди и бесчисленные виды, это может многое изменить.",
+    "caveat": "Это было пилотное исследование в одном районе. Цифра в 8500 взрывов в год и оценка площади разрушенного рифа — экстраполяции. Записи не показывают, кто взрывал."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Coral_planting_and_reef_restoration_may_11_-2.jpg/960px-Coral_planting_and_reef_restoration_may_11_-2.jpg",
+    "kind": "photo",
+    "credit": "Foto: Profmauri, CC BY-SA 3.0, Wikimedia Commons (Symbolbild Korallenriff)",
+    "link": "https://commons.wikimedia.org/wiki/File:Coral_planting_and_reef_restoration_may_11_-2.jpg"
+  },
+  "id": "2026-12-16-bombenfischerei-unterwassermikrofone",
+  "date": "2026-12-16",
+  "category": "klima"
+}

@@ -1,0 +1,46 @@
+{
+  "published": "2026-11-05",
+  "countries": [
+    "KR",
+    "US"
+  ],
+  "institution": "Sejong University / University of Georgia",
+  "maturity": "review",
+  "source": {
+    "name": "Molecular Plant",
+    "url": "https://doi.org/10.1016/j.molp.2026.10.020"
+  },
+  "more": [
+    {
+      "name": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-crop-validated.html"
+    }
+  ],
+  "de": {
+    "title": "KI für die Pflanzenzüchtung: Von elf geprüften Systemen wurde keines unabhängig in einem Zuchtprogramm getestet",
+    "summary": "Eine neue Getreide- oder Gemüsesorte zu züchten dauert oft 10 bis 15 Jahre. Viele hoffen, dass KI das beschleunigt, auch damit Pflanzen besser mit Hitze und Trockenheit zurechtkommen. Forschende aus Südkorea und den USA haben deshalb nachgesehen, wie gut die Versprechen belegt sind. Sie haben vier Arten von KI-Modellen verglichen, darunter Sprachmodelle ähnlich wie Chatbots, und elf typische Systeme daraufhin angeschaut, wie gründlich sie überprüft wurden. Das Ergebnis ist ernüchternd: Keines der elf Systeme war unabhängig in einem echten Zuchtprogramm oder im Feldversuch getestet worden. Die Sprachmodelle wurden meist nur mit Testfragen geprüft, die ihre eigenen Entwickler gestellt hatten. Eine Studie, die zeigt, dass mit ihrer Hilfe geplante Kreuzungen tatsächlich bessere Pflanzen ergeben, fand das Team nicht.",
+    "why": "Meldungen, dass KI die Landwirtschaft von morgen sichert, sind oft noch Versprechen. Bevor sie Sorten für den Klimawandel liefern kann, muss sie sich auf dem Acker bewähren.",
+    "caveat": "Das ist eine Übersicht über vorhandene Arbeiten, kein eigener Versuch. Fehlende Prüfungen heißen nicht, dass die Systeme schlecht sind, sondern nur, dass man es noch nicht weiß. Das vorgeschlagene Arbeitsmodell mit menschlicher Kontrolle ist bisher nur ein Konzept."
+  },
+  "en": {
+    "title": "AI for plant breeding: none of 11 reviewed systems has been independently tested in a breeding programme",
+    "summary": "Breeding a new crop variety often takes 10 to 15 years. Many hope AI will speed this up, for example so that plants cope better with heat and drought. Researchers from South Korea and the US checked how well these promises are backed up. They compared four kinds of AI models, including chatbot-like language models, and looked at 11 typical systems to see how thoroughly each had been tested. The result is sobering: none of the 11 had been independently tested in a real breeding programme or field trial. The language models were mostly checked with test questions written by their own developers. The team found no study showing that crosses planned with their help actually produced better plants.",
+    "why": "Claims that AI will secure tomorrow's farming are often still promises. Before it can deliver varieties for a changing climate, it has to prove itself in the field.",
+    "caveat": "This is an overview of existing work, not an experiment of its own. Missing tests do not mean the systems are bad, only that nobody knows yet. The proposed workflow with human oversight is so far only a concept."
+  },
+  "ru": {
+    "title": "ИИ в селекции растений: ни одна из 11 рассмотренных систем не прошла независимую проверку в селекционной программе",
+    "summary": "Вывести новый сорт зерновых или овощей часто занимает 10–15 лет. Многие надеются, что ИИ ускорит это, например чтобы растения лучше переносили жару и засуху. Исследователи из Южной Кореи и США проверили, насколько эти обещания подтверждены. Они сравнили четыре вида ИИ-моделей, включая языковые модели вроде чат-ботов, и посмотрели на 11 типичных систем: насколько тщательно каждая проверена. Результат отрезвляет: ни одна из 11 не была независимо испытана в реальной селекционной программе или в полевом опыте. Языковые модели в основном проверяли тестовыми вопросами, которые составили сами разработчики. Исследования, показывающего, что спланированные с их помощью скрещивания дают лучшие растения, команда не нашла.",
+    "why": "Сообщения о том, что ИИ обеспечит земледелие будущего, часто пока остаются обещаниями. Чтобы выводить сорта для меняющегося климата, ему нужно проявить себя в поле.",
+    "caveat": "Это обзор существующих работ, а не собственный эксперимент. Отсутствие проверок не значит, что системы плохи, а лишь что пока неизвестно. Предложенная схема с контролем человека пока только концепция."
+  },
+  "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/review-finds-ai-models.jpg",
+    "kind": "press",
+    "credit": "Bild: Phys.org",
+    "link": "https://phys.org/news/2026-12-ai-crop-validated.html"
+  },
+  "id": "2026-12-16-ki-pflanzenzuechtung-nicht-geprueft",
+  "date": "2026-12-16",
+  "category": "klima"
+}

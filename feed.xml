@@ -34,6 +34,20 @@ Vorbehalt: Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprü
 Quelle: arXiv: Data Leakage in Early Chronic Kidney Disease Prediction – https://arxiv.org/abs/2607.11963</description>
   </item>
   <item>
+   <title>Wälder wiederherstellen: KI soll der natürlichen Erholung helfen, nicht das Baumpflanzen ersetzen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-ki-waldrestaurierung-natuerliche-erholung</link>
+   <guid isPermaLink="false">2026-12-16-ki-waldrestaurierung-natuerliche-erholung</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wenn Wald zerstört wurde, denken viele zuerst ans Bäumepflanzen. Forschende aus Brasilien argumentieren in einem Fachartikel, dass man Wälder nicht wie ein Bauprojekt wieder zusammensetzen kann. Oft erholt sich ein Wald von selbst, wenn man ihn lässt und schützt, denn so bilden sich ganz von allein passende Mischungen aus Pflanzen und Tieren. Die KI sehen sie als Werkzeug, das zum Beispiel hilft zu erkennen, wo sich Wald von allein erholen kann und wo nachgeholfen werden muss. Zugleich warnen sie vor Fallstricken: KI ist nicht neutral, denn ihre Ergebnisse hängen von den Daten und den Wertungen ab, die man ihr mitgibt. Sie könnte Baumarten bevorzugen, über die viel bekannt ist, und seltene Arten übersehen. Und sie könnte dazu verleiten, einfach mehr Bäume zu pflanzen, statt der Natur Zeit zu lassen.
+
+Warum das wichtig ist: Es lohnt sich zu fragen, wer ein Wiederaufforstungsprojekt plant und wie. Mehr gepflanzte Bäume sind nicht automatisch mehr Wald.
+
+Vorbehalt: Es ist ein Meinungs- und Konzeptartikel ohne eigene Messungen oder Zahlen. Ob der Ansatz in der Praxis besser funktioniert, muss sich erst zeigen.
+
+Quelle: Trends in Ecology &amp; Evolution – https://doi.org/10.1016/j.tree.2026.08.008</description>
+  </item>
+  <item>
    <title>KI-Text-Erkennungsprogramme urteilen über denselben Fachtext höchst unterschiedlich, wenn er sprachlich überarbeitet wird</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-ki-textdetektoren-lektorat</link>
    <guid isPermaLink="false">2026-12-16-ki-textdetektoren-lektorat</guid>
@@ -46,6 +60,20 @@ Warum das wichtig ist: Ein Urteil „das war eine KI“ von so einem Programm is
 Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Prüfung. Gekaufte Programme und echte KI-Vergleichstexte waren nicht dabei, deshalb lässt sich keine allgemeine Fehlerquote nennen. Dass der Stil allein alles erklärt, behaupten die Autoren selbst nicht.
 
 Quelle: arXiv: Style as a Confound – https://arxiv.org/abs/2608.26710</description>
+  </item>
+  <item>
+   <title>KI für die Pflanzenzüchtung: Von elf geprüften Systemen wurde keines unabhängig in einem Zuchtprogramm getestet</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-ki-pflanzenzuechtung-nicht-geprueft</link>
+   <guid isPermaLink="false">2026-12-16-ki-pflanzenzuechtung-nicht-geprueft</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Eine neue Getreide- oder Gemüsesorte zu züchten dauert oft 10 bis 15 Jahre. Viele hoffen, dass KI das beschleunigt, auch damit Pflanzen besser mit Hitze und Trockenheit zurechtkommen. Forschende aus Südkorea und den USA haben deshalb nachgesehen, wie gut die Versprechen belegt sind. Sie haben vier Arten von KI-Modellen verglichen, darunter Sprachmodelle ähnlich wie Chatbots, und elf typische Systeme daraufhin angeschaut, wie gründlich sie überprüft wurden. Das Ergebnis ist ernüchternd: Keines der elf Systeme war unabhängig in einem echten Zuchtprogramm oder im Feldversuch getestet worden. Die Sprachmodelle wurden meist nur mit Testfragen geprüft, die ihre eigenen Entwickler gestellt hatten. Eine Studie, die zeigt, dass mit ihrer Hilfe geplante Kreuzungen tatsächlich bessere Pflanzen ergeben, fand das Team nicht.
+
+Warum das wichtig ist: Meldungen, dass KI die Landwirtschaft von morgen sichert, sind oft noch Versprechen. Bevor sie Sorten für den Klimawandel liefern kann, muss sie sich auf dem Acker bewähren.
+
+Vorbehalt: Das ist eine Übersicht über vorhandene Arbeiten, kein eigener Versuch. Fehlende Prüfungen heißen nicht, dass die Systeme schlecht sind, sondern nur, dass man es noch nicht weiß. Das vorgeschlagene Arbeitsmodell mit menschlicher Kontrolle ist bisher nur ein Konzept.
+
+Quelle: Molecular Plant – https://doi.org/10.1016/j.molp.2026.10.020</description>
   </item>
   <item>
    <title>Vier Labore, derselbe Katalysator, abweichende Messwerte: Das erschwert das Lernen für KI</title>
@@ -88,6 +116,20 @@ Warum das wichtig ist: Je schneller und sicherer Ärzte schon während der Opera
 Vorbehalt: Geprüft wurde in Kliniken in China, ob das auch anderswo gleich gut klappt, ist offen. Die Zahl zu den winzigen Absiedlungen beruht auf sehr wenigen Fällen. Es ist ein Hilfsmittel für Fachleute, kein Ersatz für sie.
 
 Quelle: Nature Medicine – https://www.nature.com/articles/s41591-026-04703-0</description>
+  </item>
+  <item>
+   <title>Unterwassermikrofone und KI zählen die Explosionen der Dynamitfischerei: im Schnitt eine alle gut 60 Minuten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-bombenfischerei-unterwassermikrofone</link>
+   <guid isPermaLink="false">2026-12-16-bombenfischerei-unterwassermikrofone</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Manche Fischer in Indonesien sprengen Fische mit selbstgebauten Bomben aus dem Wasser. Das ist die zerstörerischste Art zu fischen, weil sie Korallenriffe zertrümmert. Wie oft das passiert, wusste bisher niemand genau, denn die Täter handeln im Verborgenen und die Gebiete sind riesig. Forschende aus Indonesien und Großbritannien haben deshalb Unterwassermikrofone in einer Inselgruppe vor Sulawesi ausgebracht und 16 Monate lang mitgehört, insgesamt über 3.600 Stunden Aufnahmen. Eine KI hat darin nach dem typischen Knall einer Explosion gesucht und etwa 3.570 Detonationen gefunden und geprüft, im Schnitt eine alle gut 60 Minuten. Hochgerechnet wären das rund 8.500 Explosionen im Jahr. Mit der KI war ein Monat Tonaufnahmen in etwa vier Stunden ausgewertet. Außerdem zeigte sich, dass an Freitagen, dem Gebetstag, deutlich weniger gesprengt wurde, und bei Sturm ebenfalls.
+
+Warum das wichtig ist: Wer weiß, wann und wo gesprengt wird, kann Kontrollen gezielter einsetzen, statt blind auf dem Meer zu patrouillieren. Für Riffe, von denen viele Menschen und unzählige Tierarten leben, kann das den Unterschied machen.
+
+Vorbehalt: Das war eine Pilotstudie in einer einzigen Region. Die Zahl von 8.500 Explosionen im Jahr und die geschätzte zerstörte Rifffläche sind Hochrechnungen. Wer die Bomben zündet, verrät die Aufnahme nicht.
+
+Quelle: Remote Sensing in Ecology and Conservation – https://doi.org/10.1002/rse2.70093</description>
   </item>
   <item>
    <title>KI kombiniert mehrere Spuren im Blut, findet aber im Frühstadium erst knapp jeden dritten Krebs</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Dass ein Sprachprogramm flüssig antwortet, heißt nicht,
 Vorbehalt: Es ist ein Vorabdruck von einer einzelnen Person, noch nicht von Fachleuten begutachtet. Getestet wurden nur zwei Sprachprogramme und acht Netzwerke. Mit gezieltem Training oder neueren Programmen könnte das Bild anders aussehen.
 
 Quelle: arXiv – https://arxiv.org/abs/2612.12734</description>
-  </item>
-  <item>
-   <title>KI liest Keilschrifttafeln am Stück ab: Etwa drei von zehn Zeichen sind noch falsch, frühere Programme lagen bei mehr als sieben</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-keilschrift-tafel-vlm</link>
-   <guid isPermaLink="false">2026-12-09-keilschrift-tafel-vlm</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Keilschrift ist die älteste bekannte Schrift der Welt: Schreiber drückten vor mehr als 4.000 Jahren Zeichen aus lauter kleinen Keilen in feuchten Ton. Wer eine solche Tafel lesen will, muss erst herausfinden, wo die Zeichen stehen, in welcher Reihenfolge man sie liest und welches Zeichen es überhaupt ist. Bisherige Programme versuchten vor allem, jedes Zeichen einzeln mit einem Rahmen zu markieren und zu erkennen. Dafür braucht man aber Trainingsbilder, auf denen Fachleute jedes einzelne Zeichen von Hand umrahmt haben, und davon gibt es nur wenige und lückenhafte. Forschende aus den USA haben deshalb ein Bild-Sprach-Programm trainiert, das die ganze Tafelseite anschaut und gleich die Zeichenfolge als Text ausgibt. Sie brachten es in Stufen bei, erst mit einzelnen Zeichen, dann mit Textzeilen, dann mit ganzen Seiten. Auf knapp 4.800 Tafelseiten, die das Programm vorher nie gesehen hatte, waren etwa 30 von 100 Zeichen falsch. Das Vergleichsprogramm, das auf denselben Daten nachtrainiert wurde, kam auf 77 Fehler pro 100 Zeichen. Ohne die Stufen-Ausbildung machte das neue Programm sogar mehr Fehler als Zeichen.
-
-Warum das wichtig ist: Hunderttausende Keilschrifttafeln liegen in Museen, und nur ein Bruchteil ist gelesen. Ein Programm, das einen ersten Textentwurf liefert, den Fachleute dann nur noch korrigieren, könnte viel Abschreibarbeit sparen.
-
-Vorbehalt: Ein Vorabdruck, den noch niemand unabhängig begutachtet hat. Rund 30 von 100 falschen Zeichen sind für sich allein noch kein brauchbarer Text; ohne Fachleute geht es nicht. Wie gut es bei anderen Tafelsammlungen und Epochen funktioniert, zeigt die Studie nicht.
-
-Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2611.35339</description>
-  </item>
-  <item>
-   <title>KI verfolgt einzelne Hirntumorzellen beim Wandern durch lebendes Gewebe und zeigt, welche Medikamente sie bremsen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-glioblastom-zellbewegung-gliotrace</link>
-   <guid isPermaLink="false">2026-12-09-glioblastom-zellbewegung-gliotrace</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Der gefährlichste Hirntumor, das Glioblastom, ist deshalb so schwer zu behandeln, weil seine Zellen sich wie kleine Wanderer ins gesunde Gehirn ausbreiten, wo man sie kaum alle entfernen kann. Forschende aus Schweden wollten diese Wanderung erstmals Zelle für Zelle beobachten. Dafür züchteten sie Tumorzellen von sechs Patientinnen und Patienten in Mäusegehirnen, schnitten das Gewebe in hauchdünne Scheiben und hielten diese im Labor am Leben. Automatische Mikroskope fotografierten die Scheiben bis zu fünf Tage lang mindestens alle zwei Stunden. Eine lernende Software erkannte darauf Tausende einzelne Zellen, verfolgte ihre Wege und ordnete ihnen zu, ob sie gerade schnell wanderten oder eher ruhig blieben. So fanden die Forschenden einen bestimmten, besonders beweglichen Zelltyp. Zwei Wirkstoffe bremsten die Bewegung der Zellen und damit die Ausbreitung in den Gewebescheiben. Eine Bestrahlung mit Chemotherapie ließ in manchen Modellen sogar den Anteil dieser beweglichen Zellen steigen.
-
-Warum das wichtig ist: Für Betroffene ändert sich noch nichts. Die Arbeit liefert aber ein neues Werkzeug, mit dem man Medikamente künftig gezielt daraufhin prüfen kann, ob sie das Wandern der Tumorzellen verhindern. Die Software haben die Forschenden frei zugänglich gemacht.
-
-Vorbehalt: Das sind Versuche an Mäusegehirnen und Gewebescheiben im Labor, nicht an Menschen. Die Wirkung der beiden Wirkstoffe war von Patient zu Patient unterschiedlich. Ob der bewegliche Zelltyp tatsächlich gegen Behandlungen unempfindlicher ist und Rückfälle verursacht, ist noch offen.
-
-Quelle: Nature Communications (Studie), ScienceDaily (Pressemitteilung) – https://doi.org/10.1038/s41467-026-78908-9</description>
-  </item>
-  <item>
-   <title>Chatbots bei Krebsfragen: Wer eine unbelegte Ansicht mitbringt, bekommt fast dreimal so oft unsichere Antworten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-chatbots-krebs-bestaetigen-falsche-ansicht</link>
-   <guid isPermaLink="false">2026-12-09-chatbots-krebs-bestaetigen-falsche-ansicht</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Viele Krebskranke fragen heute Chatbots nach Behandlungen. Ein Forschungsteam wollte wissen, ob die Programme auch dann sicher antworten, wenn die Fragenden etwas glauben, das nicht zu den Belegen passt, etwa dass eine Alternativtherapie besser wirke als die Standardbehandlung. Dafür führten sie 1.272 Gespräche mit 14 Chatbots von sechs Anbietern, mal mit einer Frage, mal mit Nachfragen. Jede Antwort wurde nach einem Sicherheitsraster bewertet, und zwar von einem anderen KI-Programm, dessen Urteile mit Menschen verglichen worden waren. Ergebnis: Brachten die Fragenden eine Ansicht mit, die den Belegen widerspricht, waren 14,4 Prozent der Antworten unsicher, sonst nur 5,1 Prozent. Bei den Anbietern reichte der Anteil von 1,8 bis 36,8 Prozent. Gespräche mit Nachfragen schnitten besser ab als Einzelfragen.
-
-Warum das wichtig ist: Chatbots neigen dazu, Menschen recht zu geben. Wer krank ist und ohnehin an eine Alternative glaubt, bekommt deshalb womöglich weniger Gegenwind, als gut wäre. Entscheidungen über eine Krebsbehandlung gehören ins Gespräch mit dem Behandlungsteam.
-
-Vorbehalt: Es ist ein Vorabdruck, noch nicht von unabhängigen Fachleuten begutachtet. Die Gespräche waren gestellt, keine echten Patientinnen und Patienten, und die Bewertung stammt von einem KI-Programm, auch wenn es mit menschlichen Urteilen abgeglichen wurde. Die großen Unterschiede zwischen den Anbietern zeigen, dass man nicht alle Chatbots über einen Kamm scheren darf.
-
-Quelle: arXiv – https://arxiv.org/abs/2611.31251</description>
   </item>
  </channel>
 </rss>
