@@ -1,0 +1,56 @@
+{
+ "published": "2026-11-07",
+ "countries": [
+  "CH",
+  "FR",
+  "NL"
+ ],
+ "institution": "24 Studienzentren in der Schweiz, Frankreich und den Niederlanden",
+ "maturity": "clinical",
+ "source": {
+  "name": "American Heart Association (Pressemitteilung)",
+  "url": "https://newsroom.heart.org/news/discontinuing-statins-generally-safe-for-older-adults-without-heart-disease"
+ },
+ "more": [
+  {
+   "name": "New England Journal of Medicine (DOI)",
+   "url": "https://doi.org/10.1056/NEJMoa2606634"
+  },
+  {
+   "name": "TCTMD",
+   "url": "https://www.tctmd.com/news/elderly-patients-statins-primary-prevention-can-stop-its-not-risk-free-stream"
+  }
+ ],
+ "evidence": "rct",
+ "verdict": "partly",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/statin-capsule-close.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261112025534.htm"
+ },
+ "de": {
+  "title": "Cholesterinsenker im Alter absetzen: kurzfristig meist unproblematisch, auf Dauer aber ein kleines Risiko",
+  "myth": "Wer Statine nimmt, muss sie sein Leben lang weiternehmen, und wer sie absetzt, riskiert sofort einen Herzinfarkt.",
+  "summary": "Statine sind Tabletten, die das Cholesterin im Blut senken und vor Herzinfarkt und Schlaganfall schützen sollen. Viele ältere Menschen nehmen sie schon seit Jahren, obwohl sie nie einen Herzinfarkt hatten, und fragen sich, ob sie das noch brauchen. Ein Forschungsteam aus der Schweiz, Frankreich und den Niederlanden hat das nun geprüft. Fast 1.900 Menschen ab 70 Jahren, die mehrere chronische Krankheiten hatten, wurden per Los in zwei Gruppen eingeteilt: Die einen setzten ihr Statin ab, die anderen nahmen es weiter. Die Forschenden beobachteten sie etwa zwei Jahre, zum Teil bis zu vier Jahre. Nach zwei Jahren hatten die Absetzer nicht mehr Herzinfarkte, Schlaganfälle oder Todesfälle als die anderen. Im weiteren Verlauf wuchs der Abstand aber: Bei etwa 13 von 100 in der Absetz-Gruppe, aber bei etwa 9 von 100 in der Weiter-Gruppe trat eines dieser Ereignisse auf. Lebensqualität, Muskelschmerzen und Stürze unterschieden sich nicht.",
+  "why": "Die Tabletten sind nicht automatisch ein Dauerauftrag, aber ein Absetzen ist auch kein Freibrief. Wer älter ist und ein Statin ohne bisherige Herzkrankheit nimmt, kann mit der Hausärztin oder dem Hausarzt besprechen, ob Weiternehmen oder Absetzen besser passt. Auf keinen Fall sollte man es auf eigene Faust tun.",
+  "caveat": "Die Ergebnisse gelten nur für Menschen ohne bekannte Herz-Kreislauf-Erkrankung. Wer schon einen Herzinfarkt, Schlaganfall oder Stent hatte, ist nicht gemeint. Die Teilnehmenden und das Ärzteteam wussten, wer das Mittel nahm, und etwa jeder Siebte wechselte in die andere Gruppe. Die Forschenden sagen selbst, dass die Studie keine allgemeine Empfehlung zum Absetzen begründet."
+ },
+ "en": {
+  "title": "Stopping cholesterol pills in old age: mostly harmless in the short run, but a small risk over time",
+  "myth": "Anyone who takes statins must keep taking them for life, and stopping means an immediate heart attack.",
+  "summary": "Statins are pills that lower cholesterol in the blood and are meant to protect against heart attacks and strokes. Many older people have taken them for years without ever having had a heart attack, and wonder whether they still need them. A research team from Switzerland, France and the Netherlands has now tested this. Almost 1,900 people aged 70 and older who had several long-term illnesses were assigned by lot to two groups: one stopped their statin, the other kept taking it. The researchers followed them for about two years, some for up to four. After two years, those who stopped had no more heart attacks, strokes or deaths than the others. Later on the gap grew: roughly 13 in 100 in the stopping group, but about 9 in 100 in the continuing group, had one of these events. Quality of life, muscle pain and falls did not differ.",
+  "why": "The pills are not automatically a lifelong commitment, but stopping is no free pass either. Older people who take a statin without any previous heart disease can discuss with their family doctor whether continuing or stopping suits them better. They should never stop on their own.",
+  "caveat": "The results apply only to people without known heart or blood-vessel disease. Anyone who has had a heart attack, stroke or stent is not covered. Participants and doctors knew who was taking the drug, and about one in seven switched to the other group. The researchers themselves say the study does not justify a general recommendation to stop."
+ },
+ "ru": {
+  "title": "Отказ от таблеток для снижения холестерина в пожилом возрасте: в краткосрочной перспективе обычно безвреден, но со временем риск немного растёт",
+  "myth": "Кто принимает статины, должен пить их всю жизнь, а отказ сразу грозит инфарктом.",
+  "summary": "Статины — это таблетки, которые снижают холестерин в крови и призваны защищать от инфаркта и инсульта. Многие пожилые люди принимают их годами, ни разу не перенеся инфаркт, и задаются вопросом, нужны ли они ещё. Группа исследователей из Швейцарии, Франции и Нидерландов проверила это. Почти 1900 человек старше 70 лет с несколькими хроническими болезнями по жребию разделили на две группы: одни перестали принимать статин, другие продолжили. За ними наблюдали около двух лет, часть — до четырёх. Через два года у тех, кто бросил, инфарктов, инсультов и смертей было не больше, чем у остальных. Позже разрыв вырос: примерно у 13 из 100 в группе отказавшихся и примерно у 9 из 100 в группе продолживших случилось одно из этих событий. Качество жизни, мышечные боли и падения не различались.",
+  "why": "Таблетки — не обязательство на всю жизнь, но и отказ от них не безопасная прогулка. Пожилым людям, которые принимают статин без перенесённых болезней сердца, стоит обсудить с семейным врачом, что лучше: продолжать или прекратить. Бросать самостоятельно нельзя.",
+  "caveat": "Результаты относятся только к людям без известных болезней сердца и сосудов. Тех, кто перенёс инфаркт, инсульт или стентирование, это не касается. Участники и врачи знали, кто принимает препарат, а примерно каждый седьмой перешёл в другую группу. Сами исследователи говорят, что исследование не даёт оснований для общей рекомендации отказываться от статинов."
+ },
+ "id": "2026-12-16-mythos-statine-absetzen-aeltere",
+ "date": "2026-12-16",
+ "category": "mythen"
+}

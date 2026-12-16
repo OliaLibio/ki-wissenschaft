@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T05:10:52Z",
- "count": 250,
+ "generated": "2026-12-16T05:12:46Z",
+ "count": 256,
  "posts": [
   {
    "id": "2026-12-16-roemische-spuren-satelliten-gruppierung",
@@ -93,6 +93,52 @@
    }
   },
   {
+   "published": "2026-07-10",
+   "countries": [
+    "IL",
+    "CH"
+   ],
+   "institution": "Tel-Hai University of Kiryat Shmona (Israel)",
+   "maturity": "study",
+   "source": {
+    "name": "International Journal of Computer Vision via EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1140449"
+   },
+   "more": [
+    {
+     "name": "Studie (DOI)",
+     "url": "https://doi.org/10.1007/s11263-026-02910-3"
+    }
+   ],
+   "de": {
+    "title": "KI erkennt Schmerz im Pferdegesicht auf Video und zeigt, welche Stellen sie dafür ansieht",
+    "summary": "Pferde verbergen Schmerzen oft, besonders wenn Menschen in der Nähe sind. Tierärzte achten deshalb auf feine Zeichen im Gesicht, etwa die Stellung der Ohren oder die Spannung der Wangen. Ein Team aus Israel hat ein Programm gebaut, das Schmerz auf Videos erkennt und zusätzlich zeigt, worauf es dabei achtet. Frühere Programme markierten die wichtigen Stellen auf dem flachen Bild, und diese Markierung flackerte, sobald sich das Pferd bewegte. Das neue Verfahren überträgt die Aufmerksamkeit des Programms stattdessen auf ein festes 3D-Modell eines Pferdekopfes. So bleibt die Erklärung beim Bewegen stabil. In drei getrennten Videosammlungen, mit Schmerzen nach Operationen, durch Entzündungen oder Gelenke und durch kurze mechanische Reize, deckten sich die Stellen, die das Programm nutzte, deutlich mit denen, die Tierärzte nach einer Gesichts-Schmerzskala für Pferde beachten, vor allem Ohren und Wangen.",
+    "why": "Wenn ein Programm nicht nur „Schmerz“ sagt, sondern auch zeigt, woran es das erkennt, können Tierärzte es überprüfen und ihm eher vertrauen. Für Tiere, die nicht sagen können, wo es wehtut, kann das eine Hilfe sein.",
+    "caveat": "Wie gut das Programm Schmerz erkennt, schwankte je nach Videosammlung: Ein Gütemaß, bei dem 1,0 perfekt wäre, lag zwischen 0,67 und 0,80. Verglichen wurde nur mit einer einzigen Schmerzskala. Eine Anwendung für den Stall oder die Klinik ist erst in Entwicklung."
+   },
+   "en": {
+    "title": "AI recognises pain in a horse's face on video and shows which spots it looks at",
+    "summary": "Horses often hide pain, especially when people are around. Vets therefore watch for subtle signs in the face, such as the position of the ears or the tension of the cheeks. A team from Israel built a program that detects pain in videos and also shows what it pays attention to. Earlier programs marked the important spots on the flat image, and that marking flickered whenever the horse moved. The new method instead projects the program's attention onto a fixed 3D model of a horse's head, so the explanation stays stable as the animal moves. In three separate video collections, with pain after surgery, from inflammation or joint problems, and from brief mechanical stimuli, the spots the program used clearly matched those that vets check on a facial pain scale for horses, mainly the ears and cheeks.",
+    "why": "If a program does not only say \"pain\" but also shows how it knows, vets can check it and are more likely to trust it. For animals that cannot tell us where it hurts, that can be a real help.",
+    "caveat": "How well the program detected pain varied between video collections: a score where 1.0 would be perfect ranged from 0.67 to 0.80. It was compared against only one pain scale. A tool for the stable or clinic is still in development."
+   },
+   "ru": {
+    "title": "ИИ распознаёт боль на морде лошади по видео и показывает, на какие места смотрит",
+    "summary": "Лошади часто скрывают боль, особенно когда рядом люди. Поэтому ветеринары ищут тонкие признаки на морде, например положение ушей или напряжение щёк. Команда из Израиля создала программу, которая распознаёт боль на видео и показывает, на что она обращает внимание. Прежние программы отмечали важные места на плоской картинке, и отметка мерцала, когда лошадь двигалась. Новый метод переносит внимание программы на неподвижную 3D-модель головы лошади, и объяснение остаётся стабильным при движении. На трёх отдельных наборах видео, с болью после операций, при воспалении или проблемах суставов и от коротких механических воздействий, места, которые использовала программа, заметно совпали с теми, на которые ветеринары смотрят по шкале боли на морде лошади, прежде всего уши и щёки.",
+    "why": "Если программа не просто говорит «боль», а показывает, по чему это поняла, ветеринары могут проверить её и скорее ей поверят. Для животных, которые не могут сказать, где болит, это может быть реальной помощью.",
+    "caveat": "Качество распознавания боли зависело от набора видео: оценка, где 1,0 было бы идеалом, колебалась от 0,67 до 0,80. Сравнение шло только с одной шкалой боли. Инструмент для конюшни или клиники пока разрабатывается."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11263-026-02910-3/MediaObjects/11263_2026_2910_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, International Journal of Computer Vision",
+    "link": "https://doi.org/10.1007/s11263-026-02910-3"
+   },
+   "id": "2026-12-16-pferde-schmerz-3d-gesicht",
+   "date": "2026-12-16",
+   "category": "tiere"
+  },
+  {
    "id": "2026-12-16-olynthos-scherben-ki-pilot",
    "date": "2026-12-16",
    "published": "2026-10-13",
@@ -178,6 +224,170 @@
     "credit": "Abbildung 1 der Studie, arXiv",
     "link": "https://arxiv.org/abs/2607.11963"
    }
+  },
+  {
+   "published": "2026-11-07",
+   "countries": [
+    "CH",
+    "FR",
+    "NL"
+   ],
+   "institution": "24 Studienzentren in der Schweiz, Frankreich und den Niederlanden",
+   "maturity": "clinical",
+   "source": {
+    "name": "American Heart Association (Pressemitteilung)",
+    "url": "https://newsroom.heart.org/news/discontinuing-statins-generally-safe-for-older-adults-without-heart-disease"
+   },
+   "more": [
+    {
+     "name": "New England Journal of Medicine (DOI)",
+     "url": "https://doi.org/10.1056/NEJMoa2606634"
+    },
+    {
+     "name": "TCTMD",
+     "url": "https://www.tctmd.com/news/elderly-patients-statins-primary-prevention-can-stop-its-not-risk-free-stream"
+    }
+   ],
+   "evidence": "rct",
+   "verdict": "partly",
+   "image": {
+    "src": "https://www.sciencedaily.com/images/1920/statin-capsule-close.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261112025534.htm"
+   },
+   "de": {
+    "title": "Cholesterinsenker im Alter absetzen: kurzfristig meist unproblematisch, auf Dauer aber ein kleines Risiko",
+    "myth": "Wer Statine nimmt, muss sie sein Leben lang weiternehmen, und wer sie absetzt, riskiert sofort einen Herzinfarkt.",
+    "summary": "Statine sind Tabletten, die das Cholesterin im Blut senken und vor Herzinfarkt und Schlaganfall schützen sollen. Viele ältere Menschen nehmen sie schon seit Jahren, obwohl sie nie einen Herzinfarkt hatten, und fragen sich, ob sie das noch brauchen. Ein Forschungsteam aus der Schweiz, Frankreich und den Niederlanden hat das nun geprüft. Fast 1.900 Menschen ab 70 Jahren, die mehrere chronische Krankheiten hatten, wurden per Los in zwei Gruppen eingeteilt: Die einen setzten ihr Statin ab, die anderen nahmen es weiter. Die Forschenden beobachteten sie etwa zwei Jahre, zum Teil bis zu vier Jahre. Nach zwei Jahren hatten die Absetzer nicht mehr Herzinfarkte, Schlaganfälle oder Todesfälle als die anderen. Im weiteren Verlauf wuchs der Abstand aber: Bei etwa 13 von 100 in der Absetz-Gruppe, aber bei etwa 9 von 100 in der Weiter-Gruppe trat eines dieser Ereignisse auf. Lebensqualität, Muskelschmerzen und Stürze unterschieden sich nicht.",
+    "why": "Die Tabletten sind nicht automatisch ein Dauerauftrag, aber ein Absetzen ist auch kein Freibrief. Wer älter ist und ein Statin ohne bisherige Herzkrankheit nimmt, kann mit der Hausärztin oder dem Hausarzt besprechen, ob Weiternehmen oder Absetzen besser passt. Auf keinen Fall sollte man es auf eigene Faust tun.",
+    "caveat": "Die Ergebnisse gelten nur für Menschen ohne bekannte Herz-Kreislauf-Erkrankung. Wer schon einen Herzinfarkt, Schlaganfall oder Stent hatte, ist nicht gemeint. Die Teilnehmenden und das Ärzteteam wussten, wer das Mittel nahm, und etwa jeder Siebte wechselte in die andere Gruppe. Die Forschenden sagen selbst, dass die Studie keine allgemeine Empfehlung zum Absetzen begründet."
+   },
+   "en": {
+    "title": "Stopping cholesterol pills in old age: mostly harmless in the short run, but a small risk over time",
+    "myth": "Anyone who takes statins must keep taking them for life, and stopping means an immediate heart attack.",
+    "summary": "Statins are pills that lower cholesterol in the blood and are meant to protect against heart attacks and strokes. Many older people have taken them for years without ever having had a heart attack, and wonder whether they still need them. A research team from Switzerland, France and the Netherlands has now tested this. Almost 1,900 people aged 70 and older who had several long-term illnesses were assigned by lot to two groups: one stopped their statin, the other kept taking it. The researchers followed them for about two years, some for up to four. After two years, those who stopped had no more heart attacks, strokes or deaths than the others. Later on the gap grew: roughly 13 in 100 in the stopping group, but about 9 in 100 in the continuing group, had one of these events. Quality of life, muscle pain and falls did not differ.",
+    "why": "The pills are not automatically a lifelong commitment, but stopping is no free pass either. Older people who take a statin without any previous heart disease can discuss with their family doctor whether continuing or stopping suits them better. They should never stop on their own.",
+    "caveat": "The results apply only to people without known heart or blood-vessel disease. Anyone who has had a heart attack, stroke or stent is not covered. Participants and doctors knew who was taking the drug, and about one in seven switched to the other group. The researchers themselves say the study does not justify a general recommendation to stop."
+   },
+   "ru": {
+    "title": "Отказ от таблеток для снижения холестерина в пожилом возрасте: в краткосрочной перспективе обычно безвреден, но со временем риск немного растёт",
+    "myth": "Кто принимает статины, должен пить их всю жизнь, а отказ сразу грозит инфарктом.",
+    "summary": "Статины — это таблетки, которые снижают холестерин в крови и призваны защищать от инфаркта и инсульта. Многие пожилые люди принимают их годами, ни разу не перенеся инфаркт, и задаются вопросом, нужны ли они ещё. Группа исследователей из Швейцарии, Франции и Нидерландов проверила это. Почти 1900 человек старше 70 лет с несколькими хроническими болезнями по жребию разделили на две группы: одни перестали принимать статин, другие продолжили. За ними наблюдали около двух лет, часть — до четырёх. Через два года у тех, кто бросил, инфарктов, инсультов и смертей было не больше, чем у остальных. Позже разрыв вырос: примерно у 13 из 100 в группе отказавшихся и примерно у 9 из 100 в группе продолживших случилось одно из этих событий. Качество жизни, мышечные боли и падения не различались.",
+    "why": "Таблетки — не обязательство на всю жизнь, но и отказ от них не безопасная прогулка. Пожилым людям, которые принимают статин без перенесённых болезней сердца, стоит обсудить с семейным врачом, что лучше: продолжать или прекратить. Бросать самостоятельно нельзя.",
+    "caveat": "Результаты относятся только к людям без известных болезней сердца и сосудов. Тех, кто перенёс инфаркт, инсульт или стентирование, это не касается. Участники и врачи знали, кто принимает препарат, а примерно каждый седьмой перешёл в другую группу. Сами исследователи говорят, что исследование не даёт оснований для общей рекомендации отказываться от статинов."
+   },
+   "id": "2026-12-16-mythos-statine-absetzen-aeltere",
+   "date": "2026-12-16",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-10-01",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of Florida (USA)",
+   "maturity": "study",
+   "source": {
+    "name": "University of Florida (Pressemitteilung, EurekAlert)",
+    "url": "https://www.eurekalert.org/news-releases/1150435"
+   },
+   "more": [
+    {
+     "name": "Journal of Experimental Social Psychology (DOI)",
+     "url": "https://doi.org/10.1016/j.jesp.2026.105011"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261112025536.htm"
+    }
+   ],
+   "evidence": "single",
+   "verdict": "partly",
+   "image": {
+    "src": "https://www.sciencedaily.com/images/1920/woman-with-fake-forced-smile.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261112025536.htm"
+   },
+   "de": {
+    "title": "Sich zum Lächeln zwingen: Einmal hebt es die Stimmung ein wenig, ständiges Lächeln auf Befehl eher nicht",
+    "myth": "Wer lächelt, wird davon automatisch glücklicher, auch wenn das Lächeln nur gespielt ist.",
+    "summary": "Der Rat „Lächle einfach, dann geht es dir besser“ hält sich hartnäckig, auch im Berufsleben, wo Menschen oft freundlich schauen müssen. Ein Forschungsteam aus den USA hat das in einem Online-Versuch mit gut 1.100 Menschen geprüft. Die Teilnehmenden sahen schöne Bilder, etwa Kätzchen, oder unschöne, etwa Tierquälerei. Dabei lächelten sie bewusst oder ließen ihr Gesicht frei. Das taten sie einmal oder zehnmal, manchen wurde mit einem Geldabzug gedroht, wenn sie nicht richtig lächelten. Bei unschönen Bildern hob ein einziges gespieltes Lächeln die Stimmung ein wenig. Wurde oft gelächelt, schwand dieser Effekt, und mit Geldandrohung verschwand er ganz. Bei schönen Bildern brachte das Lächeln wenig, und wer wiederholt oder unter Druck lächelte, war eher gereizt oder verärgert.",
+    "why": "Ein kurzes, freiwilliges Lächeln in einem schlechten Moment kann ein kleiner Stimmungsheber sein. Dauerlächeln auf Befehl, etwa im Job, scheint dagegen eher zu zermürben als aufzubauen.",
+    "caveat": "Das war ein Online-Versuch mit Bildern, kein Test im echten Arbeitsalltag, und die Geldstrafe war nur angedroht. Es ist eine einzelne Studie, und die Stimmung wurde nur per Selbstauskunft erfasst. Außenstehende Fachleute meinen, es könnte auch einfach Genervtsein sein."
+   },
+   "en": {
+    "title": "Forcing yourself to smile: once lifts mood a little, but constant smiling on command does not",
+    "myth": "Smiling automatically makes you happier, even if the smile is faked.",
+    "summary": "The advice \"just smile and you will feel better\" is stubborn, including at work, where people often have to look friendly. A research team from the USA tested it in an online experiment with just over 1,100 people. The participants saw pleasant pictures, such as kittens, or unpleasant ones, such as animal cruelty. While doing so they either smiled on purpose or let their faces do what they wanted. They did this once or ten times, and some were threatened with losing money if they did not smile properly. With unpleasant pictures, a single faked smile lifted the mood a little. Smiling repeatedly weakened this effect, and with the money threat it disappeared. With pleasant pictures the smile did little, and those who smiled repeatedly or under pressure were more irritated or angry.",
+    "why": "A short, voluntary smile in a bad moment can be a small mood lift. Smiling on command all day, for example at work, seems more likely to wear people down than to cheer them up.",
+    "caveat": "This was an online experiment with pictures, not a test in real working life, and the money penalty was only a threat. It is a single study, and mood was measured only by what people said about themselves. Outside experts suggest it may simply be annoyance."
+   },
+   "ru": {
+    "title": "Заставлять себя улыбаться: один раз слегка поднимает настроение, а постоянная улыбка по приказу — нет",
+    "myth": "Улыбка сама по себе делает счастливее, даже если она наигранная.",
+    "summary": "Совет «просто улыбнись, и станет легче» живуч, в том числе на работе, где людям часто приходится выглядеть приветливо. Группа исследователей из США проверила его в онлайн-эксперименте, в котором участвовало чуть более 1100 человек. Участники смотрели приятные картинки, например котят, или неприятные, например жестокое обращение с животными. При этом они либо улыбались намеренно, либо позволяли лицу вести себя как хочется. Делали это один раз или десять, а некоторым грозили вычетом денег, если они улыбнутся не как надо. На неприятных картинках одна наигранная улыбка немного поднимала настроение. При частых улыбках эффект слабел, а при угрозе потерять деньги пропадал совсем. На приятных картинках улыбка почти ничего не давала, а те, кто улыбался много раз или под давлением, были более раздражены или злы.",
+    "why": "Короткая добровольная улыбка в плохую минуту может немного поднять настроение. Улыбка по приказу весь день, например на работе, скорее изматывает, чем радует.",
+    "caveat": "Это был онлайн-эксперимент с картинками, а не проверка в реальной работе, и штраф только обещали. Это одно исследование, а настроение измеряли лишь по словам самих людей. Независимые специалисты считают, что это может быть просто раздражение."
+   },
+   "id": "2026-12-16-mythos-gezwungenes-laecheln",
+   "date": "2026-12-16",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-09-24",
+   "countries": [
+    "AU"
+   ],
+   "institution": "Monash University (Australien)",
+   "maturity": "study",
+   "source": {
+    "name": "Monash University (Pressemitteilung)",
+    "url": "https://www.monash.edu/news/articles/genetic-analysis-reveals-potential-benefit-of-aspirin-for-reducing-dementia-risk"
+   },
+   "more": [
+    {
+     "name": "Alzheimer's & Dementia (DOI)",
+     "url": "https://doi.org/10.1002/alz.71817"
+    },
+    {
+     "name": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1145814"
+    }
+   ],
+   "evidence": "rct",
+   "verdict": "open",
+   "image": {
+    "src": "https://www.sciencedaily.com/images/1920/aspirin-pills-close.webp",
+    "kind": "press",
+    "credit": "Bild: ScienceDaily",
+    "link": "https://www.sciencedaily.com/releases/2026/10/261024222026.htm"
+   },
+   "de": {
+    "title": "Aspirin gegen Demenz: Ein Hinweis bei einer kleinen Gruppe, aber noch kein Grund, es zu schlucken",
+    "myth": "Täglich eine niedrig dosierte Aspirin schützt vor Demenz.",
+    "summary": "Immer wieder heißt es, eine kleine Aspirin pro Tag könne das Gehirn schützen. Frühere große Studien mit älteren Menschen haben das allerdings insgesamt nicht bestätigt. Ein Forschungsteam aus Australien hat deshalb die Daten einer dieser Studien noch einmal genauer angesehen, mit mehr als 13.500 Teilnehmenden. Sie fragten, ob Aspirin vielleicht bei Menschen hilft, deren Erbanlagen auf eine bestimmte Zahl an Blutplättchen, also winzigen Zellen für die Blutgerinnung, hindeuten. Bei dem Fünftel mit den höchsten Werten bekamen 1 von 100 Aspirin-Einnehmenden eine Demenz, aber 3,3 von 100 in der Scheinmittel-Gruppe. Im selben Fünftel kam es mit Aspirin aber auch doppelt so oft zu schweren Blutungen: bei 4,4 von 100 statt bei 2,1 von 100.",
+    "why": "Aspirin zur Vorbeugung gegen Demenz einzunehmen ist weiterhin nicht belegt. Wer erwägt, es dafür zu nehmen, sollte das mit einer Ärztin oder einem Arzt besprechen, denn Blutungen sind ein echtes Risiko.",
+    "caveat": "Das ist eine nachträgliche Auswertung einer Untergruppe, bei der schnell Zufallstreffer entstehen. Sie muss in anderen Studien bestätigt werden. Die Forschenden raten selbst davon ab, wegen dieses Ergebnisses mit Aspirin anzufangen. Die „70 Prozent weniger“ sind ein Verhältnis; der tatsächliche Unterschied beträgt gut 2 von 100 Menschen."
+   },
+   "en": {
+    "title": "Aspirin against dementia: a hint in one small group, but no reason to start taking it",
+    "myth": "A daily low-dose aspirin protects against dementia.",
+    "summary": "Again and again it is said that a small daily aspirin could protect the brain. Earlier large studies of older people, however, did not confirm this overall. A research team from Australia therefore looked again, more closely, at the data of one of those studies, with more than 13,500 participants. They asked whether aspirin might help people whose genes point to a certain number of platelets, the tiny blood cells that help blood clot. In the fifth of people with the highest values, 1 in 100 aspirin takers developed dementia, against 3.3 in 100 in the dummy-pill group. In that same fifth, however, aspirin also doubled severe bleeding: 4.4 in 100 instead of 2.1 in 100.",
+    "why": "Taking aspirin to prevent dementia is still not proven. Anyone considering it should talk to a doctor first, because bleeding is a real risk.",
+    "caveat": "This is an after-the-fact look at a subgroup, where chance findings turn up easily. It has to be confirmed in other studies. The researchers themselves advise against starting aspirin because of this result. The \"70 percent lower\" is a ratio; the real difference is a little over 2 in 100 people."
+   },
+   "ru": {
+    "title": "Аспирин против деменции: намёк у небольшой группы, но не повод начинать его пить",
+    "myth": "Ежедневная низкая доза аспирина защищает от деменции.",
+    "summary": "Снова и снова говорят, что маленькая таблетка аспирина в день может защитить мозг. Однако прежние крупные исследования с пожилыми людьми этого в целом не подтвердили. Поэтому группа исследователей из Австралии ещё раз внимательно изучила данные одного из таких исследований, в котором участвовало более 13 500 человек. Они спросили, не помогает ли аспирин тем, чьи гены указывают на определённое число тромбоцитов, то есть мелких клеток крови, участвующих в свёртывании. У пятой части участников с самыми высокими значениями деменция развилась у 1 из 100 принимавших аспирин и у 3,3 из 100 в группе пустышки. В той же пятой части с аспирином вдвое чаще случались тяжёлые кровотечения: у 4,4 из 100 вместо 2,1 из 100.",
+    "why": "Польза аспирина для профилактики деменции по-прежнему не доказана. Кто думает его принимать, пусть сначала поговорит с врачом: кровотечения — реальный риск.",
+    "caveat": "Это анализ подгруппы, проведённый задним числом, а в таких случаях легко получить случайный результат. Его нужно подтвердить в других исследованиях. Сами исследователи советуют не начинать аспирин из-за этого результата. «На 70 процентов меньше» — это отношение; реальная разница чуть больше 2 человек из 100."
+   },
+   "id": "2026-12-16-mythos-aspirin-demenz",
+   "date": "2026-12-16",
+   "category": "mythen"
   },
   {
    "published": "2026-09-07",
@@ -485,6 +695,95 @@
    "id": "2026-12-16-bombenfischerei-unterwassermikrofone",
    "date": "2026-12-16",
    "category": "klima"
+  },
+  {
+   "published": "2026-09-23",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of California, Riverside",
+   "maturity": "study",
+   "source": {
+    "name": "eLife via UC Riverside",
+    "url": "https://news.ucr.edu/articles/2026/09/24/machine-learning-helps-identify-chemicals-repel-honey-bees-pesticides"
+   },
+   "more": [
+    {
+     "name": "eLife (DOI)",
+     "url": "https://doi.org/10.7554/eLife.104831"
+    },
+    {
+     "name": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1145406"
+    }
+   ],
+   "de": {
+    "title": "KI sucht aus 50 Millionen Stoffen Düfte heraus, die Honigbienen fernhalten sollen",
+    "summary": "Auf Feldern mit gespritzten Pflanzen geraten Honigbienen leicht mit Pflanzenschutzmitteln in Kontakt. Hilfreich wäre ein Duftstoff, den Bienen meiden und der sie von behandelten Stellen fernhält. Ein Team aus den USA hat dafür ein Computerprogramm trainiert: Es lernte, welche chemischen Bauformen von Düften Bienen abstoßen, und bekam dafür vorhandene Beobachtungen sowie neue Versuche mit Honigbienen und Fruchtfliegen. Danach durchsuchte das Programm mehr als 50 Millionen Stoffe und schlug rund 130 als besonders abschreckend vor. Sieben davon testeten die Forschenden mit frei fliegenden Bienen: Alle sieben hielten die Tiere von Honigwaben fern, ohne ihnen zu schaden.",
+    "why": "Bienen bestäuben einen großen Teil unserer Nahrungspflanzen und leiden unter Pflanzenschutzmitteln. Ein Duftstoff, der sie von behandelten Pflanzen fernhält, wäre eine Möglichkeit, sie zu schützen. Dass die KI so viele Stoffe in kurzer Zeit vorsortieren kann, spart im Labor viel Suche.",
+    "caveat": "Getestet wurden nur sieben Stoffe, und zwar an Honigwaben, nicht auf Feldern mit echten Pflanzenschutzmitteln. Ob sie auch dort wirken und anderen Insekten nicht schaden, ist offen. Mehrere Autoren melden ein Patent auf die Stoffe, die Studie wurde von einem Chemiekonzern mitfinanziert."
+   },
+   "en": {
+    "title": "AI picks scents out of 50 million compounds that are meant to keep honeybees away",
+    "summary": "On fields sprayed with crop-protection chemicals, honeybees can easily come into contact with them. A scent that bees avoid, keeping them away from treated spots, would help. A US team trained a computer program for this: it learned which chemical shapes of scents bees dislike, using earlier observations plus new tests on honeybees and fruit flies. The program then searched more than 50 million compounds and proposed about 130 as strongly repellent. The researchers tested seven of them with free-flying bees: all seven kept the bees away from honeycombs without harming them.",
+    "why": "Bees pollinate a large share of our food crops and suffer from pesticides. A scent that keeps them away from treated plants could be one way to protect them. That the AI can pre-sort so many compounds quickly saves a lot of searching in the lab.",
+    "caveat": "Only seven compounds were tested, and on honeycombs, not in fields with real pesticides. Whether they work there and leave other insects unharmed is unknown. Several authors have filed a patent on the compounds, and the study was partly funded by a chemical company."
+   },
+   "ru": {
+    "title": "ИИ отобрал из 50 миллионов веществ запахи, которые должны отпугивать медоносных пчёл",
+    "summary": "На полях, обработанных средствами защиты растений, пчёлы легко с ними контактируют. Помог бы запах, которого пчёлы избегают и который удерживает их вдали от обработанных мест. Команда из США обучила для этого компьютерную программу: она училась, какие химические формы запахов пчёлы не любят, на прежних наблюдениях и новых опытах с медоносными пчёлами и плодовыми мушками. Затем программа просмотрела более 50 миллионов веществ и предложила около 130 как сильно отпугивающие. Семь из них исследователи проверили на свободно летающих пчёлах: все семь удерживали пчёл от сотов и не вредили им.",
+    "why": "Пчёлы опыляют значительную часть наших культур и страдают от пестицидов. Запах, отпугивающий их от обработанных растений, мог бы стать способом их защитить. То, что ИИ быстро предварительно отбирает столько веществ, экономит в лаборатории много поисков.",
+    "caveat": "Проверено только семь веществ, и на сотах, а не на полях с настоящими пестицидами. Работают ли они там и безопасны ли для других насекомых, неизвестно. Несколько авторов подали патентную заявку на эти вещества, а исследование частично оплатила химическая компания."
+   },
+   "image": {
+    "src": "https://news.ucr.edu/sites/default/files/2026-06/yu-fang-photo.jpg",
+    "kind": "press",
+    "credit": "Bild: Yu Fang / UC Riverside",
+    "link": "https://news.ucr.edu/articles/2026/09/24/machine-learning-helps-identify-chemicals-repel-honey-bees-pesticides"
+   },
+   "id": "2026-12-16-bienen-abwehrstoffe-ml",
+   "date": "2026-12-16",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-12-08",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Forest Research und University of Southampton (Großbritannien)",
+   "maturity": "study",
+   "source": {
+    "name": "Ecological Solutions and Evidence (Wiley)",
+    "url": "https://doi.org/10.1002/2688-8319.70376"
+   },
+   "more": [],
+   "de": {
+    "title": "Drohne und KI fanden im Wald keinen einzigen Baummarder, wohl aber Rehe und Grauhörnchen",
+    "summary": "Baummarder sind scheue Tiere, die in Wäldern schwer zu zählen sind. In Südengland wurden einige von ihnen wieder angesiedelt und mit Sendern am Halsband ausgestattet, sodass ihr Aufenthaltsort bekannt war. Ein britisches Team nutzte das, um zu prüfen, ob eine Drohne mit Bild- und Wärmekamera und ein Computerprogramm zur Auswertung die Tiere aufspüren können. Das Ergebnis war ernüchternd: Weder auf den normalen Bildern noch auf den Wärmebildern wurde ein Baummarder entdeckt oder erkannt. Größere und häufigere Tiere wie Rehe und Grauhörnchen fand das Programm dagegen recht gut.",
+    "why": "Neue Technik ist nicht für jedes Tier die richtige. Für kleine, seltene Tiere im dichten Wald sind Drohnen offenbar keine gute Lösung, während sie sich für größere Arten eher eignen. Solche ehrlichen Fehlschläge helfen, Geld und Zeit für Tierschutz sinnvoller einzusetzen.",
+    "caveat": "Das war ein einzelner Versuch an einem Ort mit nur wenigen Tieren. Ob andere Kameras, andere Jahreszeiten oder anderer Wald zu besseren Ergebnissen führen würden, wurde nicht geprüft."
+   },
+   "en": {
+    "title": "Drone and AI found not a single pine marten in the forest, but did find roe deer and grey squirrels",
+    "summary": "Pine martens are shy animals that are hard to count in woodland. In southern England some were reintroduced and fitted with radio collars, so their whereabouts were known. A British team used this to test whether a drone with a camera and a heat camera, plus a computer program to analyse the images, could find the animals. The result was sobering: neither the normal images nor the heat images detected or recognised a single pine marten. Larger and more common animals such as roe deer and grey squirrels, however, were found fairly well by the program.",
+    "why": "New technology does not suit every animal. For small, rare animals in dense woodland, drones seem a poor choice, while they work better for larger species. Honest failures like this help spend money and effort on conservation more wisely.",
+    "caveat": "This was a single trial at one site with only a few animals. Whether other cameras, other seasons or other woodland would give better results was not tested."
+   },
+   "ru": {
+    "title": "Дрон и ИИ не нашли в лесу ни одной лесной куницы, но нашли косуль и серых белок",
+    "summary": "Лесные куницы осторожны, и в лесу их трудно сосчитать. На юге Англии нескольких куниц вновь расселили и надели им ошейники с передатчиками, так что их местоположение было известно. Британская команда использовала это, чтобы проверить, смогут ли дрон с обычной и тепловой камерой и компьютерная программа для разбора снимков найти этих животных. Результат оказался отрезвляющим: ни на обычных, ни на тепловых снимках ни одна куница не была обнаружена или распознана. Более крупных и частых животных, таких как косули и серые белки, программа находила довольно хорошо.",
+    "why": "Новая техника подходит не для каждого животного. Для мелких редких зверей в густом лесу дроны, похоже, плохой выбор, а для более крупных видов они подходят лучше. Такие честные неудачи помогают разумнее тратить деньги и силы на охрану природы.",
+    "caveat": "Это была одна проба в одном месте с небольшим числом животных. Дали бы другие камеры, другие сезоны или другой лес лучший результат, не проверяли."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/European_pine_marten_%28Martes_martes%29_Drenthe.jpg/960px-European_pine_marten_%28Martes_martes%29_Drenthe.jpg",
+    "kind": "photo",
+    "credit": "Foto: Charles J. Sharp, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:European_pine_marten_(Martes_martes)_Drenthe.jpg"
+   },
+   "id": "2026-12-16-baummarder-drohne-ki",
+   "date": "2026-12-16",
+   "category": "tiere"
   },
   {
    "id": "2026-12-16-awarenzeit-graeber-ki-vorhersage",

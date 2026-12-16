@@ -1,0 +1,54 @@
+{
+ "published": "2026-09-24",
+ "countries": [
+  "AU"
+ ],
+ "institution": "Monash University (Australien)",
+ "maturity": "study",
+ "source": {
+  "name": "Monash University (Pressemitteilung)",
+  "url": "https://www.monash.edu/news/articles/genetic-analysis-reveals-potential-benefit-of-aspirin-for-reducing-dementia-risk"
+ },
+ "more": [
+  {
+   "name": "Alzheimer's & Dementia (DOI)",
+   "url": "https://doi.org/10.1002/alz.71817"
+  },
+  {
+   "name": "EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1145814"
+  }
+ ],
+ "evidence": "rct",
+ "verdict": "open",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/aspirin-pills-close.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily",
+  "link": "https://www.sciencedaily.com/releases/2026/10/261024222026.htm"
+ },
+ "de": {
+  "title": "Aspirin gegen Demenz: Ein Hinweis bei einer kleinen Gruppe, aber noch kein Grund, es zu schlucken",
+  "myth": "Täglich eine niedrig dosierte Aspirin schützt vor Demenz.",
+  "summary": "Immer wieder heißt es, eine kleine Aspirin pro Tag könne das Gehirn schützen. Frühere große Studien mit älteren Menschen haben das allerdings insgesamt nicht bestätigt. Ein Forschungsteam aus Australien hat deshalb die Daten einer dieser Studien noch einmal genauer angesehen, mit mehr als 13.500 Teilnehmenden. Sie fragten, ob Aspirin vielleicht bei Menschen hilft, deren Erbanlagen auf eine bestimmte Zahl an Blutplättchen, also winzigen Zellen für die Blutgerinnung, hindeuten. Bei dem Fünftel mit den höchsten Werten bekamen 1 von 100 Aspirin-Einnehmenden eine Demenz, aber 3,3 von 100 in der Scheinmittel-Gruppe. Im selben Fünftel kam es mit Aspirin aber auch doppelt so oft zu schweren Blutungen: bei 4,4 von 100 statt bei 2,1 von 100.",
+  "why": "Aspirin zur Vorbeugung gegen Demenz einzunehmen ist weiterhin nicht belegt. Wer erwägt, es dafür zu nehmen, sollte das mit einer Ärztin oder einem Arzt besprechen, denn Blutungen sind ein echtes Risiko.",
+  "caveat": "Das ist eine nachträgliche Auswertung einer Untergruppe, bei der schnell Zufallstreffer entstehen. Sie muss in anderen Studien bestätigt werden. Die Forschenden raten selbst davon ab, wegen dieses Ergebnisses mit Aspirin anzufangen. Die „70 Prozent weniger“ sind ein Verhältnis; der tatsächliche Unterschied beträgt gut 2 von 100 Menschen."
+ },
+ "en": {
+  "title": "Aspirin against dementia: a hint in one small group, but no reason to start taking it",
+  "myth": "A daily low-dose aspirin protects against dementia.",
+  "summary": "Again and again it is said that a small daily aspirin could protect the brain. Earlier large studies of older people, however, did not confirm this overall. A research team from Australia therefore looked again, more closely, at the data of one of those studies, with more than 13,500 participants. They asked whether aspirin might help people whose genes point to a certain number of platelets, the tiny blood cells that help blood clot. In the fifth of people with the highest values, 1 in 100 aspirin takers developed dementia, against 3.3 in 100 in the dummy-pill group. In that same fifth, however, aspirin also doubled severe bleeding: 4.4 in 100 instead of 2.1 in 100.",
+  "why": "Taking aspirin to prevent dementia is still not proven. Anyone considering it should talk to a doctor first, because bleeding is a real risk.",
+  "caveat": "This is an after-the-fact look at a subgroup, where chance findings turn up easily. It has to be confirmed in other studies. The researchers themselves advise against starting aspirin because of this result. The \"70 percent lower\" is a ratio; the real difference is a little over 2 in 100 people."
+ },
+ "ru": {
+  "title": "Аспирин против деменции: намёк у небольшой группы, но не повод начинать его пить",
+  "myth": "Ежедневная низкая доза аспирина защищает от деменции.",
+  "summary": "Снова и снова говорят, что маленькая таблетка аспирина в день может защитить мозг. Однако прежние крупные исследования с пожилыми людьми этого в целом не подтвердили. Поэтому группа исследователей из Австралии ещё раз внимательно изучила данные одного из таких исследований, в котором участвовало более 13 500 человек. Они спросили, не помогает ли аспирин тем, чьи гены указывают на определённое число тромбоцитов, то есть мелких клеток крови, участвующих в свёртывании. У пятой части участников с самыми высокими значениями деменция развилась у 1 из 100 принимавших аспирин и у 3,3 из 100 в группе пустышки. В той же пятой части с аспирином вдвое чаще случались тяжёлые кровотечения: у 4,4 из 100 вместо 2,1 из 100.",
+  "why": "Польза аспирина для профилактики деменции по-прежнему не доказана. Кто думает его принимать, пусть сначала поговорит с врачом: кровотечения — реальный риск.",
+  "caveat": "Это анализ подгруппы, проведённый задним числом, а в таких случаях легко получить случайный результат. Его нужно подтвердить в других исследованиях. Сами исследователи советуют не начинать аспирин из-за этого результата. «На 70 процентов меньше» — это отношение; реальная разница чуть больше 2 человек из 100."
+ },
+ "id": "2026-12-16-mythos-aspirin-demenz",
+ "date": "2026-12-16",
+ "category": "mythen"
+}

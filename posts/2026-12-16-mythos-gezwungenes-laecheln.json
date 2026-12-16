@@ -1,0 +1,54 @@
+{
+ "published": "2026-10-01",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Florida (USA)",
+ "maturity": "study",
+ "source": {
+  "name": "University of Florida (Pressemitteilung, EurekAlert)",
+  "url": "https://www.eurekalert.org/news-releases/1150435"
+ },
+ "more": [
+  {
+   "name": "Journal of Experimental Social Psychology (DOI)",
+   "url": "https://doi.org/10.1016/j.jesp.2026.105011"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261112025536.htm"
+  }
+ ],
+ "evidence": "single",
+ "verdict": "partly",
+ "image": {
+  "src": "https://www.sciencedaily.com/images/1920/woman-with-fake-forced-smile.webp",
+  "kind": "press",
+  "credit": "Bild: ScienceDaily",
+  "link": "https://www.sciencedaily.com/releases/2026/11/261112025536.htm"
+ },
+ "de": {
+  "title": "Sich zum Lächeln zwingen: Einmal hebt es die Stimmung ein wenig, ständiges Lächeln auf Befehl eher nicht",
+  "myth": "Wer lächelt, wird davon automatisch glücklicher, auch wenn das Lächeln nur gespielt ist.",
+  "summary": "Der Rat „Lächle einfach, dann geht es dir besser“ hält sich hartnäckig, auch im Berufsleben, wo Menschen oft freundlich schauen müssen. Ein Forschungsteam aus den USA hat das in einem Online-Versuch mit gut 1.100 Menschen geprüft. Die Teilnehmenden sahen schöne Bilder, etwa Kätzchen, oder unschöne, etwa Tierquälerei. Dabei lächelten sie bewusst oder ließen ihr Gesicht frei. Das taten sie einmal oder zehnmal, manchen wurde mit einem Geldabzug gedroht, wenn sie nicht richtig lächelten. Bei unschönen Bildern hob ein einziges gespieltes Lächeln die Stimmung ein wenig. Wurde oft gelächelt, schwand dieser Effekt, und mit Geldandrohung verschwand er ganz. Bei schönen Bildern brachte das Lächeln wenig, und wer wiederholt oder unter Druck lächelte, war eher gereizt oder verärgert.",
+  "why": "Ein kurzes, freiwilliges Lächeln in einem schlechten Moment kann ein kleiner Stimmungsheber sein. Dauerlächeln auf Befehl, etwa im Job, scheint dagegen eher zu zermürben als aufzubauen.",
+  "caveat": "Das war ein Online-Versuch mit Bildern, kein Test im echten Arbeitsalltag, und die Geldstrafe war nur angedroht. Es ist eine einzelne Studie, und die Stimmung wurde nur per Selbstauskunft erfasst. Außenstehende Fachleute meinen, es könnte auch einfach Genervtsein sein."
+ },
+ "en": {
+  "title": "Forcing yourself to smile: once lifts mood a little, but constant smiling on command does not",
+  "myth": "Smiling automatically makes you happier, even if the smile is faked.",
+  "summary": "The advice \"just smile and you will feel better\" is stubborn, including at work, where people often have to look friendly. A research team from the USA tested it in an online experiment with just over 1,100 people. The participants saw pleasant pictures, such as kittens, or unpleasant ones, such as animal cruelty. While doing so they either smiled on purpose or let their faces do what they wanted. They did this once or ten times, and some were threatened with losing money if they did not smile properly. With unpleasant pictures, a single faked smile lifted the mood a little. Smiling repeatedly weakened this effect, and with the money threat it disappeared. With pleasant pictures the smile did little, and those who smiled repeatedly or under pressure were more irritated or angry.",
+  "why": "A short, voluntary smile in a bad moment can be a small mood lift. Smiling on command all day, for example at work, seems more likely to wear people down than to cheer them up.",
+  "caveat": "This was an online experiment with pictures, not a test in real working life, and the money penalty was only a threat. It is a single study, and mood was measured only by what people said about themselves. Outside experts suggest it may simply be annoyance."
+ },
+ "ru": {
+  "title": "Заставлять себя улыбаться: один раз слегка поднимает настроение, а постоянная улыбка по приказу — нет",
+  "myth": "Улыбка сама по себе делает счастливее, даже если она наигранная.",
+  "summary": "Совет «просто улыбнись, и станет легче» живуч, в том числе на работе, где людям часто приходится выглядеть приветливо. Группа исследователей из США проверила его в онлайн-эксперименте, в котором участвовало чуть более 1100 человек. Участники смотрели приятные картинки, например котят, или неприятные, например жестокое обращение с животными. При этом они либо улыбались намеренно, либо позволяли лицу вести себя как хочется. Делали это один раз или десять, а некоторым грозили вычетом денег, если они улыбнутся не как надо. На неприятных картинках одна наигранная улыбка немного поднимала настроение. При частых улыбках эффект слабел, а при угрозе потерять деньги пропадал совсем. На приятных картинках улыбка почти ничего не давала, а те, кто улыбался много раз или под давлением, были более раздражены или злы.",
+  "why": "Короткая добровольная улыбка в плохую минуту может немного поднять настроение. Улыбка по приказу весь день, например на работе, скорее изматывает, чем радует.",
+  "caveat": "Это был онлайн-эксперимент с картинками, а не проверка в реальной работе, и штраф только обещали. Это одно исследование, а настроение измеряли лишь по словам самих людей. Независимые специалисты считают, что это может быть просто раздражение."
+ },
+ "id": "2026-12-16-mythos-gezwungenes-laecheln",
+ "date": "2026-12-16",
+ "category": "mythen"
+}
