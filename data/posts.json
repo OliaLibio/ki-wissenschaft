@@ -1,7 +1,142 @@
 {
- "generated": "2026-12-14T05:12:24Z",
- "count": 238,
+ "generated": "2026-12-16T05:08:04Z",
+ "count": 241,
  "posts": [
+  {
+   "id": "2026-12-16-radiologen-ki-gegenseitig-hirntumor",
+   "date": "2026-12-16",
+   "published": "2026-12-10",
+   "category": "gesundheit",
+   "countries": [
+    "GB"
+   ],
+   "institution": "University College London",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Communications",
+    "url": "https://www.nature.com/articles/s41467-026-79653-9"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41467-026-79653-9",
+     "url": "https://doi.org/10.1038/s41467-026-79653-9"
+    }
+   ],
+   "de": {
+    "title": "Radiologen und KI werden besser, wenn sie sich gegenseitig helfen, aber nicht alle Ärzte profitieren",
+    "summary": "Meist fragt man, ob eine KI Ärztinnen und Ärzten hilft. Forschende aus London haben auch die Gegenrichtung geprüft: Kann ein Mensch der KI helfen? Elf erfahrene Radiologen, also Ärzte, die Schnittbilder des Körpers beurteilen, sollten auf Hirnbildern von Tumoren vorhersagen, ob sich der Tumor nach einer Kontrastmittel-Spritze hell anfärben würde. Das gelingt auch ohne Spritze, aber nicht leicht. Insgesamt gab es 564 Fälle aus vier Ländern, und jeder Arzt las die Bilder mal mit und mal ohne Hilfe der KI. Mit KI-Unterstützung lagen die Ärzte öfter richtig und brauchten pro Fall etwa ein Drittel weniger Zeit. Umgekehrt wurde auch die KI etwas treffsicherer, wenn sie die Antwort des Arztes samt dessen Sicherheit kannte.",
+    "why": "Die Studie zeigt, dass Mensch und Maschine am besten zusammen arbeiten, wenn beide voneinander lernen, nicht wenn die KI einfach das letzte Wort hat. Für Patienten könnte das heißen: schnellere und etwas zuverlässigere Befunde.",
+    "caveat": "Der Gewinn ist moderat, und drei der elf Ärzte wurden durch die KI nicht besser. Es war eine Testsituation mit einer einzigen, eng begrenzten Aufgabe, kein normaler Klinikalltag."
+   },
+   "en": {
+    "title": "Radiologists and AI improve when they help each other, but not every doctor benefits",
+    "summary": "Usually the question is whether an AI helps doctors. Researchers in London also tested the opposite direction: can a human help the AI? Eleven experienced radiologists, the doctors who read body scans, had to predict from brain images of tumours whether a tumour would light up after an injection of contrast dye. This can be judged even without the injection, but it is not easy. There were 564 cases from four countries, and each doctor read the images sometimes with and sometimes without the AI's help. With AI support the doctors were right more often and needed about a third less time per case. Conversely, the AI also became a little more accurate when it knew the doctor's answer and how sure the doctor was.",
+    "why": "The study suggests that humans and machines work best together when each learns from the other, not when the AI simply has the last word. For patients this could mean faster and somewhat more reliable results.",
+    "caveat": "The gain is moderate, and three of the eleven doctors did not improve with the AI. It was a test setting with one narrow task, not everyday clinical practice."
+   },
+   "ru": {
+    "title": "Рентгенологи и ИИ работают лучше, когда помогают друг другу, но не всем врачам это на пользу",
+    "summary": "Обычно спрашивают, помогает ли ИИ врачам. Исследователи из Лондона проверили и обратное: может ли человек помочь ИИ? Одиннадцать опытных рентгенологов, то есть врачей, которые читают снимки тела, должны были по снимкам мозга с опухолями предсказать, окрасится ли опухоль после введения контрастного вещества. Это можно оценить и без укола, но непросто. Всего было 564 случая из четырёх стран, и каждый врач читал снимки то с помощью ИИ, то без неё. С поддержкой ИИ врачи ошибались реже и тратили на случай примерно на треть меньше времени. И наоборот, ИИ становился чуть точнее, когда знал ответ врача и его уверенность.",
+    "why": "Исследование показывает, что человек и машина работают лучше всего вместе, когда учатся друг у друга, а не когда последнее слово просто за ИИ. Для пациентов это может означать более быстрые и чуть более надёжные заключения.",
+    "caveat": "Выигрыш умеренный, а троим из одиннадцати врачей ИИ не помог. Это была тестовая ситуация с одной узкой задачей, а не обычная работа клиники."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Communications",
+    "link": "https://www.nature.com/articles/s41467-026-79653-9"
+   }
+  },
+  {
+   "id": "2026-12-16-gebrechlichkeit-roentgen-thorax",
+   "date": "2026-12-16",
+   "published": "2026-12-15",
+   "category": "gesundheit",
+   "countries": [
+    "KR"
+   ],
+   "institution": "Asan Medical Center, University of Ulsan; Sungkyunkwan University; CHA University",
+   "maturity": "study",
+   "source": {
+    "name": "npj Digital Medicine",
+    "url": "https://www.nature.com/articles/s41746-026-03567-5"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41746-026-03567-5",
+     "url": "https://doi.org/10.1038/s41746-026-03567-5"
+    }
+   ],
+   "de": {
+    "title": "KI schätzt aus einem gewöhnlichen Röntgenbild der Brust, wie gebrechlich ein älterer Mensch ist",
+    "summary": "Gebrechlichkeit bedeutet, dass der Körper im Alter weniger Reserven hat: Man ist schwächer, langsamer und bei einer Krankheit oder einem Sturz schneller in Gefahr. Sie früh zu erkennen ist wichtig, aber aufwendig, weil Fachleute dafür lange Tests und Gespräche brauchen. Forschende aus Südkorea haben deshalb eine KI auf Röntgenbilder der Brust angesetzt, die ohnehin oft gemacht werden. Sie lernte mit mehreren Tausend Aufnahmen von Menschen, deren Gebrechlichkeit zuvor von Ärzten eingeschätzt worden war. Bei neuen Patienten erkannte sie die Gebrechlichkeit mit einer Trefferquote von 0,85 auf einer Skala bis 1, das ist gut, aber nicht perfekt. Außerdem hing ihre Einschätzung mit Muskelschwund, geringer Handkraft und Gedächtnisproblemen zusammen, und wer von der KI als gebrechlich eingestuft wurde, starb in den Folgejahren deutlich häufiger. Das zeigte sich auch in Daten aus einem Krankenhaus in den USA.",
+    "why": "Viele ältere Menschen bekommen irgendwann ein Röntgenbild der Brust. Wenn daraus nebenbei ein Hinweis auf Gebrechlichkeit entstünde, könnten Ärzte früher raten, Muskeln zu trainieren, besser zu essen oder Medikamente zu überprüfen.",
+    "caveat": "Die Studie wertete vorhandene Daten im Nachhinein aus. Ob Menschen durch so einen Hinweis tatsächlich gesünder bleiben, wurde nicht geprüft. Die Treffsicherheit ist nicht perfekt, und die KI ersetzt keine gründliche Untersuchung."
+   },
+   "en": {
+    "title": "AI estimates from an ordinary chest X-ray how frail an older person is",
+    "summary": "Frailty means that in old age the body has fewer reserves: a person is weaker, slower and gets into trouble more quickly with an illness or a fall. Spotting it early matters, but it takes effort, because specialists need long tests and conversations. Researchers in South Korea therefore pointed an AI at chest X-rays, which are often taken anyway. It learned from several thousand images of people whose frailty doctors had assessed beforehand. For new patients it recognised frailty with a score of 0.85 on a scale up to 1, which is good but not perfect. Its assessment also matched muscle loss, weak grip strength and memory problems, and people the AI rated as frail died considerably more often in the following years. This also showed up in data from a hospital in the USA.",
+    "why": "Many older people get a chest X-ray at some point. If it could also give a hint of frailty, doctors could advise earlier on building muscle, eating better or reviewing medication.",
+    "caveat": "The study looked at existing data after the fact. It did not test whether people actually stay healthier because of such a hint. The accuracy is not perfect, and the AI does not replace a thorough examination."
+   },
+   "ru": {
+    "title": "ИИ оценивает по обычному рентгену грудной клетки, насколько хрупок пожилой человек",
+    "summary": "Хрупкость (старческая астения) означает, что у организма в пожилом возрасте меньше запаса сил: человек слабее, медленнее и быстрее попадает в беду при болезни или падении. Распознать её рано важно, но это трудоёмко, ведь специалистам нужны долгие тесты и беседы. Поэтому исследователи из Южной Кореи применили ИИ к рентгеновским снимкам грудной клетки, которые и так часто делают. Он учился на нескольких тысячах снимков людей, чью хрупкость заранее оценили врачи. У новых пациентов он распознавал хрупкость с показателем 0,85 по шкале до 1 — это хорошо, но не идеально. Его оценка совпадала с потерей мышц, слабой силой хвата и проблемами с памятью, а люди, которых ИИ счёл хрупкими, в следующие годы умирали заметно чаще. Это подтвердилось и на данных одной больницы в США.",
+    "why": "Многим пожилым людям рано или поздно делают рентген грудной клетки. Если по нему заодно можно заподозрить хрупкость, врачи смогли бы раньше посоветовать тренировать мышцы, лучше питаться или пересмотреть лекарства.",
+    "caveat": "Исследование анализировало уже имевшиеся данные задним числом. Не проверялось, становятся ли люди здоровее благодаря такой подсказке. Точность не идеальна, и ИИ не заменяет тщательный осмотр."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03567-5/MediaObjects/41746_2026_3567_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+    "link": "https://www.nature.com/articles/s41746-026-03567-5"
+   }
+  },
+  {
+   "id": "2026-12-16-crisp-schnellschnitt-op",
+   "date": "2026-12-16",
+   "published": "2026-09-10",
+   "category": "gesundheit",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Hong Kong University of Science and Technology, Sun Yat-sen University Cancer Center",
+   "maturity": "clinical",
+   "source": {
+    "name": "Nature Medicine",
+    "url": "https://www.nature.com/articles/s41591-026-04703-0"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41591-026-04703-0",
+     "url": "https://doi.org/10.1038/s41591-026-04703-0"
+    }
+   ],
+   "de": {
+    "title": "KI hilft Pathologen, schon während einer Krebsoperation schneller zu erkennen, ob Tumorgewebe vorliegt",
+    "summary": "Wenn Chirurginnen und Chirurgen einen Tumor entfernen, schicken sie oft noch während der Operation eine Gewebeprobe ins Labor. Dort wird sie schockgefroren, in hauchdünne Scheiben geschnitten und unter dem Mikroskop beurteilt, damit der Eingriff gleich passend weitergehen kann. Das muss sehr schnell gehen und ist schwierig, weil die gefrorenen Proben unschärfer aussehen als normale Proben. Ein Team aus Hongkong und Südchina hat eine KI mit über 100.000 solcher Gefrierschnitte aus zehn Kliniken trainiert. Sie wurde zunächst an gespeicherten Bildern und danach bei mehr als 3.000 Patientinnen und Patienten in laufenden Operationen geprüft. Nach Angaben der Forschenden lieferte sie in gut neun von zehn Fällen eine Einschätzung, die die Entscheidung im Operationssaal unterstützte. Zusammen mit den Pathologen sank deren Arbeitsaufwand um etwa ein Drittel, und winzige Tumorabsiedlungen in Lymphknoten wurden mit 87,5 Prozent Genauigkeit erkannt.",
+    "why": "Je schneller und sicherer Ärzte schon während der Operation wissen, was im Gewebe steckt, desto seltener muss man später noch einmal operieren oder zu viel entfernen. Wenn sich das bestätigt, könnte es auch Kliniken helfen, in denen erfahrene Pathologen knapp sind.",
+    "caveat": "Geprüft wurde in Kliniken in China, ob das auch anderswo gleich gut klappt, ist offen. Die Zahl zu den winzigen Absiedlungen beruht auf sehr wenigen Fällen. Es ist ein Hilfsmittel für Fachleute, kein Ersatz für sie."
+   },
+   "en": {
+    "title": "AI helps pathologists tell faster during cancer surgery whether tissue contains a tumour",
+    "summary": "When surgeons remove a tumour, they often send a tissue sample to the lab while the operation is still going on. There it is flash-frozen, cut into wafer-thin slices and judged under the microscope so the surgery can continue accordingly. This has to be fast and is hard, because frozen samples look blurrier than normal ones. A team from Hong Kong and southern China trained an AI on more than 100,000 such frozen slides from ten hospitals. It was first tested on stored images and then on more than 3,000 patients during real operations. According to the researchers, it gave an assessment that supported the decision in the operating room in a little over nine of ten cases. Working together with pathologists, it cut their workload by about a third, and tiny tumour spread in lymph nodes was recognised with 87.5 percent accuracy.",
+    "why": "The sooner and more reliably doctors know during surgery what is in the tissue, the less often a second operation or the removal of too much tissue is needed. If this holds up, it could also help hospitals where experienced pathologists are scarce.",
+    "caveat": "It was tested in hospitals in China; whether it works equally well elsewhere is open. The figure for tiny tumour spread rests on very few cases. It is an aid for specialists, not a replacement."
+   },
+   "ru": {
+    "title": "ИИ помогает патологам быстрее понять прямо во время операции, есть ли в ткани опухоль",
+    "summary": "Когда хирурги удаляют опухоль, они часто отправляют образец ткани в лабораторию ещё во время операции. Там его мгновенно замораживают, режут на тончайшие срезы и оценивают под микроскопом, чтобы операция могла продолжиться правильно. Это нужно делать очень быстро и это трудно, потому что замороженные образцы выглядят размытее обычных. Группа из Гонконга и юга Китая обучила ИИ на более чем 100 000 таких срезов из десяти клиник. Сначала его проверили на сохранённых снимках, а затем более чем у 3000 пациентов во время настоящих операций. По данным исследователей, примерно в девяти случаях из десяти он давал оценку, которая помогала принять решение в операционной. Вместе с патологами он снизил их нагрузку примерно на треть, а крошечные отсевы опухоли в лимфоузлах распознавались с точностью 87,5 процента.",
+    "why": "Чем быстрее и надёжнее врачи знают во время операции, что находится в ткани, тем реже требуется повторная операция или удаление лишнего. Если это подтвердится, метод может помочь и клиникам, где мало опытных патологов.",
+    "caveat": "Проверка проходила в клиниках Китая; будет ли так же хорошо в других странах, неизвестно. Цифра по крошечным отсевам основана на очень малом числе случаев. Это помощник для специалистов, а не замена им."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04703-0/MediaObjects/41591_2026_4703_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Medicine",
+    "link": "https://www.nature.com/articles/s41591-026-04703-0"
+   }
+  },
   {
    "published": "2026-07-13",
    "countries": [

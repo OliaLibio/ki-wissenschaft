@@ -6,6 +6,48 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>Radiologen und KI werden besser, wenn sie sich gegenseitig helfen, aber nicht alle Ärzte profitieren</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-radiologen-ki-gegenseitig-hirntumor</link>
+   <guid isPermaLink="false">2026-12-16-radiologen-ki-gegenseitig-hirntumor</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Meist fragt man, ob eine KI Ärztinnen und Ärzten hilft. Forschende aus London haben auch die Gegenrichtung geprüft: Kann ein Mensch der KI helfen? Elf erfahrene Radiologen, also Ärzte, die Schnittbilder des Körpers beurteilen, sollten auf Hirnbildern von Tumoren vorhersagen, ob sich der Tumor nach einer Kontrastmittel-Spritze hell anfärben würde. Das gelingt auch ohne Spritze, aber nicht leicht. Insgesamt gab es 564 Fälle aus vier Ländern, und jeder Arzt las die Bilder mal mit und mal ohne Hilfe der KI. Mit KI-Unterstützung lagen die Ärzte öfter richtig und brauchten pro Fall etwa ein Drittel weniger Zeit. Umgekehrt wurde auch die KI etwas treffsicherer, wenn sie die Antwort des Arztes samt dessen Sicherheit kannte.
+
+Warum das wichtig ist: Die Studie zeigt, dass Mensch und Maschine am besten zusammen arbeiten, wenn beide voneinander lernen, nicht wenn die KI einfach das letzte Wort hat. Für Patienten könnte das heißen: schnellere und etwas zuverlässigere Befunde.
+
+Vorbehalt: Der Gewinn ist moderat, und drei der elf Ärzte wurden durch die KI nicht besser. Es war eine Testsituation mit einer einzigen, eng begrenzten Aufgabe, kein normaler Klinikalltag.
+
+Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-79653-9</description>
+  </item>
+  <item>
+   <title>KI schätzt aus einem gewöhnlichen Röntgenbild der Brust, wie gebrechlich ein älterer Mensch ist</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-gebrechlichkeit-roentgen-thorax</link>
+   <guid isPermaLink="false">2026-12-16-gebrechlichkeit-roentgen-thorax</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Gebrechlichkeit bedeutet, dass der Körper im Alter weniger Reserven hat: Man ist schwächer, langsamer und bei einer Krankheit oder einem Sturz schneller in Gefahr. Sie früh zu erkennen ist wichtig, aber aufwendig, weil Fachleute dafür lange Tests und Gespräche brauchen. Forschende aus Südkorea haben deshalb eine KI auf Röntgenbilder der Brust angesetzt, die ohnehin oft gemacht werden. Sie lernte mit mehreren Tausend Aufnahmen von Menschen, deren Gebrechlichkeit zuvor von Ärzten eingeschätzt worden war. Bei neuen Patienten erkannte sie die Gebrechlichkeit mit einer Trefferquote von 0,85 auf einer Skala bis 1, das ist gut, aber nicht perfekt. Außerdem hing ihre Einschätzung mit Muskelschwund, geringer Handkraft und Gedächtnisproblemen zusammen, und wer von der KI als gebrechlich eingestuft wurde, starb in den Folgejahren deutlich häufiger. Das zeigte sich auch in Daten aus einem Krankenhaus in den USA.
+
+Warum das wichtig ist: Viele ältere Menschen bekommen irgendwann ein Röntgenbild der Brust. Wenn daraus nebenbei ein Hinweis auf Gebrechlichkeit entstünde, könnten Ärzte früher raten, Muskeln zu trainieren, besser zu essen oder Medikamente zu überprüfen.
+
+Vorbehalt: Die Studie wertete vorhandene Daten im Nachhinein aus. Ob Menschen durch so einen Hinweis tatsächlich gesünder bleiben, wurde nicht geprüft. Die Treffsicherheit ist nicht perfekt, und die KI ersetzt keine gründliche Untersuchung.
+
+Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03567-5</description>
+  </item>
+  <item>
+   <title>KI hilft Pathologen, schon während einer Krebsoperation schneller zu erkennen, ob Tumorgewebe vorliegt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-crisp-schnellschnitt-op</link>
+   <guid isPermaLink="false">2026-12-16-crisp-schnellschnitt-op</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Wenn Chirurginnen und Chirurgen einen Tumor entfernen, schicken sie oft noch während der Operation eine Gewebeprobe ins Labor. Dort wird sie schockgefroren, in hauchdünne Scheiben geschnitten und unter dem Mikroskop beurteilt, damit der Eingriff gleich passend weitergehen kann. Das muss sehr schnell gehen und ist schwierig, weil die gefrorenen Proben unschärfer aussehen als normale Proben. Ein Team aus Hongkong und Südchina hat eine KI mit über 100.000 solcher Gefrierschnitte aus zehn Kliniken trainiert. Sie wurde zunächst an gespeicherten Bildern und danach bei mehr als 3.000 Patientinnen und Patienten in laufenden Operationen geprüft. Nach Angaben der Forschenden lieferte sie in gut neun von zehn Fällen eine Einschätzung, die die Entscheidung im Operationssaal unterstützte. Zusammen mit den Pathologen sank deren Arbeitsaufwand um etwa ein Drittel, und winzige Tumorabsiedlungen in Lymphknoten wurden mit 87,5 Prozent Genauigkeit erkannt.
+
+Warum das wichtig ist: Je schneller und sicherer Ärzte schon während der Operation wissen, was im Gewebe steckt, desto seltener muss man später noch einmal operieren oder zu viel entfernen. Wenn sich das bestätigt, könnte es auch Kliniken helfen, in denen erfahrene Pathologen knapp sind.
+
+Vorbehalt: Geprüft wurde in Kliniken in China, ob das auch anderswo gleich gut klappt, ist offen. Die Zahl zu den winzigen Absiedlungen beruht auf sehr wenigen Fällen. Es ist ein Hilfsmittel für Fachleute, kein Ersatz für sie.
+
+Quelle: Nature Medicine – https://www.nature.com/articles/s41591-026-04703-0</description>
+  </item>
+  <item>
    <title>KI kombiniert mehrere Spuren im Blut, findet aber im Frühstadium erst knapp jeden dritten Krebs</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-unite-bluttest-erbgut-fragmente</link>
    <guid isPermaLink="false">2026-12-14-unite-bluttest-erbgut-fragmente</guid>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Aus Berichten, die heute nur Leute mit Griechischkenntnis
 Vorbehalt: Ein Vorabdruck ohne unabhängige Begutachtung. Auch das beste Programm lag bei knapp 0,8 von 1,0, macht also noch viele Fehler. Das Material umfasst nur 99 Texte in einer Sprache; ob es bei anderen Sprachen und Textarten gilt, ist offen.
 
 Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2612.07830</description>
-  </item>
-  <item>
-   <title>KI schätzt aus Krankenakten und Erbanlagen das Risiko für 348 Krankheiten, bisher nur an Daten aus der Vergangenheit getestet</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-aladynoulli-risiko-348-krankheiten</link>
-   <guid isPermaLink="false">2026-12-09-aladynoulli-risiko-348-krankheiten</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Ob jemand in den nächsten Jahren eine Herzkrankheit oder Krebs bekommt, lässt sich bisher meist nur für eine einzelne Krankheit mit einem eigenen Rechenverfahren abschätzen. Forschende aus den USA haben ein KI-Programm namens Aladynoulli entwickelt, das stattdessen für 348 Krankheiten gleichzeitig ein Risiko ausrechnet. Es nutzt dafür Informationen, die in Krankenakten ohnehin stehen, also frühere Diagnosen und ihren zeitlichen Verlauf, und verbindet sie mit dem erblichen Risiko eines Menschen. Das Programm fasst Krankheiten zu 20 ‚Mustern‘ zusammen, die gemeinsame biologische Ursachen widerspiegeln, damit man nachvollziehen kann, wie es zu einer Einschätzung kommt. Trainiert und geprüft wurde es mit den Daten von mehr als 683.000 Menschen aus drei großen Datensammlungen. Laut der Pressemitteilung sagte es das Herzinfarkt- und Schlaganfallrisiko für die nächsten zehn Jahre genauer voraus als drei gängige Rechenverfahren, die Ärzte heute nutzen, und bei Brustkrebs für das nächste Jahr besser als ein etabliertes Modell. Auch für Darmkrebs im kommenden Jahr gelang eine gute Vorhersage.
-
-Warum das wichtig ist: Wenn solche Programme einmal geprüft und zugelassen sind, könnten sie Menschen früher zur Vorsorge schicken, etwa zur Darmspiegelung, bevor sie nach den Altersregeln eigentlich an der Reihe wären. Für Sie heute ändert sich noch nichts.
-
-Vorbehalt: Das Programm wurde nur an Daten aus der Vergangenheit getestet, also daran, ob es bekannte Krankheitsverläufe richtig vorhergesagt hätte. Ob es Ärzten und Patienten im echten Praxisalltag nützt, ist nicht untersucht. Genaue Trefferquoten nennt die Pressemitteilung nicht; die Zahlen stehen in der Studie selbst, die ich nicht vollständig einsehen konnte.
-
-Quelle: Nature (Studie), Harvard Medical School (Pressemitteilung) – https://hms.harvard.edu/news/new-ai-tool-predicts-risk-more-300-diseases-existing-patient-data</description>
-  </item>
-  <item>
-   <title>Wetter-KI lernt im Betrieb dazu, damit sie im sich wandelnden Klima nicht veraltet</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-wettermodell-anpassung-klimawandel</link>
-   <guid isPermaLink="false">2026-12-07-wettermodell-anpassung-klimawandel</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>KI-Wettermodelle lernen aus Wetterdaten der Vergangenheit. Aber das Klima verändert sich, und heutiges Wetter passt immer weniger zu dem, was das Modell kennt. Man könnte es regelmäßig komplett neu trainieren, das ist aber sehr aufwendig. Die Autorinnen und Autoren schlagen stattdessen vor, das Modell im laufenden Betrieb nur ein wenig nachzukorrigieren: Es merkt sich, wo es immer wieder danebenliegt, und gleicht das aus. Zum Test ließen sie ein großes bekanntes Wettermodell über 54 Jahre Wetterdaten laufen, ausgehend von den Daten der 1960er-Jahre. Je weiter sich das Wetter von früher entfernte, desto mehr half die Korrektur. Über alle getesteten Größen und Vorhersagezeiten bis drei Tage sank der durchschnittliche Fehler um etwa sieben Prozent gegenüber der besten verglichenen Anpassungsmethode.
-
-Warum das wichtig ist: Wetterdienste setzen zunehmend KI ein. Wenn sich solche Modelle billig an ein wärmeres Klima anpassen lassen, bleiben Vorhersagen länger verlässlich.
-
-Vorbehalt: Vorabdruck ohne Begutachtung. Getestet wurde nur ein einziges Modell, nur mit Vorhersagen bis drei Tage, und mit nachgestellten statt in der Zukunft erlebten Veränderungen. Sieben Prozent weniger Fehler sind ein Fortschritt, aber keine Wende.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.27605</description>
-  </item>
-  <item>
-   <title>KI umrandet Schiffswracks auf körnigen Sonarbildern, aber nur etwa jeder zweite Treffer stimmt gut</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-07-sonar-schiffswracks-erkennen</link>
-   <guid isPermaLink="false">2026-12-07-sonar-schiffswracks-erkennen</guid>
-   <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Wer Schiffswracks am Meeresgrund sucht, fährt oft mit einem Sonar darüber, das Schall seitlich aussendet und daraus ein Bild vom Boden macht. In trübem Wasser sind diese Bilder körnig, und Felsen sehen leicht aus wie Wrackteile. Forschende aus China haben ein Programm entwickelt, das auf solchen Bildern die Umrisse von Wracks markiert. Eingebaut sind feste Kantenfilter für bestimmte Richtungen, denn Schiffe haben meist gerade Linien. Getestet wurde an einer öffentlichen Sammlung echter Sonarbilder gegen sieben bekannte Programme. Das neue Programm schnitt am besten ab, ist klein und schnell genug für Unterwasser-Roboter. Allerdings deckten sich seine Umrisse nur zu gut einem Drittel mit den echten, und die Trefferquote lag bei gut der Hälfte.
-
-Warum das wichtig ist: Meeresböden sind riesig, und Wracks sind Zeugnisse der Geschichte. Ein Programm, das Kandidaten vorsortiert, könnte Tauchgänge und Zeit sparen.
-
-Vorbehalt: Die Werte sind noch niedrig. Stark reflektierende Felsen werden manchmal für Wracks gehalten, und mit Sand bedeckte oder zerfallene Wracks werden übersehen. Das Programm ist nicht veröffentlicht, andere können es also nicht testen. Die Studie erschien vor etwas mehr als sechs Monaten.
-
-Quelle: Sensors (MDPI) – https://doi.org/10.3390/s26113483</description>
   </item>
  </channel>
 </rss>

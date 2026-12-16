@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-16-radiologen-ki-gegenseitig-hirntumor",
+ "date": "2026-12-16",
+ "published": "2026-12-10",
+ "category": "gesundheit",
+ "countries": [
+  "GB"
+ ],
+ "institution": "University College London",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Communications",
+  "url": "https://www.nature.com/articles/s41467-026-79653-9"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41467-026-79653-9",
+   "url": "https://doi.org/10.1038/s41467-026-79653-9"
+  }
+ ],
+ "de": {
+  "title": "Radiologen und KI werden besser, wenn sie sich gegenseitig helfen, aber nicht alle Ärzte profitieren",
+  "summary": "Meist fragt man, ob eine KI Ärztinnen und Ärzten hilft. Forschende aus London haben auch die Gegenrichtung geprüft: Kann ein Mensch der KI helfen? Elf erfahrene Radiologen, also Ärzte, die Schnittbilder des Körpers beurteilen, sollten auf Hirnbildern von Tumoren vorhersagen, ob sich der Tumor nach einer Kontrastmittel-Spritze hell anfärben würde. Das gelingt auch ohne Spritze, aber nicht leicht. Insgesamt gab es 564 Fälle aus vier Ländern, und jeder Arzt las die Bilder mal mit und mal ohne Hilfe der KI. Mit KI-Unterstützung lagen die Ärzte öfter richtig und brauchten pro Fall etwa ein Drittel weniger Zeit. Umgekehrt wurde auch die KI etwas treffsicherer, wenn sie die Antwort des Arztes samt dessen Sicherheit kannte.",
+  "why": "Die Studie zeigt, dass Mensch und Maschine am besten zusammen arbeiten, wenn beide voneinander lernen, nicht wenn die KI einfach das letzte Wort hat. Für Patienten könnte das heißen: schnellere und etwas zuverlässigere Befunde.",
+  "caveat": "Der Gewinn ist moderat, und drei der elf Ärzte wurden durch die KI nicht besser. Es war eine Testsituation mit einer einzigen, eng begrenzten Aufgabe, kein normaler Klinikalltag."
+ },
+ "en": {
+  "title": "Radiologists and AI improve when they help each other, but not every doctor benefits",
+  "summary": "Usually the question is whether an AI helps doctors. Researchers in London also tested the opposite direction: can a human help the AI? Eleven experienced radiologists, the doctors who read body scans, had to predict from brain images of tumours whether a tumour would light up after an injection of contrast dye. This can be judged even without the injection, but it is not easy. There were 564 cases from four countries, and each doctor read the images sometimes with and sometimes without the AI's help. With AI support the doctors were right more often and needed about a third less time per case. Conversely, the AI also became a little more accurate when it knew the doctor's answer and how sure the doctor was.",
+  "why": "The study suggests that humans and machines work best together when each learns from the other, not when the AI simply has the last word. For patients this could mean faster and somewhat more reliable results.",
+  "caveat": "The gain is moderate, and three of the eleven doctors did not improve with the AI. It was a test setting with one narrow task, not everyday clinical practice."
+ },
+ "ru": {
+  "title": "Рентгенологи и ИИ работают лучше, когда помогают друг другу, но не всем врачам это на пользу",
+  "summary": "Обычно спрашивают, помогает ли ИИ врачам. Исследователи из Лондона проверили и обратное: может ли человек помочь ИИ? Одиннадцать опытных рентгенологов, то есть врачей, которые читают снимки тела, должны были по снимкам мозга с опухолями предсказать, окрасится ли опухоль после введения контрастного вещества. Это можно оценить и без укола, но непросто. Всего было 564 случая из четырёх стран, и каждый врач читал снимки то с помощью ИИ, то без неё. С поддержкой ИИ врачи ошибались реже и тратили на случай примерно на треть меньше времени. И наоборот, ИИ становился чуть точнее, когда знал ответ врача и его уверенность.",
+  "why": "Исследование показывает, что человек и машина работают лучше всего вместе, когда учатся друг у друга, а не когда последнее слово просто за ИИ. Для пациентов это может означать более быстрые и чуть более надёжные заключения.",
+  "caveat": "Выигрыш умеренный, а троим из одиннадцати врачей ИИ не помог. Это была тестовая ситуация с одной узкой задачей, а не обычная работа клиники."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-79653-9/MediaObjects/41467_2026_79653_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Communications",
+  "link": "https://www.nature.com/articles/s41467-026-79653-9"
+ }
+}

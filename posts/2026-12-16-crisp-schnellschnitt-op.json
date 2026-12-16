@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-16-crisp-schnellschnitt-op",
+ "date": "2026-12-16",
+ "published": "2026-09-10",
+ "category": "gesundheit",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Hong Kong University of Science and Technology, Sun Yat-sen University Cancer Center",
+ "maturity": "clinical",
+ "source": {
+  "name": "Nature Medicine",
+  "url": "https://www.nature.com/articles/s41591-026-04703-0"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41591-026-04703-0",
+   "url": "https://doi.org/10.1038/s41591-026-04703-0"
+  }
+ ],
+ "de": {
+  "title": "KI hilft Pathologen, schon während einer Krebsoperation schneller zu erkennen, ob Tumorgewebe vorliegt",
+  "summary": "Wenn Chirurginnen und Chirurgen einen Tumor entfernen, schicken sie oft noch während der Operation eine Gewebeprobe ins Labor. Dort wird sie schockgefroren, in hauchdünne Scheiben geschnitten und unter dem Mikroskop beurteilt, damit der Eingriff gleich passend weitergehen kann. Das muss sehr schnell gehen und ist schwierig, weil die gefrorenen Proben unschärfer aussehen als normale Proben. Ein Team aus Hongkong und Südchina hat eine KI mit über 100.000 solcher Gefrierschnitte aus zehn Kliniken trainiert. Sie wurde zunächst an gespeicherten Bildern und danach bei mehr als 3.000 Patientinnen und Patienten in laufenden Operationen geprüft. Nach Angaben der Forschenden lieferte sie in gut neun von zehn Fällen eine Einschätzung, die die Entscheidung im Operationssaal unterstützte. Zusammen mit den Pathologen sank deren Arbeitsaufwand um etwa ein Drittel, und winzige Tumorabsiedlungen in Lymphknoten wurden mit 87,5 Prozent Genauigkeit erkannt.",
+  "why": "Je schneller und sicherer Ärzte schon während der Operation wissen, was im Gewebe steckt, desto seltener muss man später noch einmal operieren oder zu viel entfernen. Wenn sich das bestätigt, könnte es auch Kliniken helfen, in denen erfahrene Pathologen knapp sind.",
+  "caveat": "Geprüft wurde in Kliniken in China, ob das auch anderswo gleich gut klappt, ist offen. Die Zahl zu den winzigen Absiedlungen beruht auf sehr wenigen Fällen. Es ist ein Hilfsmittel für Fachleute, kein Ersatz für sie."
+ },
+ "en": {
+  "title": "AI helps pathologists tell faster during cancer surgery whether tissue contains a tumour",
+  "summary": "When surgeons remove a tumour, they often send a tissue sample to the lab while the operation is still going on. There it is flash-frozen, cut into wafer-thin slices and judged under the microscope so the surgery can continue accordingly. This has to be fast and is hard, because frozen samples look blurrier than normal ones. A team from Hong Kong and southern China trained an AI on more than 100,000 such frozen slides from ten hospitals. It was first tested on stored images and then on more than 3,000 patients during real operations. According to the researchers, it gave an assessment that supported the decision in the operating room in a little over nine of ten cases. Working together with pathologists, it cut their workload by about a third, and tiny tumour spread in lymph nodes was recognised with 87.5 percent accuracy.",
+  "why": "The sooner and more reliably doctors know during surgery what is in the tissue, the less often a second operation or the removal of too much tissue is needed. If this holds up, it could also help hospitals where experienced pathologists are scarce.",
+  "caveat": "It was tested in hospitals in China; whether it works equally well elsewhere is open. The figure for tiny tumour spread rests on very few cases. It is an aid for specialists, not a replacement."
+ },
+ "ru": {
+  "title": "ИИ помогает патологам быстрее понять прямо во время операции, есть ли в ткани опухоль",
+  "summary": "Когда хирурги удаляют опухоль, они часто отправляют образец ткани в лабораторию ещё во время операции. Там его мгновенно замораживают, режут на тончайшие срезы и оценивают под микроскопом, чтобы операция могла продолжиться правильно. Это нужно делать очень быстро и это трудно, потому что замороженные образцы выглядят размытее обычных. Группа из Гонконга и юга Китая обучила ИИ на более чем 100 000 таких срезов из десяти клиник. Сначала его проверили на сохранённых снимках, а затем более чем у 3000 пациентов во время настоящих операций. По данным исследователей, примерно в девяти случаях из десяти он давал оценку, которая помогала принять решение в операционной. Вместе с патологами он снизил их нагрузку примерно на треть, а крошечные отсевы опухоли в лимфоузлах распознавались с точностью 87,5 процента.",
+  "why": "Чем быстрее и надёжнее врачи знают во время операции, что находится в ткани, тем реже требуется повторная операция или удаление лишнего. Если это подтвердится, метод может помочь и клиникам, где мало опытных патологов.",
+  "caveat": "Проверка проходила в клиниках Китая; будет ли так же хорошо в других странах, неизвестно. Цифра по крошечным отсевам основана на очень малом числе случаев. Это помощник для специалистов, а не замена им."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04703-0/MediaObjects/41591_2026_4703_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Medicine",
+  "link": "https://www.nature.com/articles/s41591-026-04703-0"
+ }
+}
