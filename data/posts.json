@@ -1,7 +1,52 @@
 {
- "generated": "2026-12-16T05:10:15Z",
- "count": 247,
+ "generated": "2026-12-16T05:10:52Z",
+ "count": 250,
  "posts": [
+  {
+   "id": "2026-12-16-roemische-spuren-satelliten-gruppierung",
+   "date": "2026-12-16",
+   "published": "2026-11-19",
+   "category": "archaeologie",
+   "countries": [
+    "IT"
+   ],
+   "institution": "Nationaler Forschungsrat Italiens (CNR) und Italienische Weltraumagentur",
+   "maturity": "study",
+   "source": {
+    "name": "Heritage (MDPI)",
+    "url": "https://www.mdpi.com/2571-9408/9/11/493"
+   },
+   "more": [
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.3390/heritage9110493"
+    }
+   ],
+   "de": {
+    "title": "Satellitenbilder verraten verborgene römische Mauern, wenn man sie im Winter auswertet",
+    "summary": "Unter Feldern liegen oft Reste alter Gebäude, die man von oben nicht sieht. Sie verraten sich nur dadurch, dass Pflanzen darüber etwas anders wachsen, zum Beispiel weil Mauern im Boden das Wasser anders halten. Forschende aus Italien wollten wissen, ob ein Computerprogramm solche Unterschiede in Satellitenbildern von selbst findet. Sie nahmen für zwei Orte mit römischen Ruinen in Mittelitalien Aufnahmen von sechs Jahren, jeweils mehr als hundert pro Ort, von einem frei zugänglichen europäischen Satelliten und von einem kommerziellen. Das Programm sortierte die Bildpunkte nur nach Ähnlichkeit in Gruppen, ohne etwas über die Ruinen zu wissen. Danach verglich das Team die Gruppen mit Messungen des Erdmagnetfelds im Boden und mit sehr scharfen Luftbildern, die zeigen, wo wirklich etwas liegt. In drei von vier Fällen passten die Gruppen mäßig bis recht gut zu den Ruinen, im vierten nur schwach. Am besten ließen sich die Reste im Winter erkennen, wenn die Felder bewachsen waren.",
+    "why": "Wer weiß, wo Ruinen unter Äckern liegen, kann sie schützen, bevor ein Bauprojekt oder ein Pflug sie zerstört. Satellitenbilder gibt es überall und teils kostenlos, ein Grabungsteam muss also nicht zuerst jedes Feld vermessen.",
+    "caveat": "Getestet wurde nur an zwei Orten mit schon bekannten Ruinen. Der Computer fand die Reste nicht eindeutig: Viele Treffer waren falsch, und beim kommerziellen Satelliten an einem der Orte war die Übereinstimmung schwach. Ohne Kontrolle vor Ort kann man ihm nicht trauen."
+   },
+   "en": {
+    "title": "Satellite images reveal hidden Roman walls when analysed in winter",
+    "summary": "Under fields there are often remains of old buildings that cannot be seen from above. They only show because plants above them grow slightly differently, for example because walls in the soil hold water differently. Researchers from Italy wanted to know whether a computer program can find such differences in satellite images on its own. For two sites with Roman ruins in central Italy they used pictures from six years, more than a hundred per site, from a freely available European satellite and from a commercial one. The program only sorted the image points into groups by similarity, without knowing anything about the ruins. The team then compared the groups with measurements of the Earth's magnetic field in the ground and with very sharp aerial photos that show what really lies there. In three of four cases the groups matched the ruins moderately to fairly well, in the fourth only weakly. The remains were easiest to spot in winter, when the fields were covered in crops.",
+    "why": "If you know where ruins lie under fields, you can protect them before a building project or a plough destroys them. Satellite images exist everywhere and are partly free, so a dig team does not have to survey every field first.",
+    "caveat": "It was only tested at two sites where the ruins were already known. The computer did not find the remains reliably: many hits were wrong, and for the commercial satellite at one site the match was weak. Without checking on the ground it cannot be trusted."
+   },
+   "ru": {
+    "title": "Спутниковые снимки выдают скрытые римские стены, если смотреть на них зимой",
+    "summary": "Под полями часто лежат остатки старых построек, которых сверху не видно. Они проявляются только тем, что растения над ними растут чуть иначе, например потому, что стены в земле по-другому удерживают воду. Исследователи из Италии хотели узнать, найдёт ли компьютерная программа такие различия на спутниковых снимках сама. Для двух мест с римскими руинами в центральной Италии они взяли снимки за шесть лет, больше сотни на каждое место, с бесплатного европейского спутника и с коммерческого. Программа лишь разбивала точки снимка на группы по сходству, ничего не зная о руинах. Затем команда сравнила группы с измерениями магнитного поля Земли в грунте и с очень чёткими аэрофотоснимками, которые показывают, что там действительно лежит. В трёх случаях из четырёх группы умеренно или довольно хорошо совпали с руинами, в четвёртом лишь слабо. Лучше всего остатки были видны зимой, когда поля были покрыты посевами.",
+    "why": "Кто знает, где под полями лежат руины, может защитить их до стройки или вспашки. Спутниковые снимки есть везде и отчасти бесплатны, поэтому группе раскопок не нужно сначала обследовать каждое поле.",
+    "caveat": "Проверяли лишь в двух местах, где руины уже были известны. Компьютер находил остатки ненадёжно: многие находки были ложными, а для коммерческого спутника в одном месте совпадение было слабым. Без проверки на месте ему доверять нельзя."
+   },
+   "image": {
+    "src": "https://mdpi-res.com/heritage/heritage-09-00493/article_deploy/html/images/heritage-09-00493-g001.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Heritage (MDPI)",
+    "link": "https://www.mdpi.com/2571-9408/9/11/493"
+   }
+  },
   {
    "id": "2026-12-16-radiologen-ki-gegenseitig-hirntumor",
    "date": "2026-12-16",
@@ -45,6 +90,53 @@
     "kind": "figure",
     "credit": "Abbildung 1 der Studie, Nature Communications",
     "link": "https://www.nature.com/articles/s41467-026-79653-9"
+   }
+  },
+  {
+   "id": "2026-12-16-olynthos-scherben-ki-pilot",
+   "date": "2026-12-16",
+   "published": "2026-10-13",
+   "category": "archaeologie",
+   "countries": [
+    "GB",
+    "US",
+    "GR"
+   ],
+   "institution": "King's College London und University of Michigan",
+   "maturity": "study",
+   "source": {
+    "name": "Internet Archaeology",
+    "url": "https://intarch.ac.uk/journal/issue74/13/index.html"
+   },
+   "more": [
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.11141/ia.74.13"
+    }
+   ],
+   "de": {
+    "title": "KI sortiert griechische Tonscherben nach ihrem Ton, trifft aber erst etwa jeden zweiten Fall",
+    "summary": "Wer in Griechenland gräbt, findet Tonscherben, und Fachleute sortieren sie unter anderem danach, aus welchem Ton sie gemacht sind. Das verrät, wo Töpfe hergestellt und gehandelt wurden, braucht aber viel Erfahrung. Ein britisch-amerikanisches Team wollte deshalb ausprobieren, ob ein Computer das lernen kann. Dafür fotografierte es die frischen Bruchflächen von Scherben aus der antiken Stadt Olynthos in 24-facher Vergrößerung, sodass man Sand und Steinchen im Ton sieht. Mit diesen Fotos trainierten die Forschenden verschiedene Programme, die Scherben sechs Warengruppen zuordnen sollten. Einfache Verfahren lagen kaum über dem Zufall. Bessere, auf Bilder spezialisierte Programme trafen im Durchschnitt über die Gruppen etwa in vier von zehn Fällen, und die richtige Gruppe war bei etwa acht von zehn Scherben unter den zwei wahrscheinlichsten Tipps.",
+    "why": "Archäologische Teams haben oft Tausende Scherben und zu wenige Fachleute. Ein Programm, das Freiwilligen beim Vorsortieren hilft, würde Fachleuten Zeit für anderes lassen. Die Studie zeigt, wie weit man davon noch entfernt ist.",
+    "caveat": "Das war eine kleine Vorstudie mit wenigen Scherben, und die Aufgabe selbst war nur ein Test. Gemessen daran, dass bei sechs Gruppen reines Raten etwa jeden sechsten Fall richtig träfe, ist das Ergebnis noch nicht brauchbar für die Praxis. Das Team schreibt selbst, dass es viel mehr Material und Kontrollen mit Gesteinsuntersuchungen braucht."
+   },
+   "en": {
+    "title": "AI sorts Greek pottery fragments by their clay, but so far gets only about half right",
+    "summary": "People who dig in Greece find broken pottery, and experts sort it by, among other things, what clay it is made from. This reveals where pots were made and traded, but it takes a lot of experience. A British-American team therefore tried out whether a computer can learn this. It photographed fresh broken edges of fragments from the ancient city of Olynthos at 24 times magnification, so that sand and small stones in the clay are visible. With these photos the researchers trained several programs to assign fragments to six groups of pottery. Simple methods were hardly better than chance. Better programs specialised in images were right on average across the groups in about four of ten cases, and the correct group was among the two most likely guesses for about eight of ten fragments.",
+    "why": "Dig teams often have thousands of fragments and too few experts. A program that helps volunteers with a first sort would free experts for other work. The study shows how far from that we still are.",
+    "caveat": "This was a small pilot with few fragments, and the task itself was only a test. Since pure guessing among six groups would get about one in six right, the result is not yet usable in practice. The team itself writes that it needs much more material and checks with rock analysis."
+   },
+   "ru": {
+    "title": "ИИ сортирует греческие черепки по глине, но пока угадывает лишь примерно половину",
+    "summary": "Те, кто копает в Греции, находят битую керамику, а специалисты сортируют её, в том числе по тому, из какой глины она сделана. Это говорит о том, где горшки делали и куда продавали, но требует большого опыта. Британо-американская команда решила проверить, сможет ли компьютер этому научиться. Она сфотографировала свежие сколы черепков из древнего города Олинф с 24-кратным увеличением, так что в глине видны песок и мелкие камешки. На этих снимках исследователи обучили несколько программ относить черепки к шести группам. Простые методы были едва лучше случайного угадывания. Более сильные программы для работы с изображениями в среднем по группам были правы примерно в четырёх случаях из десяти, а верная группа входила в два самых вероятных ответа примерно для восьми черепков из десяти.",
+    "why": "У команд раскопок часто тысячи черепков и слишком мало специалистов. Программа, которая помогает волонтёрам с первой сортировкой, освободила бы экспертов для другой работы. Исследование показывает, как далеко до этого ещё.",
+    "caveat": "Это было небольшое пробное исследование с малым числом черепков, а сама задача была лишь проверкой. Раз простое угадывание среди шести групп давало бы примерно один верный ответ из шести, результат пока непригоден для практики. Сама команда пишет, что нужно гораздо больше материала и проверки анализом породы."
+   },
+   "image": {
+    "src": "https://intarch.ac.uk/journal/issue74/13/images/figure1.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Internet Archaeology",
+    "link": "https://intarch.ac.uk/journal/issue74/13/index.html"
    }
   },
   {
@@ -393,6 +485,51 @@
    "id": "2026-12-16-bombenfischerei-unterwassermikrofone",
    "date": "2026-12-16",
    "category": "klima"
+  },
+  {
+   "id": "2026-12-16-awarenzeit-graeber-ki-vorhersage",
+   "date": "2026-12-16",
+   "published": "2026-11-29",
+   "category": "archaeologie",
+   "countries": [
+    "AT"
+   ],
+   "institution": "Universität für Weiterbildung Krems",
+   "maturity": "preprint",
+   "source": {
+    "name": "Zenodo (Vorabdruck)",
+    "url": "https://zenodo.org/records/24638910"
+   },
+   "more": [
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.5281/zenodo.24638910"
+    }
+   ],
+   "de": {
+    "title": "Wurden Kinder im frühmittelalterlichen Wien neben Mächtigen begraben? Ein Computermodell findet dafür keinen Beleg",
+    "summary": "Auf einem Gräberfeld aus der Awarenzeit in Wien, etwa 1.300 Jahre alt, liegen auch viele Kinder und Jugendliche. Man fragt sich, ob sie bewusst in der Nähe höhergestellter Menschen bestattet wurden. Ein Forscher hat das mit einem lernfähigen Computermodell geprüft. Er gab dem Programm für 56 Kinder- und Jugendgräber und 136 mögliche Vergleichsgräber neun Merkmale, etwa den Abstand zu Gräbern mit Waffen, zum nächsten Nachbargrab und die Grabtiefe. Das Modell sollte lernen, wo solche Kindergräber liegen. Ein KI-Assistent half bei Vorbereitung, Rechnung und Dokumentation. Das Ergebnis: Das Modell traf kaum besser als Raten, und der Abstand zu höherrangigen Gräbern spielte gar keine Rolle. Auffälliger war die Nähe zu Gräbern mit Waffen.",
+    "why": "Die Studie zeigt, dass eine neue Methode auch ein nüchternes Nein liefern kann. Ein häufiger Eindruck, hier „Kinder liegen bei den Mächtigen“, hielt der Überprüfung nicht stand.",
+    "caveat": "Es ist ein Vorabdruck, den noch niemand unabhängig geprüft hat, und er stammt von einer einzelnen Person. Es geht nur um ein Gräberfeld mit wenigen Gräbern. Dass das Modell nichts findet, heißt nicht, dass es nichts zu finden gab. Der Autor schlägt selbst Vergleiche mit anderen Gräberfeldern vor."
+   },
+   "en": {
+    "title": "Were children buried next to the powerful in early medieval Vienna? A computer model finds no evidence",
+    "summary": "A burial ground from the Avar period in Vienna, about 1,300 years old, also holds many children and teenagers. People wonder whether they were deliberately buried near people of higher standing. A researcher tested this with a learning computer model. For 56 graves of children and teenagers and 136 possible comparison graves he gave the program nine features, such as the distance to graves with weapons, to the nearest neighbouring grave, and the depth of the grave. The model was to learn where such children's graves lie. An AI assistant helped with preparation, calculation and documentation. The result: the model did hardly better than guessing, and the distance to higher-ranking graves played no role at all. More notable was the closeness to graves with weapons.",
+    "why": "The study shows that a new method can also deliver a sober no. A common impression, here that children lie near the powerful, did not survive the check.",
+    "caveat": "This is a preprint that nobody has independently checked yet, and it comes from a single person. It covers only one burial ground with few graves. That the model finds nothing does not mean there was nothing to find. The author himself suggests comparisons with other burial grounds."
+   },
+   "ru": {
+    "title": "Хоронили ли детей рядом со знатными в раннесредневековой Вене? Компьютерная модель доказательств не нашла",
+    "summary": "На могильнике аварского времени в Вене, которому около 1300 лет, лежат и многие дети и подростки. Возникает вопрос, хоронили ли их намеренно рядом с людьми более высокого положения. Исследователь проверил это обучаемой компьютерной моделью. Для 56 детских и подростковых могил и 136 возможных могил для сравнения он дал программе девять признаков, например расстояние до могил с оружием, до ближайшей соседней могилы и глубину могилы. Модель должна была научиться, где лежат такие детские могилы. ИИ-помощник помогал с подготовкой, расчётами и документацией. Итог: модель угадывала лишь чуть лучше случайного, а расстояние до могил более высокого ранга вообще не играло роли. Заметнее была близость к могилам с оружием.",
+    "why": "Исследование показывает, что новый метод может дать и трезвое «нет». Распространённое впечатление, здесь что дети лежат рядом со знатными, проверки не выдержало.",
+    "caveat": "Это препринт, который ещё никто независимо не проверил, и написал его один человек. Речь идёт лишь об одном могильнике с небольшим числом могил. То, что модель ничего не нашла, не значит, что находить было нечего. Сам автор предлагает сравнить с другими могильниками."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kerk%C3%A1sk%C3%A1polna%2C_Avar-s%C3%ADrk%C3%A1polna_2021_01.jpg/960px-Kerk%C3%A1sk%C3%A1polna%2C_Avar-s%C3%ADrk%C3%A1polna_2021_01.jpg",
+    "kind": "photo",
+    "credit": "Foto: Pasztilla, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Kerk%C3%A1sk%C3%A1polna,_Avar-s%C3%ADrk%C3%A1polna_2021_01.jpg"
+   }
   },
   {
    "published": "2026-07-13",

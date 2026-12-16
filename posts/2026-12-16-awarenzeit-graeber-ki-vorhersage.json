@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-16-awarenzeit-graeber-ki-vorhersage",
+ "date": "2026-12-16",
+ "published": "2026-11-29",
+ "category": "archaeologie",
+ "countries": [
+  "AT"
+ ],
+ "institution": "Universität für Weiterbildung Krems",
+ "maturity": "preprint",
+ "source": {
+  "name": "Zenodo (Vorabdruck)",
+  "url": "https://zenodo.org/records/24638910"
+ },
+ "more": [
+  {
+   "name": "DOI",
+   "url": "https://doi.org/10.5281/zenodo.24638910"
+  }
+ ],
+ "de": {
+  "title": "Wurden Kinder im frühmittelalterlichen Wien neben Mächtigen begraben? Ein Computermodell findet dafür keinen Beleg",
+  "summary": "Auf einem Gräberfeld aus der Awarenzeit in Wien, etwa 1.300 Jahre alt, liegen auch viele Kinder und Jugendliche. Man fragt sich, ob sie bewusst in der Nähe höhergestellter Menschen bestattet wurden. Ein Forscher hat das mit einem lernfähigen Computermodell geprüft. Er gab dem Programm für 56 Kinder- und Jugendgräber und 136 mögliche Vergleichsgräber neun Merkmale, etwa den Abstand zu Gräbern mit Waffen, zum nächsten Nachbargrab und die Grabtiefe. Das Modell sollte lernen, wo solche Kindergräber liegen. Ein KI-Assistent half bei Vorbereitung, Rechnung und Dokumentation. Das Ergebnis: Das Modell traf kaum besser als Raten, und der Abstand zu höherrangigen Gräbern spielte gar keine Rolle. Auffälliger war die Nähe zu Gräbern mit Waffen.",
+  "why": "Die Studie zeigt, dass eine neue Methode auch ein nüchternes Nein liefern kann. Ein häufiger Eindruck, hier „Kinder liegen bei den Mächtigen“, hielt der Überprüfung nicht stand.",
+  "caveat": "Es ist ein Vorabdruck, den noch niemand unabhängig geprüft hat, und er stammt von einer einzelnen Person. Es geht nur um ein Gräberfeld mit wenigen Gräbern. Dass das Modell nichts findet, heißt nicht, dass es nichts zu finden gab. Der Autor schlägt selbst Vergleiche mit anderen Gräberfeldern vor."
+ },
+ "en": {
+  "title": "Were children buried next to the powerful in early medieval Vienna? A computer model finds no evidence",
+  "summary": "A burial ground from the Avar period in Vienna, about 1,300 years old, also holds many children and teenagers. People wonder whether they were deliberately buried near people of higher standing. A researcher tested this with a learning computer model. For 56 graves of children and teenagers and 136 possible comparison graves he gave the program nine features, such as the distance to graves with weapons, to the nearest neighbouring grave, and the depth of the grave. The model was to learn where such children's graves lie. An AI assistant helped with preparation, calculation and documentation. The result: the model did hardly better than guessing, and the distance to higher-ranking graves played no role at all. More notable was the closeness to graves with weapons.",
+  "why": "The study shows that a new method can also deliver a sober no. A common impression, here that children lie near the powerful, did not survive the check.",
+  "caveat": "This is a preprint that nobody has independently checked yet, and it comes from a single person. It covers only one burial ground with few graves. That the model finds nothing does not mean there was nothing to find. The author himself suggests comparisons with other burial grounds."
+ },
+ "ru": {
+  "title": "Хоронили ли детей рядом со знатными в раннесредневековой Вене? Компьютерная модель доказательств не нашла",
+  "summary": "На могильнике аварского времени в Вене, которому около 1300 лет, лежат и многие дети и подростки. Возникает вопрос, хоронили ли их намеренно рядом с людьми более высокого положения. Исследователь проверил это обучаемой компьютерной моделью. Для 56 детских и подростковых могил и 136 возможных могил для сравнения он дал программе девять признаков, например расстояние до могил с оружием, до ближайшей соседней могилы и глубину могилы. Модель должна была научиться, где лежат такие детские могилы. ИИ-помощник помогал с подготовкой, расчётами и документацией. Итог: модель угадывала лишь чуть лучше случайного, а расстояние до могил более высокого ранга вообще не играло роли. Заметнее была близость к могилам с оружием.",
+  "why": "Исследование показывает, что новый метод может дать и трезвое «нет». Распространённое впечатление, здесь что дети лежат рядом со знатными, проверки не выдержало.",
+  "caveat": "Это препринт, который ещё никто независимо не проверил, и написал его один человек. Речь идёт лишь об одном могильнике с небольшим числом могил. То, что модель ничего не нашла, не значит, что находить было нечего. Сам автор предлагает сравнить с другими могильниками."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kerk%C3%A1sk%C3%A1polna%2C_Avar-s%C3%ADrk%C3%A1polna_2021_01.jpg/960px-Kerk%C3%A1sk%C3%A1polna%2C_Avar-s%C3%ADrk%C3%A1polna_2021_01.jpg",
+  "kind": "photo",
+  "credit": "Foto: Pasztilla, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Kerk%C3%A1sk%C3%A1polna,_Avar-s%C3%ADrk%C3%A1polna_2021_01.jpg"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-16-roemische-spuren-satelliten-gruppierung",
+ "date": "2026-12-16",
+ "published": "2026-11-19",
+ "category": "archaeologie",
+ "countries": [
+  "IT"
+ ],
+ "institution": "Nationaler Forschungsrat Italiens (CNR) und Italienische Weltraumagentur",
+ "maturity": "study",
+ "source": {
+  "name": "Heritage (MDPI)",
+  "url": "https://www.mdpi.com/2571-9408/9/11/493"
+ },
+ "more": [
+  {
+   "name": "DOI",
+   "url": "https://doi.org/10.3390/heritage9110493"
+  }
+ ],
+ "de": {
+  "title": "Satellitenbilder verraten verborgene römische Mauern, wenn man sie im Winter auswertet",
+  "summary": "Unter Feldern liegen oft Reste alter Gebäude, die man von oben nicht sieht. Sie verraten sich nur dadurch, dass Pflanzen darüber etwas anders wachsen, zum Beispiel weil Mauern im Boden das Wasser anders halten. Forschende aus Italien wollten wissen, ob ein Computerprogramm solche Unterschiede in Satellitenbildern von selbst findet. Sie nahmen für zwei Orte mit römischen Ruinen in Mittelitalien Aufnahmen von sechs Jahren, jeweils mehr als hundert pro Ort, von einem frei zugänglichen europäischen Satelliten und von einem kommerziellen. Das Programm sortierte die Bildpunkte nur nach Ähnlichkeit in Gruppen, ohne etwas über die Ruinen zu wissen. Danach verglich das Team die Gruppen mit Messungen des Erdmagnetfelds im Boden und mit sehr scharfen Luftbildern, die zeigen, wo wirklich etwas liegt. In drei von vier Fällen passten die Gruppen mäßig bis recht gut zu den Ruinen, im vierten nur schwach. Am besten ließen sich die Reste im Winter erkennen, wenn die Felder bewachsen waren.",
+  "why": "Wer weiß, wo Ruinen unter Äckern liegen, kann sie schützen, bevor ein Bauprojekt oder ein Pflug sie zerstört. Satellitenbilder gibt es überall und teils kostenlos, ein Grabungsteam muss also nicht zuerst jedes Feld vermessen.",
+  "caveat": "Getestet wurde nur an zwei Orten mit schon bekannten Ruinen. Der Computer fand die Reste nicht eindeutig: Viele Treffer waren falsch, und beim kommerziellen Satelliten an einem der Orte war die Übereinstimmung schwach. Ohne Kontrolle vor Ort kann man ihm nicht trauen."
+ },
+ "en": {
+  "title": "Satellite images reveal hidden Roman walls when analysed in winter",
+  "summary": "Under fields there are often remains of old buildings that cannot be seen from above. They only show because plants above them grow slightly differently, for example because walls in the soil hold water differently. Researchers from Italy wanted to know whether a computer program can find such differences in satellite images on its own. For two sites with Roman ruins in central Italy they used pictures from six years, more than a hundred per site, from a freely available European satellite and from a commercial one. The program only sorted the image points into groups by similarity, without knowing anything about the ruins. The team then compared the groups with measurements of the Earth's magnetic field in the ground and with very sharp aerial photos that show what really lies there. In three of four cases the groups matched the ruins moderately to fairly well, in the fourth only weakly. The remains were easiest to spot in winter, when the fields were covered in crops.",
+  "why": "If you know where ruins lie under fields, you can protect them before a building project or a plough destroys them. Satellite images exist everywhere and are partly free, so a dig team does not have to survey every field first.",
+  "caveat": "It was only tested at two sites where the ruins were already known. The computer did not find the remains reliably: many hits were wrong, and for the commercial satellite at one site the match was weak. Without checking on the ground it cannot be trusted."
+ },
+ "ru": {
+  "title": "Спутниковые снимки выдают скрытые римские стены, если смотреть на них зимой",
+  "summary": "Под полями часто лежат остатки старых построек, которых сверху не видно. Они проявляются только тем, что растения над ними растут чуть иначе, например потому, что стены в земле по-другому удерживают воду. Исследователи из Италии хотели узнать, найдёт ли компьютерная программа такие различия на спутниковых снимках сама. Для двух мест с римскими руинами в центральной Италии они взяли снимки за шесть лет, больше сотни на каждое место, с бесплатного европейского спутника и с коммерческого. Программа лишь разбивала точки снимка на группы по сходству, ничего не зная о руинах. Затем команда сравнила группы с измерениями магнитного поля Земли в грунте и с очень чёткими аэрофотоснимками, которые показывают, что там действительно лежит. В трёх случаях из четырёх группы умеренно или довольно хорошо совпали с руинами, в четвёртом лишь слабо. Лучше всего остатки были видны зимой, когда поля были покрыты посевами.",
+  "why": "Кто знает, где под полями лежат руины, может защитить их до стройки или вспашки. Спутниковые снимки есть везде и отчасти бесплатны, поэтому группе раскопок не нужно сначала обследовать каждое поле.",
+  "caveat": "Проверяли лишь в двух местах, где руины уже были известны. Компьютер находил остатки ненадёжно: многие находки были ложными, а для коммерческого спутника в одном месте совпадение было слабым. Без проверки на месте ему доверять нельзя."
+ },
+ "image": {
+  "src": "https://mdpi-res.com/heritage/heritage-09-00493/article_deploy/html/images/heritage-09-00493-g001.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Heritage (MDPI)",
+  "link": "https://www.mdpi.com/2571-9408/9/11/493"
+ }
+}

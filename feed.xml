@@ -6,6 +6,20 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>Satellitenbilder verraten verborgene römische Mauern, wenn man sie im Winter auswertet</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-roemische-spuren-satelliten-gruppierung</link>
+   <guid isPermaLink="false">2026-12-16-roemische-spuren-satelliten-gruppierung</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Unter Feldern liegen oft Reste alter Gebäude, die man von oben nicht sieht. Sie verraten sich nur dadurch, dass Pflanzen darüber etwas anders wachsen, zum Beispiel weil Mauern im Boden das Wasser anders halten. Forschende aus Italien wollten wissen, ob ein Computerprogramm solche Unterschiede in Satellitenbildern von selbst findet. Sie nahmen für zwei Orte mit römischen Ruinen in Mittelitalien Aufnahmen von sechs Jahren, jeweils mehr als hundert pro Ort, von einem frei zugänglichen europäischen Satelliten und von einem kommerziellen. Das Programm sortierte die Bildpunkte nur nach Ähnlichkeit in Gruppen, ohne etwas über die Ruinen zu wissen. Danach verglich das Team die Gruppen mit Messungen des Erdmagnetfelds im Boden und mit sehr scharfen Luftbildern, die zeigen, wo wirklich etwas liegt. In drei von vier Fällen passten die Gruppen mäßig bis recht gut zu den Ruinen, im vierten nur schwach. Am besten ließen sich die Reste im Winter erkennen, wenn die Felder bewachsen waren.
+
+Warum das wichtig ist: Wer weiß, wo Ruinen unter Äckern liegen, kann sie schützen, bevor ein Bauprojekt oder ein Pflug sie zerstört. Satellitenbilder gibt es überall und teils kostenlos, ein Grabungsteam muss also nicht zuerst jedes Feld vermessen.
+
+Vorbehalt: Getestet wurde nur an zwei Orten mit schon bekannten Ruinen. Der Computer fand die Reste nicht eindeutig: Viele Treffer waren falsch, und beim kommerziellen Satelliten an einem der Orte war die Übereinstimmung schwach. Ohne Kontrolle vor Ort kann man ihm nicht trauen.
+
+Quelle: Heritage (MDPI) – https://www.mdpi.com/2571-9408/9/11/493</description>
+  </item>
+  <item>
    <title>Radiologen und KI werden besser, wenn sie sich gegenseitig helfen, aber nicht alle Ärzte profitieren</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-radiologen-ki-gegenseitig-hirntumor</link>
    <guid isPermaLink="false">2026-12-16-radiologen-ki-gegenseitig-hirntumor</guid>
@@ -18,6 +32,20 @@ Warum das wichtig ist: Die Studie zeigt, dass Mensch und Maschine am besten zusa
 Vorbehalt: Der Gewinn ist moderat, und drei der elf Ärzte wurden durch die KI nicht besser. Es war eine Testsituation mit einer einzigen, eng begrenzten Aufgabe, kein normaler Klinikalltag.
 
 Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-79653-9</description>
+  </item>
+  <item>
+   <title>KI sortiert griechische Tonscherben nach ihrem Ton, trifft aber erst etwa jeden zweiten Fall</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-olynthos-scherben-ki-pilot</link>
+   <guid isPermaLink="false">2026-12-16-olynthos-scherben-ki-pilot</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Wer in Griechenland gräbt, findet Tonscherben, und Fachleute sortieren sie unter anderem danach, aus welchem Ton sie gemacht sind. Das verrät, wo Töpfe hergestellt und gehandelt wurden, braucht aber viel Erfahrung. Ein britisch-amerikanisches Team wollte deshalb ausprobieren, ob ein Computer das lernen kann. Dafür fotografierte es die frischen Bruchflächen von Scherben aus der antiken Stadt Olynthos in 24-facher Vergrößerung, sodass man Sand und Steinchen im Ton sieht. Mit diesen Fotos trainierten die Forschenden verschiedene Programme, die Scherben sechs Warengruppen zuordnen sollten. Einfache Verfahren lagen kaum über dem Zufall. Bessere, auf Bilder spezialisierte Programme trafen im Durchschnitt über die Gruppen etwa in vier von zehn Fällen, und die richtige Gruppe war bei etwa acht von zehn Scherben unter den zwei wahrscheinlichsten Tipps.
+
+Warum das wichtig ist: Archäologische Teams haben oft Tausende Scherben und zu wenige Fachleute. Ein Programm, das Freiwilligen beim Vorsortieren hilft, würde Fachleuten Zeit für anderes lassen. Die Studie zeigt, wie weit man davon noch entfernt ist.
+
+Vorbehalt: Das war eine kleine Vorstudie mit wenigen Scherben, und die Aufgabe selbst war nur ein Test. Gemessen daran, dass bei sechs Gruppen reines Raten etwa jeden sechsten Fall richtig träfe, ist das Ergebnis noch nicht brauchbar für die Praxis. Das Team schreibt selbst, dass es viel mehr Material und Kontrollen mit Gesteinsuntersuchungen braucht.
+
+Quelle: Internet Archaeology – https://intarch.ac.uk/journal/issue74/13/index.html</description>
   </item>
   <item>
    <title>KI-Vorhersagen für Nierenleiden wirken oft zu gut, weil die Programme heimlich Antworten vorab sehen</title>
@@ -130,6 +158,20 @@ Warum das wichtig ist: Wer weiß, wann und wo gesprengt wird, kann Kontrollen ge
 Vorbehalt: Das war eine Pilotstudie in einer einzigen Region. Die Zahl von 8.500 Explosionen im Jahr und die geschätzte zerstörte Rifffläche sind Hochrechnungen. Wer die Bomben zündet, verrät die Aufnahme nicht.
 
 Quelle: Remote Sensing in Ecology and Conservation – https://doi.org/10.1002/rse2.70093</description>
+  </item>
+  <item>
+   <title>Wurden Kinder im frühmittelalterlichen Wien neben Mächtigen begraben? Ein Computermodell findet dafür keinen Beleg</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-awarenzeit-graeber-ki-vorhersage</link>
+   <guid isPermaLink="false">2026-12-16-awarenzeit-graeber-ki-vorhersage</guid>
+   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Auf einem Gräberfeld aus der Awarenzeit in Wien, etwa 1.300 Jahre alt, liegen auch viele Kinder und Jugendliche. Man fragt sich, ob sie bewusst in der Nähe höhergestellter Menschen bestattet wurden. Ein Forscher hat das mit einem lernfähigen Computermodell geprüft. Er gab dem Programm für 56 Kinder- und Jugendgräber und 136 mögliche Vergleichsgräber neun Merkmale, etwa den Abstand zu Gräbern mit Waffen, zum nächsten Nachbargrab und die Grabtiefe. Das Modell sollte lernen, wo solche Kindergräber liegen. Ein KI-Assistent half bei Vorbereitung, Rechnung und Dokumentation. Das Ergebnis: Das Modell traf kaum besser als Raten, und der Abstand zu höherrangigen Gräbern spielte gar keine Rolle. Auffälliger war die Nähe zu Gräbern mit Waffen.
+
+Warum das wichtig ist: Die Studie zeigt, dass eine neue Methode auch ein nüchternes Nein liefern kann. Ein häufiger Eindruck, hier „Kinder liegen bei den Mächtigen“, hielt der Überprüfung nicht stand.
+
+Vorbehalt: Es ist ein Vorabdruck, den noch niemand unabhängig geprüft hat, und er stammt von einer einzelnen Person. Es geht nur um ein Gräberfeld mit wenigen Gräbern. Dass das Modell nichts findet, heißt nicht, dass es nichts zu finden gab. Der Autor schlägt selbst Vergleiche mit anderen Gräberfeldern vor.
+
+Quelle: Zenodo (Vorabdruck) – https://zenodo.org/records/24638910</description>
   </item>
   <item>
    <title>KI kombiniert mehrere Spuren im Blut, findet aber im Frühstadium erst knapp jeden dritten Krebs</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Mit weniger Handarbeit können Schutzprojekte große Wäl
 Vorbehalt: Es ist ein Vorabdruck, den noch niemand unabhängig geprüft hat. Getestet wurde nur in zwei Regionen, und die Verbesserung wird gegenüber ausgewählten Vergleichsverfahren angegeben. Ob es in anderen Wäldern genauso gut klappt, ist offen.
 
 Quelle: arXiv – https://arxiv.org/abs/2609.15221</description>
-  </item>
-  <item>
-   <title>Hybrid-KI hätte die Wetterlage vor den Bränden in Los Angeles schon einen Monat vorher erkannt</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-la-brand-neuralgcm-vorlauf</link>
-   <guid isPermaLink="false">2026-12-09-la-brand-neuralgcm-vorlauf</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Im Januar 2025 wüteten bei Los Angeles verheerende Brände. Vorher hatte sich über dem Westen der USA wochenlang ein riesiges, kaum bewegliches Hochdruckgebiet festgesetzt, das trockene, windige Luft heranführte. Forschende haben im Nachhinein gefragt, ob man diese Wetterlage früh hätte kommen sehen können. Dafür nutzten sie ein Wettermodell, das klassische Physik mit einer lernenden KI kombiniert, und ließen es 50-mal mit leicht unterschiedlichen Startwerten rechnen. Wenn sie dem Modell nur das tatsächliche Wetter über Nordamerika aus wenigen Tagen im Dezember 2024 vorgaben, bildete es die Entwicklung dieser festgefahrenen Wetterlage bis Anfang Januar gut nach, also bis zu einen Monat vor den Bränden. Etwa die Hälfte der Wetterlage ging nach ihrer Rechnung auf den Startzustand der Atmosphäre zurück, den Rest erklärten ihnen Regenwolken über dem tropischen Westpazifik und die Meerestemperaturen einer La-Niña-Phase.
-
-Warum das wichtig ist: Ob ein Brand ausbricht, lässt sich nicht so lange vorhersagen. Aber wenn man Wochen vorher weiß, dass eine gefährliche Wetterlage wahrscheinlicher wird, können Feuerwehren und Behörden früher vorsorgen.
-
-Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Forschenden haben nur einen einzigen Fall im Nachhinein untersucht und dem Modell dabei Teile des echten Wetters vorgegeben. Ob das im Alltag als Vorhersage funktioniert, ist offen.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2611.40166</description>
-  </item>
-  <item>
-   <title>KI schätzt allein aus der Körperform, wie viel gefährliches Bauchfett jemand hat und welche Krankheiten drohen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-koerperform-ki-krankheitsrisiko</link>
-   <guid isPermaLink="false">2026-12-09-koerperform-ki-krankheitsrisiko</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Gewicht und Bauchumfang sagen wenig darüber, ob jemand viel Fett zwischen den Organen hat, also das Bauchfett, das besonders schädlich ist. Das lässt sich bisher nur mit einer Computertomografie genau messen, einer Röntgen-Schichtuntersuchung. Forschende aus den USA haben deshalb einem lernenden Computerprogramm über 23.000 solcher Untersuchungen von knapp 19.000 Menschen gezeigt. Aus jedem Bild nahmen sie nur die äußere Form des Körpers, also die Hautoberfläche, und ließen das Programm raten, wie viel Fett und Muskeln im Inneren sitzen und welche Krankheiten wahrscheinlich sind. Danach prüften sie es an knapp 25.000 weiteren Untersuchungen aus einer anderen Datensammlung. Am besten klappte das beim Bauchfett. Auch für Herzschwäche, Nierenschwäche, Bluthochdruck und frühen Tod gab es brauchbare Vorhersagen. Bei Typ-2-Diabetes war die Treffsicherheit nur mäßig.
-
-Warum das wichtig ist: Die Idee ist, dass später ein Handy mit 3D-Sensor den Bauch scannen könnte und so eine Art Gesundheits-Vorwarnung ohne Strahlung liefert. Bisher ist das ein Prototyp, den es für Patientinnen und Patienten nicht gibt.
-
-Vorbehalt: Das sind Ergebnisse eines Kongressvortrags, die noch nicht von unabhängigen Fachleuten geprüft wurden. Die Körperform stammte aus Computertomografien, nicht aus Handyscans. Knochendichte und verkalkte Gefäße ließen sich kaum vorhersagen. Der Prototyp ist nicht zugelassen, der nächste Schritt ist ein Vergleich mit echten Messungen.
-
-Quelle: EurekAlert (Pressemitteilung der Radiological Society of North America) – https://www.eurekalert.org/news-releases/1153087</description>
-  </item>
-  <item>
-   <title>KI-Sprachprogramme können fehlende Personen in sozialen Netzwerken schlecht ergänzen: Einfache Rechenverfahren sind besser</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-ki-luecken-soziale-netzwerke-fuellen</link>
-   <guid isPermaLink="false">2026-12-09-ki-luecken-soziale-netzwerke-fuellen</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Wer untersucht, wer mit wem befreundet ist oder zusammenarbeitet, hat fast nie alle Beteiligten erfasst: Manche Personen fehlen in den Daten, und mit ihnen ihre Verbindungen. Naheliegend wäre, ein KI-Sprachprogramm raten zu lassen, wer mit wem verbunden sein könnte, nur anhand von Angaben wie Alter oder Beruf. Ein Forscher hat das an acht echten Netzwerken geprüft, wobei er jeweils einen Teil der Personen künstlich entfernte, in sieben verschiedenen Anteilen. Zwei Sprachprogramme ohne Training für diese Aufgabe traten gegen klassische statistische Verfahren an. Die klassischen Verfahren fanden die fehlenden Verbindungen insgesamt besser, und zusätzlicher Text in der Anfrage brachte kaum etwas. Besonders auffällig: Die Sprachprogramme verwischten ein typisches Muster, nämlich dass sich ähnliche Menschen eher miteinander verbinden. Wurden dagegen für einen Teil der Fehlenden die echten Verbindungen nachgeprüft und zur Korrektur genutzt, stimmten die Schätzungen wieder verlässlicher.
-
-Warum das wichtig ist: Dass ein Sprachprogramm flüssig antwortet, heißt nicht, dass es soziale Zusammenhänge richtig rekonstruiert. Wer aus ergänzten Daten Schlüsse zieht, sollte die Ergänzung wenigstens stichprobenartig mit echten Daten prüfen.
-
-Vorbehalt: Es ist ein Vorabdruck von einer einzelnen Person, noch nicht von Fachleuten begutachtet. Getestet wurden nur zwei Sprachprogramme und acht Netzwerke. Mit gezieltem Training oder neueren Programmen könnte das Bild anders aussehen.
-
-Quelle: arXiv – https://arxiv.org/abs/2612.12734</description>
   </item>
  </channel>
 </rss>

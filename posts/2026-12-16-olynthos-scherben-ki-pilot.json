@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-16-olynthos-scherben-ki-pilot",
+ "date": "2026-12-16",
+ "published": "2026-10-13",
+ "category": "archaeologie",
+ "countries": [
+  "GB",
+  "US",
+  "GR"
+ ],
+ "institution": "King's College London und University of Michigan",
+ "maturity": "study",
+ "source": {
+  "name": "Internet Archaeology",
+  "url": "https://intarch.ac.uk/journal/issue74/13/index.html"
+ },
+ "more": [
+  {
+   "name": "DOI",
+   "url": "https://doi.org/10.11141/ia.74.13"
+  }
+ ],
+ "de": {
+  "title": "KI sortiert griechische Tonscherben nach ihrem Ton, trifft aber erst etwa jeden zweiten Fall",
+  "summary": "Wer in Griechenland gräbt, findet Tonscherben, und Fachleute sortieren sie unter anderem danach, aus welchem Ton sie gemacht sind. Das verrät, wo Töpfe hergestellt und gehandelt wurden, braucht aber viel Erfahrung. Ein britisch-amerikanisches Team wollte deshalb ausprobieren, ob ein Computer das lernen kann. Dafür fotografierte es die frischen Bruchflächen von Scherben aus der antiken Stadt Olynthos in 24-facher Vergrößerung, sodass man Sand und Steinchen im Ton sieht. Mit diesen Fotos trainierten die Forschenden verschiedene Programme, die Scherben sechs Warengruppen zuordnen sollten. Einfache Verfahren lagen kaum über dem Zufall. Bessere, auf Bilder spezialisierte Programme trafen im Durchschnitt über die Gruppen etwa in vier von zehn Fällen, und die richtige Gruppe war bei etwa acht von zehn Scherben unter den zwei wahrscheinlichsten Tipps.",
+  "why": "Archäologische Teams haben oft Tausende Scherben und zu wenige Fachleute. Ein Programm, das Freiwilligen beim Vorsortieren hilft, würde Fachleuten Zeit für anderes lassen. Die Studie zeigt, wie weit man davon noch entfernt ist.",
+  "caveat": "Das war eine kleine Vorstudie mit wenigen Scherben, und die Aufgabe selbst war nur ein Test. Gemessen daran, dass bei sechs Gruppen reines Raten etwa jeden sechsten Fall richtig träfe, ist das Ergebnis noch nicht brauchbar für die Praxis. Das Team schreibt selbst, dass es viel mehr Material und Kontrollen mit Gesteinsuntersuchungen braucht."
+ },
+ "en": {
+  "title": "AI sorts Greek pottery fragments by their clay, but so far gets only about half right",
+  "summary": "People who dig in Greece find broken pottery, and experts sort it by, among other things, what clay it is made from. This reveals where pots were made and traded, but it takes a lot of experience. A British-American team therefore tried out whether a computer can learn this. It photographed fresh broken edges of fragments from the ancient city of Olynthos at 24 times magnification, so that sand and small stones in the clay are visible. With these photos the researchers trained several programs to assign fragments to six groups of pottery. Simple methods were hardly better than chance. Better programs specialised in images were right on average across the groups in about four of ten cases, and the correct group was among the two most likely guesses for about eight of ten fragments.",
+  "why": "Dig teams often have thousands of fragments and too few experts. A program that helps volunteers with a first sort would free experts for other work. The study shows how far from that we still are.",
+  "caveat": "This was a small pilot with few fragments, and the task itself was only a test. Since pure guessing among six groups would get about one in six right, the result is not yet usable in practice. The team itself writes that it needs much more material and checks with rock analysis."
+ },
+ "ru": {
+  "title": "ИИ сортирует греческие черепки по глине, но пока угадывает лишь примерно половину",
+  "summary": "Те, кто копает в Греции, находят битую керамику, а специалисты сортируют её, в том числе по тому, из какой глины она сделана. Это говорит о том, где горшки делали и куда продавали, но требует большого опыта. Британо-американская команда решила проверить, сможет ли компьютер этому научиться. Она сфотографировала свежие сколы черепков из древнего города Олинф с 24-кратным увеличением, так что в глине видны песок и мелкие камешки. На этих снимках исследователи обучили несколько программ относить черепки к шести группам. Простые методы были едва лучше случайного угадывания. Более сильные программы для работы с изображениями в среднем по группам были правы примерно в четырёх случаях из десяти, а верная группа входила в два самых вероятных ответа примерно для восьми черепков из десяти.",
+  "why": "У команд раскопок часто тысячи черепков и слишком мало специалистов. Программа, которая помогает волонтёрам с первой сортировкой, освободила бы экспертов для другой работы. Исследование показывает, как далеко до этого ещё.",
+  "caveat": "Это было небольшое пробное исследование с малым числом черепков, а сама задача была лишь проверкой. Раз простое угадывание среди шести групп давало бы примерно один верный ответ из шести, результат пока непригоден для практики. Сама команда пишет, что нужно гораздо больше материала и проверки анализом породы."
+ },
+ "image": {
+  "src": "https://intarch.ac.uk/journal/issue74/13/images/figure1.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Internet Archaeology",
+  "link": "https://intarch.ac.uk/journal/issue74/13/index.html"
+ }
+}
