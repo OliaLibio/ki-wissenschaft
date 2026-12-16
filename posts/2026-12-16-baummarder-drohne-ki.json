@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-08",
+ "countries": [
+  "GB"
+ ],
+ "institution": "Forest Research und University of Southampton (Großbritannien)",
+ "maturity": "study",
+ "source": {
+  "name": "Ecological Solutions and Evidence (Wiley)",
+  "url": "https://doi.org/10.1002/2688-8319.70376"
+ },
+ "more": [],
+ "de": {
+  "title": "Drohne und KI fanden im Wald keinen einzigen Baummarder, wohl aber Rehe und Grauhörnchen",
+  "summary": "Baummarder sind scheue Tiere, die in Wäldern schwer zu zählen sind. In Südengland wurden einige von ihnen wieder angesiedelt und mit Sendern am Halsband ausgestattet, sodass ihr Aufenthaltsort bekannt war. Ein britisches Team nutzte das, um zu prüfen, ob eine Drohne mit Bild- und Wärmekamera und ein Computerprogramm zur Auswertung die Tiere aufspüren können. Das Ergebnis war ernüchternd: Weder auf den normalen Bildern noch auf den Wärmebildern wurde ein Baummarder entdeckt oder erkannt. Größere und häufigere Tiere wie Rehe und Grauhörnchen fand das Programm dagegen recht gut.",
+  "why": "Neue Technik ist nicht für jedes Tier die richtige. Für kleine, seltene Tiere im dichten Wald sind Drohnen offenbar keine gute Lösung, während sie sich für größere Arten eher eignen. Solche ehrlichen Fehlschläge helfen, Geld und Zeit für Tierschutz sinnvoller einzusetzen.",
+  "caveat": "Das war ein einzelner Versuch an einem Ort mit nur wenigen Tieren. Ob andere Kameras, andere Jahreszeiten oder anderer Wald zu besseren Ergebnissen führen würden, wurde nicht geprüft."
+ },
+ "en": {
+  "title": "Drone and AI found not a single pine marten in the forest, but did find roe deer and grey squirrels",
+  "summary": "Pine martens are shy animals that are hard to count in woodland. In southern England some were reintroduced and fitted with radio collars, so their whereabouts were known. A British team used this to test whether a drone with a camera and a heat camera, plus a computer program to analyse the images, could find the animals. The result was sobering: neither the normal images nor the heat images detected or recognised a single pine marten. Larger and more common animals such as roe deer and grey squirrels, however, were found fairly well by the program.",
+  "why": "New technology does not suit every animal. For small, rare animals in dense woodland, drones seem a poor choice, while they work better for larger species. Honest failures like this help spend money and effort on conservation more wisely.",
+  "caveat": "This was a single trial at one site with only a few animals. Whether other cameras, other seasons or other woodland would give better results was not tested."
+ },
+ "ru": {
+  "title": "Дрон и ИИ не нашли в лесу ни одной лесной куницы, но нашли косуль и серых белок",
+  "summary": "Лесные куницы осторожны, и в лесу их трудно сосчитать. На юге Англии нескольких куниц вновь расселили и надели им ошейники с передатчиками, так что их местоположение было известно. Британская команда использовала это, чтобы проверить, смогут ли дрон с обычной и тепловой камерой и компьютерная программа для разбора снимков найти этих животных. Результат оказался отрезвляющим: ни на обычных, ни на тепловых снимках ни одна куница не была обнаружена или распознана. Более крупных и частых животных, таких как косули и серые белки, программа находила довольно хорошо.",
+  "why": "Новая техника подходит не для каждого животного. Для мелких редких зверей в густом лесу дроны, похоже, плохой выбор, а для более крупных видов они подходят лучше. Такие честные неудачи помогают разумнее тратить деньги и силы на охрану природы.",
+  "caveat": "Это была одна проба в одном месте с небольшим числом животных. Дали бы другие камеры, другие сезоны или другой лес лучший результат, не проверяли."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/European_pine_marten_%28Martes_martes%29_Drenthe.jpg/960px-European_pine_marten_%28Martes_martes%29_Drenthe.jpg",
+  "kind": "photo",
+  "credit": "Foto: Charles J. Sharp, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:European_pine_marten_(Martes_martes)_Drenthe.jpg"
+ },
+ "id": "2026-12-16-baummarder-drohne-ki",
+ "date": "2026-12-16",
+ "category": "tiere"
+}

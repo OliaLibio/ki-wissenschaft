@@ -1,0 +1,49 @@
+{
+ "published": "2026-09-23",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of California, Riverside",
+ "maturity": "study",
+ "source": {
+  "name": "eLife via UC Riverside",
+  "url": "https://news.ucr.edu/articles/2026/09/24/machine-learning-helps-identify-chemicals-repel-honey-bees-pesticides"
+ },
+ "more": [
+  {
+   "name": "eLife (DOI)",
+   "url": "https://doi.org/10.7554/eLife.104831"
+  },
+  {
+   "name": "EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1145406"
+  }
+ ],
+ "de": {
+  "title": "KI sucht aus 50 Millionen Stoffen Düfte heraus, die Honigbienen fernhalten sollen",
+  "summary": "Auf Feldern mit gespritzten Pflanzen geraten Honigbienen leicht mit Pflanzenschutzmitteln in Kontakt. Hilfreich wäre ein Duftstoff, den Bienen meiden und der sie von behandelten Stellen fernhält. Ein Team aus den USA hat dafür ein Computerprogramm trainiert: Es lernte, welche chemischen Bauformen von Düften Bienen abstoßen, und bekam dafür vorhandene Beobachtungen sowie neue Versuche mit Honigbienen und Fruchtfliegen. Danach durchsuchte das Programm mehr als 50 Millionen Stoffe und schlug rund 130 als besonders abschreckend vor. Sieben davon testeten die Forschenden mit frei fliegenden Bienen: Alle sieben hielten die Tiere von Honigwaben fern, ohne ihnen zu schaden.",
+  "why": "Bienen bestäuben einen großen Teil unserer Nahrungspflanzen und leiden unter Pflanzenschutzmitteln. Ein Duftstoff, der sie von behandelten Pflanzen fernhält, wäre eine Möglichkeit, sie zu schützen. Dass die KI so viele Stoffe in kurzer Zeit vorsortieren kann, spart im Labor viel Suche.",
+  "caveat": "Getestet wurden nur sieben Stoffe, und zwar an Honigwaben, nicht auf Feldern mit echten Pflanzenschutzmitteln. Ob sie auch dort wirken und anderen Insekten nicht schaden, ist offen. Mehrere Autoren melden ein Patent auf die Stoffe, die Studie wurde von einem Chemiekonzern mitfinanziert."
+ },
+ "en": {
+  "title": "AI picks scents out of 50 million compounds that are meant to keep honeybees away",
+  "summary": "On fields sprayed with crop-protection chemicals, honeybees can easily come into contact with them. A scent that bees avoid, keeping them away from treated spots, would help. A US team trained a computer program for this: it learned which chemical shapes of scents bees dislike, using earlier observations plus new tests on honeybees and fruit flies. The program then searched more than 50 million compounds and proposed about 130 as strongly repellent. The researchers tested seven of them with free-flying bees: all seven kept the bees away from honeycombs without harming them.",
+  "why": "Bees pollinate a large share of our food crops and suffer from pesticides. A scent that keeps them away from treated plants could be one way to protect them. That the AI can pre-sort so many compounds quickly saves a lot of searching in the lab.",
+  "caveat": "Only seven compounds were tested, and on honeycombs, not in fields with real pesticides. Whether they work there and leave other insects unharmed is unknown. Several authors have filed a patent on the compounds, and the study was partly funded by a chemical company."
+ },
+ "ru": {
+  "title": "ИИ отобрал из 50 миллионов веществ запахи, которые должны отпугивать медоносных пчёл",
+  "summary": "На полях, обработанных средствами защиты растений, пчёлы легко с ними контактируют. Помог бы запах, которого пчёлы избегают и который удерживает их вдали от обработанных мест. Команда из США обучила для этого компьютерную программу: она училась, какие химические формы запахов пчёлы не любят, на прежних наблюдениях и новых опытах с медоносными пчёлами и плодовыми мушками. Затем программа просмотрела более 50 миллионов веществ и предложила около 130 как сильно отпугивающие. Семь из них исследователи проверили на свободно летающих пчёлах: все семь удерживали пчёл от сотов и не вредили им.",
+  "why": "Пчёлы опыляют значительную часть наших культур и страдают от пестицидов. Запах, отпугивающий их от обработанных растений, мог бы стать способом их защитить. То, что ИИ быстро предварительно отбирает столько веществ, экономит в лаборатории много поисков.",
+  "caveat": "Проверено только семь веществ, и на сотах, а не на полях с настоящими пестицидами. Работают ли они там и безопасны ли для других насекомых, неизвестно. Несколько авторов подали патентную заявку на эти вещества, а исследование частично оплатила химическая компания."
+ },
+ "image": {
+  "src": "https://news.ucr.edu/sites/default/files/2026-06/yu-fang-photo.jpg",
+  "kind": "press",
+  "credit": "Bild: Yu Fang / UC Riverside",
+  "link": "https://news.ucr.edu/articles/2026/09/24/machine-learning-helps-identify-chemicals-repel-honey-bees-pesticides"
+ },
+ "id": "2026-12-16-bienen-abwehrstoffe-ml",
+ "date": "2026-12-16",
+ "category": "tiere"
+}

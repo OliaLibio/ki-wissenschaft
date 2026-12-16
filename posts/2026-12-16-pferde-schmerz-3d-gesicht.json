@@ -1,0 +1,46 @@
+{
+ "published": "2026-07-10",
+ "countries": [
+  "IL",
+  "CH"
+ ],
+ "institution": "Tel-Hai University of Kiryat Shmona (Israel)",
+ "maturity": "study",
+ "source": {
+  "name": "International Journal of Computer Vision via EurekAlert",
+  "url": "https://www.eurekalert.org/news-releases/1140449"
+ },
+ "more": [
+  {
+   "name": "Studie (DOI)",
+   "url": "https://doi.org/10.1007/s11263-026-02910-3"
+  }
+ ],
+ "de": {
+  "title": "KI erkennt Schmerz im Pferdegesicht auf Video und zeigt, welche Stellen sie dafür ansieht",
+  "summary": "Pferde verbergen Schmerzen oft, besonders wenn Menschen in der Nähe sind. Tierärzte achten deshalb auf feine Zeichen im Gesicht, etwa die Stellung der Ohren oder die Spannung der Wangen. Ein Team aus Israel hat ein Programm gebaut, das Schmerz auf Videos erkennt und zusätzlich zeigt, worauf es dabei achtet. Frühere Programme markierten die wichtigen Stellen auf dem flachen Bild, und diese Markierung flackerte, sobald sich das Pferd bewegte. Das neue Verfahren überträgt die Aufmerksamkeit des Programms stattdessen auf ein festes 3D-Modell eines Pferdekopfes. So bleibt die Erklärung beim Bewegen stabil. In drei getrennten Videosammlungen, mit Schmerzen nach Operationen, durch Entzündungen oder Gelenke und durch kurze mechanische Reize, deckten sich die Stellen, die das Programm nutzte, deutlich mit denen, die Tierärzte nach einer Gesichts-Schmerzskala für Pferde beachten, vor allem Ohren und Wangen.",
+  "why": "Wenn ein Programm nicht nur „Schmerz“ sagt, sondern auch zeigt, woran es das erkennt, können Tierärzte es überprüfen und ihm eher vertrauen. Für Tiere, die nicht sagen können, wo es wehtut, kann das eine Hilfe sein.",
+  "caveat": "Wie gut das Programm Schmerz erkennt, schwankte je nach Videosammlung: Ein Gütemaß, bei dem 1,0 perfekt wäre, lag zwischen 0,67 und 0,80. Verglichen wurde nur mit einer einzigen Schmerzskala. Eine Anwendung für den Stall oder die Klinik ist erst in Entwicklung."
+ },
+ "en": {
+  "title": "AI recognises pain in a horse's face on video and shows which spots it looks at",
+  "summary": "Horses often hide pain, especially when people are around. Vets therefore watch for subtle signs in the face, such as the position of the ears or the tension of the cheeks. A team from Israel built a program that detects pain in videos and also shows what it pays attention to. Earlier programs marked the important spots on the flat image, and that marking flickered whenever the horse moved. The new method instead projects the program's attention onto a fixed 3D model of a horse's head, so the explanation stays stable as the animal moves. In three separate video collections, with pain after surgery, from inflammation or joint problems, and from brief mechanical stimuli, the spots the program used clearly matched those that vets check on a facial pain scale for horses, mainly the ears and cheeks.",
+  "why": "If a program does not only say \"pain\" but also shows how it knows, vets can check it and are more likely to trust it. For animals that cannot tell us where it hurts, that can be a real help.",
+  "caveat": "How well the program detected pain varied between video collections: a score where 1.0 would be perfect ranged from 0.67 to 0.80. It was compared against only one pain scale. A tool for the stable or clinic is still in development."
+ },
+ "ru": {
+  "title": "ИИ распознаёт боль на морде лошади по видео и показывает, на какие места смотрит",
+  "summary": "Лошади часто скрывают боль, особенно когда рядом люди. Поэтому ветеринары ищут тонкие признаки на морде, например положение ушей или напряжение щёк. Команда из Израиля создала программу, которая распознаёт боль на видео и показывает, на что она обращает внимание. Прежние программы отмечали важные места на плоской картинке, и отметка мерцала, когда лошадь двигалась. Новый метод переносит внимание программы на неподвижную 3D-модель головы лошади, и объяснение остаётся стабильным при движении. На трёх отдельных наборах видео, с болью после операций, при воспалении или проблемах суставов и от коротких механических воздействий, места, которые использовала программа, заметно совпали с теми, на которые ветеринары смотрят по шкале боли на морде лошади, прежде всего уши и щёки.",
+  "why": "Если программа не просто говорит «боль», а показывает, по чему это поняла, ветеринары могут проверить её и скорее ей поверят. Для животных, которые не могут сказать, где болит, это может быть реальной помощью.",
+  "caveat": "Качество распознавания боли зависело от набора видео: оценка, где 1,0 было бы идеалом, колебалась от 0,67 до 0,80. Сравнение шло только с одной шкалой боли. Инструмент для конюшни или клиники пока разрабатывается."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs11263-026-02910-3/MediaObjects/11263_2026_2910_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, International Journal of Computer Vision",
+  "link": "https://doi.org/10.1007/s11263-026-02910-3"
+ },
+ "id": "2026-12-16-pferde-schmerz-3d-gesicht",
+ "date": "2026-12-16",
+ "category": "tiere"
+}
