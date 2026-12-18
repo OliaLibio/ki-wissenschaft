@@ -1,0 +1,46 @@
+{
+ "published": "2026-10-27",
+ "countries": [
+  "BD",
+  "AU"
+ ],
+ "institution": "Patuakhali Science and Technology University (Bangladesch), Adelaide University (Australien)",
+ "maturity": "review",
+ "source": {
+  "name": "animal (Fachzeitschrift) via PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43057179/"
+ },
+ "more": [
+  {
+   "name": "Studie (DOI)",
+   "url": "https://doi.org/10.1016/j.animal.2026.102002"
+  }
+ ],
+ "de": {
+  "title": "Kamera-KI im Rinder- und Schafstall misst vor allem Verhalten, Schmerz bleibt außen vor",
+  "summary": "Auf Bauernhöfen ist es Pflicht, das Wohlergehen der Tiere zu prüfen, aber Menschen können nicht rund um die Uhr zuschauen. Kameras mit KI-Programmen sollen helfen. Ein Forschungsteam aus Bangladesch und Australien wollte wissen, wie gut die bisherigen Studien dazu wirklich sind. Es suchte in elf Datenbanken, fand über 3.000 Treffer und behielt am Ende 28 Studien zu Rindern, Schafen und Ziegen. Das Ergebnis: Fast alle Studien, nämlich 93 Prozent, erfassten nur Verhalten, etwa Liegen oder Fressen. Keine einzige hatte Schmerz oder Gefühle der Tiere als Hauptziel, obwohl es dafür erprobte Beurteilungsverfahren gibt. Rinder machten 71 Prozent der Studien aus, Schafe und Ziegen kamen kaum vor. Nur bei etwa jeder fünften Studie wurde das Programm an Daten von einem anderen Hof geprüft. Die Forschenden folgern: Die heutigen Systeme erkennen einzelne Verhaltensweisen, beurteilen aber nicht das Wohlergehen insgesamt.",
+  "why": "Wenn Hersteller Kamerasysteme als Tierwohl-Kontrolle anpreisen, lohnt die Nachfrage, was genau gemessen wird. Ein System, das Liegezeiten zählt, weiß noch nicht, ob ein Tier Schmerzen hat.",
+  "caveat": "Der Überblick betrachtet nur Studien bis 2025 und nur Kamerasysteme bei Wiederkäuern. Dass Schmerz in diesen Studien fehlt, heißt nicht, dass es dazu mit anderen Methoden keine Forschung gibt. Wegen sehr unterschiedlicher Messwerte konnten die Studien nicht zahlenmäßig verglichen werden."
+ },
+ "en": {
+  "title": "Camera AI in cattle and sheep sheds mostly measures behaviour, while pain is left out",
+  "summary": "On farms, checking animal welfare is a duty, but people cannot watch around the clock. Cameras with AI programs are meant to help. A research team from Bangladesh and Australia wanted to know how good the studies on this really are. It searched eleven databases, found over 3,000 hits and kept 28 studies on cattle, sheep and goats. The result: almost all of them, 93 percent, only recorded behaviour, such as lying down or eating. Not a single one had pain or feelings of the animals as its main goal, even though tested assessment methods exist for this. Cattle made up 71 percent of the studies, while sheep and goats barely appeared. Only about one study in five tested its program on data from a different farm. The researchers conclude that today's systems detect single behaviours but do not judge welfare as a whole.",
+  "why": "When companies advertise camera systems as animal welfare checks, it is worth asking what exactly is measured. A system that counts lying time does not yet know whether an animal is in pain.",
+  "caveat": "The review covers only studies up to 2025 and only camera systems for ruminants such as cattle and sheep. That pain is missing in these studies does not mean no research on it exists using other methods. Because the reported measures differed so much, the studies could not be compared numerically."
+ },
+ "ru": {
+  "title": "ИИ с камерами в коровниках и овчарнях измеряет в основном поведение, а боль остаётся за кадром",
+  "summary": "На фермах проверять благополучие животных обязательно, но люди не могут наблюдать круглосуточно. Помочь должны камеры с программами ИИ. Команда из Бангладеш и Австралии захотела узнать, насколько хороши исследования на эту тему. Она просмотрела одиннадцать баз данных, нашла более 3000 работ и оставила 28 исследований о коровах, овцах и козах. Итог: почти все, 93 процента, фиксировали только поведение, например лежание или кормление. Ни одно не ставило главной целью боль или чувства животных, хотя проверенные методы оценки существуют. Коровы составили 71 процент исследований, овцы и козы почти не встречались. Лишь примерно в каждой пятой работе программу проверяли на данных с другой фермы. Авторы заключают: нынешние системы распознают отдельные формы поведения, но не оценивают благополучие в целом.",
+  "why": "Когда производители рекламируют камеры как контроль благополучия животных, стоит спросить, что именно измеряется. Система, считающая время лежания, ещё не знает, больно ли животному.",
+  "caveat": "Обзор охватывает только работы до 2025 года и только камеры для жвачных, таких как коровы и овцы. Отсутствие боли в этих работах не значит, что другими методами её не изучают. Из-за сильно различающихся показателей работы нельзя было сравнить числами."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/A_dairy_cow_in_Bemmel.jpg/960px-A_dairy_cow_in_Bemmel.jpg",
+  "kind": "photo",
+  "credit": "Foto: Cultureel Gelderland, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:A_dairy_cow_in_Bemmel.jpg"
+ },
+ "id": "2026-12-18-rinder-schafe-kamera-tierwohl-uebersicht",
+ "date": "2026-12-18",
+ "category": "tiere"
+}

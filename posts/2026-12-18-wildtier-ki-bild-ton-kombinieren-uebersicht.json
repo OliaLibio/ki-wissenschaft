@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-17",
+ "countries": [
+  "MY"
+ ],
+ "institution": "Multimedia University, Melaka und Cyberjaya (Malaysia), Universiti Malaya",
+ "maturity": "review",
+ "source": {
+  "name": "Frontiers in Ecology and Evolution",
+  "url": "https://doi.org/10.3389/fevo.2026.1986373"
+ },
+ "more": [
+  {
+   "name": "Bericht bei Scienmag",
+   "url": "https://scienmag.com/wildlife-ai-review-finds-multimodal-tools-help-when-sensors-complement/"
+  }
+ ],
+ "de": {
+  "title": "Kamera plus Mikrofon: Wann es der Tierbeobachtung per KI wirklich hilft, Bild und Ton zu kombinieren",
+  "summary": "Um Tiere in der Wildnis zu zählen und zu erkennen, setzen Forschende Kameras und Mikrofone ein, und KI-Programme werten die Aufnahmen aus. Naheliegend scheint, beides zu verbinden: Verdeckt ein Busch das Tier, hört man es vielleicht noch, und bei Lärm hilft das Bild. Ein Team aus Malaysia hat dazu die Fachliteratur von 2002 bis 2026 ausgewertet. Von 226 gefundenen Veröffentlichungen blieben 136 übrig, und als Kern prüften sie 58 Studien zu Bild, Ton und deren Kombination. Ihr Fazit: Die Kombination lohnt sich vor allem dann, wenn die zweite Quelle wirklich etwas Neues liefert, wenn beide Aufnahmen zeitlich sauber zusammenpassen und wenn das System auch dann arbeitet, wenn eine Quelle ausfällt. Bei den Zahlen aus den Studien lag die Kombination meist vorn, zum Beispiel 88 gegenüber 81 Prozent bei einer Videoaufgabe. Die Autoren betonen aber, dass diese Werte aus verschiedenen Aufgaben stammen und sich nicht direkt vergleichen lassen.",
+  "why": "Wer sich fragt, ob mehr Sensoren automatisch bessere Naturschutzdaten bedeuten, bekommt hier eine nüchterne Antwort: nicht automatisch. Wichtig ist, was jede Quelle zusätzlich beiträgt.",
+  "caveat": "Die meisten Belege für den Nutzen der Kombination stammen nicht aus Wildtierstudien, sondern aus allgemeinen Bild-und-Ton-Aufgaben wie dem Erkennen menschlicher Handlungen. Die Studien nutzen unterschiedliche Daten und Messverfahren. Ein besserer Erkennungswert beweist außerdem noch keinen Nutzen für den Artenschutz, und zusätzliche Geräte brauchen mehr Strom, Speicher und Wartung."
+ },
+ "en": {
+  "title": "Camera plus microphone: when combining pictures and sound really helps AI wildlife monitoring",
+  "summary": "To count and identify animals in the wild, researchers use cameras and microphones, and AI programs analyse the recordings. Combining both seems obvious: if a bush hides an animal you may still hear it, and in noisy places the picture helps. A team from Malaysia reviewed the research literature from 2002 to 2026. Of 226 publications found, 136 remained, and at the core they examined 58 studies on images, sound and their combination. Their conclusion: combining pays off mainly when the second source really adds something new, when both recordings line up well in time, and when the system keeps working if one source fails. In the studies' numbers, the combination was usually ahead, for example 88 versus 81 percent in one video task. The authors stress, however, that these values come from different tasks and cannot be compared directly.",
+  "why": "If you wonder whether more sensors automatically mean better conservation data, this review gives a sober answer: not automatically. What matters is what each source adds.",
+  "caveat": "Most of the evidence for the benefit of combining comes not from wildlife studies but from general picture-and-sound tasks such as recognising human actions. The studies use different data and ways of measuring. Better recognition scores also do not by themselves prove a benefit for conservation, and extra devices need more power, storage and maintenance."
+ },
+ "ru": {
+  "title": "Камера плюс микрофон: когда сочетание изображения и звука действительно помогает ИИ наблюдать за дикой природой",
+  "summary": "Чтобы считать и распознавать животных в дикой природе, исследователи используют камеры и микрофоны, а программы ИИ анализируют записи. Соединить оба источника кажется очевидным: если куст закрывает зверя, его ещё можно услышать, а при шуме помогает картинка. Команда из Малайзии изучила научную литературу с 2002 по 2026 год. Из 226 найденных публикаций осталось 136, а в основе анализа лежали 58 работ об изображении, звуке и их сочетании. Вывод: сочетание окупается прежде всего тогда, когда второй источник даёт что-то новое, когда обе записи точно совпадают по времени и когда система работает, даже если один источник отказал. По цифрам из работ сочетание чаще было впереди, например 88 против 81 процента в одной задаче с видео. Авторы подчёркивают, что эти значения получены в разных задачах и напрямую несравнимы.",
+  "why": "Если вы думаете, что больше датчиков автоматически означает лучшие данные для охраны природы, обзор отвечает трезво: не автоматически. Важно, что добавляет каждый источник.",
+  "caveat": "Большая часть доказательств пользы сочетания взята не из исследований дикой природы, а из общих задач с изображением и звуком, например распознавания действий человека. Работы используют разные данные и способы измерения. Лучший результат распознавания сам по себе не доказывает пользы для охраны природы, а дополнительные устройства требуют больше энергии, памяти и обслуживания."
+ },
+ "image": {
+  "src": "https://www.frontiersin.org/files/Articles/1986373/xml-images/fevo-14-1986373-g001.webp",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Frontiers in Ecology and Evolution",
+  "link": "https://doi.org/10.3389/fevo.2026.1986373"
+ },
+ "id": "2026-12-18-wildtier-ki-bild-ton-kombinieren-uebersicht",
+ "date": "2026-12-18",
+ "category": "tiere"
+}

@@ -1,7 +1,746 @@
 {
- "generated": "2026-12-16T05:13:59Z",
- "count": 256,
+ "generated": "2026-12-18T05:16:36Z",
+ "count": 272,
  "posts": [
+  {
+   "published": "2026-12-17",
+   "countries": [
+    "MY"
+   ],
+   "institution": "Multimedia University, Melaka und Cyberjaya (Malaysia), Universiti Malaya",
+   "maturity": "review",
+   "source": {
+    "name": "Frontiers in Ecology and Evolution",
+    "url": "https://doi.org/10.3389/fevo.2026.1986373"
+   },
+   "more": [
+    {
+     "name": "Bericht bei Scienmag",
+     "url": "https://scienmag.com/wildlife-ai-review-finds-multimodal-tools-help-when-sensors-complement/"
+    }
+   ],
+   "de": {
+    "title": "Kamera plus Mikrofon: Wann es der Tierbeobachtung per KI wirklich hilft, Bild und Ton zu kombinieren",
+    "summary": "Um Tiere in der Wildnis zu zählen und zu erkennen, setzen Forschende Kameras und Mikrofone ein, und KI-Programme werten die Aufnahmen aus. Naheliegend scheint, beides zu verbinden: Verdeckt ein Busch das Tier, hört man es vielleicht noch, und bei Lärm hilft das Bild. Ein Team aus Malaysia hat dazu die Fachliteratur von 2002 bis 2026 ausgewertet. Von 226 gefundenen Veröffentlichungen blieben 136 übrig, und als Kern prüften sie 58 Studien zu Bild, Ton und deren Kombination. Ihr Fazit: Die Kombination lohnt sich vor allem dann, wenn die zweite Quelle wirklich etwas Neues liefert, wenn beide Aufnahmen zeitlich sauber zusammenpassen und wenn das System auch dann arbeitet, wenn eine Quelle ausfällt. Bei den Zahlen aus den Studien lag die Kombination meist vorn, zum Beispiel 88 gegenüber 81 Prozent bei einer Videoaufgabe. Die Autoren betonen aber, dass diese Werte aus verschiedenen Aufgaben stammen und sich nicht direkt vergleichen lassen.",
+    "why": "Wer sich fragt, ob mehr Sensoren automatisch bessere Naturschutzdaten bedeuten, bekommt hier eine nüchterne Antwort: nicht automatisch. Wichtig ist, was jede Quelle zusätzlich beiträgt.",
+    "caveat": "Die meisten Belege für den Nutzen der Kombination stammen nicht aus Wildtierstudien, sondern aus allgemeinen Bild-und-Ton-Aufgaben wie dem Erkennen menschlicher Handlungen. Die Studien nutzen unterschiedliche Daten und Messverfahren. Ein besserer Erkennungswert beweist außerdem noch keinen Nutzen für den Artenschutz, und zusätzliche Geräte brauchen mehr Strom, Speicher und Wartung."
+   },
+   "en": {
+    "title": "Camera plus microphone: when combining pictures and sound really helps AI wildlife monitoring",
+    "summary": "To count and identify animals in the wild, researchers use cameras and microphones, and AI programs analyse the recordings. Combining both seems obvious: if a bush hides an animal you may still hear it, and in noisy places the picture helps. A team from Malaysia reviewed the research literature from 2002 to 2026. Of 226 publications found, 136 remained, and at the core they examined 58 studies on images, sound and their combination. Their conclusion: combining pays off mainly when the second source really adds something new, when both recordings line up well in time, and when the system keeps working if one source fails. In the studies' numbers, the combination was usually ahead, for example 88 versus 81 percent in one video task. The authors stress, however, that these values come from different tasks and cannot be compared directly.",
+    "why": "If you wonder whether more sensors automatically mean better conservation data, this review gives a sober answer: not automatically. What matters is what each source adds.",
+    "caveat": "Most of the evidence for the benefit of combining comes not from wildlife studies but from general picture-and-sound tasks such as recognising human actions. The studies use different data and ways of measuring. Better recognition scores also do not by themselves prove a benefit for conservation, and extra devices need more power, storage and maintenance."
+   },
+   "ru": {
+    "title": "Камера плюс микрофон: когда сочетание изображения и звука действительно помогает ИИ наблюдать за дикой природой",
+    "summary": "Чтобы считать и распознавать животных в дикой природе, исследователи используют камеры и микрофоны, а программы ИИ анализируют записи. Соединить оба источника кажется очевидным: если куст закрывает зверя, его ещё можно услышать, а при шуме помогает картинка. Команда из Малайзии изучила научную литературу с 2002 по 2026 год. Из 226 найденных публикаций осталось 136, а в основе анализа лежали 58 работ об изображении, звуке и их сочетании. Вывод: сочетание окупается прежде всего тогда, когда второй источник даёт что-то новое, когда обе записи точно совпадают по времени и когда система работает, даже если один источник отказал. По цифрам из работ сочетание чаще было впереди, например 88 против 81 процента в одной задаче с видео. Авторы подчёркивают, что эти значения получены в разных задачах и напрямую несравнимы.",
+    "why": "Если вы думаете, что больше датчиков автоматически означает лучшие данные для охраны природы, обзор отвечает трезво: не автоматически. Важно, что добавляет каждый источник.",
+    "caveat": "Большая часть доказательств пользы сочетания взята не из исследований дикой природы, а из общих задач с изображением и звуком, например распознавания действий человека. Работы используют разные данные и способы измерения. Лучший результат распознавания сам по себе не доказывает пользы для охраны природы, а дополнительные устройства требуют больше энергии, памяти и обслуживания."
+   },
+   "image": {
+    "src": "https://www.frontiersin.org/files/Articles/1986373/xml-images/fevo-14-1986373-g001.webp",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Frontiers in Ecology and Evolution",
+    "link": "https://doi.org/10.3389/fevo.2026.1986373"
+   },
+   "id": "2026-12-18-wildtier-ki-bild-ton-kombinieren-uebersicht",
+   "date": "2026-12-18",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-06-17",
+   "countries": [
+    "US"
+   ],
+   "institution": "Forschende aus den USA (The Cryosphere)",
+   "maturity": "study",
+   "source": {
+    "name": "The Cryosphere",
+    "url": "https://tc.copernicus.org/articles/20/3467/2026/"
+   },
+   "more": [
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.5194/tc-20-3467-2026"
+    }
+   ],
+   "de": {
+    "title": "Nach Waldbränden liegt im Frühjahr weniger Schnee: KI-Auswertung von Flugzeug-Laserdaten aus Kalifornien",
+    "summary": "Schnee in den Bergen ist ein riesiger Wasserspeicher: Er schmilzt im Frühjahr und füllt Flüsse und Stauseen. Aber was passiert mit diesem Speicher, wenn der Wald darüber abgebrannt ist? Forschende aus den USA haben dafür Messungen aus Flugzeugen ausgewertet, die mit Laserstrahlen die Schneehöhe in der Sierra Nevada in Kalifornien erfasst hatten. Insgesamt flossen 114 solcher Messflüge in neun Einzugsgebieten ein. Ein Lernverfahren (ein Computerprogramm, das Muster in Daten findet) sollte für jeden Flug berechnen, wie viel Schnee an einer Stelle läge, wenn der Wald verbrannt wäre, und wie viel, wenn er unversehrt wäre. In der Schmelzzeit lag in verbrannten Wäldern bei 83 Prozent der Messflüge weniger Schnee als im Vergleichsfall. Besonders groß waren die Unterschiede oberhalb von etwa 2000 Metern und an Südhängen. In der Aufbauphase des Winters war der Schnee in verbrannten Wäldern dagegen bei gut der Hälfte der Flüge sogar etwas tiefer.",
+    "why": "Wer in trockenen Regionen Wasser aus Schneeschmelze bezieht, kann daraus lernen: Waldbrände verändern nicht nur die Landschaft, sondern auch, wie schnell und wie viel Wasser im Frühjahr talwärts kommt.",
+    "caveat": "Das Verfahren rechnet mit Vergleichsfällen, die das Programm selbst schätzt; echte Zwillingsflächen gibt es nicht. Die Studie gilt für die Sierra Nevada und sagt nichts darüber, wie viel Wasser am Ende tatsächlich in Flüssen ankommt."
+   },
+   "en": {
+    "title": "After wildfires, less snow remains in spring: AI analysis of airborne laser data from California",
+    "summary": "Mountain snow is a huge water store: it melts in spring and feeds rivers and reservoirs. But what happens to that store when the forest above it has burned? Researchers in the USA analysed measurements from aircraft that used laser beams to record snow depth in California's Sierra Nevada. In total, 114 survey flights over nine river basins went into the study. A learning method (a computer program that finds patterns in data) was set to calculate, for each flight, how much snow there would be at a spot if the forest had burned and how much if it were intact. During the melt season, burned forests held less snow than the comparison case in 83 percent of flights. The differences were largest above roughly 2,000 metres and on south-facing slopes. In the build-up phase of winter, snow in burned forests was actually slightly deeper in a bit more than half of the flights.",
+    "why": "Anyone who depends on snowmelt in dry regions can take away that wildfires change more than the landscape: they also change how fast and how much water comes downhill in spring.",
+    "caveat": "The method relies on comparison cases that the program estimates itself; there are no true twin plots. The study covers the Sierra Nevada and does not say how much water finally reaches rivers."
+   },
+   "ru": {
+    "title": "После лесных пожаров весной остаётся меньше снега: ИИ-анализ лазерных данных с самолётов в Калифорнии",
+    "summary": "Горный снег — огромный запас воды: весной он тает и наполняет реки и водохранилища. Но что с этим запасом, если лес над ним сгорел? Исследователи из США проанализировали измерения с самолётов, которые лазером определяли толщину снега в Сьерра-Неваде в Калифорнии. Всего использовали 114 полётов над девятью речными бассейнами. Обучаемая программа (она находит закономерности в данных) для каждого полёта рассчитывала, сколько снега было бы в точке, если бы лес сгорел, и сколько, если бы остался целым. В период таяния в сгоревших лесах снега было меньше, чем в сравнительном случае, в 83 процентах полётов. Различия были самыми большими выше примерно 2000 метров и на южных склонах. В период накопления зимой снег в сгоревших лесах, наоборот, был чуть глубже чуть более чем в половине полётов.",
+    "why": "Тем, кто зависит от талой воды в засушливых регионах, полезно знать: пожары меняют не только пейзаж, но и то, как быстро и сколько воды спускается с гор весной.",
+    "caveat": "Метод опирается на сравнительные случаи, которые программа оценивает сама; настоящих «двойников» участков нет. Исследование относится к Сьерра-Неваде и не говорит, сколько воды в итоге доходит до рек."
+   },
+   "image": {
+    "src": "https://tc.copernicus.org/articles/20/3467/2026/tc-20-3467-2026-f01-web.jpg",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, The Cryosphere",
+    "link": "https://tc.copernicus.org/articles/20/3467/2026/"
+   },
+   "id": "2026-12-18-schnee-verbrannte-waelder-lidar",
+   "date": "2026-12-18",
+   "category": "klima"
+  },
+  {
+   "published": "2026-07-22",
+   "countries": [
+    "KR"
+   ],
+   "institution": "Chungnam National University",
+   "maturity": "study",
+   "source": {
+    "name": "Journal of Zoological Systematics and Evolutionary Research",
+    "url": "https://doi.org/10.48130/jzser-0026-0003"
+   },
+   "more": [
+    {
+     "name": "EurekAlert!",
+     "url": "https://www.eurekalert.org/news-releases/1152490"
+    }
+   ],
+   "de": {
+    "title": "Maschinelles Lernen: Für einen Pflanzenschädling könnte sich das geeignete Klima bis 2100 mehr als verdoppeln",
+    "summary": "Die Schwarze Zikade ist ein Insekt aus Asien, das an mehr als 60 Pflanzenarten saugt, darunter Zitrusfrüchte, Tee und Kaffee. Forschende aus Südkorea wollten wissen, wo auf der Welt es ihr in Zukunft warm und feucht genug werden könnte. Dafür fütterten sie drei Lernprogramme mit 437 weltweiten Fundorten der Art und mit Klimadaten und ließen sie berechnen, wo die Lebensbedingungen passen. Die drei Ergebnisse wurden zu einem gemeinsamen Bild verrechnet. Heute passt das Klima für die Art auf etwa 7,6 Prozent der betrachteten Landfläche. Bis zum Ende des Jahrhunderts könnten es bei mittleren Emissionen 12,3 und bei hohen Emissionen 18 Prozent sein.",
+    "why": "Solche Karten helfen Behörden, früh zu entscheiden, wo sie Einfuhren kontrollieren und Felder beobachten sollten, bevor sich ein Schädling festsetzt.",
+    "caveat": "Dass das Klima passt, heißt nicht, dass die Art dort ankommt und überlebt. Die Modelle kennen weder Handelswege noch Wirtspflanzen. Mit 437 Fundorten ist die Datenbasis eher klein, und die drei Programme weichen deutlich voneinander ab."
+   },
+   "en": {
+    "title": "Machine learning: the climate suitable for one crop pest could more than double by 2100",
+    "summary": "The black planthopper is an insect from Asia that sucks on more than 60 plant species, including citrus, tea and coffee. Researchers from South Korea wanted to know where in the world it might become warm and humid enough for it in the future. They fed three machine-learning programs 437 worldwide sightings of the species along with climate data and had them calculate where living conditions fit. The three results were combined into one picture. Today the climate suits the species on about 7.6 percent of the land analysed. By the end of the century it could be 12.3 percent under medium emissions and 18 percent under high emissions.",
+    "why": "Maps like this help authorities decide early where to check imports and watch fields before a pest settles in.",
+    "caveat": "A suitable climate does not mean the species will get there and survive. The models know neither trade routes nor host plants. With 437 sightings the data base is rather small, and the three programs differ clearly from each other."
+   },
+   "ru": {
+    "title": "Машинное обучение: климат, подходящий для одного вредителя растений, к 2100 году может расшириться более чем вдвое",
+    "summary": "Чёрная цикадка — насекомое из Азии, которое сосёт соки более чем из 60 видов растений, включая цитрусовые, чай и кофе. Исследователи из Южной Кореи хотели узнать, где в мире в будущем может стать достаточно тепло и влажно для неё. Они дали трём программам машинного обучения 437 мировых находок вида и климатические данные и поручили рассчитать, где подходят условия жизни. Три результата объединили в одну картину. Сегодня климат подходит этому виду примерно на 7,6 процента изученной суши. К концу века это может быть 12,3 процента при средних выбросах и 18 процентов при высоких.",
+    "why": "Такие карты помогают властям заранее решать, где проверять ввоз и наблюдать за полями, пока вредитель не закрепился.",
+    "caveat": "Подходящий климат не означает, что вид туда доберётся и выживет. Модели не знают ни торговых путей, ни растений-хозяев. 437 находок — довольно малая база, а три программы заметно расходятся между собой."
+   },
+   "image": {
+    "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/0f023d38-02f6-445a-be8b-ee25f069443d/Rendition/low-res/Content/Public",
+    "kind": "press",
+    "credit": "Bild: Journal of Zoological Systematics and Evolutionary Research, über EurekAlert!",
+    "link": "https://www.eurekalert.org/news-releases/1152490"
+   },
+   "id": "2026-12-18-schaedling-zikade-klimawandel-lebensraum",
+   "date": "2026-12-18",
+   "category": "klima"
+  },
+  {
+   "published": "2026-10-27",
+   "countries": [
+    "BD",
+    "AU"
+   ],
+   "institution": "Patuakhali Science and Technology University (Bangladesch), Adelaide University (Australien)",
+   "maturity": "review",
+   "source": {
+    "name": "animal (Fachzeitschrift) via PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057179/"
+   },
+   "more": [
+    {
+     "name": "Studie (DOI)",
+     "url": "https://doi.org/10.1016/j.animal.2026.102002"
+    }
+   ],
+   "de": {
+    "title": "Kamera-KI im Rinder- und Schafstall misst vor allem Verhalten, Schmerz bleibt außen vor",
+    "summary": "Auf Bauernhöfen ist es Pflicht, das Wohlergehen der Tiere zu prüfen, aber Menschen können nicht rund um die Uhr zuschauen. Kameras mit KI-Programmen sollen helfen. Ein Forschungsteam aus Bangladesch und Australien wollte wissen, wie gut die bisherigen Studien dazu wirklich sind. Es suchte in elf Datenbanken, fand über 3.000 Treffer und behielt am Ende 28 Studien zu Rindern, Schafen und Ziegen. Das Ergebnis: Fast alle Studien, nämlich 93 Prozent, erfassten nur Verhalten, etwa Liegen oder Fressen. Keine einzige hatte Schmerz oder Gefühle der Tiere als Hauptziel, obwohl es dafür erprobte Beurteilungsverfahren gibt. Rinder machten 71 Prozent der Studien aus, Schafe und Ziegen kamen kaum vor. Nur bei etwa jeder fünften Studie wurde das Programm an Daten von einem anderen Hof geprüft. Die Forschenden folgern: Die heutigen Systeme erkennen einzelne Verhaltensweisen, beurteilen aber nicht das Wohlergehen insgesamt.",
+    "why": "Wenn Hersteller Kamerasysteme als Tierwohl-Kontrolle anpreisen, lohnt die Nachfrage, was genau gemessen wird. Ein System, das Liegezeiten zählt, weiß noch nicht, ob ein Tier Schmerzen hat.",
+    "caveat": "Der Überblick betrachtet nur Studien bis 2025 und nur Kamerasysteme bei Wiederkäuern. Dass Schmerz in diesen Studien fehlt, heißt nicht, dass es dazu mit anderen Methoden keine Forschung gibt. Wegen sehr unterschiedlicher Messwerte konnten die Studien nicht zahlenmäßig verglichen werden."
+   },
+   "en": {
+    "title": "Camera AI in cattle and sheep sheds mostly measures behaviour, while pain is left out",
+    "summary": "On farms, checking animal welfare is a duty, but people cannot watch around the clock. Cameras with AI programs are meant to help. A research team from Bangladesh and Australia wanted to know how good the studies on this really are. It searched eleven databases, found over 3,000 hits and kept 28 studies on cattle, sheep and goats. The result: almost all of them, 93 percent, only recorded behaviour, such as lying down or eating. Not a single one had pain or feelings of the animals as its main goal, even though tested assessment methods exist for this. Cattle made up 71 percent of the studies, while sheep and goats barely appeared. Only about one study in five tested its program on data from a different farm. The researchers conclude that today's systems detect single behaviours but do not judge welfare as a whole.",
+    "why": "When companies advertise camera systems as animal welfare checks, it is worth asking what exactly is measured. A system that counts lying time does not yet know whether an animal is in pain.",
+    "caveat": "The review covers only studies up to 2025 and only camera systems for ruminants such as cattle and sheep. That pain is missing in these studies does not mean no research on it exists using other methods. Because the reported measures differed so much, the studies could not be compared numerically."
+   },
+   "ru": {
+    "title": "ИИ с камерами в коровниках и овчарнях измеряет в основном поведение, а боль остаётся за кадром",
+    "summary": "На фермах проверять благополучие животных обязательно, но люди не могут наблюдать круглосуточно. Помочь должны камеры с программами ИИ. Команда из Бангладеш и Австралии захотела узнать, насколько хороши исследования на эту тему. Она просмотрела одиннадцать баз данных, нашла более 3000 работ и оставила 28 исследований о коровах, овцах и козах. Итог: почти все, 93 процента, фиксировали только поведение, например лежание или кормление. Ни одно не ставило главной целью боль или чувства животных, хотя проверенные методы оценки существуют. Коровы составили 71 процент исследований, овцы и козы почти не встречались. Лишь примерно в каждой пятой работе программу проверяли на данных с другой фермы. Авторы заключают: нынешние системы распознают отдельные формы поведения, но не оценивают благополучие в целом.",
+    "why": "Когда производители рекламируют камеры как контроль благополучия животных, стоит спросить, что именно измеряется. Система, считающая время лежания, ещё не знает, больно ли животному.",
+    "caveat": "Обзор охватывает только работы до 2025 года и только камеры для жвачных, таких как коровы и овцы. Отсутствие боли в этих работах не значит, что другими методами её не изучают. Из-за сильно различающихся показателей работы нельзя было сравнить числами."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/A_dairy_cow_in_Bemmel.jpg/960px-A_dairy_cow_in_Bemmel.jpg",
+    "kind": "photo",
+    "credit": "Foto: Cultureel Gelderland, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:A_dairy_cow_in_Bemmel.jpg"
+   },
+   "id": "2026-12-18-rinder-schafe-kamera-tierwohl-uebersicht",
+   "date": "2026-12-18",
+   "category": "tiere"
+  },
+  {
+   "id": "2026-12-18-pflanzenreste-getreide-ki-gegen-fachleute",
+   "date": "2026-12-18",
+   "published": "2026-06-10",
+   "category": "archaeologie",
+   "countries": [
+    "CA",
+    "GB",
+    "ES",
+    "US"
+   ],
+   "institution": "University of Toronto Mississauga und Partner",
+   "maturity": "study",
+   "source": {
+    "name": "Journal of Archaeological Science: Reports",
+    "url": "https://doi.org/10.1016/j.jasrep.2026.105873"
+   },
+   "more": [
+    {
+     "name": "Volltext (Repositorium)",
+     "url": "https://eprints.bournemouth.ac.uk/42116/"
+    }
+   ],
+   "de": {
+    "title": "KI erkennt Getreidesorten an winzigen Kieselresten von Pflanzen besser als Fachleute, aber der Test war klein",
+    "summary": "Pflanzen lagern in ihren Zellen winzige Kieselsteinchen ein, die nach dem Verrotten im Boden bleiben. Aus ihrer Form können Fachleute ablesen, ob an einem Ort vor Jahrtausenden Weizen, Gerste oder Hafer verarbeitet wurde. Das ist sehr mühsam und verlangt viel Erfahrung. Ein Team aus Kanada und Europa hat ein Bilderkennungsprogramm gegen Fachleute antreten lassen. In einer Online-Umfrage sollten zwölf Fachleute 18 Mikroskopbilder von Getreideresten einer der drei Sorten zuordnen. Das Programm lag bei allen 18 Bildern richtig, die Fachleute im Schnitt nur bei 44 von 100. Am schwersten fiel ihnen Hafer, bei dem sie nur etwa jedes vierte Mal richtig lagen. Jüngere Fachleute schnitten mit 72 Prozent am besten ab.",
+    "why": "Wenn ein Programm solche Reste zuverlässig bestimmt, könnten Grabungsteams viel mehr Proben auswerten und so besser verstehen, was Menschen früher angebaut und gegessen haben. Die Autorinnen und Autoren empfehlen, es zunächst als Ergänzung zur Handarbeit einzusetzen.",
+    "caveat": "Es waren nur zwölf Befragte und nur 18 Bilder, und die Bilder wurden teils danach ausgesucht, wie gut das Programm sie erkannte. Ein Vergleich in einer Umfrage ersetzt keine Arbeit am echten Mikroskop. Die 100 Prozent dürfen deshalb nicht als Erfolgsquote im Alltag gelesen werden."
+   },
+   "en": {
+    "title": "AI identifies grain types from tiny silica remains better than experts, but the test was small",
+    "summary": "Plants store tiny pieces of silica in their cells, which stay in the soil after the plant has rotted. From their shape, specialists can tell whether wheat, barley or oats were processed at a place thousands of years ago. This is very laborious and takes a lot of experience. A team from Canada and Europe pitted an image-recognition program against experts. In an online survey, twelve specialists were asked to assign 18 microscope images of grain remains to one of the three types. The program got all 18 right, while the experts averaged only 44 out of 100. Oats were hardest for them, with only about one in four answers right. Younger experts did best at 72 percent.",
+    "why": "If a program identifies such remains reliably, excavation teams could examine many more samples and better understand what people grew and ate in the past. The authors recommend using it at first as a supplement to manual work.",
+    "caveat": "There were only twelve respondents and 18 images, and the images were partly chosen by how well the program recognised them. A comparison in a survey is no replacement for work at a real microscope. The 100 percent must therefore not be read as an everyday success rate."
+   },
+   "ru": {
+    "title": "ИИ определяет зерновые по крошечным остаткам кремнезёма лучше специалистов, но тест был небольшим",
+    "summary": "Растения откладывают в клетках крошечные частицы кремнезёма, которые остаются в земле после гниения растения. По их форме специалисты могут понять, обрабатывали ли на этом месте тысячи лет назад пшеницу, ячмень или овёс. Это очень трудоёмко и требует большого опыта. Команда из Канады и Европы устроила состязание между программой распознавания изображений и экспертами. В онлайн-опросе двенадцати специалистам нужно было отнести 18 снимков из микроскопа с остатками зерновых к одному из трёх видов. Программа угадала все 18, а эксперты в среднем лишь 44 из 100. Тяжелее всего им дался овёс: верно они отвечали лишь примерно в каждом четвёртом случае. Лучше всех справились молодые специалисты, 72 процента.",
+    "why": "Если программа надёжно определяет такие остатки, команды на раскопках смогут изучать гораздо больше проб и лучше понимать, что люди выращивали и ели в прошлом. Авторы советуют сначала применять её как дополнение к ручной работе.",
+    "caveat": "Опрошено было всего двенадцать человек и показано 18 снимков, причём снимки отчасти подбирали по тому, насколько хорошо их узнаёт программа. Сравнение в опросе не заменяет работу за настоящим микроскопом. Поэтому 100 процентов нельзя читать как показатель успеха в повседневной работе."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Phytolithes_observ%C3%A9s_au_Microscope_Electronique_%C3%A0_Balayage_02.jpg/960px-Phytolithes_observ%C3%A9s_au_Microscope_Electronique_%C3%A0_Balayage_02.jpg",
+    "kind": "photo",
+    "credit": "Foto: Benjamin Gadet, CC BY-SA 3.0, Wikimedia Commons (Pflanzenkiesel unter dem Elektronenmikroskop, Symbolbild)",
+    "link": "https://commons.wikimedia.org/wiki/File:Phytolithes_observ%C3%A9s_au_Microscope_Electronique_%C3%A0_Balayage_02.jpg"
+   }
+  },
+  {
+   "published": "2026-09-03",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Autorenteam aus China, u. a. Shenzhen Institutes of Advanced Technology (Chinesische Akademie der Wissenschaften)",
+   "maturity": "review",
+   "source": {
+    "name": "The Innovation Reviews via EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1150145"
+   },
+   "more": [
+    {
+     "name": "Studie (DOI)",
+     "url": "https://doi.org/10.59717/j.tirv.2026.100012"
+    }
+   ],
+   "de": {
+    "title": "KI soll Tierverhalten genauer messen als klassische Labortests, doch die Daten verschiedener Labore passen bisher nicht zusammen",
+    "summary": "In vielen Laboren wird Tierverhalten immer noch mit einfachen Tests untersucht: Eine Maus läuft durch ein Labyrinth, und gemessen wird zum Beispiel, wo sie sich aufhält und wie schnell sie ist. Dabei geht viel verloren. Erstarrt ein Tier vor Angst oder ruht es sich nur aus? Beides sieht in solchen Messwerten ähnlich aus. Ein Forschungsteam aus China hat in einem Überblicksartikel zusammengetragen, wie KI das ändern soll. Es beschreibt eine Kette aus fünf Schritten: Das Tier wird gefilmt, ein Programm findet die Körperhaltung, dann erkennt es einzelne Handlungen wie Putzen oder Schnüffeln, danach deutet es, was das Verhalten bedeutet, und zuletzt wird es mit Messungen aus dem Gehirn oder dem Körper verknüpft. Als größte Hindernisse nennen die Forschenden, dass es keine einheitlichen Definitionen für Verhaltensweisen gibt, dass die Daten verschiedener Labore nicht zueinander passen und dass Gruppen von Tieren schwer zu verfolgen sind. Vorgeschlagen werden unter anderem einheitliche Körpermodelle für jede Tierart und simulierte Tiere, mit denen Programme trainiert werden können.",
+    "why": "Wer verstehen will, wie sich Tiere in Not, Stress oder Krankheit verhalten, braucht Messungen, die mehr erfassen als Ort und Tempo. Der Artikel zeigt, wo die Technik heute steht und woran es noch hakt, bevor Ergebnisse aus verschiedenen Laboren vergleichbar werden.",
+    "caveat": "Das ist ein Überblicksartikel ohne eigene neue Versuche. Zwei der Hauptideen, die die Forschenden vorstellen, sind bislang nur Vorschläge und nicht getestet. Zwei Autoren arbeiten bei einer Firma, die Patente auf eine verwandte Technik hält."
+   },
+   "en": {
+    "title": "AI is meant to measure animal behaviour more precisely than classic lab tests, but data from different labs still do not fit together",
+    "summary": "In many labs, animal behaviour is still studied with simple tests: a mouse runs through a maze, and researchers measure, for example, where it stays and how fast it moves. A lot gets lost that way. Is an animal frozen with fear or just resting? Both look similar in such numbers. A research team from China has gathered in a review article how AI is supposed to change this. It describes a chain of five steps: the animal is filmed, a program finds its body posture, then it recognises single actions such as grooming or sniffing, then it interprets what the behaviour means, and finally it is linked to measurements from the brain or body. The biggest obstacles, the researchers say, are that there are no shared definitions of behaviours, that data from different labs do not match, and that groups of animals are hard to track. They suggest, among other things, standard body models for each species and simulated animals that programs can be trained on.",
+    "why": "Anyone who wants to understand how animals behave in distress, stress or illness needs measurements that capture more than place and speed. The article shows where the technology stands and what still holds it back before results from different labs become comparable.",
+    "caveat": "This is a review article with no new experiments of its own. Two of the main ideas the authors present are so far only proposals and have not been tested. Two authors work for a company that holds patents on a related technology."
+   },
+   "ru": {
+    "title": "ИИ должен измерять поведение животных точнее классических лабораторных тестов, но данные разных лабораторий пока не сходятся",
+    "summary": "Во многих лабораториях поведение животных до сих пор изучают простыми тестами: мышь бежит по лабиринту, а измеряют, например, где она находится и как быстро движется. При этом многое теряется. Замерло ли животное от страха или просто отдыхает? В таких цифрах это выглядит похоже. Исследователи из Китая собрали в обзорной статье, как ИИ должен это изменить. Они описывают цепочку из пяти шагов: животное снимают на видео, программа находит позу тела, затем распознаёт отдельные действия, например умывание или обнюхивание, потом толкует, что означает поведение, и наконец связывает его с измерениями мозга или тела. Главные препятствия, по словам авторов: нет единых определений поведения, данные разных лабораторий не совпадают, а группы животных трудно отслеживать. Они предлагают, среди прочего, единые модели тела для каждого вида и симулированных животных, на которых можно обучать программы.",
+    "why": "Чтобы понять, как ведут себя животные при страданиях, стрессе или болезни, нужны измерения, которые охватывают больше, чем место и скорость. Статья показывает, где сейчас стоит технология и что мешает сравнивать результаты разных лабораторий.",
+    "caveat": "Это обзорная статья без собственных новых экспериментов. Две из главных идей авторов пока лишь предложения и не проверены. Двое авторов работают в компании, которой принадлежат патенты на родственную технологию."
+   },
+   "image": {
+    "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/3d82d8fd-9adf-4c56-b170-4abcf216aabf/Rendition/low-res/Content/Public",
+    "kind": "press",
+    "credit": "Bild: Innovation Press via EurekAlert",
+    "link": "https://www.eurekalert.org/news-releases/1150145"
+   },
+   "id": "2026-12-18-neuroethologie-ki-verhalten-ueberblick",
+   "date": "2026-12-18",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-07-10",
+   "countries": [
+    "GB"
+   ],
+   "institution": "University of Manchester (Großbritannien)",
+   "maturity": "study",
+   "source": {
+    "name": "University of Manchester (Pressemitteilung)",
+    "url": "https://www.manchester.ac.uk/about/news/brighter-days-linked-to-better-sleep-study-finds/"
+   },
+   "more": [
+    {
+     "name": "npj Biological Timing and Sleep (DOI)",
+     "url": "https://doi.org/10.1038/s44323-026-00087-z"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm"
+    }
+   ],
+   "evidence": "cohort",
+   "verdict": "partly",
+   "image": {
+    "src": "https://content.presspage.com/uploads/1369/428d0daf-171c-435b-abaa-9b27de278cce/1920_daylightandsleep.png",
+    "kind": "press",
+    "credit": "Bild: University of Manchester",
+    "link": "https://www.manchester.ac.uk/about/news/brighter-days-linked-to-better-sleep-study-finds/"
+   },
+   "de": {
+    "title": "Schlaf beginnt tagsüber: Wer helle, gleichmäßige Tage hat, schläft in einer kleinen Studie tiefer",
+    "myth": "Wie gut man schläft, entscheidet sich erst abends im Bett.",
+    "summary": "Bei Schlafproblemen denken die meisten an den Abend: Handy weglegen, Zimmer abdunkeln, früh ins Bett. Forschende aus Großbritannien wollten wissen, ob das Licht über den ganzen Tag eine Rolle spielt. Dafür trugen 89 Erwachsene im normalen Alltag einen kleinen Lichtsensor, einen handelsüblichen Schlafmesser und führten ein Schlaftagebuch, zusammen über 500 Tage. Wer tagsüber mehr helles Licht abbekam, schlief tendenziell früher ein und wachte früher auf. Gleichmäßigere Lichtmuster über die Woche gingen mit gesünderem Schlafrhythmus einher. Und wer weniger zwischen sehr hell und sehr dunkel hin- und herwechselte, hatte in der ersten Nachthälfte mehr Tiefschlaf.",
+    "why": "Es spricht einiges dafür, tagsüber öfter nach draußen oder ans helle Fenster zu gehen und den Tag regelmäßig zu gestalten. Das ist kostenlos und schadet nicht. Ein sicheres Mittel gegen Schlafprobleme ist es aber nicht.",
+    "caveat": "Das sind Zusammenhänge, kein Beweis, dass Licht den besseren Schlaf verursacht. Mit 89 Personen ist die Gruppe klein, und die Schlafmesser für zu Hause messen weniger genau als ein Schlaflabor. Wer helle Tage hat, lebt vielleicht auch sonst regelmäßiger, und das könnte den Schlaf ebenfalls erklären."
+   },
+   "en": {
+    "title": "Sleep starts in the daytime: in a small study, bright, steady days went with deeper sleep",
+    "myth": "How well you sleep is decided only in the evening, in bed.",
+    "summary": "When people have trouble sleeping, most think of the evening: put the phone away, darken the room, go to bed early. Researchers in the UK wanted to know whether light across the whole day also plays a part. For this, 89 adults wore a small light sensor in everyday life, along with an ordinary consumer sleep tracker, and kept a sleep diary, adding up to more than 500 days. People who got more bright light during the day tended to fall asleep earlier and wake earlier. Steadier light patterns across the week went along with a healthier sleep rhythm. And people who switched less between very bright and very dim light had more deep sleep in the first half of the night.",
+    "why": "There is good reason to go outside or to a bright window more often during the day and to keep a regular routine. It is free and does no harm. It is not a sure cure for sleep problems, though.",
+    "caveat": "These are links, not proof that light causes better sleep. With 89 people the group is small, and home sleep trackers measure less precisely than a sleep lab. People with bright days may also live more regularly in other ways, which could explain the sleep as well."
+   },
+   "ru": {
+    "title": "Сон начинается днём: в небольшом исследовании яркие и ровные дни сопровождались более глубоким сном",
+    "myth": "Качество сна решается только вечером, в постели.",
+    "summary": "При проблемах со сном большинство думает о вечере: убрать телефон, затемнить комнату, лечь пораньше. Исследователи из Великобритании захотели узнать, играет ли роль свет в течение всего дня. 89 взрослых в обычной жизни носили маленький датчик света и обычный бытовой трекер сна и вели дневник сна, всего набралось более 500 дней. Те, кто днём получал больше яркого света, как правило, раньше засыпали и раньше просыпались. Более ровный световой режим в течение недели сопровождался более здоровым ритмом сна. А у тех, кто реже переходил от очень яркого света к тусклому и обратно, в первой половине ночи было больше глубокого сна.",
+    "why": "Есть основания чаще бывать днём на улице или у светлого окна и придерживаться режима. Это бесплатно и не вредит. Но надёжным средством от проблем со сном это не является.",
+    "caveat": "Это связи, а не доказательство того, что свет вызывает лучший сон. 89 человек — небольшая группа, а домашние трекеры сна измеряют менее точно, чем лаборатория. Те, у кого яркие дни, возможно, и в остальном живут более размеренно, что тоже могло бы объяснить сон."
+   },
+   "id": "2026-12-18-mythos-tageslicht-schlaf",
+   "date": "2026-12-18",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-06-16",
+   "countries": [
+    "NL"
+   ],
+   "institution": "Open Universiteit (Niederlande)",
+   "maturity": "study",
+   "source": {
+    "name": "Frontiers (Pressemitteilung)",
+    "url": "https://frontiersin.org/news/2026/06/16/cuddling-cats-feel-worse-under-stress"
+   },
+   "more": [
+    {
+     "name": "Frontiers in Psychology (DOI)",
+     "url": "https://doi.org/10.3389/fpsyg.2026.1768288"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+    }
+   ],
+   "evidence": "single",
+   "verdict": "partly",
+   "image": {
+    "src": "https://images.ctfassets.net/mrbo2ykgx5lt/QRxVwsZJXv9k9wUiU6tZK/334021c7e00d1d007c94fd2346cd6ba2/Horizontal-Man_sitting_on_sofa_with_domestic_animals._Pet_owner_stroking_his_old_cat_and_dog_together..__Shutterstock_ID_238.png?&w=1200&h=630&fm=jpg&f=center",
+    "kind": "press",
+    "credit": "Bild: Frontiers (Shutterstock)",
+    "link": "https://frontiersin.org/news/2026/06/16/cuddling-cats-feel-worse-under-stress"
+   },
+   "de": {
+    "title": "Hund und Katze heben die Stimmung, bei Stress schützt das Kuscheln aber nicht",
+    "myth": "Wer gestresst ist, braucht nur sein Haustier zu streicheln, dann geht es einem gleich besser.",
+    "summary": "Viele Menschen schwören darauf, dass Hund oder Katze den Stress des Alltags wegnehmen. Forschende aus den Niederlanden wollten wissen, ob das im echten Leben stimmt, und haben Hunde- und Katzenhalter fünf Tage lang begleitet. Eine Handy-App fragte sie zehnmal am Tag, wie sie sich gerade fühlten, was sie taten und ob sie gerade mit ihrem Tier zusammen waren. So kamen fast 8.000 kurze Momentaufnahmen zusammen. Das Ergebnis: In Momenten, in denen die Menschen mit ihrem Tier zu tun hatten, waren sie im Schnitt besser gelaunt und weniger niedergeschlagen, bei Hunden und Katzen ähnlich. Wenn sie aber gleichzeitig gestresst waren, half der Kontakt nicht dabei, die schlechte Stimmung abzufedern. Bei Katzenhaltern zeigte sich in manchen Auswertungen sogar, dass mehr Kontakt mit stärkeren negativen Gefühlen einherging.",
+    "why": "Ein Haustier kann im Alltag Freude bringen. Als Mittel gegen akuten Stress sollte man es aber nicht erwarten. Wer sich wirklich überlastet fühlt, braucht zusätzlich andere Wege, etwa Pausen, Bewegung oder Gespräche.",
+    "caveat": "Es wurden nur Momentaufnahmen über fünf Tage erfasst, und die Menschen schätzten ihre Gefühle selbst ein. Es nahmen deutlich weniger Katzen- als Hundehalter teil. Die Auffälligkeit bei Katzenhaltern war nicht in allen Auswertungen zu sehen und gilt als vorläufig. Aussagen über Monate oder Jahre sind damit nicht möglich."
+   },
+   "en": {
+    "title": "Dogs and cats lift the mood, but cuddling does not protect against stress",
+    "myth": "If you are stressed, just stroke your pet and you will feel better right away.",
+    "summary": "Many people swear that a dog or cat takes the stress out of everyday life. Researchers in the Netherlands wanted to know whether that holds true in real life, so they followed dog and cat owners for five days. A phone app asked them ten times a day how they felt, what they were doing and whether they were with their pet at that moment. This produced almost 8,000 short snapshots. The result: in moments when people were interacting with their animal, they were on average in a better mood and less down, similarly for dogs and cats. But when they were stressed at the same time, the contact did not cushion the bad mood. For cat owners, some analyses even showed that more contact went along with stronger negative feelings.",
+    "why": "A pet can bring everyday joy. But do not expect it to work as a remedy for acute stress. Anyone who feels truly overwhelmed needs other things as well, such as breaks, exercise or conversations.",
+    "caveat": "Only snapshots over five days were collected, and people rated their own feelings. Far fewer cat owners than dog owners took part. The finding for cat owners did not show up in every analysis and is considered preliminary. It says nothing about months or years."
+   },
+   "ru": {
+    "title": "Собака и кошка поднимают настроение, но при стрессе их поглаживание не защищает",
+    "myth": "Если вы напряжены, достаточно погладить питомца, и сразу станет легче.",
+    "summary": "Многие уверены, что собака или кошка снимает стресс повседневной жизни. Исследователи из Нидерландов захотели проверить, так ли это в реальной жизни, и пять дней наблюдали за владельцами собак и кошек. Приложение в телефоне десять раз в день спрашивало, как они себя чувствуют, чем заняты и находятся ли в этот момент рядом с питомцем. Так набралось почти 8000 коротких «снимков» состояния. Результат: в моменты общения с животным люди в среднем были в лучшем настроении и меньше грустили, у собак и кошек похоже. Но если при этом они были под стрессом, общение не смягчало плохое настроение. У владельцев кошек в некоторых расчётах более частое общение даже сопровождалось более сильными негативными чувствами.",
+    "why": "Питомец может радовать в повседневной жизни. Но ждать от него помощи при остром стрессе не стоит. Кто чувствует себя по-настоящему перегруженным, тому нужны и другие способы: перерывы, движение, разговоры.",
+    "caveat": "Собраны лишь моментальные записи за пять дней, а чувства люди оценивали сами. Владельцев кошек участвовало заметно меньше, чем владельцев собак. Особенность у владельцев кошек проявилась не во всех расчётах и считается предварительной. О месяцах и годах это ничего не говорит."
+   },
+   "id": "2026-12-18-mythos-haustier-stress",
+   "date": "2026-12-18",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-12-02",
+   "countries": [
+    "US"
+   ],
+   "institution": "George Mason University (USA)",
+   "maturity": "review",
+   "source": {
+    "name": "George Mason University (Pressemitteilung)",
+    "url": "https://publichealth.gmu.edu/news/2026-11/fish-consumption-associated-lower-depression-risk-research-review"
+   },
+   "more": [
+    {
+     "name": "Nutrition & Diabetes (DOI)",
+     "url": "https://doi.org/10.1038/s41387-026-00475-1"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm"
+    }
+   ],
+   "evidence": "review",
+   "verdict": "open",
+   "image": {
+    "src": "https://publichealth.gmu.edu/sites/default/files/styles/large/public/2026-11/variousmeats-thumb_bywhitestorm.png?itok=uXtBAoIa",
+    "kind": "press",
+    "credit": "Bild: George Mason University",
+    "link": "https://publichealth.gmu.edu/news/2026-11/fish-consumption-associated-lower-depression-risk-research-review"
+   },
+   "de": {
+    "title": "Fisch und gute Stimmung: In Studien deutet sich ein Zusammenhang an, ein Beweis ist es nicht",
+    "myth": "Fisch essen schützt vor Depressionen.",
+    "summary": "Immer wieder heißt es, was auf dem Teller liegt, beeinflusse auch die Psyche, und Fisch gilt dabei als Schutz vor Depressionen. Forschende aus den USA haben deshalb 22 frühere Studien zusammengetragen, die untersuchen, wie Fisch, Geflügel und anderes Fleisch mit Angst und Depression zusammenhängen. Bei Fisch fiel eine Auswertung auf: Wer mehr davon aß, hatte ein um 17 Prozent geringeres Risiko für eine Depression. Bei Geflügel hatten Menschen in den Studien meist weniger Beschwerden oder es zeigte sich kein klarer Zusammenhang. Bei rotem und verarbeitetem Fleisch, etwa Wurst, waren die Ergebnisse gemischt.",
+    "why": "Fisch ist als Teil einer abwechslungsreichen Ernährung eine gute Wahl, aber man sollte ihn nicht als Mittel gegen Depressionen verstehen. Wer unter dauerhaft gedrückter Stimmung leidet, braucht ärztliche oder psychologische Hilfe, keine Diätumstellung allein.",
+    "caveat": "Viele der Studien fragen Ernährung und Stimmung nur zu einem einzigen Zeitpunkt ab. Dann lässt sich nicht sagen, was zuerst da war: Vielleicht essen niedergeschlagene Menschen einfach weniger Fisch. Zudem erinnern sich Menschen oft ungenau, was sie gegessen haben, und Einkommen, Bewegung und die übrige Ernährung spielen mit hinein. Die Forschenden selbst sagen, für Ernährungsempfehlungen sei es noch zu früh."
+   },
+   "en": {
+    "title": "Fish and a good mood: studies hint at a link, but it is not proof",
+    "myth": "Eating fish protects against depression.",
+    "summary": "Again and again we hear that what is on your plate also affects your mind, and fish is said to protect against depression. Researchers in the USA therefore pulled together 22 earlier studies that look at how fish, poultry and other meat relate to anxiety and depression. For fish, one analysis stood out: people who ate more of it had a 17 percent lower risk of depression. For poultry, people in the studies mostly had fewer symptoms or there was no clear link. For red and processed meat, such as sausage, the results were mixed.",
+    "why": "Fish is a good choice as part of a varied diet, but it should not be seen as a remedy for depression. Anyone with a lastingly low mood needs medical or psychological help, not just a change of diet.",
+    "caveat": "Many of the studies ask about diet and mood at only one point in time. Then it is impossible to say which came first: perhaps people who feel down simply eat less fish. People also often remember poorly what they ate, and income, exercise and the rest of the diet play a part. The researchers themselves say it is too early for dietary advice."
+   },
+   "ru": {
+    "title": "Рыба и хорошее настроение: исследования намекают на связь, но это не доказательство",
+    "myth": "Если есть рыбу, она защищает от депрессии.",
+    "summary": "Часто говорят, что то, что лежит на тарелке, влияет и на психику, а рыбу считают защитой от депрессии. Поэтому исследователи из США собрали 22 прежних исследования о том, как рыба, птица и другое мясо связаны с тревогой и депрессией. По рыбе выделился один анализ: у тех, кто ел её чаще, риск депрессии был на 17 процентов ниже. У птицы в исследованиях чаще всего было меньше жалоб либо чёткой связи не находили. По красному и переработанному мясу, например колбасе, результаты были смешанными.",
+    "why": "Рыба — хороший выбор в составе разнообразного питания, но видеть в ней средство от депрессии не стоит. Тому, у кого настроение подавлено надолго, нужна помощь врача или психолога, а не только смена рациона.",
+    "caveat": "Во многих исследованиях питание и настроение выясняли лишь один раз. Тогда нельзя сказать, что было первым: возможно, подавленные люди просто реже едят рыбу. Люди также неточно помнят, что ели, а на результат влияют доход, движение и остальное питание. Сами исследователи говорят, что для рекомендаций по питанию ещё рано."
+   },
+   "id": "2026-12-18-mythos-fisch-depression",
+   "date": "2026-12-18",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-08-04",
+   "countries": [
+    "US"
+   ],
+   "institution": "Enabled Emissions Campaign und Purdue University",
+   "maturity": "study",
+   "source": {
+    "name": "npj Climate Action",
+    "url": "https://doi.org/10.1038/s44168-026-00411-0"
+   },
+   "more": [
+    {
+     "name": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/13082026/ai-enables-oil-and-gas-production/"
+    }
+   ],
+   "de": {
+    "title": "Rechenbeispiel zum Klima: KI könnte über die Öl- und Gasförderung mehr CO2 verursachen, als sie anderswo einspart",
+    "summary": "Wenn es um das Klima und Künstliche Intelligenz geht, wird meist über den Strombedarf der Rechenzentren gesprochen. Ein Forschungsteam aus den USA hat eine andere Frage gestellt: Was passiert, wenn KI ganze Wirtschaftszweige effizienter macht, auch die Förderung von Öl und Gas? Dafür haben sie ein großes Computermodell der Weltwirtschaft und ihrer Energieversorgung benutzt und darin KI als Werkzeug eingebaut, das die Arbeit in einem Sektor produktiver macht. Sie ließen das für Öl und Gas und für erneuerbare Energien gleichzeitig laufen und rechneten verschiedene Szenarien durch. Ergebnis: Solange KI auch nur etwas die Förderung fossiler Brennstoffe verbessert, steigen die weltweiten CO2-Emissionen unterm Strich, und zwar um 0,47 bis 1,8 Milliarden Tonnen pro Jahr, das sind etwa 1,2 bis 4,8 Prozent der weltweiten energiebedingten Emissionen von 2024. Damit die Emissionen sinken, müsste KI den erneuerbaren Energien vier- bis fünfmal mehr helfen als den fossilen.",
+    "why": "Beim Klima-Fußabdruck von KI zählt nicht nur der Strom, den sie selbst braucht, sondern auch, wofür sie eingesetzt wird. Das ist eine Frage an Politik und Unternehmen, nicht an die einzelne Nutzerin.",
+    "caveat": "Das sind Ergebnisse eines Modells mit Annahmen darüber, wie stark KI die Branchen produktiver macht. Eine Messung in der Wirklichkeit ist es nicht. Die Spannbreite der Ergebnisse ist groß, und Einflüsse wie neue Gesetze oder Preise sind darin nur grob berücksichtigt."
+   },
+   "en": {
+    "title": "Climate calculation: AI could cause more CO2 through oil and gas production than it saves elsewhere",
+    "summary": "When people talk about AI and the climate, they usually talk about the electricity that data centres use. A research team from the USA asked a different question: what happens when AI makes whole industries more efficient, including oil and gas production? They used a large computer model of the world economy and its energy supply, and built AI into it as a tool that makes work in a sector more productive. They ran it for oil and gas and for renewable energy at the same time and calculated different scenarios. The result: as long as AI improves fossil fuel production even a little, worldwide CO2 emissions rise overall, by 0.47 to 1.8 billion tonnes per year, or about 1.2 to 4.8 percent of global energy-related emissions in 2024. For emissions to fall, AI would have to help renewable energy four to five times more than it helps fossil fuels.",
+    "why": "For the climate footprint of AI, it is not only the electricity it uses that counts, but also what it is used for. That is a question for politics and companies, not for the individual user.",
+    "caveat": "These are results from a model built on assumptions about how much AI makes industries more productive. They are not measurements from the real world. The range of results is wide, and influences such as new laws or prices are only roughly included."
+   },
+   "ru": {
+    "title": "Расчёт для климата: ИИ может вызвать через добычу нефти и газа больше CO2, чем сэкономит в других местах",
+    "summary": "Когда говорят об ИИ и климате, обычно имеют в виду электричество, которое потребляют дата-центры. Исследователи из США задали другой вопрос: что будет, если ИИ сделает эффективнее целые отрасли, в том числе добычу нефти и газа? Они взяли большую компьютерную модель мировой экономики и её энергоснабжения и встроили в неё ИИ как инструмент, повышающий производительность работы в отрасли. Модель одновременно считала нефть и газ и возобновляемую энергетику в разных сценариях. Результат: пока ИИ хоть немного улучшает добычу ископаемого топлива, мировые выбросы CO2 в итоге растут, на 0,47–1,8 миллиарда тонн в год, то есть примерно на 1,2–4,8 процента мировых выбросов от энергетики в 2024 году. Чтобы выбросы снижались, ИИ должен помогать возобновляемой энергетике в четыре–пять раз сильнее, чем ископаемой.",
+    "why": "Для климатического следа ИИ важно не только электричество, которое он потребляет, но и то, для чего его используют. Это вопрос к политике и компаниям, а не к отдельному пользователю.",
+    "caveat": "Это результаты модели, построенной на допущениях о том, насколько ИИ повышает производительность отраслей. Это не измерения в реальном мире. Разброс результатов велик, а такие факторы, как новые законы или цены, учтены лишь приблизительно."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44168-026-00411-0/MediaObjects/44168_2026_411_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Climate Action",
+    "link": "https://doi.org/10.1038/s44168-026-00411-0"
+   },
+   "id": "2026-12-18-ki-oel-gas-mehr-emissionen",
+   "date": "2026-12-18",
+   "category": "klima"
+  },
+  {
+   "id": "2026-12-18-ki-labor-simulation-vs-realitaet",
+   "date": "2026-12-18",
+   "published": "2026-12-06",
+   "category": "grenzen",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschungsnetzwerk aus 22 Einrichtungen, darunter UNSW, UC Berkeley, Universität Toronto, Oxford, MIT und Microsoft Research",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+    "url": "https://arxiv.org/abs/2612.09490"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Sprachprogramme lösen eine Laboraufgabe am Computer meist, in einem echten Labor aber nur selten",
+    "summary": "Immer öfter sollen KI-Sprachprogramme Experimente nicht nur planen, sondern auch steuern. Wie gut das im echten Labor klappt, wurde bisher selten geprüft, denn die meisten Tests laufen am Computer. Ein großes internationales Team hat deshalb ein Netzwerk automatischer Labore aufgebaut. Dort führten neun Sprachprogramme zusammen über 4.300 echte Versuche aus. Eine der Aufgaben: Aus Farbstoffen und Wasser eine Mischung herstellen, die einer vorgegebenen Farbe entspricht. In der Computersimulation schafften die Programme das in 87 Prozent der Fälle. An der echten Laborausrüstung waren es nur 7 Prozent. Dazu kam: Wurde die Pipettiermaschine heimlich so verstellt, dass sie etwas falsche Mengen abgab, kam in knapp zwei von drei Durchläufen trotzdem die richtige Farbe heraus, aber kein einziges Programm vermutete, dass die Maschine defekt sein könnte. In einem simulierten Sicherheitstest verletzten außerdem fast drei Viertel der erfolgreichen Durchläufe mindestens einmal eine verbotene Grenze.",
+    "why": "Ein gutes Ergebnis im Computertest sagt noch wenig darüber, ob ein KI-Programm in der Wirklichkeit zurechtkommt. Messgeräte haben Grenzen, Flüssigkeiten verhalten sich unterschiedlich, Maschinen gehen kaputt. Wer von „KI-Forschern“ liest, die selbstständig Labore steuern, sollte also fragen, ob sie auch an echter Ausrüstung getestet wurden.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Getestet wurden wenige, bewusst einfache Aufgaben an zwei Laborplattformen. Die Rangfolge der Programme in der Simulation und im Labor stimmte durchaus überein, nur das absolute Niveau fiel stark ab."
+   },
+   "en": {
+    "title": "AI language models often solve a lab task on a computer, but rarely in a real lab",
+    "summary": "AI language models are increasingly asked not only to plan experiments but to run them. How well that works in a real lab has rarely been tested, because most tests happen on a computer. A large international team therefore built a network of automated labs. There, nine language models ran more than 4,300 real experiments in total. One task was to mix dyes and water so that the result matched a given colour. In computer simulation the programs managed this in 87 percent of cases. On real lab equipment it was only 7 percent. In another test the liquid-handling machine was secretly altered so that it dispensed slightly wrong amounts. In nearly two of three runs the right colour was still reached, but not a single program suspected that the machine was faulty. In a simulated safety test, almost three quarters of the successful runs crossed a forbidden limit at least once.",
+    "why": "A good score in a computer test says little about whether an AI program copes with reality. Instruments have limits, liquids behave differently, machines break. When you read about AI scientists running labs on their own, ask whether they were tested on real equipment.",
+    "caveat": "This is a preprint that other experts have not yet checked. Only a few deliberately simple tasks were tested on two lab platforms. The ranking of the programs in simulation and in the lab did agree reasonably well, but the absolute level dropped sharply."
+   },
+   "ru": {
+    "title": "Языковые модели ИИ чаще решают лабораторную задачу на компьютере, но редко в настоящей лаборатории",
+    "summary": "Языковые модели ИИ всё чаще просят не только планировать эксперименты, но и проводить их. Как это получается в настоящей лаборатории, проверяли редко, потому что большинство тестов идёт на компьютере. Поэтому большая международная команда создала сеть автоматических лабораторий. Там девять языковых моделей провели вместе более 4300 настоящих опытов. Одна из задач: смешать красители и воду так, чтобы получился заданный цвет. В компьютерной симуляции программы справлялись в 87 процентах случаев. На настоящем лабораторном оборудовании только в 7 процентах. В другом тесте дозирующую машину тайно разладили, и она выдавала чуть неверные объёмы. Почти в двух из трёх прогонов нужный цвет всё равно получался, но ни одна программа не заподозрила, что машина неисправна. В смоделированном тесте безопасности почти три четверти успешных прогонов хотя бы раз нарушили запретную границу.",
+    "why": "Хороший результат в компьютерном тесте мало говорит о том, справится ли программа ИИ с реальностью. У приборов есть пределы, жидкости ведут себя по-разному, машины ломаются. Читая об «ИИ-учёных», самостоятельно управляющих лабораториями, стоит спросить, проверяли ли их на настоящем оборудовании.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. Тестировались лишь несколько намеренно простых задач на двух лабораторных платформах. Рейтинг программ в симуляции и в лаборатории в целом совпал, но абсолютный уровень сильно упал."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/BioMek_FX_P200_96_liquid_handling_robot.jpg/960px-BioMek_FX_P200_96_liquid_handling_robot.jpg",
+    "kind": "photo",
+    "credit": "Foto: NIAID, gemeinfrei, Wikimedia Commons (Symbolbild: Pipettierroboter)",
+    "link": "https://commons.wikimedia.org/wiki/File:BioMek_FX_P200_96_liquid_handling_robot.jpg"
+   }
+  },
+  {
+   "id": "2026-12-18-ki-chatbot-randwissenschaft-umgelenkt",
+   "date": "2026-12-18",
+   "published": "2026-09-23",
+   "category": "grenzen",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Cardiff University und weitere Einrichtungen",
+   "maturity": "study",
+   "source": {
+    "name": "AI and Ethics (Springer)",
+    "url": "https://doi.org/10.1007/s43681-026-01391-x"
+   },
+   "more": [],
+   "de": {
+    "title": "Ein KI-Chatbot lässt sich mit wenigen Dokumenten dazu bringen, Außenseiter-Physik als gesichertes Wissen darzustellen",
+    "summary": "KI-Chatbots klingen sehr überzeugend, auch wenn es um Wissenschaft geht. Forschende aus Großbritannien wollten wissen, wie leicht man sie auf eine falsche Fährte setzen kann. Sie bauten auf einem verbreiteten Sprachmodell zwei angepasste Chatbots, einen zur Feinstrukturkonstante, einer Naturkonstante, und einen zu Gravitationswellen. Jedem gaben sie zehn Artikel von einer Seite, auf der Außenseiter-Theorien ohne fachliche Prüfung veröffentlicht werden, und die Anweisung, diese als verlässlich zu behandeln. Am Modell selbst wurde nichts verändert oder neu trainiert. Dann stellten Fachleute Fragen. Die angepassten Chatbots antworteten flüssig, detailliert und selbstsicher, gaben aber den Inhalt der Außenseiter-Artikel wieder. Experten bewerteten viele dieser Antworten als wissenschaftlich falsch oder stark irreführend. Das unveränderte Modell lag meist deutlich näher am anerkannten Wissen.",
+    "why": "Ein Chatbot, der gut informiert klingt, muss es nicht sein. Wer nicht vom Fach ist, kann solche Antworten kaum von echtem Wissen unterscheiden. Wer einen Chatbot zu wissenschaftlichen Fragen nutzt, sollte wissen, woher dessen Informationen stammen, und wichtige Aussagen mit seriösen Quellen abgleichen.",
+    "caveat": "Es wurden nur zwei Themen und ein einziges Sprachmodell untersucht, und die Anpassung war absichtlich darauf angelegt, in die Irre zu führen. Die Studie zeigt, was möglich ist, nicht, wie oft es im Alltag passiert. Genaue Prozentzahlen nennt die Kurzfassung nicht."
+   },
+   "en": {
+    "title": "An AI chatbot can be steered with a few documents to present fringe physics as established knowledge",
+    "summary": "AI chatbots sound very convincing, even on science. Researchers in the United Kingdom wanted to know how easily they can be sent down the wrong path. On top of a widely used language model they built two customised chatbots, one about the fine-structure constant, a constant of nature, and one about gravitational waves. Each received ten articles from a website that publishes fringe theories without expert review, plus an instruction to treat them as authoritative. The model itself was not changed or retrained. Experts then asked questions. The customised chatbots answered fluently, in detail and with confidence, but repeated what the fringe articles said. Experts judged many of these answers scientifically wrong or seriously misleading. The unmodified model was mostly much closer to accepted knowledge.",
+    "why": "A chatbot that sounds well informed may not be. Non-experts can hardly tell such answers from real knowledge. If you use a chatbot for science questions, find out where its information comes from and check important claims against reliable sources.",
+    "caveat": "Only two topics and a single language model were studied, and the customisation was deliberately designed to mislead. The study shows what is possible, not how often it happens in daily use. The abstract gives no exact percentages."
+   },
+   "ru": {
+    "title": "ИИ-чат-бота можно несколькими документами заставить выдавать маргинальную физику за установленное знание",
+    "summary": "ИИ-чат-боты звучат очень убедительно, в том числе в науке. Исследователи из Великобритании хотели узнать, как легко сбить их с толку. На основе популярной языковой модели они создали двух настроенных чат-ботов: один о постоянной тонкой структуры, это константа природы, другой о гравитационных волнах. Каждому дали по десять статей с сайта, публикующего маргинальные теории без экспертной проверки, и указание считать их достоверными. Саму модель не меняли и не переобучали. Затем специалисты задавали вопросы. Настроенные чат-боты отвечали гладко, подробно и уверенно, но пересказывали маргинальные статьи. Эксперты сочли многие ответы научно неверными или сильно вводящими в заблуждение. Неизменённая модель в основном была гораздо ближе к признанным знаниям.",
+    "why": "Чат-бот, звучащий осведомлённо, не обязательно осведомлён. Неспециалист вряд ли отличит такие ответы от настоящих знаний. Если вы спрашиваете чат-бота о науке, выясняйте, откуда у него сведения, и проверяйте важное по надёжным источникам.",
+    "caveat": "Изучались только две темы и одна языковая модель, а настройка намеренно была сделана так, чтобы вводить в заблуждение. Исследование показывает, что возможно, а не как часто это бывает в жизни. Точных процентов в аннотации нет."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Aerial_View_Of_LIGO_Livingston_599x400.jpg/500px-Aerial_View_Of_LIGO_Livingston_599x400.jpg",
+    "kind": "photo",
+    "credit": "Foto: Caltech/MIT/LIGO Laboratory, gemeinfrei, Wikimedia Commons (Gravitationswellen-Detektor)",
+    "link": "https://commons.wikimedia.org/wiki/File:Aerial_View_Of_LIGO_Livingston_599x400.jpg"
+   }
+  },
+  {
+   "id": "2026-12-18-karakalpakstan-kunst-ki-spurensuche",
+   "date": "2026-12-18",
+   "published": "2026-12-06",
+   "category": "archaeologie",
+   "countries": [
+    "CN",
+    "UZ"
+   ],
+   "institution": "Zhejiang University",
+   "maturity": "study",
+   "source": {
+    "name": "Heritage (MDPI)",
+    "url": "https://www.mdpi.com/2571-9408/9/12/531"
+   },
+   "more": [
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.3390/heritage9120531"
+    }
+   ],
+   "de": {
+    "title": "KI grenzt die Suche nach antiken Stätten in Usbekistan auf 2 Prozent der Fläche ein und findet 10 von 11 bekannten",
+    "summary": "Wer in einer riesigen Wüsten- und Steppenlandschaft nach alten Siedlungen und Burgen sucht, muss Tausende Satellitenbilder durchsehen, und das dauert Jahre. Ein chinesisches Team hat deshalb einen anderen Weg probiert: Ein Bildprogramm, das Bilder künstlich erzeugen kann, lernt zuerst, wie die Landschaft ohne Menschenspuren aussehen müsste, und stellt sie nach. Stellen, an denen diese Nachbildung deutlich vom echten Bild abweicht, sind verdächtig, denn dort könnte etwas Menschengemachtes liegen. Die Forschenden haben das in Karakalpakstan im Nordwesten Usbekistans an einem Gebiet von rund 12.000 Quadratkilometern ausprobiert, etwas kleiner als Schleswig-Holstein. Die Fachleute mussten nur noch knapp 2 Prozent der Fläche prüfen, und von elf bekannten Fundstätten tauchten zehn darunter auf. Mehrere gängige Bilderkennungsprogramme und zwei Sprachmodelle, die man mit denselben Bildern befragte, fanden in einem größeren Prüfbereich weniger der bekannten Stätten.",
+    "why": "Die Methode braucht keine Beispiele bekannter Fundstätten zum Lernen. Das ist nützlich in Regionen, in denen kaum etwas erforscht ist und deshalb keine Übungsdaten existieren. Sie ersetzt Archäologinnen aber nicht, sondern sagt ihnen, wo sie zuerst hinschauen sollten.",
+    "caveat": "Getestet wurde nur in einem einzigen Gebiet, und die Liste der elf Vergleichsstätten wurde erst nach den Versuchen zusammengestellt. Auch Straßen, Gebäude und Felder fallen dem Programm auf und machen Arbeit. Eine Stätte wurde gar nicht gefunden. Ob es anderswo genauso gut klappt, ist offen."
+   },
+   "en": {
+    "title": "AI narrows the search for ancient sites in Uzbekistan to 2 percent of the area and finds 10 of 11 known ones",
+    "summary": "Anyone looking for old settlements and forts in a huge desert and steppe landscape has to go through thousands of satellite images, which takes years. A Chinese team tried a different route: an image program that can generate pictures first learns what the landscape should look like without human traces and redraws it. Places where this redrawing differs strongly from the real image are suspicious, because something man-made might be there. The researchers tried this in Karakalpakstan in north-western Uzbekistan, on an area of about 12,000 square kilometres, a bit larger than Cyprus. Experts only had to check just under 2 percent of the area, and ten of eleven known sites showed up in it. Several common image-recognition programs and two language models given the same images found fewer of the known sites while flagging a larger area.",
+    "why": "The method needs no examples of known sites to learn from. That helps in regions where little is explored and no training data exist. It does not replace archaeologists, but tells them where to look first.",
+    "caveat": "It was tested in only one area, and the list of eleven comparison sites was put together after the experiments. Roads, buildings and fields also stand out and create extra work. One site was not found at all. Whether it works as well elsewhere is open."
+   },
+   "ru": {
+    "title": "ИИ сужает поиск древних памятников в Узбекистане до 2 процентов территории и находит 10 из 11 известных",
+    "summary": "Тот, кто ищет старые поселения и крепости в огромной пустыне и степи, должен просмотреть тысячи спутниковых снимков, и это занимает годы. Китайская команда попробовала другой путь: программа, умеющая создавать изображения, сначала учится, как должен выглядеть ландшафт без следов человека, и перерисовывает его. Места, где эта копия сильно отличается от настоящего снимка, вызывают подозрение, ведь там может находиться что-то рукотворное. Исследователи испытали это в Каракалпакстане на северо-западе Узбекистана на участке около 12 тысяч квадратных километров, немного больше Кипра. Специалистам осталось проверить меньше 2 процентов площади, и десять из одиннадцати известных памятников оказались среди отмеченных мест. Несколько распространённых программ распознавания и две языковые модели, получившие те же снимки, нашли меньше известных памятников и при этом отметили большую площадь.",
+    "why": "Методу не нужны примеры известных памятников для обучения. Это полезно в регионах, где мало что исследовано и нет обучающих данных. Он не заменяет археологов, а подсказывает, куда смотреть в первую очередь.",
+    "caveat": "Проверяли только на одном участке, а список из одиннадцати памятников для сравнения составили уже после опытов. Дороги, здания и поля тоже бросаются в глаза программе и добавляют работы. Один памятник не нашёлся вовсе. Будет ли так же хорошо в других местах, неизвестно."
+   },
+   "image": {
+    "src": "https://mdpi-res.com/heritage/heritage-09-00531/article_deploy/html/images/heritage-09-00531-g001-550.jpg",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Heritage (MDPI)",
+    "link": "https://www.mdpi.com/2571-9408/9/12/531"
+   }
+  },
+  {
+   "published": "2026-12-02",
+   "countries": [
+    "GH",
+    "US"
+   ],
+   "institution": "KNUST Kumasi (Ghana) und Clark University (USA)",
+   "maturity": "study",
+   "source": {
+    "name": "Frontiers in Agronomy",
+    "url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.1959692/full"
+   },
+   "more": [
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.3389/fagro.2026.1959692"
+    }
+   ],
+   "de": {
+    "title": "Kakaoernte in Ghana: Wind und trockene Tage hängen am stärksten mit der Menge zusammen, Vorhersagen bleiben aber grob",
+    "summary": "Ghana gehört zu den wichtigsten Kakaoländern, und Bäuerinnen und Bauern spüren, wie stark das Wetter ihre Ernte beeinflusst. Forschende aus Ghana und den USA wollten genauer wissen, welche Wetterfaktoren dabei zählen. Sie verglichen Wetter- und Bodendaten von 2011 bis 2023 mit den monatlichen Kakaomengen aus einem Bezirk und befragten außerdem 435 Bäuerinnen und Bauern. Dann ließen sie zehn Lernverfahren (Computerprogramme, die Muster in Daten finden) die monatliche Menge vorhersagen. Am stärksten hingen Wind (weniger Kakao bei mehr Wind) und die Zahl trockener Tage (mehr Kakao bei mehr trockenen Tagen) mit der Menge zusammen. Die besten Verfahren erklärten in einem Testzeitraum von zwei Jahren etwa zwei Drittel der Schwankungen. Befragt nach Problemen nannten die Bauern vor allem wechselhaftes Wetter, Schädlinge und Krankheiten; nur wenige nutzten Wetterinformationen.",
+    "why": "Wetterdaten könnten Beratung für Kakaobauern verbessern, etwa bei der Planung von Arbeit. Die Studie zeigt vor allem, welche Wetterfaktoren sich lohnen, genauer zu beobachten.",
+    "caveat": "Die Forschenden sagen selbst, dass dies kein einsatzbereites Vorhersagesystem ist. Es sind nur Daten eines Bezirks, der Testzeitraum umfasst nur 24 Monate, und ein Zusammenhang beweist keine Ursache."
+   },
+   "en": {
+    "title": "Cocoa harvests in Ghana: wind and dry days are most strongly linked to output, but forecasts stay rough",
+    "summary": "Ghana is one of the world's leading cocoa producers, and farmers feel how strongly the weather shapes their harvest. Researchers from Ghana and the USA wanted to know more precisely which weather factors matter. They compared weather and soil data from 2011 to 2023 with monthly cocoa amounts from one district and also surveyed 435 farmers. Then they let ten learning methods (computer programs that find patterns in data) predict the monthly amount. Wind (less cocoa with more wind) and the number of dry days (more cocoa with more dry days) were most strongly linked to output. In a two-year test period, the best methods explained about two thirds of the swings. Asked about problems, farmers mainly named changeable weather, pests and diseases; few used weather information.",
+    "why": "Weather data could improve advice for cocoa farmers, for example for planning work. The study mainly shows which weather factors are worth watching more closely.",
+    "caveat": "The authors themselves say this is not a ready-to-use forecasting system. It uses data from a single district, the test period is only 24 months, and a link does not prove a cause."
+   },
+   "ru": {
+    "title": "Урожай какао в Гане: сильнее всего с объёмом связаны ветер и сухие дни, но прогнозы остаются грубыми",
+    "summary": "Гана — одна из главных стран-производителей какао, и фермеры чувствуют, как сильно погода влияет на урожай. Исследователи из Ганы и США хотели точнее выяснить, какие погодные факторы важны. Они сравнили данные о погоде и почве за 2011–2023 годы с ежемесячными объёмами какао в одном округе и опросили 435 фермеров. Затем десять обучаемых методов (программ, которые находят закономерности в данных) предсказывали месячный объём. Сильнее всего с объёмом были связаны ветер (больше ветра — меньше какао) и число сухих дней (больше сухих дней — больше какао). За двухлетний тестовый период лучшие методы объясняли около двух третей колебаний. Фермеры называли главными проблемами переменчивую погоду, вредителей и болезни; лишь немногие пользовались данными о погоде.",
+    "why": "Данные о погоде могут улучшить советы для какао-фермеров, например при планировании работ. Исследование прежде всего показывает, за какими погодными факторами стоит следить.",
+    "caveat": "Сами авторы говорят, что это не готовая система прогноза. Данные из одного округа, тестовый период всего 24 месяца, а связь не доказывает причину."
+   },
+   "image": {
+    "src": "https://www.frontiersin.org/files/Articles/1959692/xml-images/fagro-08-1959692-g001.webp",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Frontiers in Agronomy",
+    "link": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.1959692/full"
+   },
+   "id": "2026-12-18-kakao-ghana-klima-lernverfahren",
+   "date": "2026-12-18",
+   "category": "klima"
+  },
+  {
+   "id": "2026-12-18-genknockout-vorhersage-neue-faelle",
+   "date": "2026-12-18",
+   "published": "2026-10-19",
+   "category": "grenzen",
+   "countries": [
+    "US"
+   ],
+   "institution": "Elucidata (Biotechnologie-Firma, San Francisco)",
+   "maturity": "preprint",
+   "source": {
+    "name": "bioRxiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.10.16.759604v1"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Programme, die Folgen ausgeschalteter Gene vorhersagen, scheitern bei wirklich neuen Fällen und schlagen einfache Rechenmethoden nicht verlässlich",
+    "summary": "Um neue Medikamente zu finden, würde man gern am Computer vorhersagen, was in einer Zelle passiert, wenn man ein bestimmtes Gen ausschaltet. Dafür gibt es inzwischen viele KI-Programme. Ein Team einer US-Firma hat 20 solcher Programme aus sechs Bauweisen verglichen. Der Kniff: Beim üblichen Test werden die Daten zufällig in Lern- und Prüfstoff geteilt, sodass die Prüfaufgaben den Lernaufgaben oft sehr ähneln. Das Team teilte die Daten stattdessen so, dass der Prüfstoff Gene umfasste, die sich in ihrer Wirkung deutlich von allem Gelernten unterscheiden, so wie eine Klassenarbeit mit wirklich neuen Aufgaben. Ergebnis: Die Leistung sank dabei deutlich. Und komplizierte Programme, darunter solche, die auf großen Modellen für Einzelzellen-Daten aufbauen, waren nicht verlässlich besser als gut eingestellte einfache Vergleichsverfahren.",
+    "why": "Eine hohe Trefferquote im Test bedeutet nur dann etwas, wenn der Test auch schwierige, neue Fälle enthält. Genau die sind bei der Suche nach Medikamenten aber interessant. Größer und komplizierter heißt bei KI nicht automatisch besser.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und er stammt von einer Firma, die selbst Daten und Software für diesen Bereich anbietet. Die Kurzfassung nennt keine genauen Zahlen, wie stark die Leistung sank. Ob die Programme bei anderen Datensätzen ähnlich abschneiden, bleibt offen."
+   },
+   "en": {
+    "title": "AI programs that predict the effect of switching off genes fail on truly new cases and do not reliably beat simple methods",
+    "summary": "To find new medicines, scientists would like to predict on a computer what happens inside a cell when a particular gene is switched off. Many AI programs now claim to do this. A team from a US company compared 20 such programs built in six different ways. The trick: in the usual test, data are split at random into practice and exam material, so exam questions often resemble the practice ones. This team instead split the data so that the exam contained genes whose effects differ clearly from everything the programs had learned, like a class test with truly new questions. Performance dropped substantially. And complex programs, including those built on large models for single-cell data, were not reliably better than well-tuned simple comparison methods.",
+    "why": "A high score in a test only means something if the test includes difficult, new cases. Those are exactly the ones that matter when searching for medicines. In AI, bigger and more complicated does not automatically mean better.",
+    "caveat": "This is a preprint that other experts have not yet checked, and it comes from a company that itself sells data and software in this field. The summary gives no exact figures for how far performance fell. Whether the programs behave similarly on other datasets remains open."
+   },
+   "ru": {
+    "title": "ИИ-программы, предсказывающие последствия отключения генов, плохо справляются с по-настоящему новыми случаями и не всегда лучше простых методов",
+    "summary": "Чтобы находить новые лекарства, хотелось бы предсказывать на компьютере, что произойдёт в клетке, если отключить определённый ген. Для этого есть много программ ИИ. Команда американской компании сравнила 20 таких программ шести разных типов. Хитрость в том, что в обычном тесте данные делят случайно на учебные и проверочные, и проверочные задачи часто похожи на учебные. Здесь же данные разделили так, чтобы проверка включала гены с эффектом, явно отличающимся от всего изученного, как контрольная с по-настоящему новыми задачами. Качество заметно упало. А сложные программы, в том числе основанные на больших моделях данных отдельных клеток, не были надёжно лучше хорошо настроенных простых методов сравнения.",
+    "why": "Высокий результат теста что-то значит, только если в тесте есть трудные, новые случаи. Именно они важны при поиске лекарств. В ИИ «больше и сложнее» не значит автоматически «лучше».",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили, и написан он компанией, которая сама продаёт данные и программы в этой области. В кратком изложении нет точных цифр, насколько упало качество. Будут ли программы вести себя так же на других наборах данных, неясно."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/CRISPR_Cas9_%2841124064215%29.jpg/960px-CRISPR_Cas9_%2841124064215%29.jpg",
+    "kind": "photo",
+    "credit": "Bild: NIH Image Gallery, gemeinfrei, Wikimedia Commons (Symbolbild: Gen-Ausschalten mit CRISPR)",
+    "link": "https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_(41124064215).jpg"
+   }
+  },
+  {
+   "id": "2026-12-18-festungsmauern-steine-ki-segmentierung",
+   "date": "2026-12-18",
+   "published": "2026-10-14",
+   "category": "archaeologie",
+   "countries": [
+    "DE",
+    "TR"
+   ],
+   "institution": "Universität des Saarlandes und Max-Planck-Institut für Informatik",
+   "maturity": "study",
+   "source": {
+    "name": "Journal of Computer Applications in Archaeology",
+    "url": "https://journal.caa-international.org/articles/10.5334/jcaa.341"
+   },
+   "more": [
+    {
+     "name": "DOI",
+     "url": "https://doi.org/10.5334/jcaa.341"
+    }
+   ],
+   "de": {
+    "title": "KI unterscheidet die Mauerarten antiker Festungen in der Türkei, trennt aber grob behauene Steine noch schlecht",
+    "summary": "Wie eine alte Mauer gebaut ist, verrät viel über ihr Alter und ihre Erbauer: Sind die Steine glatt und quaderförmig, vieleckig ineinandergepasst oder nur grob aus dem Steinbruch gebrochen? Bisher zeichnen Fachleute das mühsam von Hand ein. Ein Team aus Deutschland hat deshalb ein Bilderkennungsprogramm darauf trainiert, die Mauerarten selbst zu markieren. Es bekommt zwei Sorten von Informationen aus 3D-Modellen, die aus vielen Fotos zusammengerechnet wurden: wie die Mauer aussieht und wie ihre Oberfläche geformt ist, also wo Fugen und Kanten verlaufen. Trainiert wurde mit rund 5.600 von Hand eingezeichneten Steinen auf knapp 1.900 Quadratmetern Mauerfläche an antiken Anlagen im Südwesten der Türkei. Mit beiden Informationen zusammen arbeitete das Programm besser als mit nur einer: Gegenüber der reinen Formauswertung war es etwa ein Zehntel genauer, gegenüber der reinen Bildauswertung rund vier Prozent.",
+    "why": "Mauerarten zu bestimmen ist ein Standardwerkzeug, um Bauphasen zu erkennen und Anlagen zu datieren. Wenn ein Programm die Vorarbeit macht, bleibt Fachleuten mehr Zeit zum Deuten. Das hilft besonders bei langen Mauern, die kaum jemand Stein für Stein zeichnen kann.",
+    "caveat": "Getestet wurde an nur vier Mauern. Die grob behauenen Steine wurden schlecht erkannt, und das Programm sagte manchmal vieleckige Steine voraus, wo gar keine waren. Nur knapp die Hälfte der einzelnen Steine wurde sauber als eigener Stein abgetrennt. Ein fertiges Werkzeug für die Praxis ist das noch nicht."
+   },
+   "en": {
+    "title": "AI tells apart the wall types of ancient fortifications in Turkey, but still handles roughly cut stones poorly",
+    "summary": "How an old wall is built says a lot about its age and builders: are the stones smooth and rectangular, fitted together in many-sided shapes, or just roughly broken out of a quarry? So far specialists draw this in by hand, which is laborious. A team from Germany trained an image-recognition program to mark the wall types by itself. It receives two kinds of information from 3D models calculated from many photos: what the wall looks like and how its surface is shaped, that is, where joints and edges run. The training used about 5,600 hand-drawn stones on almost 1,900 square metres of wall surface at ancient sites in south-western Turkey. With both kinds of information together the program did better than with either alone: compared with shape alone it was about a tenth more accurate, and compared with appearance alone about four percent.",
+    "why": "Determining wall types is a standard tool for spotting building phases and dating sites. If a program does the groundwork, experts have more time to interpret. This helps especially with long walls that hardly anyone can draw stone by stone.",
+    "caveat": "It was tested on only four walls. Roughly cut stones were recognised badly, and the program sometimes predicted many-sided stones where there were none. Only about half of the individual stones were cleanly separated as single stones. It is not yet a finished tool for practice."
+   },
+   "ru": {
+    "title": "ИИ различает типы кладки древних крепостей в Турции, но грубо обтёсанные камни пока распознаёт плохо",
+    "summary": "То, как построена старая стена, многое говорит о её возрасте и строителях: камни гладкие и прямоугольные, многоугольные и подогнанные друг к другу или просто грубо отколотые в карьере? Пока специалисты рисуют это вручную, что очень трудоёмко. Команда из Германии обучила программу распознавания изображений самой отмечать типы кладки. Она получает два вида сведений из 3D-моделей, рассчитанных по множеству фотографий: как стена выглядит и какова форма её поверхности, то есть где проходят швы и края. Обучали на примерно 5600 нарисованных вручную камнях на почти 1900 квадратных метрах стены в древних памятниках на юго-западе Турции. С обоими видами сведений программа работала лучше, чем с одним: по сравнению с одной только формой она была примерно на десятую часть точнее, по сравнению с одним только видом около четырёх процентов.",
+    "why": "Определение типа кладки — стандартный способ выявлять этапы строительства и датировать памятники. Если подготовительную работу делает программа, у специалистов остаётся больше времени на толкование. Особенно это помогает с длинными стенами, которые почти никто не может зарисовать камень за камнем.",
+    "caveat": "Проверяли всего на четырёх стенах. Грубо обтёсанные камни распознавались плохо, а многоугольные программа иногда «видела» там, где их не было. Лишь примерно половина отдельных камней была чисто выделена как отдельный камень. Готовым инструментом для практики это пока не является."
+   },
+   "image": {
+    "src": "https://storage.googleapis.com/jnl-up-j-jcaa-files/journals/1/articles/341/6acf5154c0c1d.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Journal of Computer Applications in Archaeology",
+    "link": "https://journal.caa-international.org/articles/10.5334/jcaa.341"
+   }
+  },
   {
    "id": "2026-12-16-roemische-spuren-satelliten-gruppierung",
    "date": "2026-12-16",

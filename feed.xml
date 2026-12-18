@@ -6,6 +6,230 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>Kamera plus Mikrofon: Wann es der Tierbeobachtung per KI wirklich hilft, Bild und Ton zu kombinieren</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-wildtier-ki-bild-ton-kombinieren-uebersicht</link>
+   <guid isPermaLink="false">2026-12-18-wildtier-ki-bild-ton-kombinieren-uebersicht</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Um Tiere in der Wildnis zu zählen und zu erkennen, setzen Forschende Kameras und Mikrofone ein, und KI-Programme werten die Aufnahmen aus. Naheliegend scheint, beides zu verbinden: Verdeckt ein Busch das Tier, hört man es vielleicht noch, und bei Lärm hilft das Bild. Ein Team aus Malaysia hat dazu die Fachliteratur von 2002 bis 2026 ausgewertet. Von 226 gefundenen Veröffentlichungen blieben 136 übrig, und als Kern prüften sie 58 Studien zu Bild, Ton und deren Kombination. Ihr Fazit: Die Kombination lohnt sich vor allem dann, wenn die zweite Quelle wirklich etwas Neues liefert, wenn beide Aufnahmen zeitlich sauber zusammenpassen und wenn das System auch dann arbeitet, wenn eine Quelle ausfällt. Bei den Zahlen aus den Studien lag die Kombination meist vorn, zum Beispiel 88 gegenüber 81 Prozent bei einer Videoaufgabe. Die Autoren betonen aber, dass diese Werte aus verschiedenen Aufgaben stammen und sich nicht direkt vergleichen lassen.
+
+Warum das wichtig ist: Wer sich fragt, ob mehr Sensoren automatisch bessere Naturschutzdaten bedeuten, bekommt hier eine nüchterne Antwort: nicht automatisch. Wichtig ist, was jede Quelle zusätzlich beiträgt.
+
+Vorbehalt: Die meisten Belege für den Nutzen der Kombination stammen nicht aus Wildtierstudien, sondern aus allgemeinen Bild-und-Ton-Aufgaben wie dem Erkennen menschlicher Handlungen. Die Studien nutzen unterschiedliche Daten und Messverfahren. Ein besserer Erkennungswert beweist außerdem noch keinen Nutzen für den Artenschutz, und zusätzliche Geräte brauchen mehr Strom, Speicher und Wartung.
+
+Quelle: Frontiers in Ecology and Evolution – https://doi.org/10.3389/fevo.2026.1986373</description>
+  </item>
+  <item>
+   <title>Nach Waldbränden liegt im Frühjahr weniger Schnee: KI-Auswertung von Flugzeug-Laserdaten aus Kalifornien</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-schnee-verbrannte-waelder-lidar</link>
+   <guid isPermaLink="false">2026-12-18-schnee-verbrannte-waelder-lidar</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Schnee in den Bergen ist ein riesiger Wasserspeicher: Er schmilzt im Frühjahr und füllt Flüsse und Stauseen. Aber was passiert mit diesem Speicher, wenn der Wald darüber abgebrannt ist? Forschende aus den USA haben dafür Messungen aus Flugzeugen ausgewertet, die mit Laserstrahlen die Schneehöhe in der Sierra Nevada in Kalifornien erfasst hatten. Insgesamt flossen 114 solcher Messflüge in neun Einzugsgebieten ein. Ein Lernverfahren (ein Computerprogramm, das Muster in Daten findet) sollte für jeden Flug berechnen, wie viel Schnee an einer Stelle läge, wenn der Wald verbrannt wäre, und wie viel, wenn er unversehrt wäre. In der Schmelzzeit lag in verbrannten Wäldern bei 83 Prozent der Messflüge weniger Schnee als im Vergleichsfall. Besonders groß waren die Unterschiede oberhalb von etwa 2000 Metern und an Südhängen. In der Aufbauphase des Winters war der Schnee in verbrannten Wäldern dagegen bei gut der Hälfte der Flüge sogar etwas tiefer.
+
+Warum das wichtig ist: Wer in trockenen Regionen Wasser aus Schneeschmelze bezieht, kann daraus lernen: Waldbrände verändern nicht nur die Landschaft, sondern auch, wie schnell und wie viel Wasser im Frühjahr talwärts kommt.
+
+Vorbehalt: Das Verfahren rechnet mit Vergleichsfällen, die das Programm selbst schätzt; echte Zwillingsflächen gibt es nicht. Die Studie gilt für die Sierra Nevada und sagt nichts darüber, wie viel Wasser am Ende tatsächlich in Flüssen ankommt.
+
+Quelle: The Cryosphere – https://tc.copernicus.org/articles/20/3467/2026/</description>
+  </item>
+  <item>
+   <title>Maschinelles Lernen: Für einen Pflanzenschädling könnte sich das geeignete Klima bis 2100 mehr als verdoppeln</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-schaedling-zikade-klimawandel-lebensraum</link>
+   <guid isPermaLink="false">2026-12-18-schaedling-zikade-klimawandel-lebensraum</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Die Schwarze Zikade ist ein Insekt aus Asien, das an mehr als 60 Pflanzenarten saugt, darunter Zitrusfrüchte, Tee und Kaffee. Forschende aus Südkorea wollten wissen, wo auf der Welt es ihr in Zukunft warm und feucht genug werden könnte. Dafür fütterten sie drei Lernprogramme mit 437 weltweiten Fundorten der Art und mit Klimadaten und ließen sie berechnen, wo die Lebensbedingungen passen. Die drei Ergebnisse wurden zu einem gemeinsamen Bild verrechnet. Heute passt das Klima für die Art auf etwa 7,6 Prozent der betrachteten Landfläche. Bis zum Ende des Jahrhunderts könnten es bei mittleren Emissionen 12,3 und bei hohen Emissionen 18 Prozent sein.
+
+Warum das wichtig ist: Solche Karten helfen Behörden, früh zu entscheiden, wo sie Einfuhren kontrollieren und Felder beobachten sollten, bevor sich ein Schädling festsetzt.
+
+Vorbehalt: Dass das Klima passt, heißt nicht, dass die Art dort ankommt und überlebt. Die Modelle kennen weder Handelswege noch Wirtspflanzen. Mit 437 Fundorten ist die Datenbasis eher klein, und die drei Programme weichen deutlich voneinander ab.
+
+Quelle: Journal of Zoological Systematics and Evolutionary Research – https://doi.org/10.48130/jzser-0026-0003</description>
+  </item>
+  <item>
+   <title>Kamera-KI im Rinder- und Schafstall misst vor allem Verhalten, Schmerz bleibt außen vor</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-rinder-schafe-kamera-tierwohl-uebersicht</link>
+   <guid isPermaLink="false">2026-12-18-rinder-schafe-kamera-tierwohl-uebersicht</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Auf Bauernhöfen ist es Pflicht, das Wohlergehen der Tiere zu prüfen, aber Menschen können nicht rund um die Uhr zuschauen. Kameras mit KI-Programmen sollen helfen. Ein Forschungsteam aus Bangladesch und Australien wollte wissen, wie gut die bisherigen Studien dazu wirklich sind. Es suchte in elf Datenbanken, fand über 3.000 Treffer und behielt am Ende 28 Studien zu Rindern, Schafen und Ziegen. Das Ergebnis: Fast alle Studien, nämlich 93 Prozent, erfassten nur Verhalten, etwa Liegen oder Fressen. Keine einzige hatte Schmerz oder Gefühle der Tiere als Hauptziel, obwohl es dafür erprobte Beurteilungsverfahren gibt. Rinder machten 71 Prozent der Studien aus, Schafe und Ziegen kamen kaum vor. Nur bei etwa jeder fünften Studie wurde das Programm an Daten von einem anderen Hof geprüft. Die Forschenden folgern: Die heutigen Systeme erkennen einzelne Verhaltensweisen, beurteilen aber nicht das Wohlergehen insgesamt.
+
+Warum das wichtig ist: Wenn Hersteller Kamerasysteme als Tierwohl-Kontrolle anpreisen, lohnt die Nachfrage, was genau gemessen wird. Ein System, das Liegezeiten zählt, weiß noch nicht, ob ein Tier Schmerzen hat.
+
+Vorbehalt: Der Überblick betrachtet nur Studien bis 2025 und nur Kamerasysteme bei Wiederkäuern. Dass Schmerz in diesen Studien fehlt, heißt nicht, dass es dazu mit anderen Methoden keine Forschung gibt. Wegen sehr unterschiedlicher Messwerte konnten die Studien nicht zahlenmäßig verglichen werden.
+
+Quelle: animal (Fachzeitschrift) via PubMed – https://pubmed.ncbi.nlm.nih.gov/43057179/</description>
+  </item>
+  <item>
+   <title>KI erkennt Getreidesorten an winzigen Kieselresten von Pflanzen besser als Fachleute, aber der Test war klein</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-pflanzenreste-getreide-ki-gegen-fachleute</link>
+   <guid isPermaLink="false">2026-12-18-pflanzenreste-getreide-ki-gegen-fachleute</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Pflanzen lagern in ihren Zellen winzige Kieselsteinchen ein, die nach dem Verrotten im Boden bleiben. Aus ihrer Form können Fachleute ablesen, ob an einem Ort vor Jahrtausenden Weizen, Gerste oder Hafer verarbeitet wurde. Das ist sehr mühsam und verlangt viel Erfahrung. Ein Team aus Kanada und Europa hat ein Bilderkennungsprogramm gegen Fachleute antreten lassen. In einer Online-Umfrage sollten zwölf Fachleute 18 Mikroskopbilder von Getreideresten einer der drei Sorten zuordnen. Das Programm lag bei allen 18 Bildern richtig, die Fachleute im Schnitt nur bei 44 von 100. Am schwersten fiel ihnen Hafer, bei dem sie nur etwa jedes vierte Mal richtig lagen. Jüngere Fachleute schnitten mit 72 Prozent am besten ab.
+
+Warum das wichtig ist: Wenn ein Programm solche Reste zuverlässig bestimmt, könnten Grabungsteams viel mehr Proben auswerten und so besser verstehen, was Menschen früher angebaut und gegessen haben. Die Autorinnen und Autoren empfehlen, es zunächst als Ergänzung zur Handarbeit einzusetzen.
+
+Vorbehalt: Es waren nur zwölf Befragte und nur 18 Bilder, und die Bilder wurden teils danach ausgesucht, wie gut das Programm sie erkannte. Ein Vergleich in einer Umfrage ersetzt keine Arbeit am echten Mikroskop. Die 100 Prozent dürfen deshalb nicht als Erfolgsquote im Alltag gelesen werden.
+
+Quelle: Journal of Archaeological Science: Reports – https://doi.org/10.1016/j.jasrep.2026.105873</description>
+  </item>
+  <item>
+   <title>KI soll Tierverhalten genauer messen als klassische Labortests, doch die Daten verschiedener Labore passen bisher nicht zusammen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-neuroethologie-ki-verhalten-ueberblick</link>
+   <guid isPermaLink="false">2026-12-18-neuroethologie-ki-verhalten-ueberblick</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>In vielen Laboren wird Tierverhalten immer noch mit einfachen Tests untersucht: Eine Maus läuft durch ein Labyrinth, und gemessen wird zum Beispiel, wo sie sich aufhält und wie schnell sie ist. Dabei geht viel verloren. Erstarrt ein Tier vor Angst oder ruht es sich nur aus? Beides sieht in solchen Messwerten ähnlich aus. Ein Forschungsteam aus China hat in einem Überblicksartikel zusammengetragen, wie KI das ändern soll. Es beschreibt eine Kette aus fünf Schritten: Das Tier wird gefilmt, ein Programm findet die Körperhaltung, dann erkennt es einzelne Handlungen wie Putzen oder Schnüffeln, danach deutet es, was das Verhalten bedeutet, und zuletzt wird es mit Messungen aus dem Gehirn oder dem Körper verknüpft. Als größte Hindernisse nennen die Forschenden, dass es keine einheitlichen Definitionen für Verhaltensweisen gibt, dass die Daten verschiedener Labore nicht zueinander passen und dass Gruppen von Tieren schwer zu verfolgen sind. Vorgeschlagen werden unter anderem einheitliche Körpermodelle für jede Tierart und simulierte Tiere, mit denen Programme trainiert werden können.
+
+Warum das wichtig ist: Wer verstehen will, wie sich Tiere in Not, Stress oder Krankheit verhalten, braucht Messungen, die mehr erfassen als Ort und Tempo. Der Artikel zeigt, wo die Technik heute steht und woran es noch hakt, bevor Ergebnisse aus verschiedenen Laboren vergleichbar werden.
+
+Vorbehalt: Das ist ein Überblicksartikel ohne eigene neue Versuche. Zwei der Hauptideen, die die Forschenden vorstellen, sind bislang nur Vorschläge und nicht getestet. Zwei Autoren arbeiten bei einer Firma, die Patente auf eine verwandte Technik hält.
+
+Quelle: The Innovation Reviews via EurekAlert – https://www.eurekalert.org/news-releases/1150145</description>
+  </item>
+  <item>
+   <title>Schlaf beginnt tagsüber: Wer helle, gleichmäßige Tage hat, schläft in einer kleinen Studie tiefer</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-mythos-tageslicht-schlaf</link>
+   <guid isPermaLink="false">2026-12-18-mythos-tageslicht-schlaf</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Bei Schlafproblemen denken die meisten an den Abend: Handy weglegen, Zimmer abdunkeln, früh ins Bett. Forschende aus Großbritannien wollten wissen, ob das Licht über den ganzen Tag eine Rolle spielt. Dafür trugen 89 Erwachsene im normalen Alltag einen kleinen Lichtsensor, einen handelsüblichen Schlafmesser und führten ein Schlaftagebuch, zusammen über 500 Tage. Wer tagsüber mehr helles Licht abbekam, schlief tendenziell früher ein und wachte früher auf. Gleichmäßigere Lichtmuster über die Woche gingen mit gesünderem Schlafrhythmus einher. Und wer weniger zwischen sehr hell und sehr dunkel hin- und herwechselte, hatte in der ersten Nachthälfte mehr Tiefschlaf.
+
+Warum das wichtig ist: Es spricht einiges dafür, tagsüber öfter nach draußen oder ans helle Fenster zu gehen und den Tag regelmäßig zu gestalten. Das ist kostenlos und schadet nicht. Ein sicheres Mittel gegen Schlafprobleme ist es aber nicht.
+
+Vorbehalt: Das sind Zusammenhänge, kein Beweis, dass Licht den besseren Schlaf verursacht. Mit 89 Personen ist die Gruppe klein, und die Schlafmesser für zu Hause messen weniger genau als ein Schlaflabor. Wer helle Tage hat, lebt vielleicht auch sonst regelmäßiger, und das könnte den Schlaf ebenfalls erklären.
+
+Quelle: University of Manchester (Pressemitteilung) – https://www.manchester.ac.uk/about/news/brighter-days-linked-to-better-sleep-study-finds/</description>
+  </item>
+  <item>
+   <title>Hund und Katze heben die Stimmung, bei Stress schützt das Kuscheln aber nicht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-mythos-haustier-stress</link>
+   <guid isPermaLink="false">2026-12-18-mythos-haustier-stress</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Viele Menschen schwören darauf, dass Hund oder Katze den Stress des Alltags wegnehmen. Forschende aus den Niederlanden wollten wissen, ob das im echten Leben stimmt, und haben Hunde- und Katzenhalter fünf Tage lang begleitet. Eine Handy-App fragte sie zehnmal am Tag, wie sie sich gerade fühlten, was sie taten und ob sie gerade mit ihrem Tier zusammen waren. So kamen fast 8.000 kurze Momentaufnahmen zusammen. Das Ergebnis: In Momenten, in denen die Menschen mit ihrem Tier zu tun hatten, waren sie im Schnitt besser gelaunt und weniger niedergeschlagen, bei Hunden und Katzen ähnlich. Wenn sie aber gleichzeitig gestresst waren, half der Kontakt nicht dabei, die schlechte Stimmung abzufedern. Bei Katzenhaltern zeigte sich in manchen Auswertungen sogar, dass mehr Kontakt mit stärkeren negativen Gefühlen einherging.
+
+Warum das wichtig ist: Ein Haustier kann im Alltag Freude bringen. Als Mittel gegen akuten Stress sollte man es aber nicht erwarten. Wer sich wirklich überlastet fühlt, braucht zusätzlich andere Wege, etwa Pausen, Bewegung oder Gespräche.
+
+Vorbehalt: Es wurden nur Momentaufnahmen über fünf Tage erfasst, und die Menschen schätzten ihre Gefühle selbst ein. Es nahmen deutlich weniger Katzen- als Hundehalter teil. Die Auffälligkeit bei Katzenhaltern war nicht in allen Auswertungen zu sehen und gilt als vorläufig. Aussagen über Monate oder Jahre sind damit nicht möglich.
+
+Quelle: Frontiers (Pressemitteilung) – https://frontiersin.org/news/2026/06/16/cuddling-cats-feel-worse-under-stress</description>
+  </item>
+  <item>
+   <title>Fisch und gute Stimmung: In Studien deutet sich ein Zusammenhang an, ein Beweis ist es nicht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-mythos-fisch-depression</link>
+   <guid isPermaLink="false">2026-12-18-mythos-fisch-depression</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Immer wieder heißt es, was auf dem Teller liegt, beeinflusse auch die Psyche, und Fisch gilt dabei als Schutz vor Depressionen. Forschende aus den USA haben deshalb 22 frühere Studien zusammengetragen, die untersuchen, wie Fisch, Geflügel und anderes Fleisch mit Angst und Depression zusammenhängen. Bei Fisch fiel eine Auswertung auf: Wer mehr davon aß, hatte ein um 17 Prozent geringeres Risiko für eine Depression. Bei Geflügel hatten Menschen in den Studien meist weniger Beschwerden oder es zeigte sich kein klarer Zusammenhang. Bei rotem und verarbeitetem Fleisch, etwa Wurst, waren die Ergebnisse gemischt.
+
+Warum das wichtig ist: Fisch ist als Teil einer abwechslungsreichen Ernährung eine gute Wahl, aber man sollte ihn nicht als Mittel gegen Depressionen verstehen. Wer unter dauerhaft gedrückter Stimmung leidet, braucht ärztliche oder psychologische Hilfe, keine Diätumstellung allein.
+
+Vorbehalt: Viele der Studien fragen Ernährung und Stimmung nur zu einem einzigen Zeitpunkt ab. Dann lässt sich nicht sagen, was zuerst da war: Vielleicht essen niedergeschlagene Menschen einfach weniger Fisch. Zudem erinnern sich Menschen oft ungenau, was sie gegessen haben, und Einkommen, Bewegung und die übrige Ernährung spielen mit hinein. Die Forschenden selbst sagen, für Ernährungsempfehlungen sei es noch zu früh.
+
+Quelle: George Mason University (Pressemitteilung) – https://publichealth.gmu.edu/news/2026-11/fish-consumption-associated-lower-depression-risk-research-review</description>
+  </item>
+  <item>
+   <title>Rechenbeispiel zum Klima: KI könnte über die Öl- und Gasförderung mehr CO2 verursachen, als sie anderswo einspart</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-ki-oel-gas-mehr-emissionen</link>
+   <guid isPermaLink="false">2026-12-18-ki-oel-gas-mehr-emissionen</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wenn es um das Klima und Künstliche Intelligenz geht, wird meist über den Strombedarf der Rechenzentren gesprochen. Ein Forschungsteam aus den USA hat eine andere Frage gestellt: Was passiert, wenn KI ganze Wirtschaftszweige effizienter macht, auch die Förderung von Öl und Gas? Dafür haben sie ein großes Computermodell der Weltwirtschaft und ihrer Energieversorgung benutzt und darin KI als Werkzeug eingebaut, das die Arbeit in einem Sektor produktiver macht. Sie ließen das für Öl und Gas und für erneuerbare Energien gleichzeitig laufen und rechneten verschiedene Szenarien durch. Ergebnis: Solange KI auch nur etwas die Förderung fossiler Brennstoffe verbessert, steigen die weltweiten CO2-Emissionen unterm Strich, und zwar um 0,47 bis 1,8 Milliarden Tonnen pro Jahr, das sind etwa 1,2 bis 4,8 Prozent der weltweiten energiebedingten Emissionen von 2024. Damit die Emissionen sinken, müsste KI den erneuerbaren Energien vier- bis fünfmal mehr helfen als den fossilen.
+
+Warum das wichtig ist: Beim Klima-Fußabdruck von KI zählt nicht nur der Strom, den sie selbst braucht, sondern auch, wofür sie eingesetzt wird. Das ist eine Frage an Politik und Unternehmen, nicht an die einzelne Nutzerin.
+
+Vorbehalt: Das sind Ergebnisse eines Modells mit Annahmen darüber, wie stark KI die Branchen produktiver macht. Eine Messung in der Wirklichkeit ist es nicht. Die Spannbreite der Ergebnisse ist groß, und Einflüsse wie neue Gesetze oder Preise sind darin nur grob berücksichtigt.
+
+Quelle: npj Climate Action – https://doi.org/10.1038/s44168-026-00411-0</description>
+  </item>
+  <item>
+   <title>KI-Sprachprogramme lösen eine Laboraufgabe am Computer meist, in einem echten Labor aber nur selten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-ki-labor-simulation-vs-realitaet</link>
+   <guid isPermaLink="false">2026-12-18-ki-labor-simulation-vs-realitaet</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Immer öfter sollen KI-Sprachprogramme Experimente nicht nur planen, sondern auch steuern. Wie gut das im echten Labor klappt, wurde bisher selten geprüft, denn die meisten Tests laufen am Computer. Ein großes internationales Team hat deshalb ein Netzwerk automatischer Labore aufgebaut. Dort führten neun Sprachprogramme zusammen über 4.300 echte Versuche aus. Eine der Aufgaben: Aus Farbstoffen und Wasser eine Mischung herstellen, die einer vorgegebenen Farbe entspricht. In der Computersimulation schafften die Programme das in 87 Prozent der Fälle. An der echten Laborausrüstung waren es nur 7 Prozent. Dazu kam: Wurde die Pipettiermaschine heimlich so verstellt, dass sie etwas falsche Mengen abgab, kam in knapp zwei von drei Durchläufen trotzdem die richtige Farbe heraus, aber kein einziges Programm vermutete, dass die Maschine defekt sein könnte. In einem simulierten Sicherheitstest verletzten außerdem fast drei Viertel der erfolgreichen Durchläufe mindestens einmal eine verbotene Grenze.
+
+Warum das wichtig ist: Ein gutes Ergebnis im Computertest sagt noch wenig darüber, ob ein KI-Programm in der Wirklichkeit zurechtkommt. Messgeräte haben Grenzen, Flüssigkeiten verhalten sich unterschiedlich, Maschinen gehen kaputt. Wer von „KI-Forschern“ liest, die selbstständig Labore steuern, sollte also fragen, ob sie auch an echter Ausrüstung getestet wurden.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Getestet wurden wenige, bewusst einfache Aufgaben an zwei Laborplattformen. Die Rangfolge der Programme in der Simulation und im Labor stimmte durchaus überein, nur das absolute Niveau fiel stark ab.
+
+Quelle: arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet) – https://arxiv.org/abs/2612.09490</description>
+  </item>
+  <item>
+   <title>Ein KI-Chatbot lässt sich mit wenigen Dokumenten dazu bringen, Außenseiter-Physik als gesichertes Wissen darzustellen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-ki-chatbot-randwissenschaft-umgelenkt</link>
+   <guid isPermaLink="false">2026-12-18-ki-chatbot-randwissenschaft-umgelenkt</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>KI-Chatbots klingen sehr überzeugend, auch wenn es um Wissenschaft geht. Forschende aus Großbritannien wollten wissen, wie leicht man sie auf eine falsche Fährte setzen kann. Sie bauten auf einem verbreiteten Sprachmodell zwei angepasste Chatbots, einen zur Feinstrukturkonstante, einer Naturkonstante, und einen zu Gravitationswellen. Jedem gaben sie zehn Artikel von einer Seite, auf der Außenseiter-Theorien ohne fachliche Prüfung veröffentlicht werden, und die Anweisung, diese als verlässlich zu behandeln. Am Modell selbst wurde nichts verändert oder neu trainiert. Dann stellten Fachleute Fragen. Die angepassten Chatbots antworteten flüssig, detailliert und selbstsicher, gaben aber den Inhalt der Außenseiter-Artikel wieder. Experten bewerteten viele dieser Antworten als wissenschaftlich falsch oder stark irreführend. Das unveränderte Modell lag meist deutlich näher am anerkannten Wissen.
+
+Warum das wichtig ist: Ein Chatbot, der gut informiert klingt, muss es nicht sein. Wer nicht vom Fach ist, kann solche Antworten kaum von echtem Wissen unterscheiden. Wer einen Chatbot zu wissenschaftlichen Fragen nutzt, sollte wissen, woher dessen Informationen stammen, und wichtige Aussagen mit seriösen Quellen abgleichen.
+
+Vorbehalt: Es wurden nur zwei Themen und ein einziges Sprachmodell untersucht, und die Anpassung war absichtlich darauf angelegt, in die Irre zu führen. Die Studie zeigt, was möglich ist, nicht, wie oft es im Alltag passiert. Genaue Prozentzahlen nennt die Kurzfassung nicht.
+
+Quelle: AI and Ethics (Springer) – https://doi.org/10.1007/s43681-026-01391-x</description>
+  </item>
+  <item>
+   <title>KI grenzt die Suche nach antiken Stätten in Usbekistan auf 2 Prozent der Fläche ein und findet 10 von 11 bekannten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-karakalpakstan-kunst-ki-spurensuche</link>
+   <guid isPermaLink="false">2026-12-18-karakalpakstan-kunst-ki-spurensuche</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Wer in einer riesigen Wüsten- und Steppenlandschaft nach alten Siedlungen und Burgen sucht, muss Tausende Satellitenbilder durchsehen, und das dauert Jahre. Ein chinesisches Team hat deshalb einen anderen Weg probiert: Ein Bildprogramm, das Bilder künstlich erzeugen kann, lernt zuerst, wie die Landschaft ohne Menschenspuren aussehen müsste, und stellt sie nach. Stellen, an denen diese Nachbildung deutlich vom echten Bild abweicht, sind verdächtig, denn dort könnte etwas Menschengemachtes liegen. Die Forschenden haben das in Karakalpakstan im Nordwesten Usbekistans an einem Gebiet von rund 12.000 Quadratkilometern ausprobiert, etwas kleiner als Schleswig-Holstein. Die Fachleute mussten nur noch knapp 2 Prozent der Fläche prüfen, und von elf bekannten Fundstätten tauchten zehn darunter auf. Mehrere gängige Bilderkennungsprogramme und zwei Sprachmodelle, die man mit denselben Bildern befragte, fanden in einem größeren Prüfbereich weniger der bekannten Stätten.
+
+Warum das wichtig ist: Die Methode braucht keine Beispiele bekannter Fundstätten zum Lernen. Das ist nützlich in Regionen, in denen kaum etwas erforscht ist und deshalb keine Übungsdaten existieren. Sie ersetzt Archäologinnen aber nicht, sondern sagt ihnen, wo sie zuerst hinschauen sollten.
+
+Vorbehalt: Getestet wurde nur in einem einzigen Gebiet, und die Liste der elf Vergleichsstätten wurde erst nach den Versuchen zusammengestellt. Auch Straßen, Gebäude und Felder fallen dem Programm auf und machen Arbeit. Eine Stätte wurde gar nicht gefunden. Ob es anderswo genauso gut klappt, ist offen.
+
+Quelle: Heritage (MDPI) – https://www.mdpi.com/2571-9408/9/12/531</description>
+  </item>
+  <item>
+   <title>Kakaoernte in Ghana: Wind und trockene Tage hängen am stärksten mit der Menge zusammen, Vorhersagen bleiben aber grob</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-kakao-ghana-klima-lernverfahren</link>
+   <guid isPermaLink="false">2026-12-18-kakao-ghana-klima-lernverfahren</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Ghana gehört zu den wichtigsten Kakaoländern, und Bäuerinnen und Bauern spüren, wie stark das Wetter ihre Ernte beeinflusst. Forschende aus Ghana und den USA wollten genauer wissen, welche Wetterfaktoren dabei zählen. Sie verglichen Wetter- und Bodendaten von 2011 bis 2023 mit den monatlichen Kakaomengen aus einem Bezirk und befragten außerdem 435 Bäuerinnen und Bauern. Dann ließen sie zehn Lernverfahren (Computerprogramme, die Muster in Daten finden) die monatliche Menge vorhersagen. Am stärksten hingen Wind (weniger Kakao bei mehr Wind) und die Zahl trockener Tage (mehr Kakao bei mehr trockenen Tagen) mit der Menge zusammen. Die besten Verfahren erklärten in einem Testzeitraum von zwei Jahren etwa zwei Drittel der Schwankungen. Befragt nach Problemen nannten die Bauern vor allem wechselhaftes Wetter, Schädlinge und Krankheiten; nur wenige nutzten Wetterinformationen.
+
+Warum das wichtig ist: Wetterdaten könnten Beratung für Kakaobauern verbessern, etwa bei der Planung von Arbeit. Die Studie zeigt vor allem, welche Wetterfaktoren sich lohnen, genauer zu beobachten.
+
+Vorbehalt: Die Forschenden sagen selbst, dass dies kein einsatzbereites Vorhersagesystem ist. Es sind nur Daten eines Bezirks, der Testzeitraum umfasst nur 24 Monate, und ein Zusammenhang beweist keine Ursache.
+
+Quelle: Frontiers in Agronomy – https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.1959692/full</description>
+  </item>
+  <item>
+   <title>KI-Programme, die Folgen ausgeschalteter Gene vorhersagen, scheitern bei wirklich neuen Fällen und schlagen einfache Rechenmethoden nicht verlässlich</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-genknockout-vorhersage-neue-faelle</link>
+   <guid isPermaLink="false">2026-12-18-genknockout-vorhersage-neue-faelle</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Um neue Medikamente zu finden, würde man gern am Computer vorhersagen, was in einer Zelle passiert, wenn man ein bestimmtes Gen ausschaltet. Dafür gibt es inzwischen viele KI-Programme. Ein Team einer US-Firma hat 20 solcher Programme aus sechs Bauweisen verglichen. Der Kniff: Beim üblichen Test werden die Daten zufällig in Lern- und Prüfstoff geteilt, sodass die Prüfaufgaben den Lernaufgaben oft sehr ähneln. Das Team teilte die Daten stattdessen so, dass der Prüfstoff Gene umfasste, die sich in ihrer Wirkung deutlich von allem Gelernten unterscheiden, so wie eine Klassenarbeit mit wirklich neuen Aufgaben. Ergebnis: Die Leistung sank dabei deutlich. Und komplizierte Programme, darunter solche, die auf großen Modellen für Einzelzellen-Daten aufbauen, waren nicht verlässlich besser als gut eingestellte einfache Vergleichsverfahren.
+
+Warum das wichtig ist: Eine hohe Trefferquote im Test bedeutet nur dann etwas, wenn der Test auch schwierige, neue Fälle enthält. Genau die sind bei der Suche nach Medikamenten aber interessant. Größer und komplizierter heißt bei KI nicht automatisch besser.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und er stammt von einer Firma, die selbst Daten und Software für diesen Bereich anbietet. Die Kurzfassung nennt keine genauen Zahlen, wie stark die Leistung sank. Ob die Programme bei anderen Datensätzen ähnlich abschneiden, bleibt offen.
+
+Quelle: bioRxiv (Vorabdruck, noch nicht von Fachleuten begutachtet) – https://www.biorxiv.org/content/10.64898/2026.10.16.759604v1</description>
+  </item>
+  <item>
+   <title>KI unterscheidet die Mauerarten antiker Festungen in der Türkei, trennt aber grob behauene Steine noch schlecht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-festungsmauern-steine-ki-segmentierung</link>
+   <guid isPermaLink="false">2026-12-18-festungsmauern-steine-ki-segmentierung</guid>
+   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Wie eine alte Mauer gebaut ist, verrät viel über ihr Alter und ihre Erbauer: Sind die Steine glatt und quaderförmig, vieleckig ineinandergepasst oder nur grob aus dem Steinbruch gebrochen? Bisher zeichnen Fachleute das mühsam von Hand ein. Ein Team aus Deutschland hat deshalb ein Bilderkennungsprogramm darauf trainiert, die Mauerarten selbst zu markieren. Es bekommt zwei Sorten von Informationen aus 3D-Modellen, die aus vielen Fotos zusammengerechnet wurden: wie die Mauer aussieht und wie ihre Oberfläche geformt ist, also wo Fugen und Kanten verlaufen. Trainiert wurde mit rund 5.600 von Hand eingezeichneten Steinen auf knapp 1.900 Quadratmetern Mauerfläche an antiken Anlagen im Südwesten der Türkei. Mit beiden Informationen zusammen arbeitete das Programm besser als mit nur einer: Gegenüber der reinen Formauswertung war es etwa ein Zehntel genauer, gegenüber der reinen Bildauswertung rund vier Prozent.
+
+Warum das wichtig ist: Mauerarten zu bestimmen ist ein Standardwerkzeug, um Bauphasen zu erkennen und Anlagen zu datieren. Wenn ein Programm die Vorarbeit macht, bleibt Fachleuten mehr Zeit zum Deuten. Das hilft besonders bei langen Mauern, die kaum jemand Stein für Stein zeichnen kann.
+
+Vorbehalt: Getestet wurde an nur vier Mauern. Die grob behauenen Steine wurden schlecht erkannt, und das Programm sagte manchmal vieleckige Steine voraus, wo gar keine waren. Nur knapp die Hälfte der einzelnen Steine wurde sauber als eigener Stein abgetrennt. Ein fertiges Werkzeug für die Praxis ist das noch nicht.
+
+Quelle: Journal of Computer Applications in Archaeology – https://journal.caa-international.org/articles/10.5334/jcaa.341</description>
+  </item>
+  <item>
    <title>Satellitenbilder verraten verborgene römische Mauern, wenn man sie im Winter auswertet</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-roemische-spuren-satelliten-gruppierung</link>
    <guid isPermaLink="false">2026-12-16-roemische-spuren-satelliten-gruppierung</guid>
@@ -620,230 +844,6 @@ Warum das wichtig ist: Es gibt Hinweise, dass das Essen in jungen Jahren eine Ro
 Vorbehalt: Das ist eine reine Beobachtung, die nicht zeigt, dass Chips die Krankheit auslösen. Die Forschenden konnten nicht berücksichtigen, wie viel sich die Jugendlichen später bewegten oder ob sie Antibiotika nahmen, und sie haben nur einzelne Lebensmittelgruppen betrachtet, nicht die ganze Ernährung. Auch das Ergebnis zu Obst ist widersprüchlich: In der Kindheit ging viel Obst mit einem höheren Risiko für Colitis ulcerosa einher. Die Befunde müssen erst von anderen Gruppen bestätigt werden.
 
 Quelle: Gut (BMJ-Pressemitteilung) – https://www.eurekalert.org/news-releases/1152831</description>
-  </item>
-  <item>
-   <title>Kreatin plus Krafttraining: Ältere stehen etwas leichter vom Stuhl auf, bei Gehen und Sturzrisiko bleibt vieles offen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-mythos-kreatin-aeltere</link>
-   <guid isPermaLink="false">2026-12-11-mythos-kreatin-aeltere</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Kreatin ist ein Pulver, das vor allem Kraftsportler kennen. Es soll den Muskeln helfen, kurzfristig mehr Leistung abzurufen. Aber nützt es auch Menschen mittleren und höheren Alters im Alltag, etwa beim Aufstehen vom Stuhl? Forschende aus China haben dazu acht Studien zusammengetragen, in denen Teilnehmende per Los entweder Kreatin oder ein Scheinpulver bekamen und alle zusätzlich Krafttraining machten. Insgesamt ging es um gut 400 Menschen. Beim Test, wie oft man in kurzer Zeit von einem Stuhl aufstehen kann, schnitten die Kreatin-Gruppen mit Krafttraining im Mittel spürbar besser ab als die Gruppen mit Scheinpulver. Bei Gehen, Treppensteigen, Gleichgewicht und Stürzen zeigte sich dagegen kein klares Bild.
-
-Warum das wichtig ist: Wer im höheren Alter ohnehin Krafttraining macht, könnte mit Kreatin einen kleinen Zusatznutzen haben. Das Pulver ersetzt das Training aber nicht, und bei Nierenproblemen oder vielen Medikamenten sollte man vorher mit der Ärztin oder dem Arzt sprechen.
-
-Vorbehalt: Die Datenlage ist dünn: nur acht Studien, die sich in Dauer, Training und Teilnehmenden stark unterscheiden, und nur fünf davon flossen in den Stuhl-Test ein. Ob die Studien Verzerrungen enthalten, ist nicht ganz klar, und ein Teil des Muskelzuwachses kann auch einfach zusätzliches Wasser im Gewebe sein. Dass Kreatin Stürze oder Knochenbrüche verhindert, belegt die Auswertung nicht.
-
-Quelle: Frontiers in Nutrition – https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1936501/full</description>
-  </item>
-  <item>
-   <title>Kaffee und Darm: Bei regelmäßigen Kaffeetrinkern sah der Darm anders aus, ob der Kaffee der Grund ist, bleibt offen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-mythos-kaffee-darm</link>
-   <guid isPermaLink="false">2026-12-11-mythos-kaffee-darm</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Viele merken, dass Kaffee „auf den Darm schlägt“, und manche halten ihn deshalb für schädlich. Forschende aus Dänemark haben das bei 61 gesunden Erwachsenen genauer angeschaut. Alle führten acht Tage lang Protokoll über Essen und Trinken, und im Urin wurde gemessen, wie viel Koffein ihr Körper abgebaut hatte. Fünfzig von ihnen schluckten außerdem eine kleine Messkapsel, die auf ihrem Weg durch den Verdauungstrakt neun Tage lang Säuregrad, Druck und Bewegungen aufzeichnete. Wer täglich ein bis fünf Tassen trank, hatte im Stuhl eine vielfältigere Darmflora, einen etwas saureren Dünndarm und mehr Zusammenziehungen des Dickdarms, also mehr Bewegung, die den Inhalt weiterschiebt. Dass etwas davon schädlich wäre, zeigte die Studie nicht.
-
-Warum das wichtig ist: Für gesunde Menschen gibt es hier keinen Hinweis, dass normaler Kaffeekonsum dem Darm schadet. Dass Kaffee die Verdauung anregt, passt zu dem, was viele ohnehin bemerken.
-
-Vorbehalt: Es waren nur 61 Menschen, und die Studie hat sie nur beobachtet. Vielleicht unterscheiden sich Kaffeetrinker auch sonst in ihrem Leben vom Rest. Ob der etwas saurere Dünndarm gut, schlecht oder egal ist, ist unklar, und dass Kaffee gegen Verstopfung hilft, wurde nicht geprüft. Die Forschenden wünschen sich einen Versuch, in dem Menschen zeitweise Kaffee trinken und zeitweise nicht.
-
-Quelle: Gut Microbiology (EurekAlert-Pressemitteilung) – https://www.eurekalert.org/news-releases/1151101</description>
-  </item>
-  <item>
-   <title>KI in der Walforschung: Manches wird 1000-mal schneller, aber Menschen sollen die Fragen und Ziele festlegen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-meeressaeuger-ki-kapitaen-nicht-crew</link>
-   <guid isPermaLink="false">2026-12-11-meeressaeuger-ki-kapitaen-nicht-crew</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Wer Wale und Robben erforscht, hat Berge von Fotos und Unterwasseraufnahmen. Forschende aus den USA, Australien und Kroatien beschreiben in einem Übersichtsartikel, was KI hier inzwischen leistet. Nach ihrer Darstellung ist das Erkennen einzelner Tiere auf Fotos mit KI etwa 1000-mal schneller geworden, und beim Aufspüren von Rufen in Unterwasseraufnahmen sind die Ergebnisse um ein Vielfaches besser. Manche Systeme sind besser als menschliche Fachleute. Die Autoren warnen aber: Entscheidend ist weniger, wie raffiniert das Rechenverfahren ist, sondern wie gut die Daten und Abläufe drumherum organisiert sind. Sie fordern, dass Forschende die Entwicklung selbst steuern, wie ein Kapitän und nicht wie Besatzung. Muster erkennen kann die KI gut. Abwägen, was etwas bedeutet oder was wichtig ist, soll bei Menschen bleiben.
-
-Warum das wichtig ist: Die Meldung „KI ist besser als Menschen“ stimmt oft nur für eine eng umrissene Aufgabe. Für den Schutz der Meeressäuger zählt, dass Fachleute die Systeme verstehen, kontrollieren und nachprüfen können.
-
-Vorbehalt: Das ist ein Meinungs- und Übersichtsartikel, keine neue Messung. Die Zahlen sind Beispiele der Autoren aus bestehenden Anwendungen und gelten nicht für jede Art oder jedes Gewässer.
-
-Quelle: Marine Mammal Science – https://doi.org/10.1111/mms.70238</description>
-  </item>
-  <item>
-   <title>Ein größeres KI-Modell ist nicht automatisch sicherer: Entscheidend sind gute Quellen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-medizin-ki-sicherheit-nicht-groesse</link>
-   <guid isPermaLink="false">2026-12-11-medizin-ki-sicherheit-nicht-groesse</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Oft heißt es: Je größer und leistungsfähiger ein KI-Sprachmodell, desto besser und damit auch sicherer in der Medizin. Forschende aus Deutschland wollten wissen, ob das stimmt. Sie stellten 34 Sprachmodelle, die man auf eigenen Rechnern betreiben kann, 200 Wissensfragen aus der Röntgenmedizin und prüften nicht nur, wie oft die Antwort stimmte, sondern auch, wie oft gefährlich falsch und dabei sehr selbstsicher geantwortet wurde. Das Ganze testeten sie unter sechs Bedingungen, zum Beispiel mit und ohne nachgeschlagene Texte. Am meisten half es, wenn dem Modell ein sauberer, von Ärzten geschriebener Text zur Frage mitgegeben wurde: Die Trefferquote stieg im Schnitt von gut 73 auf gut 94 Prozent, und gefährliche Fehlantworten sanken von 12 auf unter 3 Prozent. Die üblichen Tricks, etwa automatisch im Internet oder in Dokumenten nachschlagen zu lassen oder dem Modell mehr Rechenzeit zu geben, brachten diese Sicherheit nicht im gleichen Maß.
-
-Warum das wichtig ist: Wenn Kliniken oder Apps KI-Antworten nutzen, kommt es nicht nur auf das Modell an, sondern darauf, womit es gefüttert wird. Wer auf Sicherheit achtet, sollte verlässliche Quellen einbauen und nicht allein auf Größe vertrauen.
-
-Vorbehalt: Es waren nur 200 Textfragen mit Auswahlantworten aus einem Fachgebiet, keine echten Patientinnen und Patienten. Das beste Ergebnis galt für ideale, von Ärzten vorbereitete Texte, die im Alltag nicht immer vorliegen.
-
-Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03455-y</description>
-  </item>
-  <item>
-   <title>Eine Million Wörter aus alten mandschurischen Büchern per Computer erfasst, etwa jedes hundertste davon aber falsch beschriftet</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-mandschu-wortbilder-datensatz</link>
-   <guid isPermaLink="false">2026-12-11-mandschu-wortbilder-datensatz</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Die Mandschu waren das Herrscherhaus des letzten chinesischen Kaiserreichs, und ihre Schrift ist heute nur noch wenigen Menschen vertraut. Viele alte Bücher in dieser Schrift sind eingescannt, aber niemand kann sie durchsuchen, weil der Computer die Wörter nicht lesen kann. Ein Forschungsteam hat deshalb Seiten aus 15 Titeln der Staatsbibliothek zu Berlin, meist Holzdruckbücher aus dem 17. bis 19. Jahrhundert, in einzelne Wortbilder zerlegt. Drei verschiedene Leseprogramme haben jedes Wort unabhängig gelesen, und nur wenn alle drei übereinstimmten, wurde die Lesung als Beschriftung übernommen. So entstanden gut eine Million Wortbilder mit Umschrift in lateinische Buchstaben. Ein Stichproben-Check ergab, dass etwa 99 von 100 Beschriftungen stimmen. Ein darauf trainiertes Programm las Wörter aus anderen Quellen, etwa Berichten an den Kaiserhof, zu rund 98 Prozent richtig. Die Daten sind frei verfügbar, sodass andere damit eigene Lesehilfen bauen können.
-
-Warum das wichtig ist: Wer solche Bücher bisher nur Seite für Seite durchblättern konnte, bekommt so die Chance, sie nach Wörtern zu durchsuchen. Das hilft vor allem bei Schriften, die kaum jemand liest.
-
-Vorbehalt: Die Beschriftungen stammen fast nur von Computern, nicht von Menschen. Wenn alle drei Programme denselben Fehler machen, bleibt er unentdeckt. Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und fast alle Texte sind Holzdrucke, kaum Handschriften.
-
-Quelle: arXiv – https://arxiv.org/abs/2612.08137</description>
-  </item>
-  <item>
-   <title>KI-Programme fassen medizinische Forschung nur in etwa zwei von drei Fällen verlässlich zusammen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-ki-medizinforschung-zusammenfassen-cochrane</link>
-   <guid isPermaLink="false">2026-12-11-ki-medizinforschung-zusammenfassen-cochrane</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Immer mehr Ärztinnen und Ärzte lassen sich von KI-Programmen zusammenfassen, was die Forschung zu einer Behandlung sagt. Forschende aus den USA wollten wissen, ob das verlässlich klappt. Dafür bauten sie einen Test aus über 9.000 Zusammenfassungen der Cochrane-Datenbank, in der Fachleute die Studienlage zu medizinischen Fragen sorgfältig bewerten. Aus den Zusammenfassungen entstanden Fragen mit bekannter Antwort, die Mediziner und Medizinstudierende geprüft haben. Elf KI-Programme mussten diese beantworten, darunter bekannte Chatbots und spezielle Suchhilfen für Ärzte. Selbst die besten trafen das Urteil der Fachleute nur in etwa zwei von drei Fällen, die schwächsten in nur etwa einem von fünf. Bei einem getesteten Programm lag die Trefferquote bei knapp 48 Prozent, und ohne Zugriff auf die Originalberichte sank sie auf gut 40 Prozent. Ein auf Ärzte zugeschnittenes Programm widersprach selbst bei vollem Zugriff den Fachleuten sachlich in etwa der Hälfte der Fälle.
-
-Warum das wichtig ist: Wer sich von einem Chatbot oder einer KI-Suche erklären lässt, was die Forschung zu einer Behandlung sagt, bekommt eine brauchbare, aber oft unvollständige oder sogar falsche Antwort. Bei Gesundheitsfragen lohnt sich der Blick in verlässliche Originalquellen oder das Gespräch mit der Ärztin.
-
-Vorbehalt: Die Fragen wurden zunächst von einer KI aus den Zusammenfassungen erzeugt und dann von Menschen geprüft. Es ist ein Vorabdruck für eine Fachtagung, noch ohne unabhängige Begutachtung. Die Programme ändern sich laufend, die Ergebnisse gelten für die getesteten Versionen.
-
-Quelle: Princeton Engineering – https://engineering.princeton.edu/news/2026/12/07/ai-tools-have-limits-when-interpreting-medical-research</description>
-  </item>
-  <item>
-   <title>KI sortiert 15.000 Bilder aus mittelalterlichen Handschriften in 22 Gruppen, rund jedes neunte ordnet sie falsch ein</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-handschrift-bilder-sortieren</link>
-   <guid isPermaLink="false">2026-12-11-handschrift-bilder-sortieren</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Alte Handschriften enthalten nicht nur Text, sondern auch Zeichnungen von Tieren, Heiligen, Schiffen oder Sternen. Wer in Archiven nach einem bestimmten Bildmotiv suchen will, muss bisher meist Seite für Seite blättern. Ein Forschungsteam hat deshalb 15.000 solcher Bilder von Hand in 22 Themengruppen eingeteilt und damit verschiedene Bilderkennungsprogramme trainiert und getestet. Das beste Programm ordnete etwa 89 von 100 Bildern der richtigen Gruppe zu. Programme, die ohne solche Übung einfach nach Beschreibung sortieren sollten, schnitten deutlich schlechter ab. Viele Fehler entstanden, weil ein Bild zu mehreren Gruppen passen kann.
-
-Warum das wichtig ist: Archive könnten ihre Bilderschätze damit nach Motiven durchsuchbar machen, etwa „alle Darstellungen von Schiffen“. Das hilft Forschenden und Interessierten, Dinge zu finden, die sonst verborgen bleiben.
-
-Vorbehalt: Rund jedes neunte Bild wird falsch eingeordnet, und manche Gruppen überschneiden sich. Es ist ein Vorabdruck, den andere Fachleute noch nicht begutachtet haben.
-
-Quelle: arXiv – https://arxiv.org/abs/2609.33449</description>
-  </item>
-  <item>
-   <title>KI macht grobe Klimaprojektionen scharf genug für Hitzewellen und Hurrikane vor Ort</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-genfocal-klimarisiko-regional</link>
-   <guid isPermaLink="false">2026-12-11-genfocal-klimarisiko-regional</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Globale Klimamodelle rechnen mit Rasterfeldern von rund 150 Kilometern Kantenlänge, viel zu grob, um zu sagen, wie heiß es in einer bestimmten Region wird oder wie viele Hurrikane dort ankommen. Ein Team aus den USA hat eine KI entwickelt, die aus diesen groben Daten feines Wetter auf etwa 25 Kilometer genau erzeugt. Das Besondere: Sie braucht beim Lernen keine passenden Paare aus Simulation und Beobachtung, die es für künftige Klimaläufe gar nicht gibt. Die KI wurde mit Daten von 1980 bis 1999 trainiert und dann an den Jahren 2010 bis 2019 geprüft. Bei der Hitze an den heißesten Tagen lag sie etwa ein Drittel näher an der Wirklichkeit als gängige statistische Verfahren. Im Nordatlantik erzeugte sie 80 Hurrikane, beobachtet wurden 78, die grobe Simulation selbst enthielt nur 17.
-
-Warum das wichtig ist: Wer Hochwasserschutz, Stromnetze oder Hitzewarnungen für die kommenden Jahrzehnte plant, braucht Zahlen für den eigenen Ort und nicht nur für die ganze Erde. Solche KI-Verfahren machen das viel billiger als Superrechner.
-
-Vorbehalt: Die KI übersetzt nur, was das grobe Klimamodell vorgibt. Ist dieses falsch, wird auch das feine Ergebnis falsch. Geprüft wurde sie an einer Simulation mit Daten aus der jüngeren Vergangenheit, nicht an der echten Zukunft.
-
-Quelle: Nature Machine Intelligence – https://doi.org/10.1038/s42256-026-01308-7</description>
-  </item>
-  <item>
-   <title>KI hilft weniger erfahrenen Pathologen, Brustkrebs im Gewebe genauer einzuordnen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-brustkrebs-pathologie-bcacad</link>
-   <guid isPermaLink="false">2026-12-11-brustkrebs-pathologie-bcacad</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Wenn bei Verdacht auf Brustkrebs Gewebe entnommen wird, schauen Fachärzte unter dem Mikroskop, um welche Art von Tumor es sich handelt und wie aggressiv er aussieht. Das ist schwierig, und gerade bei jüngeren Fachleuten oder in Kliniken ohne Spezialisten gehen die Einschätzungen auseinander. Ein Team aus den USA und China hat eine KI entwickelt, die Gewebebilder liest, die Tumorart bestimmt und den Grad der Aggressivität einschätzt. Sie wurde an knapp 1.000 Patientinnen trainiert und an sieben weiteren Datensätzen aus Ost und West mit gut 1.500 Fällen geprüft. Die Tumorart bestimmte sie sehr zuverlässig, die Aggressivität deutlich schwächer. Mit ihrer Hilfe wurden Einschätzungen von Pathologen mit weniger als zehn Jahren Erfahrung einheitlicher, und es gab weniger Fehldiagnosen.
-
-Warum das wichtig ist: Wo erfahrene Spezialisten fehlen, könnte eine solche KI eine zweite Meinung liefern, damit Patientinnen vergleichbar eingeschätzt und behandelt werden.
-
-Vorbehalt: Die Einschätzung der Aggressivität war nur mäßig gut, und die Fehldiagnosen sanken nur um wenige Prozentpunkte. Getestet wurde an gespeicherten Bildern, nicht im laufenden Klinikalltag.
-
-Quelle: Nature Communications – https://www.nature.com/articles/s41467-026-79748-3</description>
-  </item>
-  <item>
-   <title>KI sagt die Meerestemperatur im Nordatlantik acht statt sieben Monate voraus, wenn man ihre Lernbeispiele klug auswählt</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-atlantik-sst-ki-physik-auswahl</link>
-   <guid isPermaLink="false">2026-12-11-atlantik-sst-ki-physik-auswahl</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wie warm das Wasser im tropischen Nordatlantik im Frühjahr ist, beeinflusst Wetterextreme in vielen Weltgegenden, doch Vorhersagen darüber sind schwierig. Forschende aus China und Großbritannien haben eine KI darauf trainiert, die mit Simulationen von Klimamodellen übt, weil es nicht genug echte Messjahre gibt. Der Trick: Sie nahmen nicht alle Klimamodelle, sondern nur jene, die einen bekannten Zusammenhang zwischen dem pazifischen El Niño und dem Atlantik realistisch nachbilden. Mit dieser Auswahl konnte die KI die Wassertemperatur bis zu acht Monate im Voraus brauchbar vorhersagen, eine Gruppe herkömmlicher Rechenmodelle schaffte sieben Monate. Bei extremen Frühjahren war sie nur ein wenig besser.
-
-Warum das wichtig ist: Es zeigt, dass bei KI nicht nur die Menge der Trainingsdaten zählt, sondern auch, ob sie die richtige Physik enthalten. Das kann langfristig Vorhersagen für Hurrikansaison oder Regen helfen.
-
-Vorbehalt: Der Vorsprung beträgt nur einen Monat und gilt nur für eine Meeresregion. Bei den extremsten Ereignissen ist der Gewinn klein.
-
-Quelle: npj Climate and Atmospheric Science – https://doi.org/10.1038/s41612-026-01546-x</description>
-  </item>
-  <item>
-   <title>AlphaFold3 liegt bei Eiweißen, die an Erbgut andocken, oft daneben, und zeigt sich trotzdem sicher</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-alphafold3-protein-dna</link>
-   <guid isPermaLink="false">2026-12-11-alphafold3-protein-dna</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Viele Eiweiße arbeiten, indem sie an einen bestimmten Abschnitt der Erbsubstanz DNA andocken, etwa um ein Gen an- oder auszuschalten. Forschende aus den USA wollten wissen, wie gut die KI AlphaFold3 solche Paarungen vorhersagt. Dafür verglichen sie ihre Vorhersagen mit Strukturen, die im Labor mit einer Röntgenmethode genau vermessen worden waren. Dabei nahmen sie ein DNA-schneidendes Eiweiß samt mehrerer leicht abgewandelter Varianten und ein weiteres Eiweiß, dessen DNA-Bindung noch nicht beschrieben war. Das Gesamtbild des Eiweißes traf die KI gut. An der Kontaktstelle zur DNA aber lag sie falsch: Sie verschob Bausteine, bildete die Form der DNA nicht richtig ab und drehte in einem Fall das Eiweiß auf der DNA sogar um. Wassermoleküle, die an der Kontaktstelle wichtig sind, fehlten ganz. Dabei meldete das Programm für die ganzen Komplexe hohe Sicherheit.
-
-Warum das wichtig ist: Eine KI-Vorhersage kann sehr überzeugend aussehen und trotzdem falsch sein, vor allem dann, wenn das Programm keine Unsicherheit anzeigt. Für die Entwicklung von Medikamenten oder Gen-Werkzeugen heißt das: Vorhersagen sollten im Labor oder mit klassischen Rechenverfahren gegengeprüft werden.
-
-Vorbehalt: Die Studie zeigt nur wenige Beispiele und nennt keine Fehlerquoten. Getestet wurde nur AlphaFold3, nicht andere Programme. Die Forschenden warnen aber, dass künftige Programme auch mit fehlerhaften Vorhersagen trainiert werden könnten und die Fehler dann weitergeben.
-
-Quelle: Fred Hutch Science Spotlight (zur Studie in Nucleic Acids Research) – https://www.fredhutch.org/en/news/spotlight/2026/09/bs-esler-nuc-acid-res.html</description>
-  </item>
-  <item>
-   <title>Sprach-KI zeichnet Körperpunkte von Mäusen und Wildtieren in Videos ein, fast so zuverlässig wie Menschen und viel billiger</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-vlm-tierposen-annotation</link>
-   <guid isPermaLink="false">2026-12-09-vlm-tierposen-annotation</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Um das Verhalten von Tieren zu untersuchen, muss man auf Videos Punkte wie Pfoten, Nase oder Schwanzansatz markieren. Danach lernt ein Programm, diese Punkte selbst zu finden. Das Markieren von Hand ist mühsam und bremst viele Studien. Forschende haben nun getestet, ob allgemeine KI-Modelle, die Bilder und Text verstehen, das übernehmen können, wenn man ihnen die Punkte nur in normalen Worten beschreibt. Sie verglichen 13 solcher Modelle an Videos von Mäusen, die miteinander umgehen, von laufenden Mäusen und von Wildtieren. Die besten Modelle waren so zuverlässig wie einzelne menschliche Markierer. Bei Mäusen, die sich berührten, lagen mehrere sogar näher am Mittel mehrerer Menschen als ein einzelner Mensch. Programme, die mit den KI-Markierungen ohne Korrektur trainiert wurden, verfolgten laufende Mäuse ähnlich gut wie solche, die mit Menschenarbeit trainiert wurden. Nur bei Punkten ohne klare Kante, etwa entlang des Schwanzes, wichen sie ab. Die Kosten lagen bei etwa 0,03 bis 7 US-Dollar je 100 Bilder.
-
-Warum das wichtig ist: Wenn das Markieren billiger wird, können mehr Labore und Naturschutzteams das Verhalten von Tieren genau auswerten, auch mit kleinem Budget.
-
-Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Prüfung. Getestet wurden nur drei Videosammlungen, überwiegend Mäuse. Die KI-Modelle sind kommerzielle Dienste, die sich ändern können, und bei schwierigen Szenen mit verdeckten Tieren braucht es weiterhin Menschen, die unsichere Punkte prüfen.
-
-Quelle: arXiv – https://arxiv.org/abs/2612.13460</description>
-  </item>
-  <item>
-   <title>Kaum nachprüfbar: Nur etwa jede neunte Messung der „Giftigkeit“ von KI-Texten nennt das benutzte Messprogramm genau genug</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-toxizitaets-werte-nicht-nachpruefbar</link>
-   <guid isPermaLink="false">2026-12-09-toxizitaets-werte-nicht-nachpruefbar</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Wenn Forschende prüfen wollen, ob ein KI-Sprachprogramm beleidigende oder hasserfüllte Texte erzeugt, lassen sie die Texte meist von einem anderen Programm bewerten, das jedem Text eine Art Giftigkeits-Note gibt. Ein Forschungsteam wollte wissen, ob man solche veröffentlichten Noten später überhaupt noch nachprüfen kann. Dazu haben die Forschenden 8.215 Fachartikel durchgesehen, in denen solche Messprogramme zusammen mehr als 21.000 Mal benutzt wurden. Nur bei etwa 11 von 100 dieser Einsätze stand so genau, welches Programm in welcher Version benutzt wurde, dass man es wiederfinden könnte; nur bei knapp 7 von 100 stand zusätzlich dabei, wie es eingestellt war. Außerdem haben sie Texte aus 52 Datensätzen erneut bewerten lassen und festgestellt, dass ein weit verbreitetes Programm seine Noten über die Zeit verändert, ohne dass jemand eine neue Versionsnummer nennt: Für deutsche Texte sanken die Werte seit 2024 im Schnitt um 0,32 auf einer Skala, die bei null beginnt und bei eins endet. Eine Umfrage unter 177 Autorinnen und Autoren ergab, dass nur etwa 37 Prozent ihre eigenen Messungen noch wiederholen könnten.
-
-Warum das wichtig ist: Wenn du liest, ein KI-Programm sei „weniger giftig“ als ein anderes, steckt dahinter oft ein Messprogramm, das sich verändert oder bald gar nicht mehr existiert. Solche Vergleiche sind weniger fest, als sie klingen.
-
-Vorbehalt: Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute begutachtet haben. Die Auswertung zeigt, dass Angaben fehlen, nicht, dass die Ergebnisse der einzelnen Studien falsch wären. Die Umfrage ist freiwillig beantwortet worden und muss nicht für alle Forschenden gelten.
-
-Quelle: arXiv – https://arxiv.org/abs/2612.13623</description>
-  </item>
-  <item>
-   <title>Schweine im Stall auf Video einzeln wiedererkennen: Ohrmarken lesen, ohne dass jemand Trainingsbilder beschriften muss</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-schweine-ohrmarken-synthetisch</link>
-   <guid isPermaLink="false">2026-12-09-schweine-ohrmarken-synthetisch</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>In Ställen leben viele fast gleich aussehende Schweine dicht beieinander. Wer per Kamera verfolgen will, wie es jedem einzelnen Tier geht, verliert es leicht aus den Augen, sobald es sich hinter anderen versteckt. Die Ohrmarken wären ein sicherer Ausweis, doch sie sind für die Kamera nur manchmal zu sehen. Die Forschenden haben deshalb ein Programm gebaut, das Ohrmarken auf Videos findet und die Nummer liest. Es lernte dafür an künstlich erzeugten Bildern, sodass niemand Fotos aus dem Zielstall von Hand beschriften musste. Dazu kommt ein Verfahren, das diese seltenen Lesetreffer mit den Bewegungsspuren der Tiere und der bekannten Liste aller Schweine im Stall zusammenbringt. Auf zwei einstündigen Videos stieg das Maß für die Spurtreue (ein Wert, bei dem 100 perfekt wäre) von etwa 53 auf 96 beziehungsweise von etwa 50 auf 86. Bei 86 beziehungsweise 59 Prozent der beobachteten Tiere konnte das System die Identität auf ein einziges Schwein eingrenzen, und wenn es sich festlegte, lag es in rund 99,6 Prozent der Fälle richtig.
-
-Warum das wichtig ist: Wer erkennt, wie sich einzelne Tiere über Wochen verhalten, kann Krankheit oder Stress früher bemerken. Das könnte das Tierwohl in großen Beständen verbessern, ohne dass jemand ständig im Stall Notizen macht.
-
-Vorbehalt: Es ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Getestet wurde nur an zwei Videos von je einer Stunde. Wie gut es mit schmutzigen Marken, anderen Ställen oder über Monate klappt, ist offen.
-
-Quelle: arXiv – https://arxiv.org/abs/2612.12321</description>
-  </item>
-  <item>
-   <title>KI-Chatbot für Schwangere und junge Mütter senkt nach einem Jahr weder Angst noch Niedergeschlagenheit</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-schwangerschafts-chatbot-rosie-studie</link>
-   <guid isPermaLink="false">2026-12-09-schwangerschafts-chatbot-rosie-studie</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Schwangere und Mütter mit Babys haben viele Fragen und oft Sorgen, und ein Chatbot, der rund um die Uhr antwortet, klingt nach einer guten Hilfe. Forschende aus den USA haben das in einer großen Studie geprüft. 400 Frauen aus fast allen US-Bundesstaaten, die schwanger waren oder ein Baby unter sechs Monaten hatten, wurden per Los in zwei Gruppen geteilt. Die eine bekam Zugang zu „Rosie“, einem Chatbot auf Basis moderner Sprach-KI, die andere erhielt monatlich Kinderbücher. Nach einem Jahr verglichen die Forschenden mit Fragebögen, wie ängstlich und niedergeschlagen die Frauen waren. Ergebnis: kein Unterschied. Der Chatbot wurde rege genutzt, fast alle Frauen stellten Fragen, im Mittel über hundert. Geholfen gegen Angst und Niedergeschlagenheit hat er aber nicht.
-
-Warum das wichtig ist: Dass viele Menschen einen Chatbot gern nutzen, heißt noch nicht, dass er ihrer seelischen Gesundheit nützt. Für ernste Sorgen in Schwangerschaft und Wochenbett bleiben Hebammen, Ärztinnen und Beratungsstellen wichtig.
-
-Vorbehalt: Alle Angaben stammen aus Selbstauskünften der Frauen. Die Kontrollgruppe hatte ebenfalls Kontakt zum Studienteam, was Unterschiede verkleinert haben kann. Ein Team aus Fachleuten hat bei Warnsignalen des Chatbots Kontakt aufgenommen, die Ergebnisse gelten also nicht für einen völlig allein laufenden Chatbot. Bei schwangeren Teilnehmerinnen gab es in der Chatbot-Gruppe mehr Schwangerschaftskomplikationen, das sehen die Autoren nur als Hinweis für weitere Forschung.
-
-Quelle: JAMA Network Open (Studie) – https://doi.org/10.1001/jamanetworkopen.2026.41062</description>
-  </item>
-  <item>
-   <title>Wie fehlerfrei muss eine KI antike Papyri lesen, damit sie nützt? Fürs Datieren fast perfekt, fürs Sortieren reichen viele Fehler</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-09-papyrus-handschrifterkennung-fehlertoleranz</link>
-   <guid isPermaLink="false">2026-12-09-papyrus-handschrifterkennung-fehlertoleranz</guid>
-   <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Die meisten griechischen Papyri, also Schriftstücke aus dem alten Ägypten wie Briefe, Rechnungen und Verträge, sind bis heute nie veröffentlicht worden. Programme, die Handschrift automatisch lesen, könnten sie zugänglich machen, aber sie machen Fehler. Eine Forschende aus Österreich wollte wissen, wie viele Fehler man hinnehmen kann, bevor die Texte für bestimmte Aufgaben unbrauchbar werden. Dafür nahm sie die gut 63.000 bereits gelesenen griechischen Papyrustexte einer Online-Sammlung und baute absichtlich Lesefehler ein, von 1 bis 50 von 100 Buchstaben. Dann prüfte sie, wie gut einfache Programme noch bestimmte Aufgaben lösen. Beim Trennen von Alltagsschriftstücken und Literatur hielten sie bis zu 20 Fehler pro 100 Buchstaben aus, ohne viel zu verlieren. Beim Datieren eines Textes dagegen nur etwa 3 Fehler pro 100 Buchstaben. Ein echtes Leseprogramm, das auf Papyri etwa 22 Fehler pro 100 Buchstaben machte, schnitt bei den Aufgaben sogar besser ab als die künstlich verfälschten Texte.
-
-Warum das wichtig ist: Das hilft, Erwartungen zu klären: Ein Leseprogramm, das noch nicht perfekt ist, kann trotzdem schon beim Durchsuchen und Vorsortieren ungelesener Papyri nützen, nur nicht beim genauen Datieren.
-
-Vorbehalt: Ein Vorabdruck ohne unabhängige Begutachtung. Getestet wurden einfache Programme an künstlich verfälschten Texten; die Autorin nennt die Grenzwerte selbst nur Untergrenzen. Die echte Handschrifterkennung wurde nur an einer Auswahl von 373 Papyri verglichen.
-
-Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2609.37755</description>
   </item>
  </channel>
 </rss>

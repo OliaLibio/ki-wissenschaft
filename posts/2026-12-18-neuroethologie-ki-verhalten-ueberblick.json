@@ -1,0 +1,45 @@
+{
+ "published": "2026-09-03",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Autorenteam aus China, u. a. Shenzhen Institutes of Advanced Technology (Chinesische Akademie der Wissenschaften)",
+ "maturity": "review",
+ "source": {
+  "name": "The Innovation Reviews via EurekAlert",
+  "url": "https://www.eurekalert.org/news-releases/1150145"
+ },
+ "more": [
+  {
+   "name": "Studie (DOI)",
+   "url": "https://doi.org/10.59717/j.tirv.2026.100012"
+  }
+ ],
+ "de": {
+  "title": "KI soll Tierverhalten genauer messen als klassische Labortests, doch die Daten verschiedener Labore passen bisher nicht zusammen",
+  "summary": "In vielen Laboren wird Tierverhalten immer noch mit einfachen Tests untersucht: Eine Maus läuft durch ein Labyrinth, und gemessen wird zum Beispiel, wo sie sich aufhält und wie schnell sie ist. Dabei geht viel verloren. Erstarrt ein Tier vor Angst oder ruht es sich nur aus? Beides sieht in solchen Messwerten ähnlich aus. Ein Forschungsteam aus China hat in einem Überblicksartikel zusammengetragen, wie KI das ändern soll. Es beschreibt eine Kette aus fünf Schritten: Das Tier wird gefilmt, ein Programm findet die Körperhaltung, dann erkennt es einzelne Handlungen wie Putzen oder Schnüffeln, danach deutet es, was das Verhalten bedeutet, und zuletzt wird es mit Messungen aus dem Gehirn oder dem Körper verknüpft. Als größte Hindernisse nennen die Forschenden, dass es keine einheitlichen Definitionen für Verhaltensweisen gibt, dass die Daten verschiedener Labore nicht zueinander passen und dass Gruppen von Tieren schwer zu verfolgen sind. Vorgeschlagen werden unter anderem einheitliche Körpermodelle für jede Tierart und simulierte Tiere, mit denen Programme trainiert werden können.",
+  "why": "Wer verstehen will, wie sich Tiere in Not, Stress oder Krankheit verhalten, braucht Messungen, die mehr erfassen als Ort und Tempo. Der Artikel zeigt, wo die Technik heute steht und woran es noch hakt, bevor Ergebnisse aus verschiedenen Laboren vergleichbar werden.",
+  "caveat": "Das ist ein Überblicksartikel ohne eigene neue Versuche. Zwei der Hauptideen, die die Forschenden vorstellen, sind bislang nur Vorschläge und nicht getestet. Zwei Autoren arbeiten bei einer Firma, die Patente auf eine verwandte Technik hält."
+ },
+ "en": {
+  "title": "AI is meant to measure animal behaviour more precisely than classic lab tests, but data from different labs still do not fit together",
+  "summary": "In many labs, animal behaviour is still studied with simple tests: a mouse runs through a maze, and researchers measure, for example, where it stays and how fast it moves. A lot gets lost that way. Is an animal frozen with fear or just resting? Both look similar in such numbers. A research team from China has gathered in a review article how AI is supposed to change this. It describes a chain of five steps: the animal is filmed, a program finds its body posture, then it recognises single actions such as grooming or sniffing, then it interprets what the behaviour means, and finally it is linked to measurements from the brain or body. The biggest obstacles, the researchers say, are that there are no shared definitions of behaviours, that data from different labs do not match, and that groups of animals are hard to track. They suggest, among other things, standard body models for each species and simulated animals that programs can be trained on.",
+  "why": "Anyone who wants to understand how animals behave in distress, stress or illness needs measurements that capture more than place and speed. The article shows where the technology stands and what still holds it back before results from different labs become comparable.",
+  "caveat": "This is a review article with no new experiments of its own. Two of the main ideas the authors present are so far only proposals and have not been tested. Two authors work for a company that holds patents on a related technology."
+ },
+ "ru": {
+  "title": "ИИ должен измерять поведение животных точнее классических лабораторных тестов, но данные разных лабораторий пока не сходятся",
+  "summary": "Во многих лабораториях поведение животных до сих пор изучают простыми тестами: мышь бежит по лабиринту, а измеряют, например, где она находится и как быстро движется. При этом многое теряется. Замерло ли животное от страха или просто отдыхает? В таких цифрах это выглядит похоже. Исследователи из Китая собрали в обзорной статье, как ИИ должен это изменить. Они описывают цепочку из пяти шагов: животное снимают на видео, программа находит позу тела, затем распознаёт отдельные действия, например умывание или обнюхивание, потом толкует, что означает поведение, и наконец связывает его с измерениями мозга или тела. Главные препятствия, по словам авторов: нет единых определений поведения, данные разных лабораторий не совпадают, а группы животных трудно отслеживать. Они предлагают, среди прочего, единые модели тела для каждого вида и симулированных животных, на которых можно обучать программы.",
+  "why": "Чтобы понять, как ведут себя животные при страданиях, стрессе или болезни, нужны измерения, которые охватывают больше, чем место и скорость. Статья показывает, где сейчас стоит технология и что мешает сравнивать результаты разных лабораторий.",
+  "caveat": "Это обзорная статья без собственных новых экспериментов. Две из главных идей авторов пока лишь предложения и не проверены. Двое авторов работают в компании, которой принадлежат патенты на родственную технологию."
+ },
+ "image": {
+  "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/3d82d8fd-9adf-4c56-b170-4abcf216aabf/Rendition/low-res/Content/Public",
+  "kind": "press",
+  "credit": "Bild: Innovation Press via EurekAlert",
+  "link": "https://www.eurekalert.org/news-releases/1150145"
+ },
+ "id": "2026-12-18-neuroethologie-ki-verhalten-ueberblick",
+ "date": "2026-12-18",
+ "category": "tiere"
+}
