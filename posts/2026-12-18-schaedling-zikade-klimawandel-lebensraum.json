@@ -1,0 +1,45 @@
+{
+ "published": "2026-07-22",
+ "countries": [
+  "KR"
+ ],
+ "institution": "Chungnam National University",
+ "maturity": "study",
+ "source": {
+  "name": "Journal of Zoological Systematics and Evolutionary Research",
+  "url": "https://doi.org/10.48130/jzser-0026-0003"
+ },
+ "more": [
+  {
+   "name": "EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1152490"
+  }
+ ],
+ "de": {
+  "title": "Maschinelles Lernen: Für einen Pflanzenschädling könnte sich das geeignete Klima bis 2100 mehr als verdoppeln",
+  "summary": "Die Schwarze Zikade ist ein Insekt aus Asien, das an mehr als 60 Pflanzenarten saugt, darunter Zitrusfrüchte, Tee und Kaffee. Forschende aus Südkorea wollten wissen, wo auf der Welt es ihr in Zukunft warm und feucht genug werden könnte. Dafür fütterten sie drei Lernprogramme mit 437 weltweiten Fundorten der Art und mit Klimadaten und ließen sie berechnen, wo die Lebensbedingungen passen. Die drei Ergebnisse wurden zu einem gemeinsamen Bild verrechnet. Heute passt das Klima für die Art auf etwa 7,6 Prozent der betrachteten Landfläche. Bis zum Ende des Jahrhunderts könnten es bei mittleren Emissionen 12,3 und bei hohen Emissionen 18 Prozent sein.",
+  "why": "Solche Karten helfen Behörden, früh zu entscheiden, wo sie Einfuhren kontrollieren und Felder beobachten sollten, bevor sich ein Schädling festsetzt.",
+  "caveat": "Dass das Klima passt, heißt nicht, dass die Art dort ankommt und überlebt. Die Modelle kennen weder Handelswege noch Wirtspflanzen. Mit 437 Fundorten ist die Datenbasis eher klein, und die drei Programme weichen deutlich voneinander ab."
+ },
+ "en": {
+  "title": "Machine learning: the climate suitable for one crop pest could more than double by 2100",
+  "summary": "The black planthopper is an insect from Asia that sucks on more than 60 plant species, including citrus, tea and coffee. Researchers from South Korea wanted to know where in the world it might become warm and humid enough for it in the future. They fed three machine-learning programs 437 worldwide sightings of the species along with climate data and had them calculate where living conditions fit. The three results were combined into one picture. Today the climate suits the species on about 7.6 percent of the land analysed. By the end of the century it could be 12.3 percent under medium emissions and 18 percent under high emissions.",
+  "why": "Maps like this help authorities decide early where to check imports and watch fields before a pest settles in.",
+  "caveat": "A suitable climate does not mean the species will get there and survive. The models know neither trade routes nor host plants. With 437 sightings the data base is rather small, and the three programs differ clearly from each other."
+ },
+ "ru": {
+  "title": "Машинное обучение: климат, подходящий для одного вредителя растений, к 2100 году может расшириться более чем вдвое",
+  "summary": "Чёрная цикадка — насекомое из Азии, которое сосёт соки более чем из 60 видов растений, включая цитрусовые, чай и кофе. Исследователи из Южной Кореи хотели узнать, где в мире в будущем может стать достаточно тепло и влажно для неё. Они дали трём программам машинного обучения 437 мировых находок вида и климатические данные и поручили рассчитать, где подходят условия жизни. Три результата объединили в одну картину. Сегодня климат подходит этому виду примерно на 7,6 процента изученной суши. К концу века это может быть 12,3 процента при средних выбросах и 18 процентов при высоких.",
+  "why": "Такие карты помогают властям заранее решать, где проверять ввоз и наблюдать за полями, пока вредитель не закрепился.",
+  "caveat": "Подходящий климат не означает, что вид туда доберётся и выживет. Модели не знают ни торговых путей, ни растений-хозяев. 437 находок — довольно малая база, а три программы заметно расходятся между собой."
+ },
+ "image": {
+  "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/0f023d38-02f6-445a-be8b-ee25f069443d/Rendition/low-res/Content/Public",
+  "kind": "press",
+  "credit": "Bild: Journal of Zoological Systematics and Evolutionary Research, über EurekAlert!",
+  "link": "https://www.eurekalert.org/news-releases/1152490"
+ },
+ "id": "2026-12-18-schaedling-zikade-klimawandel-lebensraum",
+ "date": "2026-12-18",
+ "category": "klima"
+}

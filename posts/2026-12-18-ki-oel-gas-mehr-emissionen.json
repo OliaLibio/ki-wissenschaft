@@ -1,0 +1,45 @@
+{
+ "published": "2026-08-04",
+ "countries": [
+  "US"
+ ],
+ "institution": "Enabled Emissions Campaign und Purdue University",
+ "maturity": "study",
+ "source": {
+  "name": "npj Climate Action",
+  "url": "https://doi.org/10.1038/s44168-026-00411-0"
+ },
+ "more": [
+  {
+   "name": "Inside Climate News",
+   "url": "https://insideclimatenews.org/news/13082026/ai-enables-oil-and-gas-production/"
+  }
+ ],
+ "de": {
+  "title": "Rechenbeispiel zum Klima: KI könnte über die Öl- und Gasförderung mehr CO2 verursachen, als sie anderswo einspart",
+  "summary": "Wenn es um das Klima und Künstliche Intelligenz geht, wird meist über den Strombedarf der Rechenzentren gesprochen. Ein Forschungsteam aus den USA hat eine andere Frage gestellt: Was passiert, wenn KI ganze Wirtschaftszweige effizienter macht, auch die Förderung von Öl und Gas? Dafür haben sie ein großes Computermodell der Weltwirtschaft und ihrer Energieversorgung benutzt und darin KI als Werkzeug eingebaut, das die Arbeit in einem Sektor produktiver macht. Sie ließen das für Öl und Gas und für erneuerbare Energien gleichzeitig laufen und rechneten verschiedene Szenarien durch. Ergebnis: Solange KI auch nur etwas die Förderung fossiler Brennstoffe verbessert, steigen die weltweiten CO2-Emissionen unterm Strich, und zwar um 0,47 bis 1,8 Milliarden Tonnen pro Jahr, das sind etwa 1,2 bis 4,8 Prozent der weltweiten energiebedingten Emissionen von 2024. Damit die Emissionen sinken, müsste KI den erneuerbaren Energien vier- bis fünfmal mehr helfen als den fossilen.",
+  "why": "Beim Klima-Fußabdruck von KI zählt nicht nur der Strom, den sie selbst braucht, sondern auch, wofür sie eingesetzt wird. Das ist eine Frage an Politik und Unternehmen, nicht an die einzelne Nutzerin.",
+  "caveat": "Das sind Ergebnisse eines Modells mit Annahmen darüber, wie stark KI die Branchen produktiver macht. Eine Messung in der Wirklichkeit ist es nicht. Die Spannbreite der Ergebnisse ist groß, und Einflüsse wie neue Gesetze oder Preise sind darin nur grob berücksichtigt."
+ },
+ "en": {
+  "title": "Climate calculation: AI could cause more CO2 through oil and gas production than it saves elsewhere",
+  "summary": "When people talk about AI and the climate, they usually talk about the electricity that data centres use. A research team from the USA asked a different question: what happens when AI makes whole industries more efficient, including oil and gas production? They used a large computer model of the world economy and its energy supply, and built AI into it as a tool that makes work in a sector more productive. They ran it for oil and gas and for renewable energy at the same time and calculated different scenarios. The result: as long as AI improves fossil fuel production even a little, worldwide CO2 emissions rise overall, by 0.47 to 1.8 billion tonnes per year, or about 1.2 to 4.8 percent of global energy-related emissions in 2024. For emissions to fall, AI would have to help renewable energy four to five times more than it helps fossil fuels.",
+  "why": "For the climate footprint of AI, it is not only the electricity it uses that counts, but also what it is used for. That is a question for politics and companies, not for the individual user.",
+  "caveat": "These are results from a model built on assumptions about how much AI makes industries more productive. They are not measurements from the real world. The range of results is wide, and influences such as new laws or prices are only roughly included."
+ },
+ "ru": {
+  "title": "Расчёт для климата: ИИ может вызвать через добычу нефти и газа больше CO2, чем сэкономит в других местах",
+  "summary": "Когда говорят об ИИ и климате, обычно имеют в виду электричество, которое потребляют дата-центры. Исследователи из США задали другой вопрос: что будет, если ИИ сделает эффективнее целые отрасли, в том числе добычу нефти и газа? Они взяли большую компьютерную модель мировой экономики и её энергоснабжения и встроили в неё ИИ как инструмент, повышающий производительность работы в отрасли. Модель одновременно считала нефть и газ и возобновляемую энергетику в разных сценариях. Результат: пока ИИ хоть немного улучшает добычу ископаемого топлива, мировые выбросы CO2 в итоге растут, на 0,47–1,8 миллиарда тонн в год, то есть примерно на 1,2–4,8 процента мировых выбросов от энергетики в 2024 году. Чтобы выбросы снижались, ИИ должен помогать возобновляемой энергетике в четыре–пять раз сильнее, чем ископаемой.",
+  "why": "Для климатического следа ИИ важно не только электричество, которое он потребляет, но и то, для чего его используют. Это вопрос к политике и компаниям, а не к отдельному пользователю.",
+  "caveat": "Это результаты модели, построенной на допущениях о том, насколько ИИ повышает производительность отраслей. Это не измерения в реальном мире. Разброс результатов велик, а такие факторы, как новые законы или цены, учтены лишь приблизительно."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44168-026-00411-0/MediaObjects/44168_2026_411_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Climate Action",
+  "link": "https://doi.org/10.1038/s44168-026-00411-0"
+ },
+ "id": "2026-12-18-ki-oel-gas-mehr-emissionen",
+ "date": "2026-12-18",
+ "category": "klima"
+}

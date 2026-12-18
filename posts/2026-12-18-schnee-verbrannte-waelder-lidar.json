@@ -1,0 +1,45 @@
+{
+ "published": "2026-06-17",
+ "countries": [
+  "US"
+ ],
+ "institution": "Forschende aus den USA (The Cryosphere)",
+ "maturity": "study",
+ "source": {
+  "name": "The Cryosphere",
+  "url": "https://tc.copernicus.org/articles/20/3467/2026/"
+ },
+ "more": [
+  {
+   "name": "DOI",
+   "url": "https://doi.org/10.5194/tc-20-3467-2026"
+  }
+ ],
+ "de": {
+  "title": "Nach Waldbränden liegt im Frühjahr weniger Schnee: KI-Auswertung von Flugzeug-Laserdaten aus Kalifornien",
+  "summary": "Schnee in den Bergen ist ein riesiger Wasserspeicher: Er schmilzt im Frühjahr und füllt Flüsse und Stauseen. Aber was passiert mit diesem Speicher, wenn der Wald darüber abgebrannt ist? Forschende aus den USA haben dafür Messungen aus Flugzeugen ausgewertet, die mit Laserstrahlen die Schneehöhe in der Sierra Nevada in Kalifornien erfasst hatten. Insgesamt flossen 114 solcher Messflüge in neun Einzugsgebieten ein. Ein Lernverfahren (ein Computerprogramm, das Muster in Daten findet) sollte für jeden Flug berechnen, wie viel Schnee an einer Stelle läge, wenn der Wald verbrannt wäre, und wie viel, wenn er unversehrt wäre. In der Schmelzzeit lag in verbrannten Wäldern bei 83 Prozent der Messflüge weniger Schnee als im Vergleichsfall. Besonders groß waren die Unterschiede oberhalb von etwa 2000 Metern und an Südhängen. In der Aufbauphase des Winters war der Schnee in verbrannten Wäldern dagegen bei gut der Hälfte der Flüge sogar etwas tiefer.",
+  "why": "Wer in trockenen Regionen Wasser aus Schneeschmelze bezieht, kann daraus lernen: Waldbrände verändern nicht nur die Landschaft, sondern auch, wie schnell und wie viel Wasser im Frühjahr talwärts kommt.",
+  "caveat": "Das Verfahren rechnet mit Vergleichsfällen, die das Programm selbst schätzt; echte Zwillingsflächen gibt es nicht. Die Studie gilt für die Sierra Nevada und sagt nichts darüber, wie viel Wasser am Ende tatsächlich in Flüssen ankommt."
+ },
+ "en": {
+  "title": "After wildfires, less snow remains in spring: AI analysis of airborne laser data from California",
+  "summary": "Mountain snow is a huge water store: it melts in spring and feeds rivers and reservoirs. But what happens to that store when the forest above it has burned? Researchers in the USA analysed measurements from aircraft that used laser beams to record snow depth in California's Sierra Nevada. In total, 114 survey flights over nine river basins went into the study. A learning method (a computer program that finds patterns in data) was set to calculate, for each flight, how much snow there would be at a spot if the forest had burned and how much if it were intact. During the melt season, burned forests held less snow than the comparison case in 83 percent of flights. The differences were largest above roughly 2,000 metres and on south-facing slopes. In the build-up phase of winter, snow in burned forests was actually slightly deeper in a bit more than half of the flights.",
+  "why": "Anyone who depends on snowmelt in dry regions can take away that wildfires change more than the landscape: they also change how fast and how much water comes downhill in spring.",
+  "caveat": "The method relies on comparison cases that the program estimates itself; there are no true twin plots. The study covers the Sierra Nevada and does not say how much water finally reaches rivers."
+ },
+ "ru": {
+  "title": "После лесных пожаров весной остаётся меньше снега: ИИ-анализ лазерных данных с самолётов в Калифорнии",
+  "summary": "Горный снег — огромный запас воды: весной он тает и наполняет реки и водохранилища. Но что с этим запасом, если лес над ним сгорел? Исследователи из США проанализировали измерения с самолётов, которые лазером определяли толщину снега в Сьерра-Неваде в Калифорнии. Всего использовали 114 полётов над девятью речными бассейнами. Обучаемая программа (она находит закономерности в данных) для каждого полёта рассчитывала, сколько снега было бы в точке, если бы лес сгорел, и сколько, если бы остался целым. В период таяния в сгоревших лесах снега было меньше, чем в сравнительном случае, в 83 процентах полётов. Различия были самыми большими выше примерно 2000 метров и на южных склонах. В период накопления зимой снег в сгоревших лесах, наоборот, был чуть глубже чуть более чем в половине полётов.",
+  "why": "Тем, кто зависит от талой воды в засушливых регионах, полезно знать: пожары меняют не только пейзаж, но и то, как быстро и сколько воды спускается с гор весной.",
+  "caveat": "Метод опирается на сравнительные случаи, которые программа оценивает сама; настоящих «двойников» участков нет. Исследование относится к Сьерра-Неваде и не говорит, сколько воды в итоге доходит до рек."
+ },
+ "image": {
+  "src": "https://tc.copernicus.org/articles/20/3467/2026/tc-20-3467-2026-f01-web.jpg",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, The Cryosphere",
+  "link": "https://tc.copernicus.org/articles/20/3467/2026/"
+ },
+ "id": "2026-12-18-schnee-verbrannte-waelder-lidar",
+ "date": "2026-12-18",
+ "category": "klima"
+}

@@ -1,0 +1,46 @@
+{
+ "published": "2026-12-02",
+ "countries": [
+  "GH",
+  "US"
+ ],
+ "institution": "KNUST Kumasi (Ghana) und Clark University (USA)",
+ "maturity": "study",
+ "source": {
+  "name": "Frontiers in Agronomy",
+  "url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.1959692/full"
+ },
+ "more": [
+  {
+   "name": "DOI",
+   "url": "https://doi.org/10.3389/fagro.2026.1959692"
+  }
+ ],
+ "de": {
+  "title": "Kakaoernte in Ghana: Wind und trockene Tage hängen am stärksten mit der Menge zusammen, Vorhersagen bleiben aber grob",
+  "summary": "Ghana gehört zu den wichtigsten Kakaoländern, und Bäuerinnen und Bauern spüren, wie stark das Wetter ihre Ernte beeinflusst. Forschende aus Ghana und den USA wollten genauer wissen, welche Wetterfaktoren dabei zählen. Sie verglichen Wetter- und Bodendaten von 2011 bis 2023 mit den monatlichen Kakaomengen aus einem Bezirk und befragten außerdem 435 Bäuerinnen und Bauern. Dann ließen sie zehn Lernverfahren (Computerprogramme, die Muster in Daten finden) die monatliche Menge vorhersagen. Am stärksten hingen Wind (weniger Kakao bei mehr Wind) und die Zahl trockener Tage (mehr Kakao bei mehr trockenen Tagen) mit der Menge zusammen. Die besten Verfahren erklärten in einem Testzeitraum von zwei Jahren etwa zwei Drittel der Schwankungen. Befragt nach Problemen nannten die Bauern vor allem wechselhaftes Wetter, Schädlinge und Krankheiten; nur wenige nutzten Wetterinformationen.",
+  "why": "Wetterdaten könnten Beratung für Kakaobauern verbessern, etwa bei der Planung von Arbeit. Die Studie zeigt vor allem, welche Wetterfaktoren sich lohnen, genauer zu beobachten.",
+  "caveat": "Die Forschenden sagen selbst, dass dies kein einsatzbereites Vorhersagesystem ist. Es sind nur Daten eines Bezirks, der Testzeitraum umfasst nur 24 Monate, und ein Zusammenhang beweist keine Ursache."
+ },
+ "en": {
+  "title": "Cocoa harvests in Ghana: wind and dry days are most strongly linked to output, but forecasts stay rough",
+  "summary": "Ghana is one of the world's leading cocoa producers, and farmers feel how strongly the weather shapes their harvest. Researchers from Ghana and the USA wanted to know more precisely which weather factors matter. They compared weather and soil data from 2011 to 2023 with monthly cocoa amounts from one district and also surveyed 435 farmers. Then they let ten learning methods (computer programs that find patterns in data) predict the monthly amount. Wind (less cocoa with more wind) and the number of dry days (more cocoa with more dry days) were most strongly linked to output. In a two-year test period, the best methods explained about two thirds of the swings. Asked about problems, farmers mainly named changeable weather, pests and diseases; few used weather information.",
+  "why": "Weather data could improve advice for cocoa farmers, for example for planning work. The study mainly shows which weather factors are worth watching more closely.",
+  "caveat": "The authors themselves say this is not a ready-to-use forecasting system. It uses data from a single district, the test period is only 24 months, and a link does not prove a cause."
+ },
+ "ru": {
+  "title": "Урожай какао в Гане: сильнее всего с объёмом связаны ветер и сухие дни, но прогнозы остаются грубыми",
+  "summary": "Гана — одна из главных стран-производителей какао, и фермеры чувствуют, как сильно погода влияет на урожай. Исследователи из Ганы и США хотели точнее выяснить, какие погодные факторы важны. Они сравнили данные о погоде и почве за 2011–2023 годы с ежемесячными объёмами какао в одном округе и опросили 435 фермеров. Затем десять обучаемых методов (программ, которые находят закономерности в данных) предсказывали месячный объём. Сильнее всего с объёмом были связаны ветер (больше ветра — меньше какао) и число сухих дней (больше сухих дней — больше какао). За двухлетний тестовый период лучшие методы объясняли около двух третей колебаний. Фермеры называли главными проблемами переменчивую погоду, вредителей и болезни; лишь немногие пользовались данными о погоде.",
+  "why": "Данные о погоде могут улучшить советы для какао-фермеров, например при планировании работ. Исследование прежде всего показывает, за какими погодными факторами стоит следить.",
+  "caveat": "Сами авторы говорят, что это не готовая система прогноза. Данные из одного округа, тестовый период всего 24 месяца, а связь не доказывает причину."
+ },
+ "image": {
+  "src": "https://www.frontiersin.org/files/Articles/1959692/xml-images/fagro-08-1959692-g001.webp",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Frontiers in Agronomy",
+  "link": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.1959692/full"
+ },
+ "id": "2026-12-18-kakao-ghana-klima-lernverfahren",
+ "date": "2026-12-18",
+ "category": "klima"
+}
