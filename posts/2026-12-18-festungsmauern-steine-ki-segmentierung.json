@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-18-festungsmauern-steine-ki-segmentierung",
+ "date": "2026-12-18",
+ "published": "2026-10-14",
+ "category": "archaeologie",
+ "countries": [
+  "DE",
+  "TR"
+ ],
+ "institution": "Universität des Saarlandes und Max-Planck-Institut für Informatik",
+ "maturity": "study",
+ "source": {
+  "name": "Journal of Computer Applications in Archaeology",
+  "url": "https://journal.caa-international.org/articles/10.5334/jcaa.341"
+ },
+ "more": [
+  {
+   "name": "DOI",
+   "url": "https://doi.org/10.5334/jcaa.341"
+  }
+ ],
+ "de": {
+  "title": "KI unterscheidet die Mauerarten antiker Festungen in der Türkei, trennt aber grob behauene Steine noch schlecht",
+  "summary": "Wie eine alte Mauer gebaut ist, verrät viel über ihr Alter und ihre Erbauer: Sind die Steine glatt und quaderförmig, vieleckig ineinandergepasst oder nur grob aus dem Steinbruch gebrochen? Bisher zeichnen Fachleute das mühsam von Hand ein. Ein Team aus Deutschland hat deshalb ein Bilderkennungsprogramm darauf trainiert, die Mauerarten selbst zu markieren. Es bekommt zwei Sorten von Informationen aus 3D-Modellen, die aus vielen Fotos zusammengerechnet wurden: wie die Mauer aussieht und wie ihre Oberfläche geformt ist, also wo Fugen und Kanten verlaufen. Trainiert wurde mit rund 5.600 von Hand eingezeichneten Steinen auf knapp 1.900 Quadratmetern Mauerfläche an antiken Anlagen im Südwesten der Türkei. Mit beiden Informationen zusammen arbeitete das Programm besser als mit nur einer: Gegenüber der reinen Formauswertung war es etwa ein Zehntel genauer, gegenüber der reinen Bildauswertung rund vier Prozent.",
+  "why": "Mauerarten zu bestimmen ist ein Standardwerkzeug, um Bauphasen zu erkennen und Anlagen zu datieren. Wenn ein Programm die Vorarbeit macht, bleibt Fachleuten mehr Zeit zum Deuten. Das hilft besonders bei langen Mauern, die kaum jemand Stein für Stein zeichnen kann.",
+  "caveat": "Getestet wurde an nur vier Mauern. Die grob behauenen Steine wurden schlecht erkannt, und das Programm sagte manchmal vieleckige Steine voraus, wo gar keine waren. Nur knapp die Hälfte der einzelnen Steine wurde sauber als eigener Stein abgetrennt. Ein fertiges Werkzeug für die Praxis ist das noch nicht."
+ },
+ "en": {
+  "title": "AI tells apart the wall types of ancient fortifications in Turkey, but still handles roughly cut stones poorly",
+  "summary": "How an old wall is built says a lot about its age and builders: are the stones smooth and rectangular, fitted together in many-sided shapes, or just roughly broken out of a quarry? So far specialists draw this in by hand, which is laborious. A team from Germany trained an image-recognition program to mark the wall types by itself. It receives two kinds of information from 3D models calculated from many photos: what the wall looks like and how its surface is shaped, that is, where joints and edges run. The training used about 5,600 hand-drawn stones on almost 1,900 square metres of wall surface at ancient sites in south-western Turkey. With both kinds of information together the program did better than with either alone: compared with shape alone it was about a tenth more accurate, and compared with appearance alone about four percent.",
+  "why": "Determining wall types is a standard tool for spotting building phases and dating sites. If a program does the groundwork, experts have more time to interpret. This helps especially with long walls that hardly anyone can draw stone by stone.",
+  "caveat": "It was tested on only four walls. Roughly cut stones were recognised badly, and the program sometimes predicted many-sided stones where there were none. Only about half of the individual stones were cleanly separated as single stones. It is not yet a finished tool for practice."
+ },
+ "ru": {
+  "title": "ИИ различает типы кладки древних крепостей в Турции, но грубо обтёсанные камни пока распознаёт плохо",
+  "summary": "То, как построена старая стена, многое говорит о её возрасте и строителях: камни гладкие и прямоугольные, многоугольные и подогнанные друг к другу или просто грубо отколотые в карьере? Пока специалисты рисуют это вручную, что очень трудоёмко. Команда из Германии обучила программу распознавания изображений самой отмечать типы кладки. Она получает два вида сведений из 3D-моделей, рассчитанных по множеству фотографий: как стена выглядит и какова форма её поверхности, то есть где проходят швы и края. Обучали на примерно 5600 нарисованных вручную камнях на почти 1900 квадратных метрах стены в древних памятниках на юго-западе Турции. С обоими видами сведений программа работала лучше, чем с одним: по сравнению с одной только формой она была примерно на десятую часть точнее, по сравнению с одним только видом около четырёх процентов.",
+  "why": "Определение типа кладки — стандартный способ выявлять этапы строительства и датировать памятники. Если подготовительную работу делает программа, у специалистов остаётся больше времени на толкование. Особенно это помогает с длинными стенами, которые почти никто не может зарисовать камень за камнем.",
+  "caveat": "Проверяли всего на четырёх стенах. Грубо обтёсанные камни распознавались плохо, а многоугольные программа иногда «видела» там, где их не было. Лишь примерно половина отдельных камней была чисто выделена как отдельный камень. Готовым инструментом для практики это пока не является."
+ },
+ "image": {
+  "src": "https://storage.googleapis.com/jnl-up-j-jcaa-files/journals/1/articles/341/6acf5154c0c1d.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Journal of Computer Applications in Archaeology",
+  "link": "https://journal.caa-international.org/articles/10.5334/jcaa.341"
+ }
+}

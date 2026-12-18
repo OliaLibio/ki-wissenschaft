@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-18-karakalpakstan-kunst-ki-spurensuche",
+ "date": "2026-12-18",
+ "published": "2026-12-06",
+ "category": "archaeologie",
+ "countries": [
+  "CN",
+  "UZ"
+ ],
+ "institution": "Zhejiang University",
+ "maturity": "study",
+ "source": {
+  "name": "Heritage (MDPI)",
+  "url": "https://www.mdpi.com/2571-9408/9/12/531"
+ },
+ "more": [
+  {
+   "name": "DOI",
+   "url": "https://doi.org/10.3390/heritage9120531"
+  }
+ ],
+ "de": {
+  "title": "KI grenzt die Suche nach antiken Stätten in Usbekistan auf 2 Prozent der Fläche ein und findet 10 von 11 bekannten",
+  "summary": "Wer in einer riesigen Wüsten- und Steppenlandschaft nach alten Siedlungen und Burgen sucht, muss Tausende Satellitenbilder durchsehen, und das dauert Jahre. Ein chinesisches Team hat deshalb einen anderen Weg probiert: Ein Bildprogramm, das Bilder künstlich erzeugen kann, lernt zuerst, wie die Landschaft ohne Menschenspuren aussehen müsste, und stellt sie nach. Stellen, an denen diese Nachbildung deutlich vom echten Bild abweicht, sind verdächtig, denn dort könnte etwas Menschengemachtes liegen. Die Forschenden haben das in Karakalpakstan im Nordwesten Usbekistans an einem Gebiet von rund 12.000 Quadratkilometern ausprobiert, etwas kleiner als Schleswig-Holstein. Die Fachleute mussten nur noch knapp 2 Prozent der Fläche prüfen, und von elf bekannten Fundstätten tauchten zehn darunter auf. Mehrere gängige Bilderkennungsprogramme und zwei Sprachmodelle, die man mit denselben Bildern befragte, fanden in einem größeren Prüfbereich weniger der bekannten Stätten.",
+  "why": "Die Methode braucht keine Beispiele bekannter Fundstätten zum Lernen. Das ist nützlich in Regionen, in denen kaum etwas erforscht ist und deshalb keine Übungsdaten existieren. Sie ersetzt Archäologinnen aber nicht, sondern sagt ihnen, wo sie zuerst hinschauen sollten.",
+  "caveat": "Getestet wurde nur in einem einzigen Gebiet, und die Liste der elf Vergleichsstätten wurde erst nach den Versuchen zusammengestellt. Auch Straßen, Gebäude und Felder fallen dem Programm auf und machen Arbeit. Eine Stätte wurde gar nicht gefunden. Ob es anderswo genauso gut klappt, ist offen."
+ },
+ "en": {
+  "title": "AI narrows the search for ancient sites in Uzbekistan to 2 percent of the area and finds 10 of 11 known ones",
+  "summary": "Anyone looking for old settlements and forts in a huge desert and steppe landscape has to go through thousands of satellite images, which takes years. A Chinese team tried a different route: an image program that can generate pictures first learns what the landscape should look like without human traces and redraws it. Places where this redrawing differs strongly from the real image are suspicious, because something man-made might be there. The researchers tried this in Karakalpakstan in north-western Uzbekistan, on an area of about 12,000 square kilometres, a bit larger than Cyprus. Experts only had to check just under 2 percent of the area, and ten of eleven known sites showed up in it. Several common image-recognition programs and two language models given the same images found fewer of the known sites while flagging a larger area.",
+  "why": "The method needs no examples of known sites to learn from. That helps in regions where little is explored and no training data exist. It does not replace archaeologists, but tells them where to look first.",
+  "caveat": "It was tested in only one area, and the list of eleven comparison sites was put together after the experiments. Roads, buildings and fields also stand out and create extra work. One site was not found at all. Whether it works as well elsewhere is open."
+ },
+ "ru": {
+  "title": "ИИ сужает поиск древних памятников в Узбекистане до 2 процентов территории и находит 10 из 11 известных",
+  "summary": "Тот, кто ищет старые поселения и крепости в огромной пустыне и степи, должен просмотреть тысячи спутниковых снимков, и это занимает годы. Китайская команда попробовала другой путь: программа, умеющая создавать изображения, сначала учится, как должен выглядеть ландшафт без следов человека, и перерисовывает его. Места, где эта копия сильно отличается от настоящего снимка, вызывают подозрение, ведь там может находиться что-то рукотворное. Исследователи испытали это в Каракалпакстане на северо-западе Узбекистана на участке около 12 тысяч квадратных километров, немного больше Кипра. Специалистам осталось проверить меньше 2 процентов площади, и десять из одиннадцати известных памятников оказались среди отмеченных мест. Несколько распространённых программ распознавания и две языковые модели, получившие те же снимки, нашли меньше известных памятников и при этом отметили большую площадь.",
+  "why": "Методу не нужны примеры известных памятников для обучения. Это полезно в регионах, где мало что исследовано и нет обучающих данных. Он не заменяет археологов, а подсказывает, куда смотреть в первую очередь.",
+  "caveat": "Проверяли только на одном участке, а список из одиннадцати памятников для сравнения составили уже после опытов. Дороги, здания и поля тоже бросаются в глаза программе и добавляют работы. Один памятник не нашёлся вовсе. Будет ли так же хорошо в других местах, неизвестно."
+ },
+ "image": {
+  "src": "https://mdpi-res.com/heritage/heritage-09-00531/article_deploy/html/images/heritage-09-00531-g001-550.jpg",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Heritage (MDPI)",
+  "link": "https://www.mdpi.com/2571-9408/9/12/531"
+ }
+}

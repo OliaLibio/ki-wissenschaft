@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-18-pflanzenreste-getreide-ki-gegen-fachleute",
+ "date": "2026-12-18",
+ "published": "2026-06-10",
+ "category": "archaeologie",
+ "countries": [
+  "CA",
+  "GB",
+  "ES",
+  "US"
+ ],
+ "institution": "University of Toronto Mississauga und Partner",
+ "maturity": "study",
+ "source": {
+  "name": "Journal of Archaeological Science: Reports",
+  "url": "https://doi.org/10.1016/j.jasrep.2026.105873"
+ },
+ "more": [
+  {
+   "name": "Volltext (Repositorium)",
+   "url": "https://eprints.bournemouth.ac.uk/42116/"
+  }
+ ],
+ "de": {
+  "title": "KI erkennt Getreidesorten an winzigen Kieselresten von Pflanzen besser als Fachleute, aber der Test war klein",
+  "summary": "Pflanzen lagern in ihren Zellen winzige Kieselsteinchen ein, die nach dem Verrotten im Boden bleiben. Aus ihrer Form können Fachleute ablesen, ob an einem Ort vor Jahrtausenden Weizen, Gerste oder Hafer verarbeitet wurde. Das ist sehr mühsam und verlangt viel Erfahrung. Ein Team aus Kanada und Europa hat ein Bilderkennungsprogramm gegen Fachleute antreten lassen. In einer Online-Umfrage sollten zwölf Fachleute 18 Mikroskopbilder von Getreideresten einer der drei Sorten zuordnen. Das Programm lag bei allen 18 Bildern richtig, die Fachleute im Schnitt nur bei 44 von 100. Am schwersten fiel ihnen Hafer, bei dem sie nur etwa jedes vierte Mal richtig lagen. Jüngere Fachleute schnitten mit 72 Prozent am besten ab.",
+  "why": "Wenn ein Programm solche Reste zuverlässig bestimmt, könnten Grabungsteams viel mehr Proben auswerten und so besser verstehen, was Menschen früher angebaut und gegessen haben. Die Autorinnen und Autoren empfehlen, es zunächst als Ergänzung zur Handarbeit einzusetzen.",
+  "caveat": "Es waren nur zwölf Befragte und nur 18 Bilder, und die Bilder wurden teils danach ausgesucht, wie gut das Programm sie erkannte. Ein Vergleich in einer Umfrage ersetzt keine Arbeit am echten Mikroskop. Die 100 Prozent dürfen deshalb nicht als Erfolgsquote im Alltag gelesen werden."
+ },
+ "en": {
+  "title": "AI identifies grain types from tiny silica remains better than experts, but the test was small",
+  "summary": "Plants store tiny pieces of silica in their cells, which stay in the soil after the plant has rotted. From their shape, specialists can tell whether wheat, barley or oats were processed at a place thousands of years ago. This is very laborious and takes a lot of experience. A team from Canada and Europe pitted an image-recognition program against experts. In an online survey, twelve specialists were asked to assign 18 microscope images of grain remains to one of the three types. The program got all 18 right, while the experts averaged only 44 out of 100. Oats were hardest for them, with only about one in four answers right. Younger experts did best at 72 percent.",
+  "why": "If a program identifies such remains reliably, excavation teams could examine many more samples and better understand what people grew and ate in the past. The authors recommend using it at first as a supplement to manual work.",
+  "caveat": "There were only twelve respondents and 18 images, and the images were partly chosen by how well the program recognised them. A comparison in a survey is no replacement for work at a real microscope. The 100 percent must therefore not be read as an everyday success rate."
+ },
+ "ru": {
+  "title": "ИИ определяет зерновые по крошечным остаткам кремнезёма лучше специалистов, но тест был небольшим",
+  "summary": "Растения откладывают в клетках крошечные частицы кремнезёма, которые остаются в земле после гниения растения. По их форме специалисты могут понять, обрабатывали ли на этом месте тысячи лет назад пшеницу, ячмень или овёс. Это очень трудоёмко и требует большого опыта. Команда из Канады и Европы устроила состязание между программой распознавания изображений и экспертами. В онлайн-опросе двенадцати специалистам нужно было отнести 18 снимков из микроскопа с остатками зерновых к одному из трёх видов. Программа угадала все 18, а эксперты в среднем лишь 44 из 100. Тяжелее всего им дался овёс: верно они отвечали лишь примерно в каждом четвёртом случае. Лучше всех справились молодые специалисты, 72 процента.",
+  "why": "Если программа надёжно определяет такие остатки, команды на раскопках смогут изучать гораздо больше проб и лучше понимать, что люди выращивали и ели в прошлом. Авторы советуют сначала применять её как дополнение к ручной работе.",
+  "caveat": "Опрошено было всего двенадцать человек и показано 18 снимков, причём снимки отчасти подбирали по тому, насколько хорошо их узнаёт программа. Сравнение в опросе не заменяет работу за настоящим микроскопом. Поэтому 100 процентов нельзя читать как показатель успеха в повседневной работе."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Phytolithes_observ%C3%A9s_au_Microscope_Electronique_%C3%A0_Balayage_02.jpg/960px-Phytolithes_observ%C3%A9s_au_Microscope_Electronique_%C3%A0_Balayage_02.jpg",
+  "kind": "photo",
+  "credit": "Foto: Benjamin Gadet, CC BY-SA 3.0, Wikimedia Commons (Pflanzenkiesel unter dem Elektronenmikroskop, Symbolbild)",
+  "link": "https://commons.wikimedia.org/wiki/File:Phytolithes_observ%C3%A9s_au_Microscope_Electronique_%C3%A0_Balayage_02.jpg"
+ }
+}
