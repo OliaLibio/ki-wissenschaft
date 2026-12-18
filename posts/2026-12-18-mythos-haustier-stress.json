@@ -1,0 +1,54 @@
+{
+ "published": "2026-06-16",
+ "countries": [
+  "NL"
+ ],
+ "institution": "Open Universiteit (Niederlande)",
+ "maturity": "study",
+ "source": {
+  "name": "Frontiers (Pressemitteilung)",
+  "url": "https://frontiersin.org/news/2026/06/16/cuddling-cats-feel-worse-under-stress"
+ },
+ "more": [
+  {
+   "name": "Frontiers in Psychology (DOI)",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1768288"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+  }
+ ],
+ "evidence": "single",
+ "verdict": "partly",
+ "image": {
+  "src": "https://images.ctfassets.net/mrbo2ykgx5lt/QRxVwsZJXv9k9wUiU6tZK/334021c7e00d1d007c94fd2346cd6ba2/Horizontal-Man_sitting_on_sofa_with_domestic_animals._Pet_owner_stroking_his_old_cat_and_dog_together..__Shutterstock_ID_238.png?&w=1200&h=630&fm=jpg&f=center",
+  "kind": "press",
+  "credit": "Bild: Frontiers (Shutterstock)",
+  "link": "https://frontiersin.org/news/2026/06/16/cuddling-cats-feel-worse-under-stress"
+ },
+ "de": {
+  "title": "Hund und Katze heben die Stimmung, bei Stress schützt das Kuscheln aber nicht",
+  "myth": "Wer gestresst ist, braucht nur sein Haustier zu streicheln, dann geht es einem gleich besser.",
+  "summary": "Viele Menschen schwören darauf, dass Hund oder Katze den Stress des Alltags wegnehmen. Forschende aus den Niederlanden wollten wissen, ob das im echten Leben stimmt, und haben Hunde- und Katzenhalter fünf Tage lang begleitet. Eine Handy-App fragte sie zehnmal am Tag, wie sie sich gerade fühlten, was sie taten und ob sie gerade mit ihrem Tier zusammen waren. So kamen fast 8.000 kurze Momentaufnahmen zusammen. Das Ergebnis: In Momenten, in denen die Menschen mit ihrem Tier zu tun hatten, waren sie im Schnitt besser gelaunt und weniger niedergeschlagen, bei Hunden und Katzen ähnlich. Wenn sie aber gleichzeitig gestresst waren, half der Kontakt nicht dabei, die schlechte Stimmung abzufedern. Bei Katzenhaltern zeigte sich in manchen Auswertungen sogar, dass mehr Kontakt mit stärkeren negativen Gefühlen einherging.",
+  "why": "Ein Haustier kann im Alltag Freude bringen. Als Mittel gegen akuten Stress sollte man es aber nicht erwarten. Wer sich wirklich überlastet fühlt, braucht zusätzlich andere Wege, etwa Pausen, Bewegung oder Gespräche.",
+  "caveat": "Es wurden nur Momentaufnahmen über fünf Tage erfasst, und die Menschen schätzten ihre Gefühle selbst ein. Es nahmen deutlich weniger Katzen- als Hundehalter teil. Die Auffälligkeit bei Katzenhaltern war nicht in allen Auswertungen zu sehen und gilt als vorläufig. Aussagen über Monate oder Jahre sind damit nicht möglich."
+ },
+ "en": {
+  "title": "Dogs and cats lift the mood, but cuddling does not protect against stress",
+  "myth": "If you are stressed, just stroke your pet and you will feel better right away.",
+  "summary": "Many people swear that a dog or cat takes the stress out of everyday life. Researchers in the Netherlands wanted to know whether that holds true in real life, so they followed dog and cat owners for five days. A phone app asked them ten times a day how they felt, what they were doing and whether they were with their pet at that moment. This produced almost 8,000 short snapshots. The result: in moments when people were interacting with their animal, they were on average in a better mood and less down, similarly for dogs and cats. But when they were stressed at the same time, the contact did not cushion the bad mood. For cat owners, some analyses even showed that more contact went along with stronger negative feelings.",
+  "why": "A pet can bring everyday joy. But do not expect it to work as a remedy for acute stress. Anyone who feels truly overwhelmed needs other things as well, such as breaks, exercise or conversations.",
+  "caveat": "Only snapshots over five days were collected, and people rated their own feelings. Far fewer cat owners than dog owners took part. The finding for cat owners did not show up in every analysis and is considered preliminary. It says nothing about months or years."
+ },
+ "ru": {
+  "title": "Собака и кошка поднимают настроение, но при стрессе их поглаживание не защищает",
+  "myth": "Если вы напряжены, достаточно погладить питомца, и сразу станет легче.",
+  "summary": "Многие уверены, что собака или кошка снимает стресс повседневной жизни. Исследователи из Нидерландов захотели проверить, так ли это в реальной жизни, и пять дней наблюдали за владельцами собак и кошек. Приложение в телефоне десять раз в день спрашивало, как они себя чувствуют, чем заняты и находятся ли в этот момент рядом с питомцем. Так набралось почти 8000 коротких «снимков» состояния. Результат: в моменты общения с животным люди в среднем были в лучшем настроении и меньше грустили, у собак и кошек похоже. Но если при этом они были под стрессом, общение не смягчало плохое настроение. У владельцев кошек в некоторых расчётах более частое общение даже сопровождалось более сильными негативными чувствами.",
+  "why": "Питомец может радовать в повседневной жизни. Но ждать от него помощи при остром стрессе не стоит. Кто чувствует себя по-настоящему перегруженным, тому нужны и другие способы: перерывы, движение, разговоры.",
+  "caveat": "Собраны лишь моментальные записи за пять дней, а чувства люди оценивали сами. Владельцев кошек участвовало заметно меньше, чем владельцев собак. Особенность у владельцев кошек проявилась не во всех расчётах и считается предварительной. О месяцах и годах это ничего не говорит."
+ },
+ "id": "2026-12-18-mythos-haustier-stress",
+ "date": "2026-12-18",
+ "category": "mythen"
+}

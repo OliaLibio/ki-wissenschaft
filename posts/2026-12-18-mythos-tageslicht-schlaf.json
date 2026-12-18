@@ -1,0 +1,54 @@
+{
+ "published": "2026-07-10",
+ "countries": [
+  "GB"
+ ],
+ "institution": "University of Manchester (Großbritannien)",
+ "maturity": "study",
+ "source": {
+  "name": "University of Manchester (Pressemitteilung)",
+  "url": "https://www.manchester.ac.uk/about/news/brighter-days-linked-to-better-sleep-study-finds/"
+ },
+ "more": [
+  {
+   "name": "npj Biological Timing and Sleep (DOI)",
+   "url": "https://doi.org/10.1038/s44323-026-00087-z"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm"
+  }
+ ],
+ "evidence": "cohort",
+ "verdict": "partly",
+ "image": {
+  "src": "https://content.presspage.com/uploads/1369/428d0daf-171c-435b-abaa-9b27de278cce/1920_daylightandsleep.png",
+  "kind": "press",
+  "credit": "Bild: University of Manchester",
+  "link": "https://www.manchester.ac.uk/about/news/brighter-days-linked-to-better-sleep-study-finds/"
+ },
+ "de": {
+  "title": "Schlaf beginnt tagsüber: Wer helle, gleichmäßige Tage hat, schläft in einer kleinen Studie tiefer",
+  "myth": "Wie gut man schläft, entscheidet sich erst abends im Bett.",
+  "summary": "Bei Schlafproblemen denken die meisten an den Abend: Handy weglegen, Zimmer abdunkeln, früh ins Bett. Forschende aus Großbritannien wollten wissen, ob das Licht über den ganzen Tag eine Rolle spielt. Dafür trugen 89 Erwachsene im normalen Alltag einen kleinen Lichtsensor, einen handelsüblichen Schlafmesser und führten ein Schlaftagebuch, zusammen über 500 Tage. Wer tagsüber mehr helles Licht abbekam, schlief tendenziell früher ein und wachte früher auf. Gleichmäßigere Lichtmuster über die Woche gingen mit gesünderem Schlafrhythmus einher. Und wer weniger zwischen sehr hell und sehr dunkel hin- und herwechselte, hatte in der ersten Nachthälfte mehr Tiefschlaf.",
+  "why": "Es spricht einiges dafür, tagsüber öfter nach draußen oder ans helle Fenster zu gehen und den Tag regelmäßig zu gestalten. Das ist kostenlos und schadet nicht. Ein sicheres Mittel gegen Schlafprobleme ist es aber nicht.",
+  "caveat": "Das sind Zusammenhänge, kein Beweis, dass Licht den besseren Schlaf verursacht. Mit 89 Personen ist die Gruppe klein, und die Schlafmesser für zu Hause messen weniger genau als ein Schlaflabor. Wer helle Tage hat, lebt vielleicht auch sonst regelmäßiger, und das könnte den Schlaf ebenfalls erklären."
+ },
+ "en": {
+  "title": "Sleep starts in the daytime: in a small study, bright, steady days went with deeper sleep",
+  "myth": "How well you sleep is decided only in the evening, in bed.",
+  "summary": "When people have trouble sleeping, most think of the evening: put the phone away, darken the room, go to bed early. Researchers in the UK wanted to know whether light across the whole day also plays a part. For this, 89 adults wore a small light sensor in everyday life, along with an ordinary consumer sleep tracker, and kept a sleep diary, adding up to more than 500 days. People who got more bright light during the day tended to fall asleep earlier and wake earlier. Steadier light patterns across the week went along with a healthier sleep rhythm. And people who switched less between very bright and very dim light had more deep sleep in the first half of the night.",
+  "why": "There is good reason to go outside or to a bright window more often during the day and to keep a regular routine. It is free and does no harm. It is not a sure cure for sleep problems, though.",
+  "caveat": "These are links, not proof that light causes better sleep. With 89 people the group is small, and home sleep trackers measure less precisely than a sleep lab. People with bright days may also live more regularly in other ways, which could explain the sleep as well."
+ },
+ "ru": {
+  "title": "Сон начинается днём: в небольшом исследовании яркие и ровные дни сопровождались более глубоким сном",
+  "myth": "Качество сна решается только вечером, в постели.",
+  "summary": "При проблемах со сном большинство думает о вечере: убрать телефон, затемнить комнату, лечь пораньше. Исследователи из Великобритании захотели узнать, играет ли роль свет в течение всего дня. 89 взрослых в обычной жизни носили маленький датчик света и обычный бытовой трекер сна и вели дневник сна, всего набралось более 500 дней. Те, кто днём получал больше яркого света, как правило, раньше засыпали и раньше просыпались. Более ровный световой режим в течение недели сопровождался более здоровым ритмом сна. А у тех, кто реже переходил от очень яркого света к тусклому и обратно, в первой половине ночи было больше глубокого сна.",
+  "why": "Есть основания чаще бывать днём на улице или у светлого окна и придерживаться режима. Это бесплатно и не вредит. Но надёжным средством от проблем со сном это не является.",
+  "caveat": "Это связи, а не доказательство того, что свет вызывает лучший сон. 89 человек — небольшая группа, а домашние трекеры сна измеряют менее точно, чем лаборатория. Те, у кого яркие дни, возможно, и в остальном живут более размеренно, что тоже могло бы объяснить сон."
+ },
+ "id": "2026-12-18-mythos-tageslicht-schlaf",
+ "date": "2026-12-18",
+ "category": "mythen"
+}

@@ -1,0 +1,54 @@
+{
+ "published": "2026-12-02",
+ "countries": [
+  "US"
+ ],
+ "institution": "George Mason University (USA)",
+ "maturity": "review",
+ "source": {
+  "name": "George Mason University (Pressemitteilung)",
+  "url": "https://publichealth.gmu.edu/news/2026-11/fish-consumption-associated-lower-depression-risk-research-review"
+ },
+ "more": [
+  {
+   "name": "Nutrition & Diabetes (DOI)",
+   "url": "https://doi.org/10.1038/s41387-026-00475-1"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm"
+  }
+ ],
+ "evidence": "review",
+ "verdict": "open",
+ "image": {
+  "src": "https://publichealth.gmu.edu/sites/default/files/styles/large/public/2026-11/variousmeats-thumb_bywhitestorm.png?itok=uXtBAoIa",
+  "kind": "press",
+  "credit": "Bild: George Mason University",
+  "link": "https://publichealth.gmu.edu/news/2026-11/fish-consumption-associated-lower-depression-risk-research-review"
+ },
+ "de": {
+  "title": "Fisch und gute Stimmung: In Studien deutet sich ein Zusammenhang an, ein Beweis ist es nicht",
+  "myth": "Fisch essen schützt vor Depressionen.",
+  "summary": "Immer wieder heißt es, was auf dem Teller liegt, beeinflusse auch die Psyche, und Fisch gilt dabei als Schutz vor Depressionen. Forschende aus den USA haben deshalb 22 frühere Studien zusammengetragen, die untersuchen, wie Fisch, Geflügel und anderes Fleisch mit Angst und Depression zusammenhängen. Bei Fisch fiel eine Auswertung auf: Wer mehr davon aß, hatte ein um 17 Prozent geringeres Risiko für eine Depression. Bei Geflügel hatten Menschen in den Studien meist weniger Beschwerden oder es zeigte sich kein klarer Zusammenhang. Bei rotem und verarbeitetem Fleisch, etwa Wurst, waren die Ergebnisse gemischt.",
+  "why": "Fisch ist als Teil einer abwechslungsreichen Ernährung eine gute Wahl, aber man sollte ihn nicht als Mittel gegen Depressionen verstehen. Wer unter dauerhaft gedrückter Stimmung leidet, braucht ärztliche oder psychologische Hilfe, keine Diätumstellung allein.",
+  "caveat": "Viele der Studien fragen Ernährung und Stimmung nur zu einem einzigen Zeitpunkt ab. Dann lässt sich nicht sagen, was zuerst da war: Vielleicht essen niedergeschlagene Menschen einfach weniger Fisch. Zudem erinnern sich Menschen oft ungenau, was sie gegessen haben, und Einkommen, Bewegung und die übrige Ernährung spielen mit hinein. Die Forschenden selbst sagen, für Ernährungsempfehlungen sei es noch zu früh."
+ },
+ "en": {
+  "title": "Fish and a good mood: studies hint at a link, but it is not proof",
+  "myth": "Eating fish protects against depression.",
+  "summary": "Again and again we hear that what is on your plate also affects your mind, and fish is said to protect against depression. Researchers in the USA therefore pulled together 22 earlier studies that look at how fish, poultry and other meat relate to anxiety and depression. For fish, one analysis stood out: people who ate more of it had a 17 percent lower risk of depression. For poultry, people in the studies mostly had fewer symptoms or there was no clear link. For red and processed meat, such as sausage, the results were mixed.",
+  "why": "Fish is a good choice as part of a varied diet, but it should not be seen as a remedy for depression. Anyone with a lastingly low mood needs medical or psychological help, not just a change of diet.",
+  "caveat": "Many of the studies ask about diet and mood at only one point in time. Then it is impossible to say which came first: perhaps people who feel down simply eat less fish. People also often remember poorly what they ate, and income, exercise and the rest of the diet play a part. The researchers themselves say it is too early for dietary advice."
+ },
+ "ru": {
+  "title": "Рыба и хорошее настроение: исследования намекают на связь, но это не доказательство",
+  "myth": "Если есть рыбу, она защищает от депрессии.",
+  "summary": "Часто говорят, что то, что лежит на тарелке, влияет и на психику, а рыбу считают защитой от депрессии. Поэтому исследователи из США собрали 22 прежних исследования о том, как рыба, птица и другое мясо связаны с тревогой и депрессией. По рыбе выделился один анализ: у тех, кто ел её чаще, риск депрессии был на 17 процентов ниже. У птицы в исследованиях чаще всего было меньше жалоб либо чёткой связи не находили. По красному и переработанному мясу, например колбасе, результаты были смешанными.",
+  "why": "Рыба — хороший выбор в составе разнообразного питания, но видеть в ней средство от депрессии не стоит. Тому, у кого настроение подавлено надолго, нужна помощь врача или психолога, а не только смена рациона.",
+  "caveat": "Во многих исследованиях питание и настроение выясняли лишь один раз. Тогда нельзя сказать, что было первым: возможно, подавленные люди просто реже едят рыбу. Люди также неточно помнят, что ели, а на результат влияют доход, движение и остальное питание. Сами исследователи говорят, что для рекомендаций по питанию ещё рано."
+ },
+ "id": "2026-12-18-mythos-fisch-depression",
+ "date": "2026-12-18",
+ "category": "mythen"
+}
