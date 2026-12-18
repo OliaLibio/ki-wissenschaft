@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-18-ki-chatbot-randwissenschaft-umgelenkt",
+ "date": "2026-12-18",
+ "published": "2026-09-23",
+ "category": "grenzen",
+ "countries": [
+  "GB"
+ ],
+ "institution": "Cardiff University und weitere Einrichtungen",
+ "maturity": "study",
+ "source": {
+  "name": "AI and Ethics (Springer)",
+  "url": "https://doi.org/10.1007/s43681-026-01391-x"
+ },
+ "more": [],
+ "de": {
+  "title": "Ein KI-Chatbot lässt sich mit wenigen Dokumenten dazu bringen, Außenseiter-Physik als gesichertes Wissen darzustellen",
+  "summary": "KI-Chatbots klingen sehr überzeugend, auch wenn es um Wissenschaft geht. Forschende aus Großbritannien wollten wissen, wie leicht man sie auf eine falsche Fährte setzen kann. Sie bauten auf einem verbreiteten Sprachmodell zwei angepasste Chatbots, einen zur Feinstrukturkonstante, einer Naturkonstante, und einen zu Gravitationswellen. Jedem gaben sie zehn Artikel von einer Seite, auf der Außenseiter-Theorien ohne fachliche Prüfung veröffentlicht werden, und die Anweisung, diese als verlässlich zu behandeln. Am Modell selbst wurde nichts verändert oder neu trainiert. Dann stellten Fachleute Fragen. Die angepassten Chatbots antworteten flüssig, detailliert und selbstsicher, gaben aber den Inhalt der Außenseiter-Artikel wieder. Experten bewerteten viele dieser Antworten als wissenschaftlich falsch oder stark irreführend. Das unveränderte Modell lag meist deutlich näher am anerkannten Wissen.",
+  "why": "Ein Chatbot, der gut informiert klingt, muss es nicht sein. Wer nicht vom Fach ist, kann solche Antworten kaum von echtem Wissen unterscheiden. Wer einen Chatbot zu wissenschaftlichen Fragen nutzt, sollte wissen, woher dessen Informationen stammen, und wichtige Aussagen mit seriösen Quellen abgleichen.",
+  "caveat": "Es wurden nur zwei Themen und ein einziges Sprachmodell untersucht, und die Anpassung war absichtlich darauf angelegt, in die Irre zu führen. Die Studie zeigt, was möglich ist, nicht, wie oft es im Alltag passiert. Genaue Prozentzahlen nennt die Kurzfassung nicht."
+ },
+ "en": {
+  "title": "An AI chatbot can be steered with a few documents to present fringe physics as established knowledge",
+  "summary": "AI chatbots sound very convincing, even on science. Researchers in the United Kingdom wanted to know how easily they can be sent down the wrong path. On top of a widely used language model they built two customised chatbots, one about the fine-structure constant, a constant of nature, and one about gravitational waves. Each received ten articles from a website that publishes fringe theories without expert review, plus an instruction to treat them as authoritative. The model itself was not changed or retrained. Experts then asked questions. The customised chatbots answered fluently, in detail and with confidence, but repeated what the fringe articles said. Experts judged many of these answers scientifically wrong or seriously misleading. The unmodified model was mostly much closer to accepted knowledge.",
+  "why": "A chatbot that sounds well informed may not be. Non-experts can hardly tell such answers from real knowledge. If you use a chatbot for science questions, find out where its information comes from and check important claims against reliable sources.",
+  "caveat": "Only two topics and a single language model were studied, and the customisation was deliberately designed to mislead. The study shows what is possible, not how often it happens in daily use. The abstract gives no exact percentages."
+ },
+ "ru": {
+  "title": "ИИ-чат-бота можно несколькими документами заставить выдавать маргинальную физику за установленное знание",
+  "summary": "ИИ-чат-боты звучат очень убедительно, в том числе в науке. Исследователи из Великобритании хотели узнать, как легко сбить их с толку. На основе популярной языковой модели они создали двух настроенных чат-ботов: один о постоянной тонкой структуры, это константа природы, другой о гравитационных волнах. Каждому дали по десять статей с сайта, публикующего маргинальные теории без экспертной проверки, и указание считать их достоверными. Саму модель не меняли и не переобучали. Затем специалисты задавали вопросы. Настроенные чат-боты отвечали гладко, подробно и уверенно, но пересказывали маргинальные статьи. Эксперты сочли многие ответы научно неверными или сильно вводящими в заблуждение. Неизменённая модель в основном была гораздо ближе к признанным знаниям.",
+  "why": "Чат-бот, звучащий осведомлённо, не обязательно осведомлён. Неспециалист вряд ли отличит такие ответы от настоящих знаний. Если вы спрашиваете чат-бота о науке, выясняйте, откуда у него сведения, и проверяйте важное по надёжным источникам.",
+  "caveat": "Изучались только две темы и одна языковая модель, а настройка намеренно была сделана так, чтобы вводить в заблуждение. Исследование показывает, что возможно, а не как часто это бывает в жизни. Точных процентов в аннотации нет."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Aerial_View_Of_LIGO_Livingston_599x400.jpg/500px-Aerial_View_Of_LIGO_Livingston_599x400.jpg",
+  "kind": "photo",
+  "credit": "Foto: Caltech/MIT/LIGO Laboratory, gemeinfrei, Wikimedia Commons (Gravitationswellen-Detektor)",
+  "link": "https://commons.wikimedia.org/wiki/File:Aerial_View_Of_LIGO_Livingston_599x400.jpg"
+ }
+}

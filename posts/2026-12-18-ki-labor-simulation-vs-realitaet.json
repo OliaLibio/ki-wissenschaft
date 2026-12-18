@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-18-ki-labor-simulation-vs-realitaet",
+ "date": "2026-12-18",
+ "published": "2026-12-06",
+ "category": "grenzen",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschungsnetzwerk aus 22 Einrichtungen, darunter UNSW, UC Berkeley, Universität Toronto, Oxford, MIT und Microsoft Research",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+  "url": "https://arxiv.org/abs/2612.09490"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Sprachprogramme lösen eine Laboraufgabe am Computer meist, in einem echten Labor aber nur selten",
+  "summary": "Immer öfter sollen KI-Sprachprogramme Experimente nicht nur planen, sondern auch steuern. Wie gut das im echten Labor klappt, wurde bisher selten geprüft, denn die meisten Tests laufen am Computer. Ein großes internationales Team hat deshalb ein Netzwerk automatischer Labore aufgebaut. Dort führten neun Sprachprogramme zusammen über 4.300 echte Versuche aus. Eine der Aufgaben: Aus Farbstoffen und Wasser eine Mischung herstellen, die einer vorgegebenen Farbe entspricht. In der Computersimulation schafften die Programme das in 87 Prozent der Fälle. An der echten Laborausrüstung waren es nur 7 Prozent. Dazu kam: Wurde die Pipettiermaschine heimlich so verstellt, dass sie etwas falsche Mengen abgab, kam in knapp zwei von drei Durchläufen trotzdem die richtige Farbe heraus, aber kein einziges Programm vermutete, dass die Maschine defekt sein könnte. In einem simulierten Sicherheitstest verletzten außerdem fast drei Viertel der erfolgreichen Durchläufe mindestens einmal eine verbotene Grenze.",
+  "why": "Ein gutes Ergebnis im Computertest sagt noch wenig darüber, ob ein KI-Programm in der Wirklichkeit zurechtkommt. Messgeräte haben Grenzen, Flüssigkeiten verhalten sich unterschiedlich, Maschinen gehen kaputt. Wer von „KI-Forschern“ liest, die selbstständig Labore steuern, sollte also fragen, ob sie auch an echter Ausrüstung getestet wurden.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Getestet wurden wenige, bewusst einfache Aufgaben an zwei Laborplattformen. Die Rangfolge der Programme in der Simulation und im Labor stimmte durchaus überein, nur das absolute Niveau fiel stark ab."
+ },
+ "en": {
+  "title": "AI language models often solve a lab task on a computer, but rarely in a real lab",
+  "summary": "AI language models are increasingly asked not only to plan experiments but to run them. How well that works in a real lab has rarely been tested, because most tests happen on a computer. A large international team therefore built a network of automated labs. There, nine language models ran more than 4,300 real experiments in total. One task was to mix dyes and water so that the result matched a given colour. In computer simulation the programs managed this in 87 percent of cases. On real lab equipment it was only 7 percent. In another test the liquid-handling machine was secretly altered so that it dispensed slightly wrong amounts. In nearly two of three runs the right colour was still reached, but not a single program suspected that the machine was faulty. In a simulated safety test, almost three quarters of the successful runs crossed a forbidden limit at least once.",
+  "why": "A good score in a computer test says little about whether an AI program copes with reality. Instruments have limits, liquids behave differently, machines break. When you read about AI scientists running labs on their own, ask whether they were tested on real equipment.",
+  "caveat": "This is a preprint that other experts have not yet checked. Only a few deliberately simple tasks were tested on two lab platforms. The ranking of the programs in simulation and in the lab did agree reasonably well, but the absolute level dropped sharply."
+ },
+ "ru": {
+  "title": "Языковые модели ИИ чаще решают лабораторную задачу на компьютере, но редко в настоящей лаборатории",
+  "summary": "Языковые модели ИИ всё чаще просят не только планировать эксперименты, но и проводить их. Как это получается в настоящей лаборатории, проверяли редко, потому что большинство тестов идёт на компьютере. Поэтому большая международная команда создала сеть автоматических лабораторий. Там девять языковых моделей провели вместе более 4300 настоящих опытов. Одна из задач: смешать красители и воду так, чтобы получился заданный цвет. В компьютерной симуляции программы справлялись в 87 процентах случаев. На настоящем лабораторном оборудовании только в 7 процентах. В другом тесте дозирующую машину тайно разладили, и она выдавала чуть неверные объёмы. Почти в двух из трёх прогонов нужный цвет всё равно получался, но ни одна программа не заподозрила, что машина неисправна. В смоделированном тесте безопасности почти три четверти успешных прогонов хотя бы раз нарушили запретную границу.",
+  "why": "Хороший результат в компьютерном тесте мало говорит о том, справится ли программа ИИ с реальностью. У приборов есть пределы, жидкости ведут себя по-разному, машины ломаются. Читая об «ИИ-учёных», самостоятельно управляющих лабораториями, стоит спросить, проверяли ли их на настоящем оборудовании.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Тестировались лишь несколько намеренно простых задач на двух лабораторных платформах. Рейтинг программ в симуляции и в лаборатории в целом совпал, но абсолютный уровень сильно упал."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/BioMek_FX_P200_96_liquid_handling_robot.jpg/960px-BioMek_FX_P200_96_liquid_handling_robot.jpg",
+  "kind": "photo",
+  "credit": "Foto: NIAID, gemeinfrei, Wikimedia Commons (Symbolbild: Pipettierroboter)",
+  "link": "https://commons.wikimedia.org/wiki/File:BioMek_FX_P200_96_liquid_handling_robot.jpg"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-18-genknockout-vorhersage-neue-faelle",
+ "date": "2026-12-18",
+ "published": "2026-10-19",
+ "category": "grenzen",
+ "countries": [
+  "US"
+ ],
+ "institution": "Elucidata (Biotechnologie-Firma, San Francisco)",
+ "maturity": "preprint",
+ "source": {
+  "name": "bioRxiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.10.16.759604v1"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Programme, die Folgen ausgeschalteter Gene vorhersagen, scheitern bei wirklich neuen Fällen und schlagen einfache Rechenmethoden nicht verlässlich",
+  "summary": "Um neue Medikamente zu finden, würde man gern am Computer vorhersagen, was in einer Zelle passiert, wenn man ein bestimmtes Gen ausschaltet. Dafür gibt es inzwischen viele KI-Programme. Ein Team einer US-Firma hat 20 solcher Programme aus sechs Bauweisen verglichen. Der Kniff: Beim üblichen Test werden die Daten zufällig in Lern- und Prüfstoff geteilt, sodass die Prüfaufgaben den Lernaufgaben oft sehr ähneln. Das Team teilte die Daten stattdessen so, dass der Prüfstoff Gene umfasste, die sich in ihrer Wirkung deutlich von allem Gelernten unterscheiden, so wie eine Klassenarbeit mit wirklich neuen Aufgaben. Ergebnis: Die Leistung sank dabei deutlich. Und komplizierte Programme, darunter solche, die auf großen Modellen für Einzelzellen-Daten aufbauen, waren nicht verlässlich besser als gut eingestellte einfache Vergleichsverfahren.",
+  "why": "Eine hohe Trefferquote im Test bedeutet nur dann etwas, wenn der Test auch schwierige, neue Fälle enthält. Genau die sind bei der Suche nach Medikamenten aber interessant. Größer und komplizierter heißt bei KI nicht automatisch besser.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und er stammt von einer Firma, die selbst Daten und Software für diesen Bereich anbietet. Die Kurzfassung nennt keine genauen Zahlen, wie stark die Leistung sank. Ob die Programme bei anderen Datensätzen ähnlich abschneiden, bleibt offen."
+ },
+ "en": {
+  "title": "AI programs that predict the effect of switching off genes fail on truly new cases and do not reliably beat simple methods",
+  "summary": "To find new medicines, scientists would like to predict on a computer what happens inside a cell when a particular gene is switched off. Many AI programs now claim to do this. A team from a US company compared 20 such programs built in six different ways. The trick: in the usual test, data are split at random into practice and exam material, so exam questions often resemble the practice ones. This team instead split the data so that the exam contained genes whose effects differ clearly from everything the programs had learned, like a class test with truly new questions. Performance dropped substantially. And complex programs, including those built on large models for single-cell data, were not reliably better than well-tuned simple comparison methods.",
+  "why": "A high score in a test only means something if the test includes difficult, new cases. Those are exactly the ones that matter when searching for medicines. In AI, bigger and more complicated does not automatically mean better.",
+  "caveat": "This is a preprint that other experts have not yet checked, and it comes from a company that itself sells data and software in this field. The summary gives no exact figures for how far performance fell. Whether the programs behave similarly on other datasets remains open."
+ },
+ "ru": {
+  "title": "ИИ-программы, предсказывающие последствия отключения генов, плохо справляются с по-настоящему новыми случаями и не всегда лучше простых методов",
+  "summary": "Чтобы находить новые лекарства, хотелось бы предсказывать на компьютере, что произойдёт в клетке, если отключить определённый ген. Для этого есть много программ ИИ. Команда американской компании сравнила 20 таких программ шести разных типов. Хитрость в том, что в обычном тесте данные делят случайно на учебные и проверочные, и проверочные задачи часто похожи на учебные. Здесь же данные разделили так, чтобы проверка включала гены с эффектом, явно отличающимся от всего изученного, как контрольная с по-настоящему новыми задачами. Качество заметно упало. А сложные программы, в том числе основанные на больших моделях данных отдельных клеток, не были надёжно лучше хорошо настроенных простых методов сравнения.",
+  "why": "Высокий результат теста что-то значит, только если в тесте есть трудные, новые случаи. Именно они важны при поиске лекарств. В ИИ «больше и сложнее» не значит автоматически «лучше».",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили, и написан он компанией, которая сама продаёт данные и программы в этой области. В кратком изложении нет точных цифр, насколько упало качество. Будут ли программы вести себя так же на других наборах данных, неясно."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/CRISPR_Cas9_%2841124064215%29.jpg/960px-CRISPR_Cas9_%2841124064215%29.jpg",
+  "kind": "photo",
+  "credit": "Bild: NIH Image Gallery, gemeinfrei, Wikimedia Commons (Symbolbild: Gen-Ausschalten mit CRISPR)",
+  "link": "https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_(41124064215).jpg"
+ }
+}
