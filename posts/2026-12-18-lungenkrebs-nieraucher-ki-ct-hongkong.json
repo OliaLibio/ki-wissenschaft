@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-18-lungenkrebs-nieraucher-ki-ct-hongkong",
+ "date": "2026-12-18",
+ "published": "2026-12-04",
+ "category": "gesundheit",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Chinese University of Hong Kong",
+ "maturity": "study",
+ "source": {
+  "name": "ESMO (EurekAlert-Pressemitteilung, ESMO Asia Congress 2026)",
+  "url": "https://www.eurekalert.org/news-releases/1154545"
+ },
+ "more": [
+  {
+   "name": "Studienregister NCT06295497",
+   "url": "https://clinicaltrials.gov/study/NCT06295497"
+  }
+ ],
+ "de": {
+  "title": "KI unterstützt Lungenkrebs-Vorsorge bei Menschen, die nie geraucht haben: Fast alle gefundenen Tumoren waren noch im Frühstadium",
+  "summary": "Eine Lungenkrebs-Vorsorge per Computertomografie, also einer Röntgen-Schichtaufnahme, gibt es meist nur für Raucher. In Ostasien hat aber etwa jeder dritte Mensch mit Lungenkrebs nie geraucht. Forschende aus Hongkong haben deshalb knapp 1.800 Menschen zwischen 50 und 75 Jahren untersucht, die nie oder kaum geraucht hatten, aber Verwandte ersten Grades mit Lungenkrebs hatten. Jede Aufnahme wurde zuerst von einer KI angesehen. Nur wenn sie ab einer bestimmten Größe etwas Verdächtiges fand, schaute ein Radiologe nach. Bei 34 Menschen, also knapp 2 von 100, wurde Lungenkrebs entdeckt, und 31 davon waren im frühesten Stadium. Zum Vergleich: Bei Rauchern in Vorsorgeprogrammen liegt die Entdeckungsrate bei etwa 1 von 100. Von den 36 Krebsfällen, die es bis dahin insgesamt gab, hatte die KI 34 markiert, also rund 94 Prozent.",
+  "why": "Die Ergebnisse deuten darauf hin, dass sich eine Vorsorge auch für Menschen lohnen könnte, die nicht rauchen, aber familiär vorbelastet sind. Sie gelten aber nur für diese Gruppe und sind kein Grund, auf eigene Faust Aufnahmen zu verlangen. Sprich bei Sorgen mit deiner Ärztin oder deinem Arzt.",
+  "caveat": "Es gab keine Vergleichsgruppe ohne KI, die Nachbeobachtung dauerte im Mittel nur etwa 16 Monate, und die Ergebnisse stammen aus einem Poster auf einem Kongress, noch nicht aus einer geprüften Veröffentlichung. Unbekannt ist, ob die Früherkennung Leben rettet oder auch Harmloses behandelt wird, und wie oft Fehlalarme weitere Untersuchungen auslösen."
+ },
+ "en": {
+  "title": "AI supports lung cancer screening in people who never smoked: almost all tumours found were at an early stage",
+  "summary": "Lung cancer screening with a CT scan, a 3D X-ray, is usually offered only to smokers. In East Asia, however, about one in three people with lung cancer has never smoked. Researchers in Hong Kong therefore scanned nearly 1,800 people aged 50 to 75 who had never or hardly ever smoked but had a close relative with lung cancer. Every scan was first looked at by an AI. Only if it found something suspicious above a certain size did a radiologist take a look. Lung cancer was found in 34 people, just under 2 in 100, and 31 of them had the earliest stage. For comparison, among smokers in screening programmes the detection rate is about 1 in 100. Of the 36 cancers that had come to light overall by then, the AI had flagged 34, about 94 percent.",
+  "why": "The results suggest that screening might also be worthwhile for people who do not smoke but have a family history. They apply only to this group, though, and are no reason to demand scans on your own. If you are worried, talk to your doctor.",
+  "caveat": "There was no comparison group without AI, follow-up lasted only about 16 months on average, and the results come from a conference poster, not yet from a peer-reviewed paper. It is unknown whether the early detection saves lives or leads to treating harmless findings, and how often false alarms trigger further tests."
+ },
+ "ru": {
+  "title": "ИИ помогает проверять на рак лёгких людей, которые никогда не курили: почти все найденные опухоли были на ранней стадии",
+  "summary": "Скрининг рака лёгких с помощью компьютерной томографии, то есть послойного рентгена, обычно предлагают только курильщикам. Но в Восточной Азии примерно каждый третий человек с раком лёгких никогда не курил. Поэтому исследователи из Гонконга обследовали почти 1800 человек от 50 до 75 лет, которые никогда или почти никогда не курили, но у которых были близкие родственники с раком лёгких. Каждый снимок сначала просматривал ИИ. Только если он находил что-то подозрительное определённого размера, смотрел рентгенолог. Рак лёгких нашли у 34 человек, то есть чуть меньше чем у 2 из 100, и у 31 из них стадия была самой ранней. Для сравнения: у курильщиков в программах скрининга доля находок около 1 из 100. Из 36 случаев рака, выявленных к тому моменту, ИИ отметил 34, то есть около 94 процентов.",
+  "why": "Результаты говорят о том, что скрининг может иметь смысл и для тех, кто не курит, но у кого есть семейная история. Но они относятся только к этой группе и не повод требовать снимки самостоятельно. Если вы беспокоитесь, поговорите с врачом.",
+  "caveat": "Группы сравнения без ИИ не было, наблюдение длилось в среднем лишь около 16 месяцев, а результаты взяты из постера на конгрессе, а не из проверенной публикации. Неизвестно, спасает ли раннее обнаружение жизни или приводит к лечению безобидных находок, и как часто ложные тревоги вызывают дополнительные обследования."
+ },
+ "image": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/CT_scan_of_lung_cancer_with_cavitation.png",
+  "kind": "photo",
+  "credit": "Foto: Jmarchn, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:CT_scan_of_lung_cancer_with_cavitation.png"
+ }
+}

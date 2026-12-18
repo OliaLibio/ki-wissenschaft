@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-18-patientenportal-nachrichten-sprachmodelle",
+ "date": "2026-12-18",
+ "published": "2026-11-20",
+ "category": "gesundheit",
+ "countries": [
+  "US"
+ ],
+ "institution": "Mass General Brigham",
+ "maturity": "study",
+ "source": {
+  "name": "npj Digital Medicine",
+  "url": "https://www.nature.com/articles/s41746-026-03477-6"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41746-026-03477-6",
+   "url": "https://doi.org/10.1038/s41746-026-03477-6"
+  },
+  {
+   "name": "Medical Xpress",
+   "url": "https://medicalxpress.com/news/2026-12-ai-tools-hospitals-urgent-patient.html"
+  }
+ ],
+ "de": {
+  "title": "KI sortiert Nachrichten von Patienten im Online-Portal und übersieht dabei fast keine dringende, schlägt aber oft unnötig Alarm",
+  "summary": "Viele Praxen und Kliniken haben ein Online-Portal, über das Patienten ihrem Ärzteteam schreiben können. Dort kommen so viele Nachrichten an, dass eine wirklich dringende, etwa über Brustschmerzen oder Atemnot, zwischen Routinefragen untergehen kann. Forschende aus den USA haben deshalb sechs Sprachmodelle, also KI-Programme, die Texte verstehen und schreiben, über 1.300 echte Patientennachrichten geschickt und sie jeweils entscheiden lassen, ob die Nachricht dringend ist. Das Urteil von Ärztinnen und Ärzten diente als Maßstab. Vier der sechs Programme erkannten mindestens 97 von 100 dringenden Nachrichten, das beste übersah in einer Gruppe von 134 dringenden Hausarzt-Nachrichten keine einzige. Auch ein Programm, das im Krankenhaus auf eigenen Computern läuft und keine Daten ins Internet schickt, schnitt so gut ab. Ein einfacheres Verfahren ohne Sprachmodell übersah dagegen 74 von 134 dringenden Nachrichten.",
+  "why": "So ein Filter könnte künftig helfen, dass dringende Anliegen schneller gelesen werden. Wenn du eine Nachricht an eine Praxis schickst, ersetzt sie bei Notfällen trotzdem nie den Anruf bei der Notrufnummer.",
+  "caveat": "Die KI schlug oft unnötig Alarm: Selbst das beste Programm erkannte nur etwa 73 von 100 Routine-Nachrichten richtig als unwichtig. Welches Programm am besten war, hing vom Ort ab, sodass jede Klinik es selbst prüfen müsste. Die Programme sind noch nirgends im Einsatz, und es ging nicht um Behandlungsergebnisse."
+ },
+ "en": {
+  "title": "AI sorts patients' portal messages and misses almost no urgent ones, but often raises false alarms",
+  "summary": "Many practices and hospitals have an online portal where patients can write to their care team. So many messages arrive that a truly urgent one, say about chest pain or shortness of breath, can get lost among routine questions. Researchers in the USA therefore gave six language models, AI programs that understand and write text, more than 1,300 real patient messages and let each decide whether a message was urgent. The judgement of doctors served as the yardstick. Four of the six programs recognised at least 97 of 100 urgent messages, and the best one missed none of 134 urgent primary-care messages. A program that runs on the hospital's own computers and sends no data over the internet did just as well. A simpler method without a language model, by contrast, missed 74 of the 134 urgent messages.",
+  "why": "Such a filter could in future help urgent concerns get read sooner. If you write to a practice, a message still never replaces calling the emergency number in an emergency.",
+  "caveat": "The AI raised many unnecessary alarms: even the best program correctly recognised only about 73 of 100 routine messages as unimportant. Which program did best depended on the setting, so each clinic would need to test it itself. The programs are not in use anywhere yet, and the study did not look at treatment outcomes."
+ },
+ "ru": {
+  "title": "ИИ сортирует сообщения пациентов в онлайн-портале: почти не пропускает срочные, но часто поднимает лишнюю тревогу",
+  "summary": "Во многих клиниках есть онлайн-портал, через который пациенты пишут своей врачебной команде. Сообщений приходит так много, что по-настоящему срочное, например о боли в груди или одышке, может затеряться среди обычных вопросов. Поэтому исследователи из США дали шести языковым моделям, то есть ИИ-программам, которые понимают и пишут тексты, более 1300 реальных сообщений пациентов и попросили каждую решить, срочное ли сообщение. Эталоном служило мнение врачей. Четыре из шести программ распознавали не менее 97 из 100 срочных сообщений, а лучшая не пропустила ни одного из 134 срочных сообщений к семейным врачам. Программа, которая работает на собственных компьютерах больницы и не отправляет данные в интернет, справилась так же хорошо. Более простой метод без языковой модели, напротив, пропустил 74 из 134 срочных сообщений.",
+  "why": "Такой фильтр мог бы в будущем помочь быстрее читать срочные обращения. Но если вы пишете в клинику, при экстренной ситуации сообщение никогда не заменит звонок по номеру экстренной помощи.",
+  "caveat": "ИИ часто поднимал лишнюю тревогу: даже лучшая программа правильно признавала неважными лишь около 73 из 100 обычных сообщений. Какая программа лучше, зависело от места, поэтому каждой клинике пришлось бы проверять её самой. Программы пока нигде не используются, а влияние на исход лечения не изучалось."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03477-6/MediaObjects/41746_2026_3477_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+  "link": "https://www.nature.com/articles/s41746-026-03477-6"
+ }
+}

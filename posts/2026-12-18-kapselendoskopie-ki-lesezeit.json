@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-18-kapselendoskopie-ki-lesezeit",
+ "date": "2026-12-18",
+ "published": "2026-12-10",
+ "category": "gesundheit",
+ "countries": [
+  "GB"
+ ],
+ "institution": "University Hospital Coventry and Warwickshire; University of Warwick; 14 Kliniken in Großbritannien",
+ "maturity": "clinical",
+ "source": {
+  "name": "The Lancet Digital Health",
+  "url": "https://doi.org/10.1016/j.landig.2026.101091"
+ },
+ "more": [
+  {
+   "name": "PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167147/"
+  }
+ ],
+ "de": {
+  "title": "Darmspiegelung per Kapsel: KI-Vorsortierung spart fast drei Viertel der Auswertezeit und übersieht weniger Polypen",
+  "summary": "Bei der Kapselendoskopie des Darms schluckt man eine kleine Kamera, die auf ihrem Weg durch den Darm viele Stunden Videomaterial aufnimmt. Das ist für die Patienten angenehmer als eine normale Darmspiegelung, aber für die Fachleute sehr aufwendig: Jemand muss das ganze Video ansehen und nach Polypen suchen, das sind kleine Wucherungen in der Darmschleimhaut, aus denen manchmal Krebs entstehen kann. Forschende aus Großbritannien haben in 14 Kliniken getestet, ob eine KI diese Arbeit erleichtern kann. Die KI sucht zuerst nach Auffälligkeiten, eine geschulte Pflegekraft prüft deren Vorschläge vor, und erst dann schaut eine Ärztin oder ein Arzt darauf. Verglichen wurde das Verfahren mit dem üblichen Vorgehen bei etwa 670 Patienten, deren Befunde ein Expertengremium zum Maßstab machte. Mit KI-Hilfe wurde in rund 96 von 100 Fällen richtig entschieden, ob eine weitere Darmspiegelung nötig ist, ohne KI in rund 91 von 100 Fällen. Die KI-Variante fand 86 Prozent aller Polypen, die übliche Auswertung nur 68 Prozent. Und die Ärzte brauchten im Mittel nur gut 13 statt knapp 48 Minuten pro Patient.",
+  "why": "Wenn Auswerten schneller geht, können Kapseluntersuchungen leichter angeboten werden, und Wartezeiten auf eine Darmkrebs-Abklärung könnten kürzer werden. Wichtig für dich: Verdächtige Befunde werden weiterhin von Menschen geprüft, die KI ist nur ein Vorfilter.",
+  "caveat": "Die Studie verglich zwei Lesemethoden, aber nicht, ob Menschen dadurch am Ende seltener an Darmkrebs erkranken oder sterben. Etwa jede vierte Kapseluntersuchung war ohnehin unvollständig. Fast alle Teilnehmenden waren weiß, und an der Entwicklung des Systems waren Mitarbeiter der Herstellerfirma beteiligt."
+ },
+ "en": {
+  "title": "Bowel capsule exam: AI pre-screening cuts reading time by almost three quarters and misses fewer polyps",
+  "summary": "In capsule endoscopy of the bowel, you swallow a tiny camera that records many hours of video on its way through the gut. It is more pleasant for patients than a standard colonoscopy, but very time-consuming for specialists: someone has to watch the whole video looking for polyps, small growths in the bowel lining that can sometimes turn into cancer. Researchers in the UK tested in 14 hospitals whether an AI can ease this work. The AI first looks for suspicious spots, a trained nurse checks its suggestions, and only then does a doctor look. This was compared with the usual way of reading in about 670 patients, with an expert panel setting the reference answer. With AI help, the decision on whether a follow-up colonoscopy was needed was right in about 96 of 100 cases, versus about 91 of 100 without it. The AI-assisted route found 86 percent of all polyps, the usual reading only 68 percent. And doctors needed on average a little over 13 minutes per patient instead of almost 48.",
+  "why": "If reading gets faster, capsule exams can be offered more easily and waiting times for bowel cancer checks could shrink. Suspicious findings are still reviewed by people; the AI is only a first filter.",
+  "caveat": "The study compared two ways of reading, not whether people end up developing or dying from bowel cancer less often. About one in four capsule examinations was incomplete anyway. Nearly all participants were white, and employees of the maker of the system were involved in the research."
+ },
+ "ru": {
+  "title": "Капсульное обследование кишечника: ИИ-предварительный отбор сокращает время чтения почти втрое и пропускает меньше полипов",
+  "summary": "При капсульной эндоскопии кишечника человек глотает крошечную камеру, которая по пути записывает много часов видео. Для пациента это приятнее обычной колоноскопии, но для специалистов очень трудоёмко: кто-то должен просмотреть всё видео в поисках полипов — небольших разрастаний слизистой, из которых иногда может развиться рак. Исследователи из Великобритании проверили в 14 больницах, может ли ИИ облегчить эту работу. Сначала ИИ ищет подозрительные места, обученная медсестра проверяет его предложения, и только потом смотрит врач. Это сравнили с обычным способом чтения примерно у 670 пациентов, а эталоном служило решение группы экспертов. С помощью ИИ верно определяли, нужна ли повторная колоноскопия, примерно в 96 случаях из 100, без ИИ — примерно в 91. Вариант с ИИ нашёл 86 процентов всех полипов, обычное чтение — только 68. А врачам на пациента требовалось в среднем чуть больше 13 минут вместо почти 48.",
+  "why": "Если чтение ускоряется, капсульные обследования проще предлагать, а очереди на проверку на рак кишечника могут сократиться. Подозрительные находки по-прежнему проверяют люди, ИИ — лишь первый фильтр.",
+  "caveat": "Исследование сравнивало два способа чтения, но не то, реже ли люди в итоге заболевают раком кишечника или умирают от него. Около каждого четвёртого капсульного обследования и так было неполным. Почти все участники были белыми, а в исследовании участвовали сотрудники компании — разработчика системы."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Polyp_with_stalk.jpg/960px-Polyp_with_stalk.jpg",
+  "kind": "photo",
+  "credit": "Foto: RobLekarzMD, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Polyp_with_stalk.jpg"
+ }
+}

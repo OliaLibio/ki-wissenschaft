@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T05:16:36Z",
- "count": 272,
+ "generated": "2026-12-18T05:18:02Z",
+ "count": 275,
  "posts": [
   {
    "published": "2026-12-17",
@@ -232,6 +232,55 @@
    }
   },
   {
+   "id": "2026-12-18-patientenportal-nachrichten-sprachmodelle",
+   "date": "2026-12-18",
+   "published": "2026-11-20",
+   "category": "gesundheit",
+   "countries": [
+    "US"
+   ],
+   "institution": "Mass General Brigham",
+   "maturity": "study",
+   "source": {
+    "name": "npj Digital Medicine",
+    "url": "https://www.nature.com/articles/s41746-026-03477-6"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41746-026-03477-6",
+     "url": "https://doi.org/10.1038/s41746-026-03477-6"
+    },
+    {
+     "name": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-ai-tools-hospitals-urgent-patient.html"
+    }
+   ],
+   "de": {
+    "title": "KI sortiert Nachrichten von Patienten im Online-Portal und übersieht dabei fast keine dringende, schlägt aber oft unnötig Alarm",
+    "summary": "Viele Praxen und Kliniken haben ein Online-Portal, über das Patienten ihrem Ärzteteam schreiben können. Dort kommen so viele Nachrichten an, dass eine wirklich dringende, etwa über Brustschmerzen oder Atemnot, zwischen Routinefragen untergehen kann. Forschende aus den USA haben deshalb sechs Sprachmodelle, also KI-Programme, die Texte verstehen und schreiben, über 1.300 echte Patientennachrichten geschickt und sie jeweils entscheiden lassen, ob die Nachricht dringend ist. Das Urteil von Ärztinnen und Ärzten diente als Maßstab. Vier der sechs Programme erkannten mindestens 97 von 100 dringenden Nachrichten, das beste übersah in einer Gruppe von 134 dringenden Hausarzt-Nachrichten keine einzige. Auch ein Programm, das im Krankenhaus auf eigenen Computern läuft und keine Daten ins Internet schickt, schnitt so gut ab. Ein einfacheres Verfahren ohne Sprachmodell übersah dagegen 74 von 134 dringenden Nachrichten.",
+    "why": "So ein Filter könnte künftig helfen, dass dringende Anliegen schneller gelesen werden. Wenn du eine Nachricht an eine Praxis schickst, ersetzt sie bei Notfällen trotzdem nie den Anruf bei der Notrufnummer.",
+    "caveat": "Die KI schlug oft unnötig Alarm: Selbst das beste Programm erkannte nur etwa 73 von 100 Routine-Nachrichten richtig als unwichtig. Welches Programm am besten war, hing vom Ort ab, sodass jede Klinik es selbst prüfen müsste. Die Programme sind noch nirgends im Einsatz, und es ging nicht um Behandlungsergebnisse."
+   },
+   "en": {
+    "title": "AI sorts patients' portal messages and misses almost no urgent ones, but often raises false alarms",
+    "summary": "Many practices and hospitals have an online portal where patients can write to their care team. So many messages arrive that a truly urgent one, say about chest pain or shortness of breath, can get lost among routine questions. Researchers in the USA therefore gave six language models, AI programs that understand and write text, more than 1,300 real patient messages and let each decide whether a message was urgent. The judgement of doctors served as the yardstick. Four of the six programs recognised at least 97 of 100 urgent messages, and the best one missed none of 134 urgent primary-care messages. A program that runs on the hospital's own computers and sends no data over the internet did just as well. A simpler method without a language model, by contrast, missed 74 of the 134 urgent messages.",
+    "why": "Such a filter could in future help urgent concerns get read sooner. If you write to a practice, a message still never replaces calling the emergency number in an emergency.",
+    "caveat": "The AI raised many unnecessary alarms: even the best program correctly recognised only about 73 of 100 routine messages as unimportant. Which program did best depended on the setting, so each clinic would need to test it itself. The programs are not in use anywhere yet, and the study did not look at treatment outcomes."
+   },
+   "ru": {
+    "title": "ИИ сортирует сообщения пациентов в онлайн-портале: почти не пропускает срочные, но часто поднимает лишнюю тревогу",
+    "summary": "Во многих клиниках есть онлайн-портал, через который пациенты пишут своей врачебной команде. Сообщений приходит так много, что по-настоящему срочное, например о боли в груди или одышке, может затеряться среди обычных вопросов. Поэтому исследователи из США дали шести языковым моделям, то есть ИИ-программам, которые понимают и пишут тексты, более 1300 реальных сообщений пациентов и попросили каждую решить, срочное ли сообщение. Эталоном служило мнение врачей. Четыре из шести программ распознавали не менее 97 из 100 срочных сообщений, а лучшая не пропустила ни одного из 134 срочных сообщений к семейным врачам. Программа, которая работает на собственных компьютерах больницы и не отправляет данные в интернет, справилась так же хорошо. Более простой метод без языковой модели, напротив, пропустил 74 из 134 срочных сообщений.",
+    "why": "Такой фильтр мог бы в будущем помочь быстрее читать срочные обращения. Но если вы пишете в клинику, при экстренной ситуации сообщение никогда не заменит звонок по номеру экстренной помощи.",
+    "caveat": "ИИ часто поднимал лишнюю тревогу: даже лучшая программа правильно признавала неважными лишь около 73 из 100 обычных сообщений. Какая программа лучше, зависело от места, поэтому каждой клинике пришлось бы проверять её самой. Программы пока нигде не используются, а влияние на исход лечения не изучалось."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41746-026-03477-6/MediaObjects/41746_2026_3477_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Digital Medicine",
+    "link": "https://www.nature.com/articles/s41746-026-03477-6"
+   }
+  },
+  {
    "published": "2026-09-03",
    "countries": [
     "CN"
@@ -439,6 +488,51 @@
    "category": "mythen"
   },
   {
+   "id": "2026-12-18-lungenkrebs-nieraucher-ki-ct-hongkong",
+   "date": "2026-12-18",
+   "published": "2026-12-04",
+   "category": "gesundheit",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Chinese University of Hong Kong",
+   "maturity": "study",
+   "source": {
+    "name": "ESMO (EurekAlert-Pressemitteilung, ESMO Asia Congress 2026)",
+    "url": "https://www.eurekalert.org/news-releases/1154545"
+   },
+   "more": [
+    {
+     "name": "Studienregister NCT06295497",
+     "url": "https://clinicaltrials.gov/study/NCT06295497"
+    }
+   ],
+   "de": {
+    "title": "KI unterstützt Lungenkrebs-Vorsorge bei Menschen, die nie geraucht haben: Fast alle gefundenen Tumoren waren noch im Frühstadium",
+    "summary": "Eine Lungenkrebs-Vorsorge per Computertomografie, also einer Röntgen-Schichtaufnahme, gibt es meist nur für Raucher. In Ostasien hat aber etwa jeder dritte Mensch mit Lungenkrebs nie geraucht. Forschende aus Hongkong haben deshalb knapp 1.800 Menschen zwischen 50 und 75 Jahren untersucht, die nie oder kaum geraucht hatten, aber Verwandte ersten Grades mit Lungenkrebs hatten. Jede Aufnahme wurde zuerst von einer KI angesehen. Nur wenn sie ab einer bestimmten Größe etwas Verdächtiges fand, schaute ein Radiologe nach. Bei 34 Menschen, also knapp 2 von 100, wurde Lungenkrebs entdeckt, und 31 davon waren im frühesten Stadium. Zum Vergleich: Bei Rauchern in Vorsorgeprogrammen liegt die Entdeckungsrate bei etwa 1 von 100. Von den 36 Krebsfällen, die es bis dahin insgesamt gab, hatte die KI 34 markiert, also rund 94 Prozent.",
+    "why": "Die Ergebnisse deuten darauf hin, dass sich eine Vorsorge auch für Menschen lohnen könnte, die nicht rauchen, aber familiär vorbelastet sind. Sie gelten aber nur für diese Gruppe und sind kein Grund, auf eigene Faust Aufnahmen zu verlangen. Sprich bei Sorgen mit deiner Ärztin oder deinem Arzt.",
+    "caveat": "Es gab keine Vergleichsgruppe ohne KI, die Nachbeobachtung dauerte im Mittel nur etwa 16 Monate, und die Ergebnisse stammen aus einem Poster auf einem Kongress, noch nicht aus einer geprüften Veröffentlichung. Unbekannt ist, ob die Früherkennung Leben rettet oder auch Harmloses behandelt wird, und wie oft Fehlalarme weitere Untersuchungen auslösen."
+   },
+   "en": {
+    "title": "AI supports lung cancer screening in people who never smoked: almost all tumours found were at an early stage",
+    "summary": "Lung cancer screening with a CT scan, a 3D X-ray, is usually offered only to smokers. In East Asia, however, about one in three people with lung cancer has never smoked. Researchers in Hong Kong therefore scanned nearly 1,800 people aged 50 to 75 who had never or hardly ever smoked but had a close relative with lung cancer. Every scan was first looked at by an AI. Only if it found something suspicious above a certain size did a radiologist take a look. Lung cancer was found in 34 people, just under 2 in 100, and 31 of them had the earliest stage. For comparison, among smokers in screening programmes the detection rate is about 1 in 100. Of the 36 cancers that had come to light overall by then, the AI had flagged 34, about 94 percent.",
+    "why": "The results suggest that screening might also be worthwhile for people who do not smoke but have a family history. They apply only to this group, though, and are no reason to demand scans on your own. If you are worried, talk to your doctor.",
+    "caveat": "There was no comparison group without AI, follow-up lasted only about 16 months on average, and the results come from a conference poster, not yet from a peer-reviewed paper. It is unknown whether the early detection saves lives or leads to treating harmless findings, and how often false alarms trigger further tests."
+   },
+   "ru": {
+    "title": "ИИ помогает проверять на рак лёгких людей, которые никогда не курили: почти все найденные опухоли были на ранней стадии",
+    "summary": "Скрининг рака лёгких с помощью компьютерной томографии, то есть послойного рентгена, обычно предлагают только курильщикам. Но в Восточной Азии примерно каждый третий человек с раком лёгких никогда не курил. Поэтому исследователи из Гонконга обследовали почти 1800 человек от 50 до 75 лет, которые никогда или почти никогда не курили, но у которых были близкие родственники с раком лёгких. Каждый снимок сначала просматривал ИИ. Только если он находил что-то подозрительное определённого размера, смотрел рентгенолог. Рак лёгких нашли у 34 человек, то есть чуть меньше чем у 2 из 100, и у 31 из них стадия была самой ранней. Для сравнения: у курильщиков в программах скрининга доля находок около 1 из 100. Из 36 случаев рака, выявленных к тому моменту, ИИ отметил 34, то есть около 94 процентов.",
+    "why": "Результаты говорят о том, что скрининг может иметь смысл и для тех, кто не курит, но у кого есть семейная история. Но они относятся только к этой группе и не повод требовать снимки самостоятельно. Если вы беспокоитесь, поговорите с врачом.",
+    "caveat": "Группы сравнения без ИИ не было, наблюдение длилось в среднем лишь около 16 месяцев, а результаты взяты из постера на конгрессе, а не из проверенной публикации. Неизвестно, спасает ли раннее обнаружение жизни или приводит к лечению безобидных находок, и как часто ложные тревоги вызывают дополнительные обследования."
+   },
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/CT_scan_of_lung_cancer_with_cavitation.png",
+    "kind": "photo",
+    "credit": "Foto: Jmarchn, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:CT_scan_of_lung_cancer_with_cavitation.png"
+   }
+  },
+  {
    "published": "2026-08-04",
    "countries": [
     "US"
@@ -607,6 +701,51 @@
     "kind": "figure",
     "credit": "Abbildung 1 der Studie, Heritage (MDPI)",
     "link": "https://www.mdpi.com/2571-9408/9/12/531"
+   }
+  },
+  {
+   "id": "2026-12-18-kapselendoskopie-ki-lesezeit",
+   "date": "2026-12-18",
+   "published": "2026-12-10",
+   "category": "gesundheit",
+   "countries": [
+    "GB"
+   ],
+   "institution": "University Hospital Coventry and Warwickshire; University of Warwick; 14 Kliniken in Großbritannien",
+   "maturity": "clinical",
+   "source": {
+    "name": "The Lancet Digital Health",
+    "url": "https://doi.org/10.1016/j.landig.2026.101091"
+   },
+   "more": [
+    {
+     "name": "PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43167147/"
+    }
+   ],
+   "de": {
+    "title": "Darmspiegelung per Kapsel: KI-Vorsortierung spart fast drei Viertel der Auswertezeit und übersieht weniger Polypen",
+    "summary": "Bei der Kapselendoskopie des Darms schluckt man eine kleine Kamera, die auf ihrem Weg durch den Darm viele Stunden Videomaterial aufnimmt. Das ist für die Patienten angenehmer als eine normale Darmspiegelung, aber für die Fachleute sehr aufwendig: Jemand muss das ganze Video ansehen und nach Polypen suchen, das sind kleine Wucherungen in der Darmschleimhaut, aus denen manchmal Krebs entstehen kann. Forschende aus Großbritannien haben in 14 Kliniken getestet, ob eine KI diese Arbeit erleichtern kann. Die KI sucht zuerst nach Auffälligkeiten, eine geschulte Pflegekraft prüft deren Vorschläge vor, und erst dann schaut eine Ärztin oder ein Arzt darauf. Verglichen wurde das Verfahren mit dem üblichen Vorgehen bei etwa 670 Patienten, deren Befunde ein Expertengremium zum Maßstab machte. Mit KI-Hilfe wurde in rund 96 von 100 Fällen richtig entschieden, ob eine weitere Darmspiegelung nötig ist, ohne KI in rund 91 von 100 Fällen. Die KI-Variante fand 86 Prozent aller Polypen, die übliche Auswertung nur 68 Prozent. Und die Ärzte brauchten im Mittel nur gut 13 statt knapp 48 Minuten pro Patient.",
+    "why": "Wenn Auswerten schneller geht, können Kapseluntersuchungen leichter angeboten werden, und Wartezeiten auf eine Darmkrebs-Abklärung könnten kürzer werden. Wichtig für dich: Verdächtige Befunde werden weiterhin von Menschen geprüft, die KI ist nur ein Vorfilter.",
+    "caveat": "Die Studie verglich zwei Lesemethoden, aber nicht, ob Menschen dadurch am Ende seltener an Darmkrebs erkranken oder sterben. Etwa jede vierte Kapseluntersuchung war ohnehin unvollständig. Fast alle Teilnehmenden waren weiß, und an der Entwicklung des Systems waren Mitarbeiter der Herstellerfirma beteiligt."
+   },
+   "en": {
+    "title": "Bowel capsule exam: AI pre-screening cuts reading time by almost three quarters and misses fewer polyps",
+    "summary": "In capsule endoscopy of the bowel, you swallow a tiny camera that records many hours of video on its way through the gut. It is more pleasant for patients than a standard colonoscopy, but very time-consuming for specialists: someone has to watch the whole video looking for polyps, small growths in the bowel lining that can sometimes turn into cancer. Researchers in the UK tested in 14 hospitals whether an AI can ease this work. The AI first looks for suspicious spots, a trained nurse checks its suggestions, and only then does a doctor look. This was compared with the usual way of reading in about 670 patients, with an expert panel setting the reference answer. With AI help, the decision on whether a follow-up colonoscopy was needed was right in about 96 of 100 cases, versus about 91 of 100 without it. The AI-assisted route found 86 percent of all polyps, the usual reading only 68 percent. And doctors needed on average a little over 13 minutes per patient instead of almost 48.",
+    "why": "If reading gets faster, capsule exams can be offered more easily and waiting times for bowel cancer checks could shrink. Suspicious findings are still reviewed by people; the AI is only a first filter.",
+    "caveat": "The study compared two ways of reading, not whether people end up developing or dying from bowel cancer less often. About one in four capsule examinations was incomplete anyway. Nearly all participants were white, and employees of the maker of the system were involved in the research."
+   },
+   "ru": {
+    "title": "Капсульное обследование кишечника: ИИ-предварительный отбор сокращает время чтения почти втрое и пропускает меньше полипов",
+    "summary": "При капсульной эндоскопии кишечника человек глотает крошечную камеру, которая по пути записывает много часов видео. Для пациента это приятнее обычной колоноскопии, но для специалистов очень трудоёмко: кто-то должен просмотреть всё видео в поисках полипов — небольших разрастаний слизистой, из которых иногда может развиться рак. Исследователи из Великобритании проверили в 14 больницах, может ли ИИ облегчить эту работу. Сначала ИИ ищет подозрительные места, обученная медсестра проверяет его предложения, и только потом смотрит врач. Это сравнили с обычным способом чтения примерно у 670 пациентов, а эталоном служило решение группы экспертов. С помощью ИИ верно определяли, нужна ли повторная колоноскопия, примерно в 96 случаях из 100, без ИИ — примерно в 91. Вариант с ИИ нашёл 86 процентов всех полипов, обычное чтение — только 68. А врачам на пациента требовалось в среднем чуть больше 13 минут вместо почти 48.",
+    "why": "Если чтение ускоряется, капсульные обследования проще предлагать, а очереди на проверку на рак кишечника могут сократиться. Подозрительные находки по-прежнему проверяют люди, ИИ — лишь первый фильтр.",
+    "caveat": "Исследование сравнивало два способа чтения, но не то, реже ли люди в итоге заболевают раком кишечника или умирают от него. Около каждого четвёртого капсульного обследования и так было неполным. Почти все участники были белыми, а в исследовании участвовали сотрудники компании — разработчика системы."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Polyp_with_stalk.jpg/960px-Polyp_with_stalk.jpg",
+    "kind": "photo",
+    "credit": "Foto: RobLekarzMD, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Polyp_with_stalk.jpg"
    }
   },
   {
