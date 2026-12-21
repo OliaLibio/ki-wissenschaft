@@ -1,7 +1,52 @@
 {
- "generated": "2026-12-21T05:14:17Z",
- "count": 284,
+ "generated": "2026-12-21T05:14:57Z",
+ "count": 287,
  "posts": [
+  {
+   "published": "2026-12-10",
+   "category": "archaeologie",
+   "countries": [
+    "TR"
+   ],
+   "institution": "Bilkent University",
+   "maturity": "study",
+   "source": {
+    "name": "npj Heritage Science",
+    "url": "https://doi.org/10.1038/s40494-026-03074-6"
+   },
+   "more": [
+    {
+     "name": "Arkeonews",
+     "url": "https://arkeonews.net/ai-identifies-possible-locations-of-ten-lost-bronze-age-cities-in-anatolia-using-4000-year-old-assyrian-tablets/"
+    }
+   ],
+   "de": {
+    "title": "KI schätzt aus Handelsbriefen, wo zehn verschollene Städte der Bronzezeit in Anatolien gelegen haben könnten",
+    "summary": "Vor knapp 4.000 Jahren trieben assyrische Kaufleute Handel mit Städten in Anatolien, der heutigen Türkei, und schrieben ihre Geschäfte auf Tontafeln. In diesen Tafeln tauchen 25 Orte auf, doch von zehn davon weiß niemand mehr, wo sie lagen. Forschende aus der Türkei haben dafür ein Computerprogramm genutzt, das ein Netz aus Verbindungen auswertet: Orte, zwischen denen viel gehandelt wurde, liegen vermutlich nah beieinander. Das Programm kannte die Lage der 15 bekannten Städte und schätzte daraus, wo die zehn fehlenden liegen. Im Schnitt lag es bei den Städten, deren Lage man schon kannte, rund 94 Kilometer daneben, ein früheres Verfahren kam auf rund 116 Kilometer. Für einige Orte zeigt die Schätzung auf Gegenden, in denen schon Funde bekannt sind, etwa nur wenige Kilometer von einer Ausgrabungsstätte entfernt.",
+    "why": "Man muss nicht mehr im ganzen Land blind graben: Ein solches Programm kann Archäologen sagen, in welcher Gegend sich eine Suche am ehesten lohnt. So werden aus alten Handelsbriefen Hinweise auf Karten.",
+    "caveat": "Die Verbesserung gegenüber dem früheren Verfahren ist klein und hielt einem strengeren Test, der Stadt für Stadt vergleicht, nicht stand. Fast alle Tafeln stammen aus einer einzigen Fundstätte, und Handelsmengen sind nur ein grobes Maß für Entfernungen. Gefunden ist keine der zehn Städte, es sind nur Vorschläge für die Suche."
+   },
+   "en": {
+    "title": "AI estimates from trade letters where ten lost Bronze Age cities in Anatolia may have been",
+    "summary": "Nearly 4,000 years ago, Assyrian merchants traded with towns in Anatolia, today's Turkey, and wrote down their business on clay tablets. Twenty-five places appear in these tablets, but nobody knows any more where ten of them lay. Researchers from Turkey used a computer program that analyses a network of connections: places with lots of trade between them were probably close together. The program knew where the 15 known cities were and estimated from that where the ten missing ones lie. For cities whose location was already known, it was off by about 94 kilometres on average, while an earlier method was off by about 116 kilometres. For some places the estimate points to areas where finds are already known, in a few cases only a few kilometres from an excavation site.",
+    "why": "Archaeologists no longer have to dig blindly across a whole country: such a program can tell them which area is most worth searching. Old trade letters become clues on a map.",
+    "caveat": "The improvement over the earlier method is small and did not hold up in a stricter test that compares city by city. Almost all tablets come from a single site, and trade volume is only a rough measure of distance. None of the ten cities has been found; these are only suggestions for where to search."
+   },
+   "ru": {
+    "title": "ИИ по торговым письмам оценил, где могли находиться десять утраченных городов бронзового века в Анатолии",
+    "summary": "Почти 4000 лет назад ассирийские купцы торговали с городами Анатолии, нынешней Турции, и записывали сделки на глиняных табличках. В них упомянуты 25 мест, но где находились десять из них, никто уже не знает. Исследователи из Турции использовали программу, которая анализирует сеть связей: места, между которыми было много торговли, вероятно, лежали рядом. Программа знала положение 15 известных городов и по ним оценила, где находятся десять недостающих. У городов, чьё положение уже известно, она в среднем ошибалась примерно на 94 километра, а прежний метод на 116. Для некоторых мест оценка указывает на районы, где уже известны находки, иногда всего в нескольких километрах от раскопок.",
+    "why": "Не нужно копать наугад по всей стране: такая программа подсказывает археологам, где поиск наиболее перспективен. Старые торговые письма превращаются в подсказки на карте.",
+    "caveat": "Улучшение по сравнению с прежним методом невелико и не подтвердилось в более строгой проверке, где города сравнивают по отдельности. Почти все таблички найдены в одном месте, а объём торговли лишь грубо отражает расстояние. Ни один из десяти городов не найден, это лишь предложения, где искать."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs40494-026-03074-6/MediaObjects/40494_2026_3074_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Heritage Science",
+    "link": "https://doi.org/10.1038/s40494-026-03074-6"
+   },
+   "id": "2026-12-21-verlorene-staedte-anatolien-handelstafeln",
+   "date": "2026-12-21"
+  },
   {
    "id": "2026-12-21-schlaf-antidepressiva-einnahme",
    "date": "2026-12-21",
@@ -375,6 +420,101 @@
     "credit": "Abbildung 1 der Studie, Communications AI & Computing",
     "link": "https://www.nature.com/articles/s44488-026-00036-6"
    }
+  },
+  {
+   "published": "2026-12-16",
+   "category": "archaeologie",
+   "countries": [
+    "DE",
+    "IQ"
+   ],
+   "institution": "Ludwig-Maximilians-Universität München / Universität Bagdad",
+   "maturity": "study",
+   "source": {
+    "name": "LMU München via EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1156328"
+   },
+   "more": [
+    {
+     "name": "Archaeology Magazine",
+     "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/"
+    },
+    {
+     "name": "Buch (DOI)",
+     "url": "https://doi.org/10.13173/9783447126281"
+    }
+   ],
+   "de": {
+    "title": "Babylonisches Epos um etwa 120 bisher unbekannte Zeilen erweitert, KI half beim Zusammensetzen der Bruchstücke",
+    "summary": "Das Erra-Epos ist eine rund 3.000 Jahre alte Dichtung aus Mesopotamien, die vom Untergang Babylons erzählt. Sie ist auf Tontafeln geschrieben, von denen viele zerbrochen oder kaum lesbar sind. Forschende aus Deutschland und dem Irak haben fünf Jahre lang Tafeln im Nationalmuseum in Bagdad untersucht, die dort seit den 1970er-Jahren lagen und jahrzehntelang niemand bearbeitet hatte. Eine KI-gestützte Online-Bibliothek für Keilschrift, die Bruchstücke aus Sammlungen weltweit durchsuchbar macht, schlägt vor, welche Scherben zu welchem Text passen. Damit ließen sich beschädigte Stellen ergänzen. Etwa ein Fünftel des Textes ist nun neu zugänglich, rund 120 Zeilen, und insgesamt sind ungefähr 90 Prozent des Epos lesbar. Eine neu gefundene Rede des Gottes Marduk zeigt, dass er die Zerstörung seines eigenen Landes selbst anordnet, anders als bisher angenommen.",
+    "why": "Zerbrochene Tontafeln sind wie ein riesiges Puzzle ohne Vorlage. Wenn ein Computer vorschlägt, welche Teile zusammengehören, bekommen Fachleute in Jahren zurück, was sonst Jahrzehnte gedauert hätte, und wir lernen, was Menschen damals erzählten.",
+    "caveat": "Die KI schlägt nur Zusammenhänge vor, das Lesen und Deuten machen Fachleute, und ein Teil der Tafeln konnte direkt gelesen werden. Viele Angaben sind nur ungefähr, und die Zahlen stammen aus der Pressemitteilung der Universität, nicht aus einer unabhängigen Prüfung. Veröffentlicht wurde die neue Ausgabe als Buch."
+   },
+   "en": {
+    "title": "Babylonian epic gains about 120 previously unknown lines, with AI helping to match the fragments",
+    "summary": "The Erra Epic is a roughly 3,000-year-old poem from Mesopotamia about the downfall of Babylon. It is written on clay tablets, many of which are broken or hard to read. Researchers from Germany and Iraq spent five years studying tablets in the National Museum in Baghdad that had been there since the 1970s and that nobody had worked on for decades. An AI-supported online library for cuneiform, which makes fragments from collections worldwide searchable, suggests which shards belong to which text. This helped fill in damaged passages. About one fifth of the text is now newly accessible, around 120 lines, and about 90 percent of the epic can now be read. A newly found speech by the god Marduk shows that he himself orders the destruction of his own country, unlike what scholars had assumed.",
+    "why": "Broken clay tablets are like a huge jigsaw puzzle without a picture. When a computer suggests which pieces belong together, experts get back in years what might otherwise take decades, and we learn what people told each other back then.",
+    "caveat": "The AI only suggests connections; experts do the reading and interpreting, and some tablets could be read directly. Many figures are approximate, and the numbers come from the university's press release, not an independent check. The new edition was published as a book."
+   },
+   "ru": {
+    "title": "Вавилонский эпос пополнился примерно 120 неизвестными ранее строками, ИИ помог сопоставить обломки",
+    "summary": "Эпос об Эрре, поэма возрастом около 3000 лет из Месопотамии, рассказывает о гибели Вавилона. Она записана на глиняных табличках, многие из которых разбиты или плохо читаются. Исследователи из Германии и Ирака пять лет изучали таблички в Национальном музее в Багдаде, лежавшие там с 1970-х годов и десятилетиями никем не изучавшиеся. Онлайн-библиотека клинописи с поддержкой ИИ, где можно искать обломки из собраний по всему миру, подсказывает, какие осколки подходят к какому тексту. Это помогло восстановить повреждённые места. Примерно пятая часть текста стала доступна заново, около 120 строк, а всего читается около 90 процентов эпоса. Найденная речь бога Мардука показывает, что он сам велит разрушить свою страну, а не просто отвлёкся, как считали раньше.",
+    "why": "Разбитые глиняные таблички похожи на огромный пазл без картинки. Когда компьютер подсказывает, какие части подходят друг к другу, специалисты за годы получают то, на что иначе ушли бы десятилетия, а мы узнаём, о чём рассказывали люди той эпохи.",
+    "caveat": "ИИ лишь предлагает связи, читают и толкуют тексты специалисты, а часть табличек удалось прочесть напрямую. Многие цифры приблизительные и взяты из пресс-релиза университета, а не из независимой проверки. Новое издание вышло как книга."
+   },
+   "image": {
+    "src": "https://archaeologymag.com/wp-content/uploads/babylonian-erra-epic-2.webp",
+    "kind": "press",
+    "credit": "Bild: CAIC, Bayerische Akademie der Wissenschaften, mit Genehmigung des Iraq Museum",
+    "link": "https://archaeologymag.com/2026/12/120-lost-lines-of-the-babylonian-erra-epic-recovered/"
+   },
+   "id": "2026-12-21-erra-epos-120-zeilen-ki",
+   "date": "2026-12-21"
+  },
+  {
+   "published": "2026-06-22",
+   "category": "archaeologie",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Lingnan University / Shandong University",
+   "maturity": "study",
+   "source": {
+    "name": "npj Heritage Science",
+    "url": "https://doi.org/10.1038/s40494-026-02736-9"
+   },
+   "more": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-07-ancient-chinese-seeds-spanning-years.html"
+    }
+   ],
+   "de": {
+    "title": "KI bestimmt Samen aus 5.000 Jahren chinesischer Geschichte: Etwa neun von zehn Bildern ordnet sie richtig zu",
+    "summary": "Wenn Archäologen ausgraben, finden sie oft winzige verkohlte Samen. Sie verraten, was Menschen damals angebaut und gegessen haben, doch sie zu bestimmen ist schwer und kann nur eine Handvoll Fachleute. Forschende aus China haben deshalb eine Sammlung von 8.340 Fotos alter Samen aus 18 Fundstätten angelegt, aus der Zeit von etwa 5400 vor Christus bis 220 nach Christus, und ein Programm darauf trainiert. Es geht wie eine Fachfrau vor: erst grob nach Größe und Form, dann nach Feinheiten wie der Lage des Keims und der Oberfläche. Bei 17 Samenarten, darunter Gerste, Weizen und Hirse, ordnete es etwa 90 von 100 Bildern richtig zu und war damit rund fünf Prozentpunkte besser als das beste von 28 anderen Programmen.",
+    "why": "Solche Programme könnten Fachleuten Routinearbeit abnehmen, sodass mehr Funde schneller ausgewertet werden. Das hilft zu verstehen, wie sich Landwirtschaft und Ernährung über Jahrtausende verändert haben.",
+    "caveat": "Samen derselben Art sehen je nach Wuchs und Lagerung sehr verschieden aus, andere Arten sehen sich zum Verwechseln ähnlich. Das Programm ist als Hilfe gedacht, die endgültige Bestimmung machen weiter Fachleute, und es wird noch im Labor erprobt."
+   },
+   "en": {
+    "title": "AI identifies seeds from 5,000 years of Chinese history: about nine in ten images are sorted correctly",
+    "summary": "When archaeologists dig, they often find tiny charred seeds. These reveal what people grew and ate back then, but identifying them is hard and only a handful of specialists can do it. Researchers in China therefore built a collection of 8,340 photos of ancient seeds from 18 sites, dating from about 5400 BCE to 220 CE, and trained a program on it. It works like an expert: first roughly by size and shape, then by fine details such as the position of the embryo and the surface. For 17 kinds of seed, including barley, wheat and millet, it sorted about 90 out of 100 images correctly, around five percentage points better than the best of 28 other programs.",
+    "why": "Programs like this could take routine work off specialists' desks so that more finds are analysed faster. That helps us understand how farming and diets changed over thousands of years.",
+    "caveat": "Seeds of the same species can look very different depending on how they grew and were stored, and different species can look almost the same. The program is meant as an aid; specialists still make the final call, and it is still being tested in the lab."
+   },
+   "ru": {
+    "title": "ИИ определяет семена за 5000 лет истории Китая: примерно девять снимков из десяти он относит верно",
+    "summary": "При раскопках археологи часто находят крошечные обугленные семена. Они показывают, что люди выращивали и ели, но определить их трудно, и это умеют лишь немногие специалисты. Исследователи из Китая собрали 8340 фотографий древних семян из 18 мест раскопок, примерно от 5400 года до нашей эры до 220 года нашей эры, и обучили на них программу. Она действует как специалист: сначала грубо по размеру и форме, затем по тонким признакам, например положению зародыша и поверхности. Для 17 видов семян, среди них ячмень, пшеница и просо, она верно определила около 90 снимков из 100 и на пять процентных пунктов превзошла лучшую из 28 других программ.",
+    "why": "Такие программы могут снять со специалистов рутинную работу, чтобы больше находок анализировалось быстрее. Это помогает понять, как менялись земледелие и питание за тысячелетия.",
+    "caveat": "Семена одного вида выглядят по-разному в зависимости от роста и хранения, а разные виды бывают почти неотличимы. Программа задумана как помощник, окончательное решение остаётся за специалистами, и её пока проверяют в лаборатории."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs40494-026-02736-9/MediaObjects/40494_2026_2736_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Heritage Science",
+    "link": "https://doi.org/10.1038/s40494-026-02736-9"
+   },
+   "id": "2026-12-21-antike-samen-china-ki-bestimmung",
+   "date": "2026-12-21"
   },
   {
    "published": "2026-12-17",

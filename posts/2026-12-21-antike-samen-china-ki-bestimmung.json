@@ -1,0 +1,45 @@
+{
+ "published": "2026-06-22",
+ "category": "archaeologie",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Lingnan University / Shandong University",
+ "maturity": "study",
+ "source": {
+  "name": "npj Heritage Science",
+  "url": "https://doi.org/10.1038/s40494-026-02736-9"
+ },
+ "more": [
+  {
+   "name": "Phys.org",
+   "url": "https://phys.org/news/2026-07-ancient-chinese-seeds-spanning-years.html"
+  }
+ ],
+ "de": {
+  "title": "KI bestimmt Samen aus 5.000 Jahren chinesischer Geschichte: Etwa neun von zehn Bildern ordnet sie richtig zu",
+  "summary": "Wenn Archäologen ausgraben, finden sie oft winzige verkohlte Samen. Sie verraten, was Menschen damals angebaut und gegessen haben, doch sie zu bestimmen ist schwer und kann nur eine Handvoll Fachleute. Forschende aus China haben deshalb eine Sammlung von 8.340 Fotos alter Samen aus 18 Fundstätten angelegt, aus der Zeit von etwa 5400 vor Christus bis 220 nach Christus, und ein Programm darauf trainiert. Es geht wie eine Fachfrau vor: erst grob nach Größe und Form, dann nach Feinheiten wie der Lage des Keims und der Oberfläche. Bei 17 Samenarten, darunter Gerste, Weizen und Hirse, ordnete es etwa 90 von 100 Bildern richtig zu und war damit rund fünf Prozentpunkte besser als das beste von 28 anderen Programmen.",
+  "why": "Solche Programme könnten Fachleuten Routinearbeit abnehmen, sodass mehr Funde schneller ausgewertet werden. Das hilft zu verstehen, wie sich Landwirtschaft und Ernährung über Jahrtausende verändert haben.",
+  "caveat": "Samen derselben Art sehen je nach Wuchs und Lagerung sehr verschieden aus, andere Arten sehen sich zum Verwechseln ähnlich. Das Programm ist als Hilfe gedacht, die endgültige Bestimmung machen weiter Fachleute, und es wird noch im Labor erprobt."
+ },
+ "en": {
+  "title": "AI identifies seeds from 5,000 years of Chinese history: about nine in ten images are sorted correctly",
+  "summary": "When archaeologists dig, they often find tiny charred seeds. These reveal what people grew and ate back then, but identifying them is hard and only a handful of specialists can do it. Researchers in China therefore built a collection of 8,340 photos of ancient seeds from 18 sites, dating from about 5400 BCE to 220 CE, and trained a program on it. It works like an expert: first roughly by size and shape, then by fine details such as the position of the embryo and the surface. For 17 kinds of seed, including barley, wheat and millet, it sorted about 90 out of 100 images correctly, around five percentage points better than the best of 28 other programs.",
+  "why": "Programs like this could take routine work off specialists' desks so that more finds are analysed faster. That helps us understand how farming and diets changed over thousands of years.",
+  "caveat": "Seeds of the same species can look very different depending on how they grew and were stored, and different species can look almost the same. The program is meant as an aid; specialists still make the final call, and it is still being tested in the lab."
+ },
+ "ru": {
+  "title": "ИИ определяет семена за 5000 лет истории Китая: примерно девять снимков из десяти он относит верно",
+  "summary": "При раскопках археологи часто находят крошечные обугленные семена. Они показывают, что люди выращивали и ели, но определить их трудно, и это умеют лишь немногие специалисты. Исследователи из Китая собрали 8340 фотографий древних семян из 18 мест раскопок, примерно от 5400 года до нашей эры до 220 года нашей эры, и обучили на них программу. Она действует как специалист: сначала грубо по размеру и форме, затем по тонким признакам, например положению зародыша и поверхности. Для 17 видов семян, среди них ячмень, пшеница и просо, она верно определила около 90 снимков из 100 и на пять процентных пунктов превзошла лучшую из 28 других программ.",
+  "why": "Такие программы могут снять со специалистов рутинную работу, чтобы больше находок анализировалось быстрее. Это помогает понять, как менялись земледелие и питание за тысячелетия.",
+  "caveat": "Семена одного вида выглядят по-разному в зависимости от роста и хранения, а разные виды бывают почти неотличимы. Программа задумана как помощник, окончательное решение остаётся за специалистами, и её пока проверяют в лаборатории."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs40494-026-02736-9/MediaObjects/40494_2026_2736_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Heritage Science",
+  "link": "https://doi.org/10.1038/s40494-026-02736-9"
+ },
+ "id": "2026-12-21-antike-samen-china-ki-bestimmung",
+ "date": "2026-12-21"
+}

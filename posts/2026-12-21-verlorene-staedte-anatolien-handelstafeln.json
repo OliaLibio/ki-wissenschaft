@@ -1,0 +1,45 @@
+{
+ "published": "2026-12-10",
+ "category": "archaeologie",
+ "countries": [
+  "TR"
+ ],
+ "institution": "Bilkent University",
+ "maturity": "study",
+ "source": {
+  "name": "npj Heritage Science",
+  "url": "https://doi.org/10.1038/s40494-026-03074-6"
+ },
+ "more": [
+  {
+   "name": "Arkeonews",
+   "url": "https://arkeonews.net/ai-identifies-possible-locations-of-ten-lost-bronze-age-cities-in-anatolia-using-4000-year-old-assyrian-tablets/"
+  }
+ ],
+ "de": {
+  "title": "KI schätzt aus Handelsbriefen, wo zehn verschollene Städte der Bronzezeit in Anatolien gelegen haben könnten",
+  "summary": "Vor knapp 4.000 Jahren trieben assyrische Kaufleute Handel mit Städten in Anatolien, der heutigen Türkei, und schrieben ihre Geschäfte auf Tontafeln. In diesen Tafeln tauchen 25 Orte auf, doch von zehn davon weiß niemand mehr, wo sie lagen. Forschende aus der Türkei haben dafür ein Computerprogramm genutzt, das ein Netz aus Verbindungen auswertet: Orte, zwischen denen viel gehandelt wurde, liegen vermutlich nah beieinander. Das Programm kannte die Lage der 15 bekannten Städte und schätzte daraus, wo die zehn fehlenden liegen. Im Schnitt lag es bei den Städten, deren Lage man schon kannte, rund 94 Kilometer daneben, ein früheres Verfahren kam auf rund 116 Kilometer. Für einige Orte zeigt die Schätzung auf Gegenden, in denen schon Funde bekannt sind, etwa nur wenige Kilometer von einer Ausgrabungsstätte entfernt.",
+  "why": "Man muss nicht mehr im ganzen Land blind graben: Ein solches Programm kann Archäologen sagen, in welcher Gegend sich eine Suche am ehesten lohnt. So werden aus alten Handelsbriefen Hinweise auf Karten.",
+  "caveat": "Die Verbesserung gegenüber dem früheren Verfahren ist klein und hielt einem strengeren Test, der Stadt für Stadt vergleicht, nicht stand. Fast alle Tafeln stammen aus einer einzigen Fundstätte, und Handelsmengen sind nur ein grobes Maß für Entfernungen. Gefunden ist keine der zehn Städte, es sind nur Vorschläge für die Suche."
+ },
+ "en": {
+  "title": "AI estimates from trade letters where ten lost Bronze Age cities in Anatolia may have been",
+  "summary": "Nearly 4,000 years ago, Assyrian merchants traded with towns in Anatolia, today's Turkey, and wrote down their business on clay tablets. Twenty-five places appear in these tablets, but nobody knows any more where ten of them lay. Researchers from Turkey used a computer program that analyses a network of connections: places with lots of trade between them were probably close together. The program knew where the 15 known cities were and estimated from that where the ten missing ones lie. For cities whose location was already known, it was off by about 94 kilometres on average, while an earlier method was off by about 116 kilometres. For some places the estimate points to areas where finds are already known, in a few cases only a few kilometres from an excavation site.",
+  "why": "Archaeologists no longer have to dig blindly across a whole country: such a program can tell them which area is most worth searching. Old trade letters become clues on a map.",
+  "caveat": "The improvement over the earlier method is small and did not hold up in a stricter test that compares city by city. Almost all tablets come from a single site, and trade volume is only a rough measure of distance. None of the ten cities has been found; these are only suggestions for where to search."
+ },
+ "ru": {
+  "title": "ИИ по торговым письмам оценил, где могли находиться десять утраченных городов бронзового века в Анатолии",
+  "summary": "Почти 4000 лет назад ассирийские купцы торговали с городами Анатолии, нынешней Турции, и записывали сделки на глиняных табличках. В них упомянуты 25 мест, но где находились десять из них, никто уже не знает. Исследователи из Турции использовали программу, которая анализирует сеть связей: места, между которыми было много торговли, вероятно, лежали рядом. Программа знала положение 15 известных городов и по ним оценила, где находятся десять недостающих. У городов, чьё положение уже известно, она в среднем ошибалась примерно на 94 километра, а прежний метод на 116. Для некоторых мест оценка указывает на районы, где уже известны находки, иногда всего в нескольких километрах от раскопок.",
+  "why": "Не нужно копать наугад по всей стране: такая программа подсказывает археологам, где поиск наиболее перспективен. Старые торговые письма превращаются в подсказки на карте.",
+  "caveat": "Улучшение по сравнению с прежним методом невелико и не подтвердилось в более строгой проверке, где города сравнивают по отдельности. Почти все таблички найдены в одном месте, а объём торговли лишь грубо отражает расстояние. Ни один из десяти городов не найден, это лишь предложения, где искать."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs40494-026-03074-6/MediaObjects/40494_2026_3074_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Heritage Science",
+  "link": "https://doi.org/10.1038/s40494-026-03074-6"
+ },
+ "id": "2026-12-21-verlorene-staedte-anatolien-handelstafeln",
+ "date": "2026-12-21"
+}

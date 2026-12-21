@@ -1,0 +1,50 @@
+{
+ "published": "2026-12-16",
+ "category": "archaeologie",
+ "countries": [
+  "DE",
+  "IQ"
+ ],
+ "institution": "Ludwig-Maximilians-Universität München / Universität Bagdad",
+ "maturity": "study",
+ "source": {
+  "name": "LMU München via EurekAlert",
+  "url": "https://www.eurekalert.org/news-releases/1156328"
+ },
+ "more": [
+  {
+   "name": "Archaeology Magazine",
+   "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/"
+  },
+  {
+   "name": "Buch (DOI)",
+   "url": "https://doi.org/10.13173/9783447126281"
+  }
+ ],
+ "de": {
+  "title": "Babylonisches Epos um etwa 120 bisher unbekannte Zeilen erweitert, KI half beim Zusammensetzen der Bruchstücke",
+  "summary": "Das Erra-Epos ist eine rund 3.000 Jahre alte Dichtung aus Mesopotamien, die vom Untergang Babylons erzählt. Sie ist auf Tontafeln geschrieben, von denen viele zerbrochen oder kaum lesbar sind. Forschende aus Deutschland und dem Irak haben fünf Jahre lang Tafeln im Nationalmuseum in Bagdad untersucht, die dort seit den 1970er-Jahren lagen und jahrzehntelang niemand bearbeitet hatte. Eine KI-gestützte Online-Bibliothek für Keilschrift, die Bruchstücke aus Sammlungen weltweit durchsuchbar macht, schlägt vor, welche Scherben zu welchem Text passen. Damit ließen sich beschädigte Stellen ergänzen. Etwa ein Fünftel des Textes ist nun neu zugänglich, rund 120 Zeilen, und insgesamt sind ungefähr 90 Prozent des Epos lesbar. Eine neu gefundene Rede des Gottes Marduk zeigt, dass er die Zerstörung seines eigenen Landes selbst anordnet, anders als bisher angenommen.",
+  "why": "Zerbrochene Tontafeln sind wie ein riesiges Puzzle ohne Vorlage. Wenn ein Computer vorschlägt, welche Teile zusammengehören, bekommen Fachleute in Jahren zurück, was sonst Jahrzehnte gedauert hätte, und wir lernen, was Menschen damals erzählten.",
+  "caveat": "Die KI schlägt nur Zusammenhänge vor, das Lesen und Deuten machen Fachleute, und ein Teil der Tafeln konnte direkt gelesen werden. Viele Angaben sind nur ungefähr, und die Zahlen stammen aus der Pressemitteilung der Universität, nicht aus einer unabhängigen Prüfung. Veröffentlicht wurde die neue Ausgabe als Buch."
+ },
+ "en": {
+  "title": "Babylonian epic gains about 120 previously unknown lines, with AI helping to match the fragments",
+  "summary": "The Erra Epic is a roughly 3,000-year-old poem from Mesopotamia about the downfall of Babylon. It is written on clay tablets, many of which are broken or hard to read. Researchers from Germany and Iraq spent five years studying tablets in the National Museum in Baghdad that had been there since the 1970s and that nobody had worked on for decades. An AI-supported online library for cuneiform, which makes fragments from collections worldwide searchable, suggests which shards belong to which text. This helped fill in damaged passages. About one fifth of the text is now newly accessible, around 120 lines, and about 90 percent of the epic can now be read. A newly found speech by the god Marduk shows that he himself orders the destruction of his own country, unlike what scholars had assumed.",
+  "why": "Broken clay tablets are like a huge jigsaw puzzle without a picture. When a computer suggests which pieces belong together, experts get back in years what might otherwise take decades, and we learn what people told each other back then.",
+  "caveat": "The AI only suggests connections; experts do the reading and interpreting, and some tablets could be read directly. Many figures are approximate, and the numbers come from the university's press release, not an independent check. The new edition was published as a book."
+ },
+ "ru": {
+  "title": "Вавилонский эпос пополнился примерно 120 неизвестными ранее строками, ИИ помог сопоставить обломки",
+  "summary": "Эпос об Эрре, поэма возрастом около 3000 лет из Месопотамии, рассказывает о гибели Вавилона. Она записана на глиняных табличках, многие из которых разбиты или плохо читаются. Исследователи из Германии и Ирака пять лет изучали таблички в Национальном музее в Багдаде, лежавшие там с 1970-х годов и десятилетиями никем не изучавшиеся. Онлайн-библиотека клинописи с поддержкой ИИ, где можно искать обломки из собраний по всему миру, подсказывает, какие осколки подходят к какому тексту. Это помогло восстановить повреждённые места. Примерно пятая часть текста стала доступна заново, около 120 строк, а всего читается около 90 процентов эпоса. Найденная речь бога Мардука показывает, что он сам велит разрушить свою страну, а не просто отвлёкся, как считали раньше.",
+  "why": "Разбитые глиняные таблички похожи на огромный пазл без картинки. Когда компьютер подсказывает, какие части подходят друг к другу, специалисты за годы получают то, на что иначе ушли бы десятилетия, а мы узнаём, о чём рассказывали люди той эпохи.",
+  "caveat": "ИИ лишь предлагает связи, читают и толкуют тексты специалисты, а часть табличек удалось прочесть напрямую. Многие цифры приблизительные и взяты из пресс-релиза университета, а не из независимой проверки. Новое издание вышло как книга."
+ },
+ "image": {
+  "src": "https://archaeologymag.com/wp-content/uploads/babylonian-erra-epic-2.webp",
+  "kind": "press",
+  "credit": "Bild: CAIC, Bayerische Akademie der Wissenschaften, mit Genehmigung des Iraq Museum",
+  "link": "https://archaeologymag.com/2026/12/120-lost-lines-of-the-babylonian-erra-epic-recovered/"
+ },
+ "id": "2026-12-21-erra-epos-120-zeilen-ki",
+ "date": "2026-12-21"
+}
