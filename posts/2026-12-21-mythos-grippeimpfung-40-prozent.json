@@ -1,0 +1,50 @@
+{
+ "published": "2026-11-10",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Maryland School of Medicine (USA)",
+ "maturity": "study",
+ "evidence": "meta",
+ "verdict": "partly",
+ "source": {
+  "name": "JAMA Network Open",
+  "url": "https://doi.org/10.1001/jamanetworkopen.2026.42906"
+ },
+ "more": [
+  {
+   "name": "University of Maryland School of Medicine, Pressemitteilung",
+   "url": "https://www.medschool.umaryland.edu/news/2026/commonly-cited-flu-vaccine-effectiveness-estimates-may-give-incomplete-picture-umsom-study-finds.html"
+  }
+ ],
+ "de": {
+  "myth": "Die Grippeimpfung schützt zu 40 bis 60 Prozent vor der Grippe.",
+  "title": "Grippeimpfung: Im typischen Jahr schützt sie eher zu etwa 40 Prozent, nicht zu 40 bis 60",
+  "summary": "Oft heißt es, die Grippeimpfung senke das Risiko, an Grippe zu erkranken, um 40 bis 60 Prozent. Forschende aus den USA haben geprüft, ob das für gewöhnliche Jahre stimmt. Sie haben dafür die Jahresergebnisse eines großen US-Beobachtungsprogramms zusammengerechnet, das seit 2004 jede Grippesaison untersucht, insgesamt 18 Saisons mit gut 96.000 Teilnehmenden. Gemessen wurde, wie viel seltener Geimpfte wegen Grippe zum Arzt mussten. Der Mittelwert lag bei etwa 40 Prozent. In neun Saisons lag der Schutz zwischen 40 und 60 Prozent, in neun darunter, in keiner darüber. In Jahren, in denen der Impfstoff nicht gut zu den kursierenden Viren passte, war er mit etwa 36 Prozent niedriger als in Jahren mit guter Passung mit etwa 50 Prozent.",
+  "why": "Die Spanne von 40 bis 60 Prozent beschreibt die guten Jahre, nicht den Durchschnitt. Die Studie ist kein Argument gegen das Impfen: Sie untersucht nur den Schutz vor einer Grippe, die zum Arztbesuch führt, nicht vor schweren Verläufen. Wer das Impfen abwägt, sollte mit einem Schutz von rund 40 Prozent rechnen, der von Jahr zu Jahr stark schwankt.",
+  "caveat": "Die Daten stammen aus einem einzigen US-Programm und sagen nur etwas über Arztbesuche wegen Grippe, nicht über Krankenhaus oder Tod. Dass schlecht passende Impfstoffe schlechter schützen, ist ein Zusammenhang, den die Daten zeigen, aber keine Ursache, die sie beweisen. Die Untersuchung reicht nur bis zur Saison 2023/24, und es handelt sich um einen kurzen Fachbrief, nicht um eine große Studie."
+ },
+ "en": {
+  "myth": "The flu shot protects 40 to 60 percent against the flu.",
+  "title": "Flu shot: in a typical year it protects about 40 percent, not 40 to 60",
+  "summary": "It is often said that the flu shot lowers the risk of getting the flu by 40 to 60 percent. Researchers in the US checked whether that holds for ordinary years. They added up the yearly results of a large US observational programme that has studied every flu season since 2004, 18 seasons in all with more than 96,000 participants. It measured how much less often vaccinated people had to see a doctor because of flu. The middle value was about 40 percent. In nine seasons the protection was between 40 and 60 percent, in nine it was lower, and in none was it higher. In years when the vaccine matched the circulating viruses poorly, protection was about 36 percent, compared with about 50 percent in well-matched years.",
+  "why": "The 40 to 60 percent range describes the good years, not the average. The study is not an argument against vaccination: it only looks at protection against flu bad enough to see a doctor, not against severe illness. If you are weighing up the shot, expect protection of around 40 percent that varies a lot from year to year.",
+  "caveat": "The data come from a single US programme and say something only about doctor visits for flu, not about hospital stays or death. That poorly matched vaccines protect less is a pattern in the data, not a proven cause. The analysis only runs to the 2023/24 season, and it is a short research letter, not a large study."
+ },
+ "ru": {
+  "myth": "Прививка от гриппа защищает от гриппа на 40-60 процентов.",
+  "title": "Прививка от гриппа: в обычный год защита около 40 процентов, а не 40-60",
+  "summary": "Часто говорят, что прививка снижает риск заболеть гриппом на 40-60 процентов. Исследователи из США проверили, верно ли это для обычных лет. Они сложили годовые результаты большой американской программы наблюдений, которая с 2004 года изучает каждый сезон гриппа: всего 18 сезонов и более 96 тысяч участников. Измеряли, насколько реже привитым приходилось идти к врачу из-за гриппа. Среднее значение составило около 40 процентов. В девяти сезонах защита была между 40 и 60 процентами, в девяти ниже, и ни в одном выше. В годы, когда вакцина плохо подходила к циркулирующим вирусам, защита была около 36 процентов, а когда подходила хорошо - около 50.",
+  "why": "Диапазон 40-60 процентов описывает удачные годы, а не среднее. Исследование не довод против прививок: оно смотрит только на защиту от гриппа, из-за которого идут к врачу, а не от тяжёлого течения. Тем, кто взвешивает прививку, стоит рассчитывать на защиту около 40 процентов, сильно меняющуюся из года в год.",
+  "caveat": "Данные взяты из одной американской программы и говорят только о визитах к врачу из-за гриппа, а не о больнице или смерти. Что плохо подобранные вакцины защищают хуже, - это закономерность в данных, а не доказанная причина. Анализ доходит только до сезона 2023/24, и это короткое научное письмо, а не большое исследование."
+ },
+ "image": {
+  "src": "https://www.medschool.umaryland.edu/media/som/news/2026/images/flu-vaccine-effectiveness.jpg",
+  "kind": "press",
+  "credit": "Bild: University of Maryland School of Medicine",
+  "link": "https://www.medschool.umaryland.edu/news/2026/commonly-cited-flu-vaccine-effectiveness-estimates-may-give-incomplete-picture-umsom-study-finds.html"
+ },
+ "id": "2026-12-21-mythos-grippeimpfung-40-prozent",
+ "date": "2026-12-21",
+ "category": "mythen"
+}

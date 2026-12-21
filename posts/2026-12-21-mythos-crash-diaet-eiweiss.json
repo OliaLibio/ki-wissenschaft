@@ -1,0 +1,51 @@
+{
+ "published": "2026-11-17",
+ "countries": [
+  "AU",
+  "GB"
+ ],
+ "institution": "Curtin University (Australien) und Rowett Institute der Universität Aberdeen (Großbritannien)",
+ "maturity": "study",
+ "evidence": "single",
+ "verdict": "partly",
+ "source": {
+  "name": "Clinical Nutrition",
+  "url": "https://doi.org/10.1016/j.clnu.2026.106856"
+ },
+ "more": [
+  {
+   "name": "Curtin University, Pressemitteilung",
+   "url": "https://www.curtin.edu.au/news/media-release/international-research-collaboration-reveals-the-cost-of-crash-dieting/"
+  }
+ ],
+ "de": {
+  "myth": "Bei einer strengen Crash-Diät verliert man fast nur Fett.",
+  "title": "Strenge Diät: Der Körper verliert dabei mehr Eiweiß, also Muskelsubstanz, als bei einer milden Diät",
+  "summary": "Wer schnell abnehmen will, hungert oft stark und hofft, dass dabei vor allem Fett schmilzt. Forschende aus Australien und Schottland haben genauer hingeschaut, was der Körper dabei tatsächlich verliert. 18 Männer mit starkem Übergewicht wohnten dafür in einer Forschungseinrichtung, in der Essen und Bewegung genau kontrolliert wurden. Sie probierten Fasten, eine Diät mit sehr wenig Kalorien und eine mildere Diät mit etwas mehr Kalorien. Gemessen wurde, wie viel Eiweiß, der Hauptbaustoff von Muskeln, der Körper dabei verliert. Zu Beginn bestand das verlorene Gewicht bei der sehr strengen Diät zu 8,5 Prozent aus Eiweiß, bei der milderen Diät nur zu 4,2 Prozent. Der Eiweißverlust ließ mit der Zeit nach, der Körper stellt sich also offenbar um.",
+  "why": "Der größte Teil des verlorenen Gewichts war auch bei der strengen Diät Fett. Aber wer extrem wenig isst, verliert anfangs rund doppelt so viel Eiweiß wie bei einer milderen Diät. Wer Muskeln erhalten will, ist mit einer gemäßigten Diät besser beraten.",
+  "caveat": "Es waren nur 18 Männer, Frauen fehlten ganz. Wer Abnehmspritzen nutzt, wurde nicht untersucht, die Ergebnisse lassen sich also nicht einfach übertragen. Die Studie misst Eiweißverlust, nicht, wie sich Kraft oder Gesundheit später entwickeln."
+ },
+ "en": {
+  "myth": "On a strict crash diet you lose almost only fat.",
+  "title": "Strict dieting: the body loses more protein, meaning muscle material, than on a mild diet",
+  "summary": "People who want to lose weight fast often eat very little and hope that mostly fat will melt away. Researchers in Australia and Scotland looked more closely at what the body actually loses. For this, 18 men with obesity stayed in a research facility where food and activity were tightly controlled. They tried fasting, a diet with very few calories and a milder diet with somewhat more calories. The team measured how much protein, the main building material of muscle, the body lost. At the start, the weight lost on the very strict diet was 8.5 percent protein, compared with only 4.2 percent on the milder diet. The protein loss eased over time, so the body seems to adjust.",
+  "why": "Even on the strict diet most of the lost weight was fat. But anyone eating extremely little loses about twice as much protein early on as on a milder diet. If you want to keep your muscles, a moderate diet is the safer choice.",
+  "caveat": "There were only 18 men and no women at all. People using weight-loss injections were not studied, so the results cannot simply be carried over. The study measures protein loss, not how strength or health develop afterwards."
+ },
+ "ru": {
+  "myth": "При строгой экспресс-диете теряешь почти один лишь жир.",
+  "title": "Строгая диета: организм теряет больше белка, то есть мышечного материала, чем при мягкой",
+  "summary": "Кто хочет быстро похудеть, часто почти ничего не ест и надеется, что тает в основном жир. Исследователи из Австралии и Шотландии присмотрелись, что организм теряет на самом деле. Для этого 18 мужчин с ожирением жили в исследовательском центре, где питание и нагрузка строго контролировались. Они пробовали голодание, диету с очень малым числом калорий и более мягкую диету с чуть большим числом калорий. Измеряли, сколько белка, главного строительного материала мышц, теряет организм. В начале потерянный вес при очень строгой диете на 8,5 процента состоял из белка, при более мягкой - лишь на 4,2 процента. Со временем потеря белка снижалась, то есть организм, судя по всему, перестраивается.",
+  "why": "Даже при строгой диете большая часть потерянного веса была жиром. Но кто ест крайне мало, в начале теряет примерно вдвое больше белка, чем при более мягкой диете. Тому, кто хочет сохранить мышцы, лучше выбрать умеренную диету.",
+  "caveat": "Участников было всего 18 мужчин, женщин не было совсем. Тех, кто использует уколы для похудения, не изучали, поэтому результаты нельзя просто перенести на них. Исследование измеряет потерю белка, а не то, как потом меняются сила и здоровье."
+ },
+ "image": {
+  "src": "https://www.curtin.edu.au/news/wp-content/uploads/2026/12/pexels-annushka-ahuja-7991911-scaled.jpg",
+  "kind": "press",
+  "credit": "Bild: Curtin University",
+  "link": "https://www.curtin.edu.au/news/media-release/international-research-collaboration-reveals-the-cost-of-crash-dieting/"
+ },
+ "id": "2026-12-21-mythos-crash-diaet-eiweiss",
+ "date": "2026-12-21",
+ "category": "mythen"
+}

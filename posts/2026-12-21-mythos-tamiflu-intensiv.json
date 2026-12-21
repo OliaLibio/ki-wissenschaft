@@ -1,0 +1,50 @@
+{
+ "published": "2026-12-16",
+ "countries": [
+  "INT"
+ ],
+ "institution": "REMAP-CAP-Studiennetzwerk (139 Kliniken in 18 Ländern)",
+ "maturity": "clinical",
+ "evidence": "rct",
+ "verdict": "busted",
+ "source": {
+  "name": "The Lancet",
+  "url": "https://doi.org/10.1016/S0140-6736(26)02249-X"
+ },
+ "more": [
+  {
+   "name": "Universität Manchester, Pressemitteilung",
+   "url": "https://www.manchester.ac.uk/about/news/antiviral-oseltamivir-does-not-improve-survival-in-critically-ill-patients-with-influenza-compared-with-no-treatment-trial-finds/"
+  }
+ ],
+ "de": {
+  "myth": "Wer wegen einer Grippe auf der Intensivstation liegt, überlebt mit dem Grippemittel Tamiflu eher.",
+  "title": "Tamiflu bei Grippe auf der Intensivstation: Kein Überlebensvorteil, sogar etwas mehr Todesfälle",
+  "summary": "Tamiflu, mit dem Wirkstoff Oseltamivir, ist das bekannteste Mittel gegen Grippe, und auf Intensivstationen wird es seit Jahren auch schwer Erkrankten gegeben. Ob es dort wirklich Leben rettet, war aber nie sauber mit einer Gruppe verglichen worden, die gar kein Grippemittel bekommt. Genau das haben Forschende in einem großen Netzwerk aus 139 Kliniken in 18 Ländern nachgeholt. Rund 440 schwer kranke Erwachsene mit bestätigter Grippe wurden per Los in drei Gruppen eingeteilt: fünf Tage Tamiflu, zehn Tage Tamiflu oder kein Grippemittel. Nach drei Monaten waren von den Menschen ohne Mittel etwa 14 von 100 gestorben, mit Tamiflu etwa 19 bis 20 von 100. Ein Nutzen zeigte sich in keiner Untergruppe, die Studie wurde deshalb vorzeitig beendet.",
+  "why": "Das gilt nur für Menschen, die so schwer an Grippe erkrankt sind, dass sie auf der Intensivstation beatmet oder kreislaufunterstützt werden. Für alle anderen ändert sich nichts: Wer sich unsicher ist, ob er ein Grippemittel nehmen sollte, spricht das wie bisher mit der Ärztin oder dem Arzt ab.",
+  "caveat": "Alle wussten, wer was bekam, und die Tamiflu-Gruppen waren vorab im Schnitt kränker, etwa häufiger an der Beatmungsmaschine. Das Forschungsteam kann ausgleichen, aber nicht ganz ausschließen, dass das einen Teil des Unterschieds erklärt. Warum es mehr Todesfälle gab, kann die Studie nicht klären. Die Spanne ist groß: von kaum einem Unterschied bis zu fast zehn zusätzlichen Todesfällen pro 100 Behandelte. Bei früher Gabe oder leichterem Verlauf sagt die Studie nichts."
+ },
+ "en": {
+  "myth": "If you are in intensive care with flu, the flu drug Tamiflu makes you more likely to survive.",
+  "title": "Tamiflu for flu in intensive care: no survival benefit, and slightly more deaths",
+  "summary": "Tamiflu, whose active ingredient is oseltamivir, is the best-known flu drug, and intensive care units have long given it to severely ill patients too. But whether it really saves lives there had never been properly compared against a group that gets no flu drug at all. Researchers in a large network of 139 hospitals in 18 countries have now done exactly that. Around 440 critically ill adults with confirmed flu were assigned by lot to three groups: five days of Tamiflu, ten days of Tamiflu, or no flu drug. After three months, about 14 in 100 of those without the drug had died, compared with about 19 to 20 in 100 on Tamiflu. No subgroup showed a benefit, so the trial was stopped early.",
+  "why": "This applies only to people so severely ill with flu that they need breathing or circulation support in intensive care. For everyone else nothing changes: if you are unsure whether to take a flu drug, talk to your doctor as before.",
+  "caveat": "Everyone knew who got what, and the Tamiflu groups were sicker to begin with on average, for example more often on a ventilator. The team adjusted for this but cannot fully rule out that it explains part of the difference. The study cannot say why more people died. The range is wide: from hardly any difference to almost ten extra deaths per 100 treated. It says nothing about giving the drug early or in milder illness."
+ },
+ "ru": {
+  "myth": "Если лежишь в реанимации с гриппом, лекарство от гриппа Тамифлю повышает шансы выжить.",
+  "title": "Тамифлю при гриппе в реанимации: выживаемость не лучше, смертей даже чуть больше",
+  "summary": "Тамифлю (действующее вещество осельтамивир) - самое известное лекарство от гриппа, и в реанимациях его давно дают и тяжелобольным. Но спасает ли оно там жизни, никогда как следует не сравнивали с группой, которая вообще не получает лекарство от гриппа. Именно это сделали исследователи в большой сети из 139 клиник в 18 странах. Около 440 тяжелобольных взрослых с подтверждённым гриппом жребием разделили на три группы: пять дней Тамифлю, десять дней Тамифлю или без лекарства. Через три месяца среди тех, кто не получал лекарство, умерли около 14 из 100, а среди принимавших Тамифлю - около 19-20 из 100. Пользы не нашли ни в одной подгруппе, поэтому исследование остановили досрочно.",
+  "why": "Это относится только к людям, настолько тяжело больным гриппом, что в реанимации им нужна поддержка дыхания или кровообращения. Для всех остальных ничего не меняется: если не уверены, стоит ли принимать лекарство от гриппа, обсудите это с врачом, как и раньше.",
+  "caveat": "Все знали, кто что получает, а группы с Тамифлю в начале были в среднем тяжелее, например чаще на аппарате ИВЛ. Исследователи это учли, но не могут полностью исключить, что это объясняет часть разницы. Почему умерло больше людей, исследование объяснить не может. Разброс большой: от почти нулевой разницы до почти десяти лишних смертей на 100 пролеченных. О раннем приёме и более лёгком течении болезни исследование ничего не говорит."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_Tamiflu_%28oseltamivir%29_capsule.jpg/960px-A_Tamiflu_%28oseltamivir%29_capsule.jpg",
+  "kind": "photo",
+  "credit": "Foto: Mk2010, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:A_Tamiflu_(oseltamivir)_capsule.jpg"
+ },
+ "id": "2026-12-21-mythos-tamiflu-intensiv",
+ "date": "2026-12-21",
+ "category": "mythen"
+}
