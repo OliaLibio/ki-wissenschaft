@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T05:12:13Z",
- "count": 278,
+ "generated": "2026-12-21T05:13:07Z",
+ "count": 281,
  "posts": [
   {
    "id": "2026-12-21-schlaf-antidepressiva-einnahme",
@@ -46,6 +46,125 @@
     "credit": "Abbildung 1 der Studie, Nature Biomedical Engineering",
     "link": "https://www.nature.com/articles/s41551-026-01830-4"
    }
+  },
+  {
+   "published": "2026-12-11",
+   "countries": [
+    "FR",
+    "GB"
+   ],
+   "institution": "École nationale des ponts et chaussées (CEREA) / Imperial College London",
+   "maturity": "study",
+   "source": {
+    "name": "npj Clean Air",
+    "url": "https://doi.org/10.1038/s44407-026-00118-w"
+   },
+   "de": {
+    "title": "KI zeichnet aus wenigen Messstationen ein Luftqualitäts-Bild von ganz Paris",
+    "summary": "Wie sauber die Luft in einer Stadt ist, wird nur an wenigen Stellen gemessen. In Paris stehen je nach Schadstoff nur 9 bis 28 Messstationen, und dazwischen weiß man wenig. Forschende aus Frankreich und Großbritannien haben deshalb KI-Modelle trainiert, aus diesen wenigen Messwerten ein Bild der ganzen Stadt zu zeichnen, und zwar für vier wichtige Schadstoffe: Stickstoffdioxid, Ozon und zwei Arten von Feinstaub. Zum Üben nutzten sie Computersimulationen der Pariser Luft. Besonders gut schnitt ein Modell ab, das nicht nur eine einzige Antwort liefert, sondern viele mögliche Bilder erzeugt, ähnlich wie bei KI-Bildgeneratoren, und so zeigt, wie unsicher die Schätzung ist. Es schlug eine klassische Rechenmethode, die Lücken zwischen Messpunkten auffüllt. Auf echte Messwerte angewendet, ergaben sich Muster, die zu den Simulationen passten.",
+    "why": "Wo Luft schlecht ist, entscheidet über Gesundheit, Verkehrsregeln und Stadtplanung. Wenn wenige Messstationen reichen, um ein ganzes Stadtbild abzuschätzen, könnte das Überwachung billiger machen.",
+    "caveat": "Trainiert wurde nur mit etwa zehn Monaten Daten aus einer einzigen Stadt. Dass die Bilder zu den Simulationen passen, ist noch kein Beweis, dass sie die Wirklichkeit zwischen den Stationen richtig zeigen. Das lässt sich ohne zusätzliche Messungen dort kaum prüfen."
+   },
+   "en": {
+    "title": "AI draws a picture of air quality across all of Paris from only a few measuring stations",
+    "summary": "How clean the air in a city is gets measured at only a few spots. In Paris, depending on the pollutant, there are just 9 to 28 monitoring stations, and little is known in between. Researchers from France and the UK therefore trained AI models to draw a picture of the whole city from these few readings, for four important pollutants: nitrogen dioxide, ozone and two kinds of fine dust. For practice they used computer simulations of Parisian air. One model did especially well: instead of giving a single answer, it produces many possible pictures, similar to AI image generators, and so shows how uncertain the estimate is. It beat a classic calculation method that fills the gaps between measuring points. Applied to real measurements, it produced patterns that matched the simulations.",
+    "why": "Where the air is bad matters for health, traffic rules and city planning. If a few stations are enough to estimate the picture of a whole city, monitoring could become cheaper.",
+    "caveat": "Training used only about ten months of data from a single city. That the pictures match the simulations is not yet proof that they show the real situation between the stations correctly. That is hard to check without extra measurements there."
+   },
+   "ru": {
+    "title": "ИИ рисует картину качества воздуха по всему Парижу по данным нескольких станций",
+    "summary": "Чистоту воздуха в городе измеряют лишь в немногих точках. В Париже, в зависимости от вещества, всего 9–28 станций, а что происходит между ними, известно мало. Поэтому исследователи из Франции и Великобритании обучили модели ИИ рисовать по этим немногим показаниям картину всего города, для четырёх важных загрязнителей: диоксида азота, озона и двух видов мелкой пыли. Для тренировки они использовали компьютерные симуляции парижского воздуха. Особенно хорошо показала себя модель, которая выдаёт не один ответ, а много возможных картин, как генераторы изображений, и так показывает, насколько оценка неопределённа. Она превзошла классический метод, заполняющий промежутки между точками измерений. На реальных измерениях получились узоры, совпадающие с симуляциями.",
+    "why": "От того, где воздух плохой, зависят здоровье, правила движения и городское планирование. Если нескольких станций достаточно для оценки картины целого города, мониторинг может стать дешевле.",
+    "caveat": "Обучение шло лишь на данных примерно за десять месяцев по одному городу. Совпадение картин с симуляциями ещё не доказывает, что они верно показывают реальность между станциями. Без дополнительных измерений там это трудно проверить."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44407-026-00118-w/MediaObjects/44407_2026_118_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Clean Air",
+    "link": "https://www.nature.com/articles/s44407-026-00118-w"
+   },
+   "id": "2026-12-21-paris-luftqualitaet-wenige-stationen",
+   "date": "2026-12-21",
+   "category": "klima"
+  },
+  {
+   "published": "2026-12-14",
+   "countries": [
+    "DE",
+    "BR"
+   ],
+   "institution": "Universität Leipzig / Helmholtz-Zentrum für Umweltforschung (UFZ) / Universität São Paulo",
+   "maturity": "study",
+   "source": {
+    "name": "Communications Earth & Environment",
+    "url": "https://doi.org/10.1038/s43247-026-03949-3"
+   },
+   "de": {
+    "title": "KI liest über 11.000 Studien zu Klimakatastrophen und zeigt: Ärmere Länder werden viel seltener untersucht",
+    "summary": "Wenn eine Flut, eine Dürre oder eine Hitzewelle Menschen trifft, schreiben Forschende oft später Studien darüber, was genau passiert ist. Doch es gibt inzwischen so viele solcher Studien, dass kein Mensch sie alle lesen kann. Ein Team aus Deutschland und Brasilien hat deshalb ein Computerprogramm eingesetzt, das Texte versteht und sortiert. Es hat knapp 33.000 frei zugängliche Fachartikel durchgesehen, davon gut 11.000 als passend ausgewählt und aus dem vollen Text herausgezogen, welche Katastrophe in welchem Land welche Folgen hatte. Das Ergebnis: Die Aufmerksamkeit ist sehr ungleich verteilt. Eine Katastrophe in einem armen Land muss etwa 11-mal mehr Todesopfer fordern und rund 200-mal mehr Menschen treffen, um gleich viele Studien zu bekommen wie eine in einem reichen Land. Fast die Hälfte der Länder im globalen Süden, also vor allem in Afrika, Südasien und Lateinamerika, wird gemessen an ihrer Verwundbarkeit zu wenig erforscht, bei den reichen Ländern sind es nur etwa 7 Prozent. Auch Folgen über mehrere Ecken, etwa ausgefallene Kommunikation, Konflikte oder Krankheiten nach einer Flut, und Hitze- und Kältewellen kommen zu kurz.",
+    "why": "Wer entscheidet, wo Hilfe und Vorsorge hinfließen, braucht Wissen darüber, was Katastrophen anrichten. Die Auswertung zeigt, wo dieses Wissen fehlt, und kann Geldgebern helfen, die Lücken gezielt zu füllen.",
+    "caveat": "Berücksichtigt wurden nur englischsprachige, frei zugängliche Artikel bis Mitte 2025. Studien in anderen Sprachen oder hinter Bezahlschranken fehlen. Und viele Studien bedeuten nicht automatisch, dass ein Thema gut verstanden ist, sie zeigen nur, wo geforscht wurde."
+   },
+   "en": {
+    "title": "AI reads over 11,000 studies on climate disasters and shows that poorer countries are studied far less",
+    "summary": "When a flood, drought or heat wave hits people, researchers often write studies afterwards about what exactly happened. There are now so many of them that no human can read them all. A team from Germany and Brazil therefore used a computer program that understands and sorts texts. It went through almost 33,000 freely available research articles, picked out more than 11,000 that fit, and pulled from the full text which disaster in which country had which consequences. The result: attention is very unevenly spread. A disaster in a poor country has to cause about 11 times more deaths and affect roughly 200 times more people to get as many studies as one in a rich country. Measured against how vulnerable they are, almost half of the countries in the global South, mainly in Africa, South Asia and Latin America, are studied too little, compared with only about 7 percent of rich countries. Knock-on effects, such as broken communications, conflict or disease after a flood, and heat and cold waves also get too little attention.",
+    "why": "Anyone deciding where aid and preparation should go needs knowledge about what disasters do. This analysis shows where that knowledge is missing and can help funders fill the gaps on purpose.",
+    "caveat": "Only English-language, freely accessible articles up to mid-2025 were included. Studies in other languages or behind paywalls are missing. And many studies do not automatically mean a topic is well understood; they only show where research has been done."
+   },
+   "ru": {
+    "title": "ИИ прочитал более 11 000 исследований о климатических катастрофах: бедные страны изучают гораздо реже",
+    "summary": "Когда наводнение, засуха или жара обрушиваются на людей, исследователи часто потом пишут работы о том, что именно произошло. Таких работ уже так много, что ни один человек не может прочитать их все. Поэтому команда из Германии и Бразилии применила программу, которая понимает и сортирует тексты. Она просмотрела почти 33 000 свободно доступных научных статей, отобрала более 11 000 подходящих и по полному тексту выяснила, какая катастрофа в какой стране к чему привела. Результат: внимание распределено очень неравномерно. Чтобы получить столько же исследований, сколько получает катастрофа в богатой стране, катастрофа в бедной должна унести примерно в 11 раз больше жизней и затронуть примерно в 200 раз больше людей. С учётом уязвимости почти половина стран глобального Юга, прежде всего в Африке, Южной Азии и Латинской Америке, изучена слишком мало, а среди богатых стран таких лишь около 7 процентов. Косвенные последствия, например нарушенная связь, конфликты или болезни после наводнения, а также волны жары и холода тоже получают мало внимания.",
+    "why": "Тот, кто решает, куда направлять помощь и подготовку, должен знать, что приносят катастрофы. Этот анализ показывает, где знаний не хватает, и может помочь финансирующим организациям целенаправленно закрывать пробелы.",
+    "caveat": "Учитывались только англоязычные свободно доступные статьи до середины 2025 года. Работы на других языках или за платным доступом не вошли. К тому же много исследований не означает, что тема хорошо изучена: это лишь показывает, где вели работу."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-026-03949-3/MediaObjects/43247_2026_3949_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Communications Earth & Environment",
+    "link": "https://www.nature.com/articles/s43247-026-03949-3"
+   },
+   "id": "2026-12-21-klimaforschung-blinde-flecken-nlp",
+   "date": "2026-12-21",
+   "category": "klima"
+  },
+  {
+   "published": "2026-12-14",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of California, Santa Barbara / Southern California Edison",
+   "maturity": "study",
+   "source": {
+    "name": "npj Climate and Atmospheric Science",
+    "url": "https://doi.org/10.1038/s41612-026-01660-w"
+   },
+   "de": {
+    "title": "KI verbessert Windvorhersagen vor Waldbränden in Südkalifornien: Fehler bei Wind und Böen sinken um etwa zwei Drittel",
+    "summary": "Viele der schlimmsten Waldbrände in Südkalifornien wurden von starken Fallwinden angefacht, die von den Bergen ins Tal stürzen. Wettermodelle können zwar vorhersagen, dass so ein Sturm kommt, aber sie treffen die Windstärke an einzelnen Orten im Gebirge oft nicht genau. Forschende aus den USA haben deshalb ein Lernverfahren, das aus vielen einfachen Entscheidungsbäumen besteht, mit den Messwerten von fast 2.000 Wetterstationen trainiert. Es korrigiert die Vorhersage eines bewährten Wettermodells nachträglich. Dabei sank der systematische Fehler bei Windgeschwindigkeit und Böen um 65 bis 70 Prozent. Auch Winde über den Schwellen, ab denen Feuerwehren Warnungen ausgeben, und ein gängiger Index für Brandgefahr wurden besser vorhergesagt.",
+    "why": "Bessere Windvorhersagen können helfen, dass Feuerwehren, Stromversorger und Anwohner früher und gezielter gewarnt werden, wenn die Brandgefahr wirklich hoch ist.",
+    "caveat": "Die Arbeit ist ein früh veröffentlichter, noch nicht endgültig überarbeiteter Text. Sie wurde vom Stromversorger Southern California Edison bezahlt, dessen Beschäftigte mitgeschrieben haben, auch wenn der Geldgeber nach eigener Angabe nicht in die Auswertung eingegriffen hat. Getestet wurde nur in Südkalifornien, und im Einsatz ist das Verfahren noch nicht."
+   },
+   "en": {
+    "title": "AI improves wind forecasts ahead of wildfires in Southern California, cutting wind and gust errors by about two thirds",
+    "summary": "Many of the worst wildfires in Southern California were fanned by strong downslope winds that rush from the mountains into the valleys. Weather models can predict that such a storm is coming, but they often get the wind strength at individual mountain locations wrong. US researchers therefore trained a learning method made of many simple decision trees on measurements from almost 2,000 weather stations. It corrects the forecast of a long-established weather model after the fact. The systematic error in wind speed and gusts fell by 65 to 70 percent. Winds above the thresholds at which fire services issue warnings, and a common index of fire danger, were also predicted better.",
+    "why": "Better wind forecasts can help fire services, power companies and residents get earlier and more targeted warnings when fire danger is truly high.",
+    "caveat": "The paper is an early release that has not yet been finally edited. It was paid for by the power company Southern California Edison, whose employees co-wrote it, even though the funder says it did not interfere with the analysis. It was tested only in Southern California and is not yet in use."
+   },
+   "ru": {
+    "title": "ИИ улучшает прогнозы ветра перед лесными пожарами в Южной Калифорнии: ошибки по ветру и порывам снизились примерно на две трети",
+    "summary": "Многие из самых тяжёлых лесных пожаров в Южной Калифорнии разжигали сильные нисходящие ветры, которые несутся с гор в долины. Метеомодели могут предсказать, что такая буря придёт, но силу ветра в отдельных горных местах они часто определяют неточно. Поэтому исследователи из США обучили метод, состоящий из множества простых деревьев решений, на данных почти 2000 метеостанций. Он задним числом поправляет прогноз проверенной метеомодели. Систематическая ошибка по скорости ветра и порывам снизилась на 65–70 процентов. Лучше стали предсказываться и ветры выше порогов, при которых пожарные службы объявляют предупреждения, и распространённый индекс пожарной опасности.",
+    "why": "Более точные прогнозы ветра могут помочь пожарным, энергокомпаниям и жителям получать более ранние и более точные предупреждения, когда пожарная опасность действительно высока.",
+    "caveat": "Работа опубликована досрочно и ещё не окончательно отредактирована. Её оплатила энергокомпания Southern California Edison, сотрудники которой стали соавторами, хотя заказчик, по его словам, не вмешивался в анализ. Проверка проводилась только в Южной Калифорнии, в работе метод пока не применяется."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01660-w/MediaObjects/41612_2026_1660_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+    "link": "https://www.nature.com/articles/s41612-026-01660-w"
+   },
+   "id": "2026-12-21-kalifornien-wind-brandwetter-ml",
+   "date": "2026-12-21",
+   "category": "klima"
   },
   {
    "id": "2026-12-21-hrd-fuse-platin-ansprechen",

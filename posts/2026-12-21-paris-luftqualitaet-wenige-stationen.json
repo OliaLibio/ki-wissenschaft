@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-11",
+ "countries": [
+  "FR",
+  "GB"
+ ],
+ "institution": "École nationale des ponts et chaussées (CEREA) / Imperial College London",
+ "maturity": "study",
+ "source": {
+  "name": "npj Clean Air",
+  "url": "https://doi.org/10.1038/s44407-026-00118-w"
+ },
+ "de": {
+  "title": "KI zeichnet aus wenigen Messstationen ein Luftqualitäts-Bild von ganz Paris",
+  "summary": "Wie sauber die Luft in einer Stadt ist, wird nur an wenigen Stellen gemessen. In Paris stehen je nach Schadstoff nur 9 bis 28 Messstationen, und dazwischen weiß man wenig. Forschende aus Frankreich und Großbritannien haben deshalb KI-Modelle trainiert, aus diesen wenigen Messwerten ein Bild der ganzen Stadt zu zeichnen, und zwar für vier wichtige Schadstoffe: Stickstoffdioxid, Ozon und zwei Arten von Feinstaub. Zum Üben nutzten sie Computersimulationen der Pariser Luft. Besonders gut schnitt ein Modell ab, das nicht nur eine einzige Antwort liefert, sondern viele mögliche Bilder erzeugt, ähnlich wie bei KI-Bildgeneratoren, und so zeigt, wie unsicher die Schätzung ist. Es schlug eine klassische Rechenmethode, die Lücken zwischen Messpunkten auffüllt. Auf echte Messwerte angewendet, ergaben sich Muster, die zu den Simulationen passten.",
+  "why": "Wo Luft schlecht ist, entscheidet über Gesundheit, Verkehrsregeln und Stadtplanung. Wenn wenige Messstationen reichen, um ein ganzes Stadtbild abzuschätzen, könnte das Überwachung billiger machen.",
+  "caveat": "Trainiert wurde nur mit etwa zehn Monaten Daten aus einer einzigen Stadt. Dass die Bilder zu den Simulationen passen, ist noch kein Beweis, dass sie die Wirklichkeit zwischen den Stationen richtig zeigen. Das lässt sich ohne zusätzliche Messungen dort kaum prüfen."
+ },
+ "en": {
+  "title": "AI draws a picture of air quality across all of Paris from only a few measuring stations",
+  "summary": "How clean the air in a city is gets measured at only a few spots. In Paris, depending on the pollutant, there are just 9 to 28 monitoring stations, and little is known in between. Researchers from France and the UK therefore trained AI models to draw a picture of the whole city from these few readings, for four important pollutants: nitrogen dioxide, ozone and two kinds of fine dust. For practice they used computer simulations of Parisian air. One model did especially well: instead of giving a single answer, it produces many possible pictures, similar to AI image generators, and so shows how uncertain the estimate is. It beat a classic calculation method that fills the gaps between measuring points. Applied to real measurements, it produced patterns that matched the simulations.",
+  "why": "Where the air is bad matters for health, traffic rules and city planning. If a few stations are enough to estimate the picture of a whole city, monitoring could become cheaper.",
+  "caveat": "Training used only about ten months of data from a single city. That the pictures match the simulations is not yet proof that they show the real situation between the stations correctly. That is hard to check without extra measurements there."
+ },
+ "ru": {
+  "title": "ИИ рисует картину качества воздуха по всему Парижу по данным нескольких станций",
+  "summary": "Чистоту воздуха в городе измеряют лишь в немногих точках. В Париже, в зависимости от вещества, всего 9–28 станций, а что происходит между ними, известно мало. Поэтому исследователи из Франции и Великобритании обучили модели ИИ рисовать по этим немногим показаниям картину всего города, для четырёх важных загрязнителей: диоксида азота, озона и двух видов мелкой пыли. Для тренировки они использовали компьютерные симуляции парижского воздуха. Особенно хорошо показала себя модель, которая выдаёт не один ответ, а много возможных картин, как генераторы изображений, и так показывает, насколько оценка неопределённа. Она превзошла классический метод, заполняющий промежутки между точками измерений. На реальных измерениях получились узоры, совпадающие с симуляциями.",
+  "why": "От того, где воздух плохой, зависят здоровье, правила движения и городское планирование. Если нескольких станций достаточно для оценки картины целого города, мониторинг может стать дешевле.",
+  "caveat": "Обучение шло лишь на данных примерно за десять месяцев по одному городу. Совпадение картин с симуляциями ещё не доказывает, что они верно показывают реальность между станциями. Без дополнительных измерений там это трудно проверить."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44407-026-00118-w/MediaObjects/44407_2026_118_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Clean Air",
+  "link": "https://www.nature.com/articles/s44407-026-00118-w"
+ },
+ "id": "2026-12-21-paris-luftqualitaet-wenige-stationen",
+ "date": "2026-12-21",
+ "category": "klima"
+}

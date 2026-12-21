@@ -1,0 +1,39 @@
+{
+ "published": "2026-12-14",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of California, Santa Barbara / Southern California Edison",
+ "maturity": "study",
+ "source": {
+  "name": "npj Climate and Atmospheric Science",
+  "url": "https://doi.org/10.1038/s41612-026-01660-w"
+ },
+ "de": {
+  "title": "KI verbessert Windvorhersagen vor Waldbränden in Südkalifornien: Fehler bei Wind und Böen sinken um etwa zwei Drittel",
+  "summary": "Viele der schlimmsten Waldbrände in Südkalifornien wurden von starken Fallwinden angefacht, die von den Bergen ins Tal stürzen. Wettermodelle können zwar vorhersagen, dass so ein Sturm kommt, aber sie treffen die Windstärke an einzelnen Orten im Gebirge oft nicht genau. Forschende aus den USA haben deshalb ein Lernverfahren, das aus vielen einfachen Entscheidungsbäumen besteht, mit den Messwerten von fast 2.000 Wetterstationen trainiert. Es korrigiert die Vorhersage eines bewährten Wettermodells nachträglich. Dabei sank der systematische Fehler bei Windgeschwindigkeit und Böen um 65 bis 70 Prozent. Auch Winde über den Schwellen, ab denen Feuerwehren Warnungen ausgeben, und ein gängiger Index für Brandgefahr wurden besser vorhergesagt.",
+  "why": "Bessere Windvorhersagen können helfen, dass Feuerwehren, Stromversorger und Anwohner früher und gezielter gewarnt werden, wenn die Brandgefahr wirklich hoch ist.",
+  "caveat": "Die Arbeit ist ein früh veröffentlichter, noch nicht endgültig überarbeiteter Text. Sie wurde vom Stromversorger Southern California Edison bezahlt, dessen Beschäftigte mitgeschrieben haben, auch wenn der Geldgeber nach eigener Angabe nicht in die Auswertung eingegriffen hat. Getestet wurde nur in Südkalifornien, und im Einsatz ist das Verfahren noch nicht."
+ },
+ "en": {
+  "title": "AI improves wind forecasts ahead of wildfires in Southern California, cutting wind and gust errors by about two thirds",
+  "summary": "Many of the worst wildfires in Southern California were fanned by strong downslope winds that rush from the mountains into the valleys. Weather models can predict that such a storm is coming, but they often get the wind strength at individual mountain locations wrong. US researchers therefore trained a learning method made of many simple decision trees on measurements from almost 2,000 weather stations. It corrects the forecast of a long-established weather model after the fact. The systematic error in wind speed and gusts fell by 65 to 70 percent. Winds above the thresholds at which fire services issue warnings, and a common index of fire danger, were also predicted better.",
+  "why": "Better wind forecasts can help fire services, power companies and residents get earlier and more targeted warnings when fire danger is truly high.",
+  "caveat": "The paper is an early release that has not yet been finally edited. It was paid for by the power company Southern California Edison, whose employees co-wrote it, even though the funder says it did not interfere with the analysis. It was tested only in Southern California and is not yet in use."
+ },
+ "ru": {
+  "title": "ИИ улучшает прогнозы ветра перед лесными пожарами в Южной Калифорнии: ошибки по ветру и порывам снизились примерно на две трети",
+  "summary": "Многие из самых тяжёлых лесных пожаров в Южной Калифорнии разжигали сильные нисходящие ветры, которые несутся с гор в долины. Метеомодели могут предсказать, что такая буря придёт, но силу ветра в отдельных горных местах они часто определяют неточно. Поэтому исследователи из США обучили метод, состоящий из множества простых деревьев решений, на данных почти 2000 метеостанций. Он задним числом поправляет прогноз проверенной метеомодели. Систематическая ошибка по скорости ветра и порывам снизилась на 65–70 процентов. Лучше стали предсказываться и ветры выше порогов, при которых пожарные службы объявляют предупреждения, и распространённый индекс пожарной опасности.",
+  "why": "Более точные прогнозы ветра могут помочь пожарным, энергокомпаниям и жителям получать более ранние и более точные предупреждения, когда пожарная опасность действительно высока.",
+  "caveat": "Работа опубликована досрочно и ещё не окончательно отредактирована. Её оплатила энергокомпания Southern California Edison, сотрудники которой стали соавторами, хотя заказчик, по его словам, не вмешивался в анализ. Проверка проводилась только в Южной Калифорнии, в работе метод пока не применяется."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41612-026-01660-w/MediaObjects/41612_2026_1660_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Climate and Atmospheric Science",
+  "link": "https://www.nature.com/articles/s41612-026-01660-w"
+ },
+ "id": "2026-12-21-kalifornien-wind-brandwetter-ml",
+ "date": "2026-12-21",
+ "category": "klima"
+}

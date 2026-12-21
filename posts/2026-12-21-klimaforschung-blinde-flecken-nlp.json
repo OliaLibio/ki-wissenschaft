@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-14",
+ "countries": [
+  "DE",
+  "BR"
+ ],
+ "institution": "Universität Leipzig / Helmholtz-Zentrum für Umweltforschung (UFZ) / Universität São Paulo",
+ "maturity": "study",
+ "source": {
+  "name": "Communications Earth & Environment",
+  "url": "https://doi.org/10.1038/s43247-026-03949-3"
+ },
+ "de": {
+  "title": "KI liest über 11.000 Studien zu Klimakatastrophen und zeigt: Ärmere Länder werden viel seltener untersucht",
+  "summary": "Wenn eine Flut, eine Dürre oder eine Hitzewelle Menschen trifft, schreiben Forschende oft später Studien darüber, was genau passiert ist. Doch es gibt inzwischen so viele solcher Studien, dass kein Mensch sie alle lesen kann. Ein Team aus Deutschland und Brasilien hat deshalb ein Computerprogramm eingesetzt, das Texte versteht und sortiert. Es hat knapp 33.000 frei zugängliche Fachartikel durchgesehen, davon gut 11.000 als passend ausgewählt und aus dem vollen Text herausgezogen, welche Katastrophe in welchem Land welche Folgen hatte. Das Ergebnis: Die Aufmerksamkeit ist sehr ungleich verteilt. Eine Katastrophe in einem armen Land muss etwa 11-mal mehr Todesopfer fordern und rund 200-mal mehr Menschen treffen, um gleich viele Studien zu bekommen wie eine in einem reichen Land. Fast die Hälfte der Länder im globalen Süden, also vor allem in Afrika, Südasien und Lateinamerika, wird gemessen an ihrer Verwundbarkeit zu wenig erforscht, bei den reichen Ländern sind es nur etwa 7 Prozent. Auch Folgen über mehrere Ecken, etwa ausgefallene Kommunikation, Konflikte oder Krankheiten nach einer Flut, und Hitze- und Kältewellen kommen zu kurz.",
+  "why": "Wer entscheidet, wo Hilfe und Vorsorge hinfließen, braucht Wissen darüber, was Katastrophen anrichten. Die Auswertung zeigt, wo dieses Wissen fehlt, und kann Geldgebern helfen, die Lücken gezielt zu füllen.",
+  "caveat": "Berücksichtigt wurden nur englischsprachige, frei zugängliche Artikel bis Mitte 2025. Studien in anderen Sprachen oder hinter Bezahlschranken fehlen. Und viele Studien bedeuten nicht automatisch, dass ein Thema gut verstanden ist, sie zeigen nur, wo geforscht wurde."
+ },
+ "en": {
+  "title": "AI reads over 11,000 studies on climate disasters and shows that poorer countries are studied far less",
+  "summary": "When a flood, drought or heat wave hits people, researchers often write studies afterwards about what exactly happened. There are now so many of them that no human can read them all. A team from Germany and Brazil therefore used a computer program that understands and sorts texts. It went through almost 33,000 freely available research articles, picked out more than 11,000 that fit, and pulled from the full text which disaster in which country had which consequences. The result: attention is very unevenly spread. A disaster in a poor country has to cause about 11 times more deaths and affect roughly 200 times more people to get as many studies as one in a rich country. Measured against how vulnerable they are, almost half of the countries in the global South, mainly in Africa, South Asia and Latin America, are studied too little, compared with only about 7 percent of rich countries. Knock-on effects, such as broken communications, conflict or disease after a flood, and heat and cold waves also get too little attention.",
+  "why": "Anyone deciding where aid and preparation should go needs knowledge about what disasters do. This analysis shows where that knowledge is missing and can help funders fill the gaps on purpose.",
+  "caveat": "Only English-language, freely accessible articles up to mid-2025 were included. Studies in other languages or behind paywalls are missing. And many studies do not automatically mean a topic is well understood; they only show where research has been done."
+ },
+ "ru": {
+  "title": "ИИ прочитал более 11 000 исследований о климатических катастрофах: бедные страны изучают гораздо реже",
+  "summary": "Когда наводнение, засуха или жара обрушиваются на людей, исследователи часто потом пишут работы о том, что именно произошло. Таких работ уже так много, что ни один человек не может прочитать их все. Поэтому команда из Германии и Бразилии применила программу, которая понимает и сортирует тексты. Она просмотрела почти 33 000 свободно доступных научных статей, отобрала более 11 000 подходящих и по полному тексту выяснила, какая катастрофа в какой стране к чему привела. Результат: внимание распределено очень неравномерно. Чтобы получить столько же исследований, сколько получает катастрофа в богатой стране, катастрофа в бедной должна унести примерно в 11 раз больше жизней и затронуть примерно в 200 раз больше людей. С учётом уязвимости почти половина стран глобального Юга, прежде всего в Африке, Южной Азии и Латинской Америке, изучена слишком мало, а среди богатых стран таких лишь около 7 процентов. Косвенные последствия, например нарушенная связь, конфликты или болезни после наводнения, а также волны жары и холода тоже получают мало внимания.",
+  "why": "Тот, кто решает, куда направлять помощь и подготовку, должен знать, что приносят катастрофы. Этот анализ показывает, где знаний не хватает, и может помочь финансирующим организациям целенаправленно закрывать пробелы.",
+  "caveat": "Учитывались только англоязычные свободно доступные статьи до середины 2025 года. Работы на других языках или за платным доступом не вошли. К тому же много исследований не означает, что тема хорошо изучена: это лишь показывает, где вели работу."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-026-03949-3/MediaObjects/43247_2026_3949_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Communications Earth & Environment",
+  "link": "https://www.nature.com/articles/s43247-026-03949-3"
+ },
+ "id": "2026-12-21-klimaforschung-blinde-flecken-nlp",
+ "date": "2026-12-21",
+ "category": "klima"
+}

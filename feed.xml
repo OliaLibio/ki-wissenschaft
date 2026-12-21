@@ -20,6 +20,48 @@ Vorbehalt: Die Forschenden haben nur bereits vorhandene Daten ausgewertet, und o
 Quelle: Nature Biomedical Engineering – https://www.nature.com/articles/s41551-026-01830-4</description>
   </item>
   <item>
+   <title>KI zeichnet aus wenigen Messstationen ein Luftqualitäts-Bild von ganz Paris</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-paris-luftqualitaet-wenige-stationen</link>
+   <guid isPermaLink="false">2026-12-21-paris-luftqualitaet-wenige-stationen</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wie sauber die Luft in einer Stadt ist, wird nur an wenigen Stellen gemessen. In Paris stehen je nach Schadstoff nur 9 bis 28 Messstationen, und dazwischen weiß man wenig. Forschende aus Frankreich und Großbritannien haben deshalb KI-Modelle trainiert, aus diesen wenigen Messwerten ein Bild der ganzen Stadt zu zeichnen, und zwar für vier wichtige Schadstoffe: Stickstoffdioxid, Ozon und zwei Arten von Feinstaub. Zum Üben nutzten sie Computersimulationen der Pariser Luft. Besonders gut schnitt ein Modell ab, das nicht nur eine einzige Antwort liefert, sondern viele mögliche Bilder erzeugt, ähnlich wie bei KI-Bildgeneratoren, und so zeigt, wie unsicher die Schätzung ist. Es schlug eine klassische Rechenmethode, die Lücken zwischen Messpunkten auffüllt. Auf echte Messwerte angewendet, ergaben sich Muster, die zu den Simulationen passten.
+
+Warum das wichtig ist: Wo Luft schlecht ist, entscheidet über Gesundheit, Verkehrsregeln und Stadtplanung. Wenn wenige Messstationen reichen, um ein ganzes Stadtbild abzuschätzen, könnte das Überwachung billiger machen.
+
+Vorbehalt: Trainiert wurde nur mit etwa zehn Monaten Daten aus einer einzigen Stadt. Dass die Bilder zu den Simulationen passen, ist noch kein Beweis, dass sie die Wirklichkeit zwischen den Stationen richtig zeigen. Das lässt sich ohne zusätzliche Messungen dort kaum prüfen.
+
+Quelle: npj Clean Air – https://doi.org/10.1038/s44407-026-00118-w</description>
+  </item>
+  <item>
+   <title>KI liest über 11.000 Studien zu Klimakatastrophen und zeigt: Ärmere Länder werden viel seltener untersucht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-klimaforschung-blinde-flecken-nlp</link>
+   <guid isPermaLink="false">2026-12-21-klimaforschung-blinde-flecken-nlp</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wenn eine Flut, eine Dürre oder eine Hitzewelle Menschen trifft, schreiben Forschende oft später Studien darüber, was genau passiert ist. Doch es gibt inzwischen so viele solcher Studien, dass kein Mensch sie alle lesen kann. Ein Team aus Deutschland und Brasilien hat deshalb ein Computerprogramm eingesetzt, das Texte versteht und sortiert. Es hat knapp 33.000 frei zugängliche Fachartikel durchgesehen, davon gut 11.000 als passend ausgewählt und aus dem vollen Text herausgezogen, welche Katastrophe in welchem Land welche Folgen hatte. Das Ergebnis: Die Aufmerksamkeit ist sehr ungleich verteilt. Eine Katastrophe in einem armen Land muss etwa 11-mal mehr Todesopfer fordern und rund 200-mal mehr Menschen treffen, um gleich viele Studien zu bekommen wie eine in einem reichen Land. Fast die Hälfte der Länder im globalen Süden, also vor allem in Afrika, Südasien und Lateinamerika, wird gemessen an ihrer Verwundbarkeit zu wenig erforscht, bei den reichen Ländern sind es nur etwa 7 Prozent. Auch Folgen über mehrere Ecken, etwa ausgefallene Kommunikation, Konflikte oder Krankheiten nach einer Flut, und Hitze- und Kältewellen kommen zu kurz.
+
+Warum das wichtig ist: Wer entscheidet, wo Hilfe und Vorsorge hinfließen, braucht Wissen darüber, was Katastrophen anrichten. Die Auswertung zeigt, wo dieses Wissen fehlt, und kann Geldgebern helfen, die Lücken gezielt zu füllen.
+
+Vorbehalt: Berücksichtigt wurden nur englischsprachige, frei zugängliche Artikel bis Mitte 2025. Studien in anderen Sprachen oder hinter Bezahlschranken fehlen. Und viele Studien bedeuten nicht automatisch, dass ein Thema gut verstanden ist, sie zeigen nur, wo geforscht wurde.
+
+Quelle: Communications Earth &amp; Environment – https://doi.org/10.1038/s43247-026-03949-3</description>
+  </item>
+  <item>
+   <title>KI verbessert Windvorhersagen vor Waldbränden in Südkalifornien: Fehler bei Wind und Böen sinken um etwa zwei Drittel</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-kalifornien-wind-brandwetter-ml</link>
+   <guid isPermaLink="false">2026-12-21-kalifornien-wind-brandwetter-ml</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Viele der schlimmsten Waldbrände in Südkalifornien wurden von starken Fallwinden angefacht, die von den Bergen ins Tal stürzen. Wettermodelle können zwar vorhersagen, dass so ein Sturm kommt, aber sie treffen die Windstärke an einzelnen Orten im Gebirge oft nicht genau. Forschende aus den USA haben deshalb ein Lernverfahren, das aus vielen einfachen Entscheidungsbäumen besteht, mit den Messwerten von fast 2.000 Wetterstationen trainiert. Es korrigiert die Vorhersage eines bewährten Wettermodells nachträglich. Dabei sank der systematische Fehler bei Windgeschwindigkeit und Böen um 65 bis 70 Prozent. Auch Winde über den Schwellen, ab denen Feuerwehren Warnungen ausgeben, und ein gängiger Index für Brandgefahr wurden besser vorhergesagt.
+
+Warum das wichtig ist: Bessere Windvorhersagen können helfen, dass Feuerwehren, Stromversorger und Anwohner früher und gezielter gewarnt werden, wenn die Brandgefahr wirklich hoch ist.
+
+Vorbehalt: Die Arbeit ist ein früh veröffentlichter, noch nicht endgültig überarbeiteter Text. Sie wurde vom Stromversorger Southern California Edison bezahlt, dessen Beschäftigte mitgeschrieben haben, auch wenn der Geldgeber nach eigener Angabe nicht in die Auswertung eingegriffen hat. Getestet wurde nur in Südkalifornien, und im Einsatz ist das Verfahren noch nicht.
+
+Quelle: npj Climate and Atmospheric Science – https://doi.org/10.1038/s41612-026-01660-w</description>
+  </item>
+  <item>
    <title>KI liest Erbgut-Veränderungen im Tumor und sagt besser voraus, wer auf eine Chemotherapie mit Platin anspricht</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-hrd-fuse-platin-ansprechen</link>
    <guid isPermaLink="false">2026-12-21-hrd-fuse-platin-ansprechen</guid>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Solche offenen Sammlungen sind die Grundlage dafür, dass
 Vorbehalt: Das ist ein Vorabdruck ohne unabhängige Begutachtung, und dass der Datensatz der größte seiner Art ist, behaupten die Autoren selbst. Eine verlässliche Übersetzung echter, stark verwitterter Steine ist damit noch nicht gezeigt.
 
 Quelle: arXiv – https://arxiv.org/abs/2610.09439</description>
-  </item>
-  <item>
-   <title>Rund 7.600 armenische Inschriften werden mit KI aus gedruckten Büchern in eine durchsuchbare Sammlung verwandelt</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-armenische-inschriften-korpus</link>
-   <guid isPermaLink="false">2026-12-14-armenische-inschriften-korpus</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Armenische Inschriften, etwa auf Kirchenwänden und Steinkreuzen, wurden zwischen 1960 und 2017 in zehn dicken Bänden gesammelt und gedruckt. Durchsuchen kann man diese Bücher am Computer bisher nicht. Ein Forschungsteam aus Frankreich hat deshalb ein Verfahren gebaut, das die Seiten Stück für Stück verarbeitet: Zuerst erkennt es, wo auf der Seite welche Angaben stehen, dann liest es die Schrift automatisch ab, und ein KI-Modell, das Bilder und Text zugleich versteht, ordnet daraus einen ersten Eintrag pro Inschrift. Danach prüfen Fachleute jeden Eintrag auf einer Korrektur-Plattform. Die ersten Korrekturen zeigen, dass die Buchstaben meist richtig gelesen werden. Die meisten Fehler stecken in den Zeichen, mit denen Herausgeber Lücken oder Ergänzungen markieren.
-
-Warum das wichtig ist: Wenn alte Quellen erst einmal durchsuchbar sind, können Forschende in Minuten Muster finden, für die man früher Jahre in Bibliotheken brauchte. Das gilt auch für Sprachen, für die es kaum digitale Texte gibt.
-
-Vorbehalt: Die Einträge sind bisher maschinelle Erstlesungen und noch nicht alle von Fachleuten geprüft. Genaue Fehlerquoten nennt die Zusammenfassung nicht, der Vorabdruck ist noch nicht begutachtet.
-
-Quelle: arXiv – https://arxiv.org/abs/2611.30603</description>
-  </item>
-  <item>
-   <title>KI findet alte Ackerterrassen im Urwald von Kolumbien, aber an einem neuen Ort wird sie deutlich schlechter</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-terrassen-lidar-uebertragung</link>
-   <guid isPermaLink="false">2026-12-11-terrassen-lidar-uebertragung</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Im Bergwald Kolumbiens liegen die Reste alter Siedlungen, darunter Terrassen, auf denen Menschen früher gebaut und Felder angelegt haben. Aus dem Flugzeug lassen sie sich mit Lidar aufspüren, einem Laserverfahren, das aus den Echos ein dreidimensionales Bild des Bodens unter den Bäumen erzeugt. Ein Computerprogramm kann solche Terrassen in den Laserdaten markieren, wurde aber meist nur für ein Gebiet eingerichtet und wird an einem anderen Ort, wo Gelände und Bewuchs anders sind, deutlich schlechter. Ein Forschungsteam hat deshalb ein Verfahren getestet, das sich ohne neue Beispiele von Hand an das neue Gebiet anpasst. Dafür nutzt es dessen Laserdaten, bei denen niemand die Terrassen eingezeichnet hat. Zwischen zwei Gebieten, die beide in der Sierra Nevada de Santa Marta liegen, stieg die Trefferquote in einer Richtung von 0,40 auf 0,54, wobei 1,0 perfekt wäre. In der Gegenrichtung war der Gewinn kleiner, von 0,56 auf 0,61.
-
-Warum das wichtig ist: Archäologen müssen so nicht für jedes neue Waldgebiet erst wochenlang Terrassen von Hand einzeichnen, damit die KI loslegen kann. Das könnte die Suche nach alten Siedlungen unter dichtem Wald beschleunigen.
-
-Vorbehalt: Selbst mit dem neuen Verfahren liegt die Trefferquote nur bei etwa 0,5 bis 0,6, es wird also noch viel übersehen oder falsch markiert. Getestet wurde nur zwischen zwei Gebieten derselben Region, und es ist ein Vorabdruck ohne Begutachtung durch andere Fachleute.
-
-Quelle: arXiv – https://arxiv.org/abs/2611.18033</description>
-  </item>
-  <item>
-   <title>KI rechnet scharfe Meerestemperaturen für die Zukunft in Minuten auf einem normalen Computer aus</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-sst-downscaling-minuten</link>
-   <guid isPermaLink="false">2026-12-11-sst-downscaling-minuten</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wer wissen will, wie warm das Meer vor einer Küste in einigen Jahrzehnten ist, braucht bisher sehr aufwendige Rechnungen auf Supercomputern, denn die globalen Klimamodelle sind dafür zu grob. Forschende aus Südkorea haben eine schlanke KI gebaut, die diese Verfeinerung übernimmt. Sie lernt, aus den groben Werten eines Klimamodells die feine Meerestemperatur abzuleiten, und arbeitet dabei mit wenigen Grundmustern statt mit jedem einzelnen Rasterpunkt. Dadurch läuft sie in Minuten auf einem gewöhnlichen Prozessor. Ihre Ergebnisse stimmten gut mit den aufwendig berechneten Vergleichsdaten überein, auch für Klimamodelle, mit denen sie nicht trainiert wurde.
-
-Warum das wichtig ist: Wenn die Verfeinerung billig wird, können Küstenregionen viele Klimamodelle durchrechnen und sehen, wie sicher oder unsicher die Aussagen sind, etwa für Fischerei oder Korallenriffe.
-
-Vorbehalt: Die KI ahmt eine bestimmte Rechnung nach und ist nur so gut wie diese. Genaue Fehlerzahlen und die Gültigkeit in anderen Meeresregionen bleiben zu prüfen.
-
-Quelle: npj Climate and Atmospheric Science – https://doi.org/10.1038/s41612-026-01545-y</description>
   </item>
  </channel>
 </rss>
