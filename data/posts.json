@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T05:13:07Z",
- "count": 281,
+ "generated": "2026-12-21T05:14:17Z",
+ "count": 284,
  "posts": [
   {
    "id": "2026-12-21-schlaf-antidepressiva-einnahme",
@@ -48,6 +48,86 @@
    }
   },
   {
+   "published": "2026-12-01",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Nottingham Trent University / Twycross Zoo",
+   "maturity": "study",
+   "source": {
+    "name": "Royal Society Open Science",
+    "url": "https://doi.org/10.1098/rsos.261536"
+   },
+   "more": [],
+   "de": {
+    "title": "Günstige Kamera-KI erkennt Schimpansen im Zoo und unterscheidet einzelne Tiere in acht von zehn Fällen",
+    "summary": "Ob es Tieren im Zoo gut geht, beurteilen Pflegerinnen und Forschende meist, indem sie von Hand beobachten und aufschreiben, was die Tiere gerade tun. Das ist mühsam und zeigt nur Momentaufnahmen, nie den ganzen Tag. Forschende aus Großbritannien haben deshalb ein Programm gebaut, das auf einfachen, billigen Geräten läuft und Schimpansen im Video selbst findet, verfolgt und wiedererkennt. Dafür haben sie gut 4.000 Bilder aus 383 Videos markiert, die über sechs Monate in einem britischen Zoo entstanden. Das Programm fand Schimpansen auf den Bildern zu 87 Prozent und erkannte das einzelne Tier beim ersten Versuch in 81 Prozent der Fälle. Überraschend: Kleine, sparsame Programme schnitten dabei besser und schneller ab als große.",
+    "why": "Wenn eine Kamera rund um die Uhr mitläuft, könnte sie Zoos später helfen zu bemerken, wenn ein bestimmtes Tier sich anders verhält als sonst. Dass das mit günstiger Technik geht, ist vor allem für kleinere Zoos wichtig, die sich teure Systeme nicht leisten können.",
+    "caveat": "Das Programm erkennt bisher nur, wo welcher Schimpanse ist. Zu beurteilen, wie es dem Tier geht, ist ein weiterer Schritt, den die Forschenden nur vorbereiten. Getestet wurde in einem einzigen Zoo, und rund jeder fünfte Schimpanse wurde nicht richtig wiedererkannt."
+   },
+   "en": {
+    "title": "Low-cost camera AI finds chimpanzees in a zoo and tells individuals apart in about eight of ten cases",
+    "summary": "To judge whether zoo animals are doing well, keepers and researchers mostly watch by hand and write down what the animals do. That is tiring work and only gives snapshots, never the whole day. A UK team has therefore built a program that runs on simple, cheap devices and finds, follows and recognises chimpanzees in video by itself. They marked just over 4,000 images taken from 383 videos recorded over six months in a British zoo. The program found chimpanzees in the images 87 percent of the time and named the right individual on the first try in 81 percent of cases. A surprise: small, frugal programs did better and ran faster than large ones.",
+    "why": "A camera that runs around the clock could later help zoos notice when a particular animal behaves differently than usual. That this works with inexpensive technology matters most for smaller zoos that cannot afford costly systems.",
+    "caveat": "So far the program only works out where which chimpanzee is. Judging how the animal is doing is a further step that the team only prepares. It was tested in a single zoo, and about one in five chimpanzees was not recognised correctly."
+   },
+   "ru": {
+    "title": "Недорогой ИИ с камерой находит шимпанзе в зоопарке и узнаёт отдельных животных примерно в восьми случаях из десяти",
+    "summary": "Чтобы понять, хорошо ли живётся животным в зоопарке, сотрудники и исследователи обычно наблюдают вручную и записывают, что делают звери. Это утомительно и даёт лишь отдельные моменты, а не весь день. Поэтому команда из Великобритании создала программу, которая работает на простых дешёвых устройствах и сама находит, отслеживает и узнаёт шимпанзе на видео. Для этого они разметили чуть больше 4000 кадров из 383 видео, снятых за полгода в британском зоопарке. Программа находила шимпанзе на кадрах в 87 процентах случаев и с первой попытки называла нужную особь в 81 проценте случаев. Неожиданно: небольшие экономные программы справились лучше и быстрее больших.",
+    "why": "Камера, работающая круглые сутки, могла бы позже помочь зоопаркам заметить, что конкретное животное ведёт себя не так, как обычно. То, что это возможно с недорогой техникой, особенно важно для небольших зоопарков, которым дорогие системы не по карману.",
+    "caveat": "Пока программа лишь определяет, где находится какой шимпанзе. Оценка самочувствия животного — следующий шаг, к которому авторы только готовят почву. Проверка шла в одном зоопарке, и примерно каждого пятого шимпанзе программа узнала неверно."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/960px-015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+    "kind": "photo",
+    "credit": "Foto: Giles Laurent, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+   },
+   "id": "2026-12-21-schimpansen-zoo-kamera-wohlergehen",
+   "date": "2026-12-21",
+   "category": "tiere"
+  },
+  {
+   "published": "2026-12-02",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of Alaska Fairbanks / Michigan State University",
+   "maturity": "study",
+   "source": {
+    "name": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-026-82448-z"
+   },
+   "more": [],
+   "de": {
+    "title": "Rothörnchen als Messfühler: Rechenmodell schätzt aus Eichhörnchen-Lebern, wo in Alaska Schwermetalle erhöht sein könnten",
+    "summary": "Kleine Tiere, die überall leben, können verraten, wie sauber ihre Umgebung ist. Forschende aus den USA haben dafür Rothörnchen genutzt, eine Eichhörnchenart, die auch in Siedlungsnähe vorkommt. Freiwillige aus der Bevölkerung sammelten 158 Tiere in Alaska. Aus den Lebern wurden elf Sammelproben nach Fundorten gemischt und auf 71 chemische Elemente untersucht. Bei Mangan, Cadmium, Quecksilber, Nickel und Blei lagen die Werte im obersten Viertel dessen, was von Eichhörnchenartigen bekannt ist, teils über Werten von Nagetieren, denen man Schadstoffe absichtlich gegeben hatte. Danach ließen die Forschenden ein lernendes Rechenverfahren aus 224 Umweltmerkmalen, etwa Gelände und Landnutzung, für 21 Elemente eine Karte schätzen. Auffällige Stellen lagen in der Nähe von Militärstandorten.",
+    "why": "Tiere, die ohnehin vorkommen und gesammelt werden können, sind eine günstige Art, Umweltbelastung aufzuspüren, ohne überall teure Messgeräte aufzustellen. Die Karte zeigt, wo sich genaueres Hinsehen lohnen könnte.",
+    "caveat": "Es sind nur elf Sammelproben, nicht 158 einzelne Tiere, und die Karte ist eine Schätzung des Rechenmodells, keine Messung an jedem Ort. Dass Stellen auffallen, heißt nicht, dass dort jemand gefährdet ist. Das müssten weitere Messungen klären."
+   },
+   "en": {
+    "title": "Red squirrels as sensors: a computer model estimates from squirrel livers where heavy metals may be raised in Alaska",
+    "summary": "Small animals that live everywhere can reveal how clean their surroundings are. A US team used red squirrels, a species that also lives near settlements. Volunteers from the public collected 158 animals in Alaska. Their livers were pooled into eleven mixed samples by location and tested for 71 chemical elements. For manganese, cadmium, mercury, nickel and lead the levels were in the top quarter of what is known for squirrel relatives, partly above levels in rodents that had been deliberately dosed with pollutants. The team then let a learning computer method use 224 environmental features, such as terrain and land use, to estimate a map for 21 elements. Conspicuous spots lay near military sites.",
+    "why": "Animals that are around anyway and can be collected are a cheap way to spot environmental pollution without setting up costly instruments everywhere. The map shows where a closer look may be worthwhile.",
+    "caveat": "There are only eleven pooled samples, not 158 single animals, and the map is the computer model's estimate, not a measurement at every spot. A conspicuous place does not mean anyone is at risk. Further measurements would have to settle that."
+   },
+   "ru": {
+    "title": "Красные белки как датчики: компьютерная модель по печени белок оценивает, где на Аляске могут быть повышены тяжёлые металлы",
+    "summary": "Мелкие животные, живущие повсюду, могут показать, насколько чиста окружающая среда. Команда из США использовала красных белок, которые встречаются и возле поселений. Добровольцы из местных жителей собрали на Аляске 158 животных. Печень смешали в одиннадцать общих проб по местам сбора и проверили на 71 химический элемент. По марганцу, кадмию, ртути, никелю и свинцу показатели были в верхней четверти известных для беличьих значений, местами выше, чем у грызунов, которым вредные вещества давали намеренно. Затем исследователи поручили обучающемуся компьютерному методу по 224 признакам среды, например рельефу и землепользованию, оценить карту для 21 элемента. Заметные места оказались рядом с военными объектами.",
+    "why": "Животные, которые и так живут рядом и которых можно собрать, — дешёвый способ заметить загрязнение, не расставляя дорогие приборы повсюду. Карта подсказывает, где стоит присмотреться внимательнее.",
+    "caveat": "Проб всего одиннадцать общих, а не 158 отдельных животных, и карта — это оценка компьютерной модели, а не измерение в каждой точке. Заметное место не значит, что кому-то грозит опасность. Это должны выяснить дальнейшие измерения."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-82448-z/MediaObjects/41598_2026_82448_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Scientific Reports",
+    "link": "https://www.nature.com/articles/s41598-026-82448-z"
+   },
+   "id": "2026-12-21-rothoernchen-alaska-schadstoffe-karte",
+   "date": "2026-12-21",
+   "category": "tiere"
+  },
+  {
    "published": "2026-12-11",
    "countries": [
     "FR",
@@ -86,6 +166,46 @@
    "id": "2026-12-21-paris-luftqualitaet-wenige-stationen",
    "date": "2026-12-21",
    "category": "klima"
+  },
+  {
+   "published": "2026-12-20",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Sichuan Normal University / Chengdu Research Base of Giant Panda Breeding",
+   "maturity": "study",
+   "source": {
+    "name": "Animals (MDPI)",
+    "url": "https://doi.org/10.3390/ani16244087"
+   },
+   "more": [],
+   "de": {
+    "title": "KI erkennt einzelne Pandas am Gang, auch wenn Büsche sie halb verdecken – mit rund 87 Treffern pro 100",
+    "summary": "Um Wildtiere zu schützen, muss man wissen, welches Tier man vor sich hat. Bei Pandas und Eisbären ist das schwierig, weil man sie kaum an Merkmalen im Gesicht unterscheidet und sie auf Kameraaufnahmen oft halb hinter Pflanzen verschwinden. Forschende aus China haben deshalb ein Programm entwickelt, das nicht nur das Aussehen, sondern auch die Bewegung des Körpers auswertet, also den Gang. Dazu verfolgt es, wie sich Gliedmaßen und Umriss im Video verändern. In den Tests tippte es bei 69 Großen Pandas, 28 Kleinen Pandas und 13 Eisbären in etwa 85 bis 88 von 100 Fällen gleich beim ersten Versuch auf das richtige Tier. Ein zusätzlicher Baustein half besonders bei teilweise verdeckten Tieren.",
+    "why": "Wer einzelne Tiere über die Jahre verfolgen will, etwa um zu sehen, wie sie wandern oder wie viele es gibt, muss sie sicher wiedererkennen können. Ohne Fangen und Markieren geht das nur mit Kamera und guter Software.",
+    "caveat": "Für jede Tierart musste ein eigenes Programm trainiert werden. Der Vorsprung gegenüber einem einfacheren Vergleichsverfahren war meist nur ein bis zwei Prozentpunkte. Bei den verdeckten Tieren gab es nur wenige Beispiele, und in Freilandaufnahmen war die wahre Identität nicht unabhängig bestätigt."
+   },
+   "en": {
+    "title": "AI recognises individual pandas by their gait, even when bushes half hide them – about 87 hits in 100",
+    "summary": "To protect wild animals you need to know which animal you are looking at. With pandas and polar bears that is hard, because they are barely distinguishable by their faces and often vanish half behind plants in camera footage. A team from China has therefore built a program that looks not only at appearance but also at how the body moves, that is, the gait. It follows how limbs and outline change in the video. In tests with 69 giant pandas, 28 red pandas and 13 polar bears, it named the right animal on the very first try in roughly 85 to 88 of 100 cases. An extra building block helped especially with partly hidden animals.",
+    "why": "Anyone who wants to follow individual animals over the years, for example to see how they roam or how many there are, must be able to recognise them reliably. Without catching and marking them, that only works with a camera and good software.",
+    "caveat": "A separate program had to be trained for each species. The lead over a simpler comparison method was mostly only one to two percentage points. There were only few examples of hidden animals, and in field footage the true identities were not independently confirmed."
+   },
+   "ru": {
+    "title": "ИИ узнаёт отдельных панд по походке, даже когда их наполовину скрывают кусты, — примерно 87 верных ответов из 100",
+    "summary": "Чтобы защищать диких животных, нужно знать, какое именно животное перед тобой. У панд и белых медведей это трудно: по мордам их почти не различить, а на записях с камер они часто наполовину скрыты растениями. Поэтому команда из Китая создала программу, которая смотрит не только на внешний вид, но и на движение тела, то есть на походку. Она следит, как меняются конечности и контур на видео. В проверке на 69 больших пандах, 28 малых пандах и 13 белых медведях она с первой попытки называла нужное животное примерно в 85–88 случаях из 100. Дополнительный блок особенно помогал при частично закрытых животных.",
+    "why": "Кто хочет следить за отдельными животными годами, например смотреть, как они перемещаются и сколько их, должен уметь надёжно их узнавать. Без отлова и меток это возможно только с камерой и хорошей программой.",
+    "caveat": "Для каждого вида пришлось обучать отдельную программу. Преимущество перед более простым методом сравнения чаще всего составляло лишь один-два процентных пункта. Примеров со скрытыми животными было мало, а в съёмке на воле настоящие особи независимо не подтверждались."
+   },
+   "image": {
+    "src": "https://mdpi-res.com/animals/animals-16-04087/article_deploy/html/images/animals-16-04087-g001.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Animals (MDPI)",
+    "link": "https://www.mdpi.com/2076-2615/16/24/4087"
+   },
+   "id": "2026-12-21-pandas-gang-erkennung-verdeckt",
+   "date": "2026-12-21",
+   "category": "tiere"
   },
   {
    "published": "2026-12-14",

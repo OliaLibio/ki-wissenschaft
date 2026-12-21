@@ -20,6 +20,34 @@ Vorbehalt: Die Forschenden haben nur bereits vorhandene Daten ausgewertet, und o
 Quelle: Nature Biomedical Engineering – https://www.nature.com/articles/s41551-026-01830-4</description>
   </item>
   <item>
+   <title>Günstige Kamera-KI erkennt Schimpansen im Zoo und unterscheidet einzelne Tiere in acht von zehn Fällen</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-schimpansen-zoo-kamera-wohlergehen</link>
+   <guid isPermaLink="false">2026-12-21-schimpansen-zoo-kamera-wohlergehen</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Ob es Tieren im Zoo gut geht, beurteilen Pflegerinnen und Forschende meist, indem sie von Hand beobachten und aufschreiben, was die Tiere gerade tun. Das ist mühsam und zeigt nur Momentaufnahmen, nie den ganzen Tag. Forschende aus Großbritannien haben deshalb ein Programm gebaut, das auf einfachen, billigen Geräten läuft und Schimpansen im Video selbst findet, verfolgt und wiedererkennt. Dafür haben sie gut 4.000 Bilder aus 383 Videos markiert, die über sechs Monate in einem britischen Zoo entstanden. Das Programm fand Schimpansen auf den Bildern zu 87 Prozent und erkannte das einzelne Tier beim ersten Versuch in 81 Prozent der Fälle. Überraschend: Kleine, sparsame Programme schnitten dabei besser und schneller ab als große.
+
+Warum das wichtig ist: Wenn eine Kamera rund um die Uhr mitläuft, könnte sie Zoos später helfen zu bemerken, wenn ein bestimmtes Tier sich anders verhält als sonst. Dass das mit günstiger Technik geht, ist vor allem für kleinere Zoos wichtig, die sich teure Systeme nicht leisten können.
+
+Vorbehalt: Das Programm erkennt bisher nur, wo welcher Schimpanse ist. Zu beurteilen, wie es dem Tier geht, ist ein weiterer Schritt, den die Forschenden nur vorbereiten. Getestet wurde in einem einzigen Zoo, und rund jeder fünfte Schimpanse wurde nicht richtig wiedererkannt.
+
+Quelle: Royal Society Open Science – https://doi.org/10.1098/rsos.261536</description>
+  </item>
+  <item>
+   <title>Rothörnchen als Messfühler: Rechenmodell schätzt aus Eichhörnchen-Lebern, wo in Alaska Schwermetalle erhöht sein könnten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-rothoernchen-alaska-schadstoffe-karte</link>
+   <guid isPermaLink="false">2026-12-21-rothoernchen-alaska-schadstoffe-karte</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Kleine Tiere, die überall leben, können verraten, wie sauber ihre Umgebung ist. Forschende aus den USA haben dafür Rothörnchen genutzt, eine Eichhörnchenart, die auch in Siedlungsnähe vorkommt. Freiwillige aus der Bevölkerung sammelten 158 Tiere in Alaska. Aus den Lebern wurden elf Sammelproben nach Fundorten gemischt und auf 71 chemische Elemente untersucht. Bei Mangan, Cadmium, Quecksilber, Nickel und Blei lagen die Werte im obersten Viertel dessen, was von Eichhörnchenartigen bekannt ist, teils über Werten von Nagetieren, denen man Schadstoffe absichtlich gegeben hatte. Danach ließen die Forschenden ein lernendes Rechenverfahren aus 224 Umweltmerkmalen, etwa Gelände und Landnutzung, für 21 Elemente eine Karte schätzen. Auffällige Stellen lagen in der Nähe von Militärstandorten.
+
+Warum das wichtig ist: Tiere, die ohnehin vorkommen und gesammelt werden können, sind eine günstige Art, Umweltbelastung aufzuspüren, ohne überall teure Messgeräte aufzustellen. Die Karte zeigt, wo sich genaueres Hinsehen lohnen könnte.
+
+Vorbehalt: Es sind nur elf Sammelproben, nicht 158 einzelne Tiere, und die Karte ist eine Schätzung des Rechenmodells, keine Messung an jedem Ort. Dass Stellen auffallen, heißt nicht, dass dort jemand gefährdet ist. Das müssten weitere Messungen klären.
+
+Quelle: Scientific Reports – https://www.nature.com/articles/s41598-026-82448-z</description>
+  </item>
+  <item>
    <title>KI zeichnet aus wenigen Messstationen ein Luftqualitäts-Bild von ganz Paris</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-paris-luftqualitaet-wenige-stationen</link>
    <guid isPermaLink="false">2026-12-21-paris-luftqualitaet-wenige-stationen</guid>
@@ -32,6 +60,20 @@ Warum das wichtig ist: Wo Luft schlecht ist, entscheidet über Gesundheit, Verke
 Vorbehalt: Trainiert wurde nur mit etwa zehn Monaten Daten aus einer einzigen Stadt. Dass die Bilder zu den Simulationen passen, ist noch kein Beweis, dass sie die Wirklichkeit zwischen den Stationen richtig zeigen. Das lässt sich ohne zusätzliche Messungen dort kaum prüfen.
 
 Quelle: npj Clean Air – https://doi.org/10.1038/s44407-026-00118-w</description>
+  </item>
+  <item>
+   <title>KI erkennt einzelne Pandas am Gang, auch wenn Büsche sie halb verdecken – mit rund 87 Treffern pro 100</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-pandas-gang-erkennung-verdeckt</link>
+   <guid isPermaLink="false">2026-12-21-pandas-gang-erkennung-verdeckt</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Um Wildtiere zu schützen, muss man wissen, welches Tier man vor sich hat. Bei Pandas und Eisbären ist das schwierig, weil man sie kaum an Merkmalen im Gesicht unterscheidet und sie auf Kameraaufnahmen oft halb hinter Pflanzen verschwinden. Forschende aus China haben deshalb ein Programm entwickelt, das nicht nur das Aussehen, sondern auch die Bewegung des Körpers auswertet, also den Gang. Dazu verfolgt es, wie sich Gliedmaßen und Umriss im Video verändern. In den Tests tippte es bei 69 Großen Pandas, 28 Kleinen Pandas und 13 Eisbären in etwa 85 bis 88 von 100 Fällen gleich beim ersten Versuch auf das richtige Tier. Ein zusätzlicher Baustein half besonders bei teilweise verdeckten Tieren.
+
+Warum das wichtig ist: Wer einzelne Tiere über die Jahre verfolgen will, etwa um zu sehen, wie sie wandern oder wie viele es gibt, muss sie sicher wiedererkennen können. Ohne Fangen und Markieren geht das nur mit Kamera und guter Software.
+
+Vorbehalt: Für jede Tierart musste ein eigenes Programm trainiert werden. Der Vorsprung gegenüber einem einfacheren Vergleichsverfahren war meist nur ein bis zwei Prozentpunkte. Bei den verdeckten Tieren gab es nur wenige Beispiele, und in Freilandaufnahmen war die wahre Identität nicht unabhängig bestätigt.
+
+Quelle: Animals (MDPI) – https://doi.org/10.3390/ani16244087</description>
   </item>
   <item>
    <title>KI liest über 11.000 Studien zu Klimakatastrophen und zeigt: Ärmere Länder werden viel seltener untersucht</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Damit bekommen Labore weltweit ein gemeinsames Maß für 
 Vorbehalt: Es ist ein Vorabdruck ohne Begutachtung durch andere Fachleute. Laut einem Bericht der Fachzeitschrift The Transmitter erfasst das Programm vor allem Bewegungen des ganzen Körpers, aber feine Bewegungen wie das Greifen mit den Pfoten erkennt es nicht.
 
 Quelle: bioRxiv (Vorabdruck) – https://doi.org/10.64898/2026.10.18.758876</description>
-  </item>
-  <item>
-   <title>Haut-KI scheitert an unbekannten Krankheiten stärker als an dunkler Haut: Trefferquote fällt von 0,62 auf 0,21</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-hautkrebs-ki-fremde-krankheiten</link>
-   <guid isPermaLink="false">2026-12-14-hautkrebs-ki-fremde-krankheiten</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Programme, die Hautveränderungen auf Fotos beurteilen, wurden meist mit Bildern heller Haut und mit Hautkrebs trainiert. Man vermutet deshalb, dass sie bei dunkler Haut schlechter sind. Ein Forschungsteam wollte wissen, ob wirklich die Hautfarbe der Grund ist oder eher, dass andere Krankheiten vorkommen als im Training. Es verglich ein auf Hautkrebs trainiertes Programm mit zwei auf Hautbilder spezialisierten Grundmodellen und einem allgemeinen Bildmodell. Getestet wurde an zwei Bildsammlungen: eine mit 656 Bildern, in der Krankheiten und Hauttöne ausgeglichen vertreten sind, und eine mit gut 6.500 Bildern häufiger Alltagsleiden. Das Ergebnis: Sobald das Hautkrebs-Programm unbekannte Krankheiten sehen sollte, sank sein Wert für die ausgeglichene Trefferquote von 0,62 auf 0,21. Der Unterschied zwischen Hauttönen innerhalb derselben Krankheit war mit 0,10 bis 0,18 kleiner und uneinheitlich. Mit rund zehn beschrifteten Beispielen pro Krankheitsgruppe ließ sich bei den Haut-Grundmodellen das meiste der erreichbaren Leistung zurückholen.
-
-Warum das wichtig ist: Wenn eine Haut-KI getestet wird, reicht es nicht, nur nach Hautfarben zu schauen. Genauso wichtig ist, ob sie die Krankheiten kennt, die in der Praxis vorkommen.
-
-Vorbehalt: Getestet wurden nur wenige Modelle auf zwei Bildsammlungen, und die Ergebnisse gelten nur für diese Anordnung. Hautfarbe ist damit nicht als Problem entlastet, sie erwies sich nur als kleinerer Faktor in diesem Versuch. Der Vorabdruck ist noch nicht von Fachleuten begutachtet.
-
-Quelle: arXiv – https://arxiv.org/abs/2609.02111</description>
-  </item>
-  <item>
-   <title>KI mit eingebauten Physikgesetzen erkennt unter Grönlands Eis Täler, die bisherige Karten übersehen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-groenland-untergrund-pinn</link>
-   <guid isPermaLink="false">2026-12-14-groenland-untergrund-pinn</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wie schnell Grönlands Eis ins Meer rutscht, hängt stark vom Gelände darunter ab: Täler lassen das Eis fließen, Hügel bremsen es. Dieses Gelände unter dem Eis ist aber schwer zu messen, und bisherige Karten stützen sich auf wenige Radarmessungen. Ein Forschungsteam aus den USA und China hat deshalb ein neuronales Netz, also ein lernendes Rechenprogramm, mit zwei Naturgesetzen ausgestattet. Es muss die Erhaltung der Eismasse und ein Gleichgewicht der wirkenden Kräfte beachten. Aus Daten zur Eisgeschwindigkeit, Oberflächenhöhe und zum Eiszuwachs schätzt es, wie dick das Eis ist und wie das Gelände darunter aussieht. In drei Regionen Grönlands stimmten die Eisdicken mit Radarmessungen in dünn vermessenen Gebieten überein. In langsamer fließenden, zerklüfteten Gebieten fand das Verfahren Geländeformen, die in der bisher besten Karte fehlen.
-
-Warum das wichtig ist: Wie stark der Meeresspiegel steigt, hängt auch davon ab, wie schnell Grönlands Eis abfließt. Bessere Karten des Untergrunds machen solche Berechnungen verlässlicher.
-
-Vorbehalt: Wo es keine Radardaten gibt, kann die KI Merkmale verpassen, zum Beispiel übersah sie in einem Fall ein durchgehendes Tal. Feine Strukturen unter etwa 500 Metern löst sie nicht auf, und in schnell fließenden Gebieten fallen die Täler zu flach aus. Die Ergebnisse schwanken auch je nach Zufallsstart, deshalb wurde der Mittelwert aus fünf Läufen genommen.
-
-Quelle: The Cryosphere – https://tc.copernicus.org/articles/20/3533/2026/</description>
-  </item>
-  <item>
-   <title>KI soll die Felsen- und Säuleninschriften des Kaisers Ashoka lesen und ins Englische übersetzen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-brahmi-inschriften-ashoka-ocr</link>
-   <guid isPermaLink="false">2026-12-14-brahmi-inschriften-ashoka-ocr</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Vor mehr als 2.000 Jahren ließ der indische Kaiser Ashoka Erlasse in Felsen und Säulen meißeln, geschrieben in der Brahmi-Schrift. Heute sind viele dieser Steine verwittert, und es gibt kaum digitale Hilfsmittel, um die Schrift zu lesen. Ein Forschungsteam hat deshalb eine ganze Kette gebaut: Das Foto wird zuerst aufgebessert, dann liest die KI die Zeichen, überträgt sie in lateinische Buchstaben und übersetzt den Text am Ende ins Englische. Dafür wurde ein offener Übungsdatensatz mit über 200.000 Bildern einzelner Zeichen aus rund 600 Zeichenformen aufgebaut, dazu über 2.000 Satzpaare aus der alten Sprache Prakrit und Englisch. Die Autoren nennen das den bisher größten frei nutzbaren Datensatz für diese Schrift.
-
-Warum das wichtig ist: Solche offenen Sammlungen sind die Grundlage dafür, dass auch andere Forschende ihre Programme für seltene alte Schriften testen und verbessern können.
-
-Vorbehalt: Das ist ein Vorabdruck ohne unabhängige Begutachtung, und dass der Datensatz der größte seiner Art ist, behaupten die Autoren selbst. Eine verlässliche Übersetzung echter, stark verwitterter Steine ist damit noch nicht gezeigt.
-
-Quelle: arXiv – https://arxiv.org/abs/2610.09439</description>
   </item>
  </channel>
 </rss>

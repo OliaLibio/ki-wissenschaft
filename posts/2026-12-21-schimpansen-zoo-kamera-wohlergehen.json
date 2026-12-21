@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-01",
+ "countries": [
+  "GB"
+ ],
+ "institution": "Nottingham Trent University / Twycross Zoo",
+ "maturity": "study",
+ "source": {
+  "name": "Royal Society Open Science",
+  "url": "https://doi.org/10.1098/rsos.261536"
+ },
+ "more": [],
+ "de": {
+  "title": "Günstige Kamera-KI erkennt Schimpansen im Zoo und unterscheidet einzelne Tiere in acht von zehn Fällen",
+  "summary": "Ob es Tieren im Zoo gut geht, beurteilen Pflegerinnen und Forschende meist, indem sie von Hand beobachten und aufschreiben, was die Tiere gerade tun. Das ist mühsam und zeigt nur Momentaufnahmen, nie den ganzen Tag. Forschende aus Großbritannien haben deshalb ein Programm gebaut, das auf einfachen, billigen Geräten läuft und Schimpansen im Video selbst findet, verfolgt und wiedererkennt. Dafür haben sie gut 4.000 Bilder aus 383 Videos markiert, die über sechs Monate in einem britischen Zoo entstanden. Das Programm fand Schimpansen auf den Bildern zu 87 Prozent und erkannte das einzelne Tier beim ersten Versuch in 81 Prozent der Fälle. Überraschend: Kleine, sparsame Programme schnitten dabei besser und schneller ab als große.",
+  "why": "Wenn eine Kamera rund um die Uhr mitläuft, könnte sie Zoos später helfen zu bemerken, wenn ein bestimmtes Tier sich anders verhält als sonst. Dass das mit günstiger Technik geht, ist vor allem für kleinere Zoos wichtig, die sich teure Systeme nicht leisten können.",
+  "caveat": "Das Programm erkennt bisher nur, wo welcher Schimpanse ist. Zu beurteilen, wie es dem Tier geht, ist ein weiterer Schritt, den die Forschenden nur vorbereiten. Getestet wurde in einem einzigen Zoo, und rund jeder fünfte Schimpanse wurde nicht richtig wiedererkannt."
+ },
+ "en": {
+  "title": "Low-cost camera AI finds chimpanzees in a zoo and tells individuals apart in about eight of ten cases",
+  "summary": "To judge whether zoo animals are doing well, keepers and researchers mostly watch by hand and write down what the animals do. That is tiring work and only gives snapshots, never the whole day. A UK team has therefore built a program that runs on simple, cheap devices and finds, follows and recognises chimpanzees in video by itself. They marked just over 4,000 images taken from 383 videos recorded over six months in a British zoo. The program found chimpanzees in the images 87 percent of the time and named the right individual on the first try in 81 percent of cases. A surprise: small, frugal programs did better and ran faster than large ones.",
+  "why": "A camera that runs around the clock could later help zoos notice when a particular animal behaves differently than usual. That this works with inexpensive technology matters most for smaller zoos that cannot afford costly systems.",
+  "caveat": "So far the program only works out where which chimpanzee is. Judging how the animal is doing is a further step that the team only prepares. It was tested in a single zoo, and about one in five chimpanzees was not recognised correctly."
+ },
+ "ru": {
+  "title": "Недорогой ИИ с камерой находит шимпанзе в зоопарке и узнаёт отдельных животных примерно в восьми случаях из десяти",
+  "summary": "Чтобы понять, хорошо ли живётся животным в зоопарке, сотрудники и исследователи обычно наблюдают вручную и записывают, что делают звери. Это утомительно и даёт лишь отдельные моменты, а не весь день. Поэтому команда из Великобритании создала программу, которая работает на простых дешёвых устройствах и сама находит, отслеживает и узнаёт шимпанзе на видео. Для этого они разметили чуть больше 4000 кадров из 383 видео, снятых за полгода в британском зоопарке. Программа находила шимпанзе на кадрах в 87 процентах случаев и с первой попытки называла нужную особь в 81 проценте случаев. Неожиданно: небольшие экономные программы справились лучше и быстрее больших.",
+  "why": "Камера, работающая круглые сутки, могла бы позже помочь зоопаркам заметить, что конкретное животное ведёт себя не так, как обычно. То, что это возможно с недорогой техникой, особенно важно для небольших зоопарков, которым дорогие системы не по карману.",
+  "caveat": "Пока программа лишь определяет, где находится какой шимпанзе. Оценка самочувствия животного — следующий шаг, к которому авторы только готовят почву. Проверка шла в одном зоопарке, и примерно каждого пятого шимпанзе программа узнала неверно."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/960px-015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+  "kind": "photo",
+  "credit": "Foto: Giles Laurent, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ "id": "2026-12-21-schimpansen-zoo-kamera-wohlergehen",
+ "date": "2026-12-21",
+ "category": "tiere"
+}

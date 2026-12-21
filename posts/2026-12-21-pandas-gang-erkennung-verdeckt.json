@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-20",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Sichuan Normal University / Chengdu Research Base of Giant Panda Breeding",
+ "maturity": "study",
+ "source": {
+  "name": "Animals (MDPI)",
+  "url": "https://doi.org/10.3390/ani16244087"
+ },
+ "more": [],
+ "de": {
+  "title": "KI erkennt einzelne Pandas am Gang, auch wenn Büsche sie halb verdecken – mit rund 87 Treffern pro 100",
+  "summary": "Um Wildtiere zu schützen, muss man wissen, welches Tier man vor sich hat. Bei Pandas und Eisbären ist das schwierig, weil man sie kaum an Merkmalen im Gesicht unterscheidet und sie auf Kameraaufnahmen oft halb hinter Pflanzen verschwinden. Forschende aus China haben deshalb ein Programm entwickelt, das nicht nur das Aussehen, sondern auch die Bewegung des Körpers auswertet, also den Gang. Dazu verfolgt es, wie sich Gliedmaßen und Umriss im Video verändern. In den Tests tippte es bei 69 Großen Pandas, 28 Kleinen Pandas und 13 Eisbären in etwa 85 bis 88 von 100 Fällen gleich beim ersten Versuch auf das richtige Tier. Ein zusätzlicher Baustein half besonders bei teilweise verdeckten Tieren.",
+  "why": "Wer einzelne Tiere über die Jahre verfolgen will, etwa um zu sehen, wie sie wandern oder wie viele es gibt, muss sie sicher wiedererkennen können. Ohne Fangen und Markieren geht das nur mit Kamera und guter Software.",
+  "caveat": "Für jede Tierart musste ein eigenes Programm trainiert werden. Der Vorsprung gegenüber einem einfacheren Vergleichsverfahren war meist nur ein bis zwei Prozentpunkte. Bei den verdeckten Tieren gab es nur wenige Beispiele, und in Freilandaufnahmen war die wahre Identität nicht unabhängig bestätigt."
+ },
+ "en": {
+  "title": "AI recognises individual pandas by their gait, even when bushes half hide them – about 87 hits in 100",
+  "summary": "To protect wild animals you need to know which animal you are looking at. With pandas and polar bears that is hard, because they are barely distinguishable by their faces and often vanish half behind plants in camera footage. A team from China has therefore built a program that looks not only at appearance but also at how the body moves, that is, the gait. It follows how limbs and outline change in the video. In tests with 69 giant pandas, 28 red pandas and 13 polar bears, it named the right animal on the very first try in roughly 85 to 88 of 100 cases. An extra building block helped especially with partly hidden animals.",
+  "why": "Anyone who wants to follow individual animals over the years, for example to see how they roam or how many there are, must be able to recognise them reliably. Without catching and marking them, that only works with a camera and good software.",
+  "caveat": "A separate program had to be trained for each species. The lead over a simpler comparison method was mostly only one to two percentage points. There were only few examples of hidden animals, and in field footage the true identities were not independently confirmed."
+ },
+ "ru": {
+  "title": "ИИ узнаёт отдельных панд по походке, даже когда их наполовину скрывают кусты, — примерно 87 верных ответов из 100",
+  "summary": "Чтобы защищать диких животных, нужно знать, какое именно животное перед тобой. У панд и белых медведей это трудно: по мордам их почти не различить, а на записях с камер они часто наполовину скрыты растениями. Поэтому команда из Китая создала программу, которая смотрит не только на внешний вид, но и на движение тела, то есть на походку. Она следит, как меняются конечности и контур на видео. В проверке на 69 больших пандах, 28 малых пандах и 13 белых медведях она с первой попытки называла нужное животное примерно в 85–88 случаях из 100. Дополнительный блок особенно помогал при частично закрытых животных.",
+  "why": "Кто хочет следить за отдельными животными годами, например смотреть, как они перемещаются и сколько их, должен уметь надёжно их узнавать. Без отлова и меток это возможно только с камерой и хорошей программой.",
+  "caveat": "Для каждого вида пришлось обучать отдельную программу. Преимущество перед более простым методом сравнения чаще всего составляло лишь один-два процентных пункта. Примеров со скрытыми животными было мало, а в съёмке на воле настоящие особи независимо не подтверждались."
+ },
+ "image": {
+  "src": "https://mdpi-res.com/animals/animals-16-04087/article_deploy/html/images/animals-16-04087-g001.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Animals (MDPI)",
+  "link": "https://www.mdpi.com/2076-2615/16/24/4087"
+ },
+ "id": "2026-12-21-pandas-gang-erkennung-verdeckt",
+ "date": "2026-12-21",
+ "category": "tiere"
+}

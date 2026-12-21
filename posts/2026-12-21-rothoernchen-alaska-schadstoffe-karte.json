@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-02",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Alaska Fairbanks / Michigan State University",
+ "maturity": "study",
+ "source": {
+  "name": "Scientific Reports",
+  "url": "https://www.nature.com/articles/s41598-026-82448-z"
+ },
+ "more": [],
+ "de": {
+  "title": "Rothörnchen als Messfühler: Rechenmodell schätzt aus Eichhörnchen-Lebern, wo in Alaska Schwermetalle erhöht sein könnten",
+  "summary": "Kleine Tiere, die überall leben, können verraten, wie sauber ihre Umgebung ist. Forschende aus den USA haben dafür Rothörnchen genutzt, eine Eichhörnchenart, die auch in Siedlungsnähe vorkommt. Freiwillige aus der Bevölkerung sammelten 158 Tiere in Alaska. Aus den Lebern wurden elf Sammelproben nach Fundorten gemischt und auf 71 chemische Elemente untersucht. Bei Mangan, Cadmium, Quecksilber, Nickel und Blei lagen die Werte im obersten Viertel dessen, was von Eichhörnchenartigen bekannt ist, teils über Werten von Nagetieren, denen man Schadstoffe absichtlich gegeben hatte. Danach ließen die Forschenden ein lernendes Rechenverfahren aus 224 Umweltmerkmalen, etwa Gelände und Landnutzung, für 21 Elemente eine Karte schätzen. Auffällige Stellen lagen in der Nähe von Militärstandorten.",
+  "why": "Tiere, die ohnehin vorkommen und gesammelt werden können, sind eine günstige Art, Umweltbelastung aufzuspüren, ohne überall teure Messgeräte aufzustellen. Die Karte zeigt, wo sich genaueres Hinsehen lohnen könnte.",
+  "caveat": "Es sind nur elf Sammelproben, nicht 158 einzelne Tiere, und die Karte ist eine Schätzung des Rechenmodells, keine Messung an jedem Ort. Dass Stellen auffallen, heißt nicht, dass dort jemand gefährdet ist. Das müssten weitere Messungen klären."
+ },
+ "en": {
+  "title": "Red squirrels as sensors: a computer model estimates from squirrel livers where heavy metals may be raised in Alaska",
+  "summary": "Small animals that live everywhere can reveal how clean their surroundings are. A US team used red squirrels, a species that also lives near settlements. Volunteers from the public collected 158 animals in Alaska. Their livers were pooled into eleven mixed samples by location and tested for 71 chemical elements. For manganese, cadmium, mercury, nickel and lead the levels were in the top quarter of what is known for squirrel relatives, partly above levels in rodents that had been deliberately dosed with pollutants. The team then let a learning computer method use 224 environmental features, such as terrain and land use, to estimate a map for 21 elements. Conspicuous spots lay near military sites.",
+  "why": "Animals that are around anyway and can be collected are a cheap way to spot environmental pollution without setting up costly instruments everywhere. The map shows where a closer look may be worthwhile.",
+  "caveat": "There are only eleven pooled samples, not 158 single animals, and the map is the computer model's estimate, not a measurement at every spot. A conspicuous place does not mean anyone is at risk. Further measurements would have to settle that."
+ },
+ "ru": {
+  "title": "Красные белки как датчики: компьютерная модель по печени белок оценивает, где на Аляске могут быть повышены тяжёлые металлы",
+  "summary": "Мелкие животные, живущие повсюду, могут показать, насколько чиста окружающая среда. Команда из США использовала красных белок, которые встречаются и возле поселений. Добровольцы из местных жителей собрали на Аляске 158 животных. Печень смешали в одиннадцать общих проб по местам сбора и проверили на 71 химический элемент. По марганцу, кадмию, ртути, никелю и свинцу показатели были в верхней четверти известных для беличьих значений, местами выше, чем у грызунов, которым вредные вещества давали намеренно. Затем исследователи поручили обучающемуся компьютерному методу по 224 признакам среды, например рельефу и землепользованию, оценить карту для 21 элемента. Заметные места оказались рядом с военными объектами.",
+  "why": "Животные, которые и так живут рядом и которых можно собрать, — дешёвый способ заметить загрязнение, не расставляя дорогие приборы повсюду. Карта подсказывает, где стоит присмотреться внимательнее.",
+  "caveat": "Проб всего одиннадцать общих, а не 158 отдельных животных, и карта — это оценка компьютерной модели, а не измерение в каждой точке. Заметное место не значит, что кому-то грозит опасность. Это должны выяснить дальнейшие измерения."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-82448-z/MediaObjects/41598_2026_82448_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Scientific Reports",
+  "link": "https://www.nature.com/articles/s41598-026-82448-z"
+ },
+ "id": "2026-12-21-rothoernchen-alaska-schadstoffe-karte",
+ "date": "2026-12-21",
+ "category": "tiere"
+}
