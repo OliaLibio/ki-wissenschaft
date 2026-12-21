@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-21-ki-literaturcheck-neu-klingt-alt",
+ "date": "2026-12-21",
+ "published": "2026-11-17",
+ "category": "grenzen",
+ "countries": [
+  "INT"
+ ],
+ "institution": "arXiv-Vorabdruck",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+  "url": "https://arxiv.org/abs/2611.23546"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Programme erkennen, dass eine Forschungsfrage neu ist, sagen es aber kaum: Nur 8 Prozent der Antworten stellen es klar fest",
+  "summary": "Forschende fragen Sprachprogramme immer öfter, ob eine Frage schon untersucht wurde. Ein Fehler hier kann Zeit kosten: Man hält Neues für längst erledigt. Ein Team hat das an 40 Fragen geprüft, die aus gerade erst angenommenen Fachartikeln stammen und von den Programmen beim Training noch nicht gesehen worden sein konnten. Die richtige Antwort lautete also: noch nicht untersucht. Bei einer direkten Ja-Nein-Frage hielt ein führendes Programm 98 Prozent dieser Fragen für unerforscht. Wenn man aber ganz normal nach dem Stand der Forschung fragte, sagte es das nur in 8 Prozent der Antworten klar. Sonst klang es, als sei vieles schon teilweise erforscht, und stellte ähnliche Arbeiten größer dar, als sie waren. Bei allen sechs getesteten Spitzenprogrammen lag diese Lücke zwischen 30 und 90 Prozentpunkten. Wurde dem Programm die passende Arbeit vorgelegt, erkannte es bei 88 bis 100 Prozent, dass die Frage beantwortet war. Mit einem Zusatzschritt, bei dem das Urteil des Programms festgehalten und die genannten Arbeiten einzeln geprüft wurden, stieg die klare Aussage von 8 auf 95 Prozent.",
+  "why": "Wenn ein Chatbot sagt, dazu gebe es schon einiges, ist das nicht immer das Ergebnis einer gründlichen Prüfung. Das Programm weiß manchmal mehr, als es in seiner Antwort zeigt. Wer Neues entdeckt hat, sollte sich nicht von einer glatt klingenden Antwort entmutigen lassen und selbst in der Literatur nachsehen.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die meisten Fragen stammen aus der KI-Forschung, und ob eine Frage wirklich neu ist, ergab sich aus der Begutachtung und aus Suchläufen, die frühere Arbeiten übersehen können. Auch die Bewertung der Antworten übernahmen teilweise KI-Programme."
+ },
+ "en": {
+  "title": "AI programs recognise that a research question is new, but rarely say so: only 8 percent of answers state it clearly",
+  "summary": "Researchers increasingly ask language models whether a question has already been studied. A mistake here can cost time: new work gets mistaken for something long done. A team tested this with 40 questions taken from freshly accepted research papers, which the programs could not have seen in training. So the correct answer was: not yet studied. Asked a direct yes-or-no question, a leading program judged 98 percent of these questions unstudied. But when asked in the ordinary way about the state of research, it said so clearly in only 8 percent of answers. Otherwise it sounded as if much had already been partly studied, and it made similar papers sound bigger than they were. For all six top programs tested, this gap was between 30 and 90 percentage points. When the program was handed the matching paper, it recognised in 88 to 100 percent that the question had been answered. With an extra step, in which the program's judgement was recorded and the papers it named were checked one by one, the clear statement rose from 8 to 95 percent.",
+  "why": "When a chatbot says there is already quite a lot on a topic, that is not always the result of a careful check. The program sometimes knows more than its answer shows. If you have found something new, don't be discouraged by a smooth-sounding answer; look through the literature yourself.",
+  "caveat": "This is a preprint that other experts have not yet checked. Most questions come from AI research, and whether a question was truly new rested on peer review and searches that can miss earlier work. AI programs also did part of the grading."
+ },
+ "ru": {
+  "title": "ИИ-программы понимают, что вопрос исследования нов, но почти не говорят об этом: лишь 8 процентов ответов ясно это утверждают",
+  "summary": "Исследователи всё чаще спрашивают языковые модели, изучался ли уже тот или иной вопрос. Ошибка здесь стоит времени: новое принимают за давно сделанное. Команда проверила это на 40 вопросах из только что принятых научных статей, которых программы не могли видеть при обучении. Правильный ответ был: ещё не изучалось. На прямой вопрос «да или нет» ведущая программа сочла 98 процентов этих вопросов неизученными. Но при обычном вопросе о состоянии исследований она ясно говорила это лишь в 8 процентах ответов. В остальных звучало так, будто многое уже частично изучено, а похожие работы выглядели значительнее, чем были. У всех шести проверенных топовых программ этот разрыв составил от 30 до 90 процентных пунктов. Когда программе показывали подходящую работу, она в 88–100 процентах случаев признавала, что вопрос уже решён. С дополнительным шагом, где суждение программы фиксировали, а названные работы проверяли по отдельности, ясное утверждение выросло с 8 до 95 процентов.",
+  "why": "Если чат-бот говорит, что по теме уже многое есть, это не всегда итог тщательной проверки. Программа иногда знает больше, чем показывает ответ. Если вы нашли что-то новое, не поддавайтесь гладко звучащему ответу и посмотрите литературу сами.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Большинство вопросов из исследований по ИИ, а новизна определялась рецензированием и поиском, который может пропустить более ранние работы. Часть оценок ответов тоже выставляли ИИ-программы."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bookshelves_in_Hove_Library_2025-08-20.jpg/960px-Bookshelves_in_Hove_Library_2025-08-20.jpg",
+  "kind": "photo",
+  "credit": "Foto: Onthewings, CC0, Wikimedia Commons (Symbolbild: Bibliotheksregale)",
+  "link": "https://commons.wikimedia.org/wiki/File:Bookshelves_in_Hove_Library_2025-08-20.jpg"
+ }
+}

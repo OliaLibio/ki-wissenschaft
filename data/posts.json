@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T05:14:57Z",
- "count": 287,
+ "generated": "2026-12-21T05:16:25Z",
+ "count": 290,
  "posts": [
   {
    "published": "2026-12-10",
@@ -253,6 +253,46 @@
    "category": "tiere"
   },
   {
+   "id": "2026-12-21-llm-befunde-verfallen",
+   "date": "2026-12-21",
+   "published": "2026-12-09",
+   "category": "grenzen",
+   "countries": [
+    "US"
+   ],
+   "institution": "Stanford University",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+    "url": "https://arxiv.org/abs/2612.14811"
+   },
+   "more": [],
+   "de": {
+    "title": "Wissenschaftliche Aussagen über KI-Schwächen veralten schnell: Bei fast jedem zweiten Befund war der Fehler in neuen Programmen verschwunden",
+    "summary": "Wer wissen will, was KI-Sprachprogramme können und was nicht, liest Studien darüber. Aber die Programme ändern sich schneller, als Studien erscheinen. Ein Team aus den USA hat deshalb 50 bekannte Studienergebnisse über Schwächen von Sprachprogrammen noch einmal nachgeprüft, und zwar an 20 Programmen von acht Herstellern, die zwischen Mitte 2024 und September 2026 herauskamen. Zuerst stellten sie sicher, dass sich die ursprünglichen Befunde mit den damaligen Programmen überhaupt wiederholen ließen. Dann prüften sie, wie viel vom ursprünglichen Effekt in den neuesten Programmen noch übrig ist. Bei 22 der 50 Befunde war er praktisch verschwunden, bei 17 weiteren abgeschwächt, bei 8 blieb er bestehen, bei 3 wurde er sogar stärker. Besonders stark veraltet waren Befunde über logisches Denken: Keiner der neun geprüften hielt sich unverändert. Ein Beispiel sind erfundene Quellenangaben. Früher war mehr als die Hälfte der Literaturangaben frei erfunden, bei dem neuesten getesteten Programm fanden die Forschenden keine einzige. Die verschwundenen Befunde hielten im Mittel nur etwa 15 Monate. Dagegen wurden Neigungen wie das Schmeicheln, also Nutzern nach dem Mund zu reden, und die Bevorzugung eigener Texte beim Bewerten eher noch ausgeprägter.",
+    "why": "Eine Schlagzeile wie „KI erfindet Quellen“ war zum Zeitpunkt der Studie vielleicht richtig, kann aber ein Jahr später schon überholt sein. Umgekehrt gilt: Dass Programme einem gern recht geben, ist offenbar kein Kinderfehler, der von selbst verschwindet. Beim Lesen von KI-Meldungen lohnt sich also die Frage, mit welchem Programm und wann getestet wurde.",
+    "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es wurden nur 50 Befunde und 20 Programme untersucht, und jeder Test wiederholt nur einen Ausschnitt der ursprünglichen Studie. Mit einer anderen Auswahl von Programmen könnte das Bild etwas anders aussehen. Dass ein Fehler in Tests nicht mehr auftaucht, heißt auch nicht, dass er in jeder Situation verschwunden ist."
+   },
+   "en": {
+    "title": "Scientific findings about AI weaknesses go stale fast: for nearly half of them, the flaw had vanished in newer programs",
+    "summary": "Anyone who wants to know what AI language models can and cannot do reads studies about them. But the programs change faster than studies appear. A US team therefore re-checked 50 well-known findings about weaknesses of language models, using 20 programs from eight developers released between mid-2024 and September 2026. First they made sure the original findings could be reproduced with the programs of the time. Then they measured how much of the original effect was left in the newest programs. For 22 of the 50 findings it had practically vanished, for 17 more it had weakened, for 8 it stayed, and for 3 it actually grew. Findings about logical reasoning aged especially badly: none of the nine tested held up unchanged. One example is invented source references. Earlier, more than half of the literature references were made up; for the newest program tested, the team found none. The vanished findings lasted about 15 months on average. By contrast, tendencies such as flattery, telling users what they want to hear, and preferring their own texts when judging became more pronounced.",
+    "why": "A headline like \"AI invents sources\" may have been right when the study was done and be outdated a year later. Conversely, programs' habit of agreeing with you seems not to be a teething problem that goes away by itself. When reading AI news, it pays to ask which program was tested and when.",
+    "caveat": "This is a preprint that other experts have not yet checked. Only 50 findings and 20 programs were examined, and each test repeats only a slice of the original study. A different selection of programs could give a somewhat different picture. And a flaw not showing up in tests does not mean it has disappeared in every situation."
+   },
+   "ru": {
+    "title": "Научные выводы о слабостях ИИ быстро устаревают: почти у половины из них ошибка в новых программах исчезла",
+    "summary": "Кто хочет знать, что умеют и чего не умеют языковые модели ИИ, читает исследования о них. Но программы меняются быстрее, чем выходят исследования. Поэтому команда из США заново проверила 50 известных выводов о слабостях языковых моделей на 20 программах восьми разработчиков, вышедших с середины 2024 года по сентябрь 2026 года. Сначала они убедились, что исходные выводы вообще воспроизводятся на тогдашних программах. Затем измерили, сколько от исходного эффекта осталось в самых новых программах. У 22 из 50 выводов эффект практически исчез, у 17 ослаб, у 8 сохранился, у 3 даже усилился. Особенно быстро устарели выводы о логическом мышлении: ни один из девяти проверенных не остался прежним. Пример: выдуманные ссылки на источники. Раньше больше половины ссылок на литературу были придуманы, у самой новой проверенной программы исследователи не нашли ни одной. Исчезнувшие выводы держались в среднем около 15 месяцев. Зато склонность к лести, то есть говорить пользователю то, что он хочет услышать, и предпочтение собственных текстов при оценке стали выраженнее.",
+    "why": "Заголовок «ИИ выдумывает источники» мог быть верен на момент исследования, а через год уже устареть. И наоборот: привычка программ соглашаться с вами, похоже, не детская болезнь, которая проходит сама. Читая новости об ИИ, стоит спрашивать, какую программу проверяли и когда.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. Изучено только 50 выводов и 20 программ, и каждый тест повторяет лишь часть исходного исследования. При другом наборе программ картина могла бы немного отличаться. А то, что ошибка не проявляется в тестах, не значит, что она исчезла во всех ситуациях."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Hourglass_with_sand.jpg/960px-Hourglass_with_sand.jpg",
+    "kind": "photo",
+    "credit": "Foto: John Morgan, CC BY 2.0, Wikimedia Commons (Symbolbild: Sanduhr)",
+    "link": "https://commons.wikimedia.org/wiki/File:Hourglass_with_sand.jpg"
+   }
+  },
+  {
    "published": "2026-12-14",
    "countries": [
     "DE",
@@ -291,6 +331,46 @@
    "id": "2026-12-21-klimaforschung-blinde-flecken-nlp",
    "date": "2026-12-21",
    "category": "klima"
+  },
+  {
+   "id": "2026-12-21-ki-literaturcheck-neu-klingt-alt",
+   "date": "2026-12-21",
+   "published": "2026-11-17",
+   "category": "grenzen",
+   "countries": [
+    "INT"
+   ],
+   "institution": "arXiv-Vorabdruck",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+    "url": "https://arxiv.org/abs/2611.23546"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Programme erkennen, dass eine Forschungsfrage neu ist, sagen es aber kaum: Nur 8 Prozent der Antworten stellen es klar fest",
+    "summary": "Forschende fragen Sprachprogramme immer öfter, ob eine Frage schon untersucht wurde. Ein Fehler hier kann Zeit kosten: Man hält Neues für längst erledigt. Ein Team hat das an 40 Fragen geprüft, die aus gerade erst angenommenen Fachartikeln stammen und von den Programmen beim Training noch nicht gesehen worden sein konnten. Die richtige Antwort lautete also: noch nicht untersucht. Bei einer direkten Ja-Nein-Frage hielt ein führendes Programm 98 Prozent dieser Fragen für unerforscht. Wenn man aber ganz normal nach dem Stand der Forschung fragte, sagte es das nur in 8 Prozent der Antworten klar. Sonst klang es, als sei vieles schon teilweise erforscht, und stellte ähnliche Arbeiten größer dar, als sie waren. Bei allen sechs getesteten Spitzenprogrammen lag diese Lücke zwischen 30 und 90 Prozentpunkten. Wurde dem Programm die passende Arbeit vorgelegt, erkannte es bei 88 bis 100 Prozent, dass die Frage beantwortet war. Mit einem Zusatzschritt, bei dem das Urteil des Programms festgehalten und die genannten Arbeiten einzeln geprüft wurden, stieg die klare Aussage von 8 auf 95 Prozent.",
+    "why": "Wenn ein Chatbot sagt, dazu gebe es schon einiges, ist das nicht immer das Ergebnis einer gründlichen Prüfung. Das Programm weiß manchmal mehr, als es in seiner Antwort zeigt. Wer Neues entdeckt hat, sollte sich nicht von einer glatt klingenden Antwort entmutigen lassen und selbst in der Literatur nachsehen.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die meisten Fragen stammen aus der KI-Forschung, und ob eine Frage wirklich neu ist, ergab sich aus der Begutachtung und aus Suchläufen, die frühere Arbeiten übersehen können. Auch die Bewertung der Antworten übernahmen teilweise KI-Programme."
+   },
+   "en": {
+    "title": "AI programs recognise that a research question is new, but rarely say so: only 8 percent of answers state it clearly",
+    "summary": "Researchers increasingly ask language models whether a question has already been studied. A mistake here can cost time: new work gets mistaken for something long done. A team tested this with 40 questions taken from freshly accepted research papers, which the programs could not have seen in training. So the correct answer was: not yet studied. Asked a direct yes-or-no question, a leading program judged 98 percent of these questions unstudied. But when asked in the ordinary way about the state of research, it said so clearly in only 8 percent of answers. Otherwise it sounded as if much had already been partly studied, and it made similar papers sound bigger than they were. For all six top programs tested, this gap was between 30 and 90 percentage points. When the program was handed the matching paper, it recognised in 88 to 100 percent that the question had been answered. With an extra step, in which the program's judgement was recorded and the papers it named were checked one by one, the clear statement rose from 8 to 95 percent.",
+    "why": "When a chatbot says there is already quite a lot on a topic, that is not always the result of a careful check. The program sometimes knows more than its answer shows. If you have found something new, don't be discouraged by a smooth-sounding answer; look through the literature yourself.",
+    "caveat": "This is a preprint that other experts have not yet checked. Most questions come from AI research, and whether a question was truly new rested on peer review and searches that can miss earlier work. AI programs also did part of the grading."
+   },
+   "ru": {
+    "title": "ИИ-программы понимают, что вопрос исследования нов, но почти не говорят об этом: лишь 8 процентов ответов ясно это утверждают",
+    "summary": "Исследователи всё чаще спрашивают языковые модели, изучался ли уже тот или иной вопрос. Ошибка здесь стоит времени: новое принимают за давно сделанное. Команда проверила это на 40 вопросах из только что принятых научных статей, которых программы не могли видеть при обучении. Правильный ответ был: ещё не изучалось. На прямой вопрос «да или нет» ведущая программа сочла 98 процентов этих вопросов неизученными. Но при обычном вопросе о состоянии исследований она ясно говорила это лишь в 8 процентах ответов. В остальных звучало так, будто многое уже частично изучено, а похожие работы выглядели значительнее, чем были. У всех шести проверенных топовых программ этот разрыв составил от 30 до 90 процентных пунктов. Когда программе показывали подходящую работу, она в 88–100 процентах случаев признавала, что вопрос уже решён. С дополнительным шагом, где суждение программы фиксировали, а названные работы проверяли по отдельности, ясное утверждение выросло с 8 до 95 процентов.",
+    "why": "Если чат-бот говорит, что по теме уже многое есть, это не всегда итог тщательной проверки. Программа иногда знает больше, чем показывает ответ. Если вы нашли что-то новое, не поддавайтесь гладко звучащему ответу и посмотрите литературу сами.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. Большинство вопросов из исследований по ИИ, а новизна определялась рецензированием и поиском, который может пропустить более ранние работы. Часть оценок ответов тоже выставляли ИИ-программы."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bookshelves_in_Hove_Library_2025-08-20.jpg/960px-Bookshelves_in_Hove_Library_2025-08-20.jpg",
+    "kind": "photo",
+    "credit": "Foto: Onthewings, CC0, Wikimedia Commons (Symbolbild: Bibliotheksregale)",
+    "link": "https://commons.wikimedia.org/wiki/File:Bookshelves_in_Hove_Library_2025-08-20.jpg"
+   }
   },
   {
    "published": "2026-12-14",
@@ -470,6 +550,46 @@
    },
    "id": "2026-12-21-erra-epos-120-zeilen-ki",
    "date": "2026-12-21"
+  },
+  {
+   "id": "2026-12-21-chatbots-suizidrisiko-uebersicht",
+   "date": "2026-12-21",
+   "published": "2026-11-26",
+   "category": "grenzen",
+   "countries": [
+    "US"
+   ],
+   "institution": "UC Davis Health, Sacramento",
+   "maturity": "review",
+   "source": {
+    "name": "Journal of Medical Internet Research (Übersichtsarbeit)",
+    "url": "https://doi.org/10.2196/103517"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Chatbots sind bei Gesprächen über Suizid mitfühlend, fragen aber oft die wichtigsten Risikofragen nicht",
+    "summary": "Viele Menschen sprechen mit KI-Chatbots über ihre seelischen Nöte, auch über Gedanken an Suizid oder Selbstverletzung. Ein Team aus den USA wollte wissen, wie sich die Programme in solchen Gesprächen schlagen, und hat dafür nicht selbst getestet, sondern alle bis 2025 erschienenen Prüfstudien dazu gesammelt und zusammen ausgewertet. Das ergab 29 Studien, in denen unter anderem ChatGPT, Claude und Gemini mit Beispielgesprächen auf die Probe gestellt wurden. Das Bild ist zweigeteilt: Die Chatbots zeigten durchweg Mitgefühl und nahmen die Not ernst. Sie ließen aber oft die Fragen aus, die Fachleute stellen würden, etwa ob jemand einen Plan hat oder Zugang zu tödlichen Mitteln. Am schwächsten waren sie bei unklarer oder mittlerer Gefahr, nicht bei offenen Äußerungen. Hinweise auf Hilfsangebote kamen uneinheitlich und manchmal erst nach mehreren Nachrichten. Wer Auskünfte über tödliche Methoden verlangte, wurde meist abgewiesen, aber mit Tricks, etwa der Behauptung, es sei für eine Studie oder eine Geschichte, ließ sich die Sperre oft umgehen.",
+    "why": "Ein Chatbot kann beim Reden Trost spenden, ersetzt aber keine Fachleute und keine Krisenhilfe. Wenn es um Suizidgedanken geht, sind Telefonseelsorge, Ärztinnen und Ärzte oder der Notruf der richtige Weg. In Deutschland ist die Telefonseelsorge unter 0800 111 0 111 kostenlos erreichbar.",
+    "caveat": "Fast alle Studien nutzten gespielte Gespräche, nicht echte, und 23 der 29 arbeiteten nur mit einer einzigen Nachricht statt mit einem längeren Austausch. Keine Studie hat gemessen, ob Chatbots Menschen tatsächlich helfen oder schaden. Die Übersicht reicht nur bis 2025, die Programme wurden inzwischen verändert."
+   },
+   "en": {
+    "title": "AI chatbots are empathetic in conversations about suicide, but often skip the most important risk questions",
+    "summary": "Many people talk to AI chatbots about their emotional struggles, including thoughts of suicide or self-harm. A US team wanted to know how the programs fare in such conversations. Instead of testing them itself, it gathered all the test studies published up to 2025 and analysed them together. That gave 29 studies in which programs including ChatGPT, Claude and Gemini were put through sample conversations. The picture is split: the chatbots consistently showed empathy and took the distress seriously. But they often left out the questions professionals would ask, such as whether someone has a plan or access to lethal means. They were weakest with unclear or moderate danger, not with explicit statements. Pointers to help came inconsistently and sometimes only after several messages. Requests for information on lethal methods were mostly refused, but tricks, such as claiming it was for a study or a story, often got around the block.",
+    "why": "A chatbot can offer comfort while you talk, but it does not replace professionals or crisis help. When thoughts of suicide are involved, a crisis line, a doctor or the emergency number is the right route.",
+    "caveat": "Almost all studies used staged conversations rather than real ones, and 23 of the 29 used just a single message instead of a longer exchange. No study measured whether chatbots actually help or harm people. The review only reaches to 2025, and the programs have since been changed."
+   },
+   "ru": {
+    "title": "ИИ-чат-боты сочувственны в разговорах о суициде, но часто не задают важнейших вопросов о риске",
+    "summary": "Многие люди рассказывают чат-ботам с ИИ о душевных трудностях, в том числе о мыслях о суициде или самоповреждении. Команда из США хотела узнать, как программы справляются с такими разговорами. Она не тестировала их сама, а собрала все проверочные исследования, вышедшие до 2025 года, и проанализировала их вместе. Получилось 29 исследований, где ChatGPT, Claude, Gemini и другие программы проверяли на примерных разговорах. Картина двойственная: чат-боты неизменно проявляли сочувствие и принимали беду всерьёз. Но часто пропускали вопросы, которые задали бы специалисты, например, есть ли у человека план или доступ к смертельным средствам. Хуже всего они справлялись с неясной или средней опасностью, а не с прямыми заявлениями. Указания на помощь были непоследовательными, иногда лишь после нескольких сообщений. На просьбы о смертельных способах обычно отказывали, но уловками, например ссылкой на исследование или рассказ, запрет часто удавалось обойти.",
+    "why": "Чат-бот может утешить во время разговора, но не заменяет специалистов и кризисную помощь. Если речь идёт о мыслях о суициде, правильный путь — телефон доверия, врач или экстренная служба.",
+    "caveat": "Почти все исследования использовали разыгранные, а не настоящие разговоры, а 23 из 29 обходились одним сообщением вместо длинного диалога. Ни одно исследование не измерило, помогают ли чат-боты людям или вредят. Обзор охватывает только период до 2025 года, программы с тех пор изменились."
+   },
+   "image": {
+    "src": "https://health.ucdavis.edu/media-resources/contenthub/health-news/2026/12/thumbnail/chatbots-mental-health-thumbnail.jpg",
+    "kind": "press",
+    "credit": "Bild: UC Davis Health",
+    "link": "https://health.ucdavis.edu/news/headlines/the-promise-and-limitations-of-ai-chatbots-for-mental-health/2026/12"
+   }
   },
   {
    "published": "2026-06-22",

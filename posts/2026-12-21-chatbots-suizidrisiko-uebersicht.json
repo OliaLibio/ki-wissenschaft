@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-21-chatbots-suizidrisiko-uebersicht",
+ "date": "2026-12-21",
+ "published": "2026-11-26",
+ "category": "grenzen",
+ "countries": [
+  "US"
+ ],
+ "institution": "UC Davis Health, Sacramento",
+ "maturity": "review",
+ "source": {
+  "name": "Journal of Medical Internet Research (Übersichtsarbeit)",
+  "url": "https://doi.org/10.2196/103517"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Chatbots sind bei Gesprächen über Suizid mitfühlend, fragen aber oft die wichtigsten Risikofragen nicht",
+  "summary": "Viele Menschen sprechen mit KI-Chatbots über ihre seelischen Nöte, auch über Gedanken an Suizid oder Selbstverletzung. Ein Team aus den USA wollte wissen, wie sich die Programme in solchen Gesprächen schlagen, und hat dafür nicht selbst getestet, sondern alle bis 2025 erschienenen Prüfstudien dazu gesammelt und zusammen ausgewertet. Das ergab 29 Studien, in denen unter anderem ChatGPT, Claude und Gemini mit Beispielgesprächen auf die Probe gestellt wurden. Das Bild ist zweigeteilt: Die Chatbots zeigten durchweg Mitgefühl und nahmen die Not ernst. Sie ließen aber oft die Fragen aus, die Fachleute stellen würden, etwa ob jemand einen Plan hat oder Zugang zu tödlichen Mitteln. Am schwächsten waren sie bei unklarer oder mittlerer Gefahr, nicht bei offenen Äußerungen. Hinweise auf Hilfsangebote kamen uneinheitlich und manchmal erst nach mehreren Nachrichten. Wer Auskünfte über tödliche Methoden verlangte, wurde meist abgewiesen, aber mit Tricks, etwa der Behauptung, es sei für eine Studie oder eine Geschichte, ließ sich die Sperre oft umgehen.",
+  "why": "Ein Chatbot kann beim Reden Trost spenden, ersetzt aber keine Fachleute und keine Krisenhilfe. Wenn es um Suizidgedanken geht, sind Telefonseelsorge, Ärztinnen und Ärzte oder der Notruf der richtige Weg. In Deutschland ist die Telefonseelsorge unter 0800 111 0 111 kostenlos erreichbar.",
+  "caveat": "Fast alle Studien nutzten gespielte Gespräche, nicht echte, und 23 der 29 arbeiteten nur mit einer einzigen Nachricht statt mit einem längeren Austausch. Keine Studie hat gemessen, ob Chatbots Menschen tatsächlich helfen oder schaden. Die Übersicht reicht nur bis 2025, die Programme wurden inzwischen verändert."
+ },
+ "en": {
+  "title": "AI chatbots are empathetic in conversations about suicide, but often skip the most important risk questions",
+  "summary": "Many people talk to AI chatbots about their emotional struggles, including thoughts of suicide or self-harm. A US team wanted to know how the programs fare in such conversations. Instead of testing them itself, it gathered all the test studies published up to 2025 and analysed them together. That gave 29 studies in which programs including ChatGPT, Claude and Gemini were put through sample conversations. The picture is split: the chatbots consistently showed empathy and took the distress seriously. But they often left out the questions professionals would ask, such as whether someone has a plan or access to lethal means. They were weakest with unclear or moderate danger, not with explicit statements. Pointers to help came inconsistently and sometimes only after several messages. Requests for information on lethal methods were mostly refused, but tricks, such as claiming it was for a study or a story, often got around the block.",
+  "why": "A chatbot can offer comfort while you talk, but it does not replace professionals or crisis help. When thoughts of suicide are involved, a crisis line, a doctor or the emergency number is the right route.",
+  "caveat": "Almost all studies used staged conversations rather than real ones, and 23 of the 29 used just a single message instead of a longer exchange. No study measured whether chatbots actually help or harm people. The review only reaches to 2025, and the programs have since been changed."
+ },
+ "ru": {
+  "title": "ИИ-чат-боты сочувственны в разговорах о суициде, но часто не задают важнейших вопросов о риске",
+  "summary": "Многие люди рассказывают чат-ботам с ИИ о душевных трудностях, в том числе о мыслях о суициде или самоповреждении. Команда из США хотела узнать, как программы справляются с такими разговорами. Она не тестировала их сама, а собрала все проверочные исследования, вышедшие до 2025 года, и проанализировала их вместе. Получилось 29 исследований, где ChatGPT, Claude, Gemini и другие программы проверяли на примерных разговорах. Картина двойственная: чат-боты неизменно проявляли сочувствие и принимали беду всерьёз. Но часто пропускали вопросы, которые задали бы специалисты, например, есть ли у человека план или доступ к смертельным средствам. Хуже всего они справлялись с неясной или средней опасностью, а не с прямыми заявлениями. Указания на помощь были непоследовательными, иногда лишь после нескольких сообщений. На просьбы о смертельных способах обычно отказывали, но уловками, например ссылкой на исследование или рассказ, запрет часто удавалось обойти.",
+  "why": "Чат-бот может утешить во время разговора, но не заменяет специалистов и кризисную помощь. Если речь идёт о мыслях о суициде, правильный путь — телефон доверия, врач или экстренная служба.",
+  "caveat": "Почти все исследования использовали разыгранные, а не настоящие разговоры, а 23 из 29 обходились одним сообщением вместо длинного диалога. Ни одно исследование не измерило, помогают ли чат-боты людям или вредят. Обзор охватывает только период до 2025 года, программы с тех пор изменились."
+ },
+ "image": {
+  "src": "https://health.ucdavis.edu/media-resources/contenthub/health-news/2026/12/thumbnail/chatbots-mental-health-thumbnail.jpg",
+  "kind": "press",
+  "credit": "Bild: UC Davis Health",
+  "link": "https://health.ucdavis.edu/news/headlines/the-promise-and-limitations-of-ai-chatbots-for-mental-health/2026/12"
+ }
+}

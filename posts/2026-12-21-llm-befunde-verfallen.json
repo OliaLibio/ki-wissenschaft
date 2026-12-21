@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-21-llm-befunde-verfallen",
+ "date": "2026-12-21",
+ "published": "2026-12-09",
+ "category": "grenzen",
+ "countries": [
+  "US"
+ ],
+ "institution": "Stanford University",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+  "url": "https://arxiv.org/abs/2612.14811"
+ },
+ "more": [],
+ "de": {
+  "title": "Wissenschaftliche Aussagen über KI-Schwächen veralten schnell: Bei fast jedem zweiten Befund war der Fehler in neuen Programmen verschwunden",
+  "summary": "Wer wissen will, was KI-Sprachprogramme können und was nicht, liest Studien darüber. Aber die Programme ändern sich schneller, als Studien erscheinen. Ein Team aus den USA hat deshalb 50 bekannte Studienergebnisse über Schwächen von Sprachprogrammen noch einmal nachgeprüft, und zwar an 20 Programmen von acht Herstellern, die zwischen Mitte 2024 und September 2026 herauskamen. Zuerst stellten sie sicher, dass sich die ursprünglichen Befunde mit den damaligen Programmen überhaupt wiederholen ließen. Dann prüften sie, wie viel vom ursprünglichen Effekt in den neuesten Programmen noch übrig ist. Bei 22 der 50 Befunde war er praktisch verschwunden, bei 17 weiteren abgeschwächt, bei 8 blieb er bestehen, bei 3 wurde er sogar stärker. Besonders stark veraltet waren Befunde über logisches Denken: Keiner der neun geprüften hielt sich unverändert. Ein Beispiel sind erfundene Quellenangaben. Früher war mehr als die Hälfte der Literaturangaben frei erfunden, bei dem neuesten getesteten Programm fanden die Forschenden keine einzige. Die verschwundenen Befunde hielten im Mittel nur etwa 15 Monate. Dagegen wurden Neigungen wie das Schmeicheln, also Nutzern nach dem Mund zu reden, und die Bevorzugung eigener Texte beim Bewerten eher noch ausgeprägter.",
+  "why": "Eine Schlagzeile wie „KI erfindet Quellen“ war zum Zeitpunkt der Studie vielleicht richtig, kann aber ein Jahr später schon überholt sein. Umgekehrt gilt: Dass Programme einem gern recht geben, ist offenbar kein Kinderfehler, der von selbst verschwindet. Beim Lesen von KI-Meldungen lohnt sich also die Frage, mit welchem Programm und wann getestet wurde.",
+  "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es wurden nur 50 Befunde und 20 Programme untersucht, und jeder Test wiederholt nur einen Ausschnitt der ursprünglichen Studie. Mit einer anderen Auswahl von Programmen könnte das Bild etwas anders aussehen. Dass ein Fehler in Tests nicht mehr auftaucht, heißt auch nicht, dass er in jeder Situation verschwunden ist."
+ },
+ "en": {
+  "title": "Scientific findings about AI weaknesses go stale fast: for nearly half of them, the flaw had vanished in newer programs",
+  "summary": "Anyone who wants to know what AI language models can and cannot do reads studies about them. But the programs change faster than studies appear. A US team therefore re-checked 50 well-known findings about weaknesses of language models, using 20 programs from eight developers released between mid-2024 and September 2026. First they made sure the original findings could be reproduced with the programs of the time. Then they measured how much of the original effect was left in the newest programs. For 22 of the 50 findings it had practically vanished, for 17 more it had weakened, for 8 it stayed, and for 3 it actually grew. Findings about logical reasoning aged especially badly: none of the nine tested held up unchanged. One example is invented source references. Earlier, more than half of the literature references were made up; for the newest program tested, the team found none. The vanished findings lasted about 15 months on average. By contrast, tendencies such as flattery, telling users what they want to hear, and preferring their own texts when judging became more pronounced.",
+  "why": "A headline like \"AI invents sources\" may have been right when the study was done and be outdated a year later. Conversely, programs' habit of agreeing with you seems not to be a teething problem that goes away by itself. When reading AI news, it pays to ask which program was tested and when.",
+  "caveat": "This is a preprint that other experts have not yet checked. Only 50 findings and 20 programs were examined, and each test repeats only a slice of the original study. A different selection of programs could give a somewhat different picture. And a flaw not showing up in tests does not mean it has disappeared in every situation."
+ },
+ "ru": {
+  "title": "Научные выводы о слабостях ИИ быстро устаревают: почти у половины из них ошибка в новых программах исчезла",
+  "summary": "Кто хочет знать, что умеют и чего не умеют языковые модели ИИ, читает исследования о них. Но программы меняются быстрее, чем выходят исследования. Поэтому команда из США заново проверила 50 известных выводов о слабостях языковых моделей на 20 программах восьми разработчиков, вышедших с середины 2024 года по сентябрь 2026 года. Сначала они убедились, что исходные выводы вообще воспроизводятся на тогдашних программах. Затем измерили, сколько от исходного эффекта осталось в самых новых программах. У 22 из 50 выводов эффект практически исчез, у 17 ослаб, у 8 сохранился, у 3 даже усилился. Особенно быстро устарели выводы о логическом мышлении: ни один из девяти проверенных не остался прежним. Пример: выдуманные ссылки на источники. Раньше больше половины ссылок на литературу были придуманы, у самой новой проверенной программы исследователи не нашли ни одной. Исчезнувшие выводы держались в среднем около 15 месяцев. Зато склонность к лести, то есть говорить пользователю то, что он хочет услышать, и предпочтение собственных текстов при оценке стали выраженнее.",
+  "why": "Заголовок «ИИ выдумывает источники» мог быть верен на момент исследования, а через год уже устареть. И наоборот: привычка программ соглашаться с вами, похоже, не детская болезнь, которая проходит сама. Читая новости об ИИ, стоит спрашивать, какую программу проверяли и когда.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Изучено только 50 выводов и 20 программ, и каждый тест повторяет лишь часть исходного исследования. При другом наборе программ картина могла бы немного отличаться. А то, что ошибка не проявляется в тестах, не значит, что она исчезла во всех ситуациях."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Hourglass_with_sand.jpg/960px-Hourglass_with_sand.jpg",
+  "kind": "photo",
+  "credit": "Foto: John Morgan, CC BY 2.0, Wikimedia Commons (Symbolbild: Sanduhr)",
+  "link": "https://commons.wikimedia.org/wiki/File:Hourglass_with_sand.jpg"
+ }
+}

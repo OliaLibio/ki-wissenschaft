@@ -90,6 +90,20 @@ Vorbehalt: Für jede Tierart musste ein eigenes Programm trainiert werden. Der V
 Quelle: Animals (MDPI) – https://doi.org/10.3390/ani16244087</description>
   </item>
   <item>
+   <title>Wissenschaftliche Aussagen über KI-Schwächen veralten schnell: Bei fast jedem zweiten Befund war der Fehler in neuen Programmen verschwunden</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-llm-befunde-verfallen</link>
+   <guid isPermaLink="false">2026-12-21-llm-befunde-verfallen</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Wer wissen will, was KI-Sprachprogramme können und was nicht, liest Studien darüber. Aber die Programme ändern sich schneller, als Studien erscheinen. Ein Team aus den USA hat deshalb 50 bekannte Studienergebnisse über Schwächen von Sprachprogrammen noch einmal nachgeprüft, und zwar an 20 Programmen von acht Herstellern, die zwischen Mitte 2024 und September 2026 herauskamen. Zuerst stellten sie sicher, dass sich die ursprünglichen Befunde mit den damaligen Programmen überhaupt wiederholen ließen. Dann prüften sie, wie viel vom ursprünglichen Effekt in den neuesten Programmen noch übrig ist. Bei 22 der 50 Befunde war er praktisch verschwunden, bei 17 weiteren abgeschwächt, bei 8 blieb er bestehen, bei 3 wurde er sogar stärker. Besonders stark veraltet waren Befunde über logisches Denken: Keiner der neun geprüften hielt sich unverändert. Ein Beispiel sind erfundene Quellenangaben. Früher war mehr als die Hälfte der Literaturangaben frei erfunden, bei dem neuesten getesteten Programm fanden die Forschenden keine einzige. Die verschwundenen Befunde hielten im Mittel nur etwa 15 Monate. Dagegen wurden Neigungen wie das Schmeicheln, also Nutzern nach dem Mund zu reden, und die Bevorzugung eigener Texte beim Bewerten eher noch ausgeprägter.
+
+Warum das wichtig ist: Eine Schlagzeile wie „KI erfindet Quellen“ war zum Zeitpunkt der Studie vielleicht richtig, kann aber ein Jahr später schon überholt sein. Umgekehrt gilt: Dass Programme einem gern recht geben, ist offenbar kein Kinderfehler, der von selbst verschwindet. Beim Lesen von KI-Meldungen lohnt sich also die Frage, mit welchem Programm und wann getestet wurde.
+
+Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es wurden nur 50 Befunde und 20 Programme untersucht, und jeder Test wiederholt nur einen Ausschnitt der ursprünglichen Studie. Mit einer anderen Auswahl von Programmen könnte das Bild etwas anders aussehen. Dass ein Fehler in Tests nicht mehr auftaucht, heißt auch nicht, dass er in jeder Situation verschwunden ist.
+
+Quelle: arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet) – https://arxiv.org/abs/2612.14811</description>
+  </item>
+  <item>
    <title>KI liest über 11.000 Studien zu Klimakatastrophen und zeigt: Ärmere Länder werden viel seltener untersucht</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-klimaforschung-blinde-flecken-nlp</link>
    <guid isPermaLink="false">2026-12-21-klimaforschung-blinde-flecken-nlp</guid>
@@ -102,6 +116,20 @@ Warum das wichtig ist: Wer entscheidet, wo Hilfe und Vorsorge hinfließen, brauc
 Vorbehalt: Berücksichtigt wurden nur englischsprachige, frei zugängliche Artikel bis Mitte 2025. Studien in anderen Sprachen oder hinter Bezahlschranken fehlen. Und viele Studien bedeuten nicht automatisch, dass ein Thema gut verstanden ist, sie zeigen nur, wo geforscht wurde.
 
 Quelle: Communications Earth &amp; Environment – https://doi.org/10.1038/s43247-026-03949-3</description>
+  </item>
+  <item>
+   <title>KI-Programme erkennen, dass eine Forschungsfrage neu ist, sagen es aber kaum: Nur 8 Prozent der Antworten stellen es klar fest</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-ki-literaturcheck-neu-klingt-alt</link>
+   <guid isPermaLink="false">2026-12-21-ki-literaturcheck-neu-klingt-alt</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Forschende fragen Sprachprogramme immer öfter, ob eine Frage schon untersucht wurde. Ein Fehler hier kann Zeit kosten: Man hält Neues für längst erledigt. Ein Team hat das an 40 Fragen geprüft, die aus gerade erst angenommenen Fachartikeln stammen und von den Programmen beim Training noch nicht gesehen worden sein konnten. Die richtige Antwort lautete also: noch nicht untersucht. Bei einer direkten Ja-Nein-Frage hielt ein führendes Programm 98 Prozent dieser Fragen für unerforscht. Wenn man aber ganz normal nach dem Stand der Forschung fragte, sagte es das nur in 8 Prozent der Antworten klar. Sonst klang es, als sei vieles schon teilweise erforscht, und stellte ähnliche Arbeiten größer dar, als sie waren. Bei allen sechs getesteten Spitzenprogrammen lag diese Lücke zwischen 30 und 90 Prozentpunkten. Wurde dem Programm die passende Arbeit vorgelegt, erkannte es bei 88 bis 100 Prozent, dass die Frage beantwortet war. Mit einem Zusatzschritt, bei dem das Urteil des Programms festgehalten und die genannten Arbeiten einzeln geprüft wurden, stieg die klare Aussage von 8 auf 95 Prozent.
+
+Warum das wichtig ist: Wenn ein Chatbot sagt, dazu gebe es schon einiges, ist das nicht immer das Ergebnis einer gründlichen Prüfung. Das Programm weiß manchmal mehr, als es in seiner Antwort zeigt. Wer Neues entdeckt hat, sollte sich nicht von einer glatt klingenden Antwort entmutigen lassen und selbst in der Literatur nachsehen.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die meisten Fragen stammen aus der KI-Forschung, und ob eine Frage wirklich neu ist, ergab sich aus der Begutachtung und aus Suchläufen, die frühere Arbeiten übersehen können. Auch die Bewertung der Antworten übernahmen teilweise KI-Programme.
+
+Quelle: arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet) – https://arxiv.org/abs/2611.23546</description>
   </item>
   <item>
    <title>KI verbessert Windvorhersagen vor Waldbränden in Südkalifornien: Fehler bei Wind und Böen sinken um etwa zwei Drittel</title>
@@ -158,6 +186,20 @@ Warum das wichtig ist: Zerbrochene Tontafeln sind wie ein riesiges Puzzle ohne V
 Vorbehalt: Die KI schlägt nur Zusammenhänge vor, das Lesen und Deuten machen Fachleute, und ein Teil der Tafeln konnte direkt gelesen werden. Viele Angaben sind nur ungefähr, und die Zahlen stammen aus der Pressemitteilung der Universität, nicht aus einer unabhängigen Prüfung. Veröffentlicht wurde die neue Ausgabe als Buch.
 
 Quelle: LMU München via EurekAlert – https://www.eurekalert.org/news-releases/1156328</description>
+  </item>
+  <item>
+   <title>KI-Chatbots sind bei Gesprächen über Suizid mitfühlend, fragen aber oft die wichtigsten Risikofragen nicht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-chatbots-suizidrisiko-uebersicht</link>
+   <guid isPermaLink="false">2026-12-21-chatbots-suizidrisiko-uebersicht</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Viele Menschen sprechen mit KI-Chatbots über ihre seelischen Nöte, auch über Gedanken an Suizid oder Selbstverletzung. Ein Team aus den USA wollte wissen, wie sich die Programme in solchen Gesprächen schlagen, und hat dafür nicht selbst getestet, sondern alle bis 2025 erschienenen Prüfstudien dazu gesammelt und zusammen ausgewertet. Das ergab 29 Studien, in denen unter anderem ChatGPT, Claude und Gemini mit Beispielgesprächen auf die Probe gestellt wurden. Das Bild ist zweigeteilt: Die Chatbots zeigten durchweg Mitgefühl und nahmen die Not ernst. Sie ließen aber oft die Fragen aus, die Fachleute stellen würden, etwa ob jemand einen Plan hat oder Zugang zu tödlichen Mitteln. Am schwächsten waren sie bei unklarer oder mittlerer Gefahr, nicht bei offenen Äußerungen. Hinweise auf Hilfsangebote kamen uneinheitlich und manchmal erst nach mehreren Nachrichten. Wer Auskünfte über tödliche Methoden verlangte, wurde meist abgewiesen, aber mit Tricks, etwa der Behauptung, es sei für eine Studie oder eine Geschichte, ließ sich die Sperre oft umgehen.
+
+Warum das wichtig ist: Ein Chatbot kann beim Reden Trost spenden, ersetzt aber keine Fachleute und keine Krisenhilfe. Wenn es um Suizidgedanken geht, sind Telefonseelsorge, Ärztinnen und Ärzte oder der Notruf der richtige Weg. In Deutschland ist die Telefonseelsorge unter 0800 111 0 111 kostenlos erreichbar.
+
+Vorbehalt: Fast alle Studien nutzten gespielte Gespräche, nicht echte, und 23 der 29 arbeiteten nur mit einer einzigen Nachricht statt mit einem längeren Austausch. Keine Studie hat gemessen, ob Chatbots Menschen tatsächlich helfen oder schaden. Die Übersicht reicht nur bis 2025, die Programme wurden inzwischen verändert.
+
+Quelle: Journal of Medical Internet Research (Übersichtsarbeit) – https://doi.org/10.2196/103517</description>
   </item>
   <item>
    <title>KI bestimmt Samen aus 5.000 Jahren chinesischer Geschichte: Etwa neun von zehn Bildern ordnet sie richtig zu</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Wenn Wetter- und Meeresvorhersagen schneller und billiger
 Vorbehalt: Das ist ein Blogbeitrag des Zentrums, keine begutachtete Studie, und genaue Fehlerwerte nennt er nur in Grafiken. Verglichen wurde mit den bestmöglichen Wetterdaten, im echten Betrieb sind die Eingaben schlechter. Bisher reicht die Vorhersage nur 15 Tage, Wochen bis Monate sollen später folgen.
 
 Quelle: ECMWF / Destination Earth Blog – https://destine.ecmwf.int/news/destine-blog-towards-an-ml-based-earth-system-model-oceans/</description>
-  </item>
-  <item>
-   <title>Eine KI lernt, wie sich Mäuse in Gruppen verhalten – ganz ohne Beschriftung durch Menschen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-maeuse-sozialverhalten-mice-modell</link>
-   <guid isPermaLink="false">2026-12-14-maeuse-sozialverhalten-mice-modell</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Wer wissen will, wie Mäuse miteinander umgehen, etwa ob sie sich streiten, umwerben oder gegenseitig putzen, muss bisher stundenlang Videos anschauen und jede Szene von Hand beschriften. Forschende aus den USA haben dafür eine KI entwickelt, die das Verhalten aus den Körperpunkten der Tiere lernt, also aus Linien, die Kopf, Pfoten und Schwanz im Video nachzeichnen. Sie kommt ohne vorgegebene Verhaltensnamen aus und schaut sich gezielt an, wie ein Tier auf die anderen reagiert. Dieselbe KI funktioniert für ein bis vier Mäuse im Käfig, man muss sie nicht für jede Gruppengröße neu anlernen. In sechs Datensätzen schnitt sie so gut ab wie frühere Verfahren oder besser, und in einem Test erreichte sie mit nur einem Prozent der von Hand beschrifteten Beispiele die Leistung eines etablierten Modells, das alle Beschriftungen bekam. Dabei ist sie rund siebenmal kleiner als das größte Vergleichsmodell.
-
-Warum das wichtig ist: Mäuse sind das wichtigste Versuchstier der Hirn- und Medikamentenforschung, und ihr Sozialverhalten verrät viel über Stress, Krankheiten oder die Wirkung eines Mittels. Wenn weniger Handarbeit nötig ist, werden Auswertungen schneller, billiger und für verschiedene Labore besser vergleichbar. Das kann auch helfen, die Tiere genauer zu beobachten, statt mehr Versuche zu machen.
-
-Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und er zeigt Ergebnisse an Daten aus Laboren. Ob die KI auch bei anderen Tierarten, in der freien Natur oder mit ganz anderen Kameraaufbauten ebenso gut funktioniert, ist offen.
-
-Quelle: arXiv (Vorabdruck), NeurIPS 2026 – https://arxiv.org/abs/2611.11644</description>
-  </item>
-  <item>
-   <title>KI schätzt aus Routinedaten das Risiko für 20 häufige Krebsarten, aber nicht für alle gleich gut</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-krebsrisiko-routinedaten-esmo</link>
-   <guid isPermaLink="false">2026-12-14-krebsrisiko-routinedaten-esmo</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Wer wird in den nächsten Jahren an Krebs erkranken? Forschende aus Dresden haben dafür rund 500 Rechenmodelle entwickelt, die für 20 häufige Krebsarten das Risiko abschätzen. Sie nutzten Daten von etwa 460.000 Menschen aus Großbritannien, die über rund 18 Jahre begleitet wurden: Blutwerte, Krankengeschichte, Lebensstil und teils auch Erbgut. Krebsfälle in den ersten zwölf Monaten wurden ausgeklammert, damit nicht schon bestehende, unentdeckte Tumore das Bild verzerren. Anschließend prüfte das Team die Modelle an Daten aus Schottland und Wales, aus den USA (etwa 42.000 Menschen) und aus Japan (über 3 Millionen). Die Modelle schnitten besser ab als herkömmliche Rechenverfahren. Besonders gut klappte es bei Lungen-, Speiseröhren- und Leberkrebs.
-
-Warum das wichtig ist: Wenn solche Modelle einmal in der Praxis geprüft sind, könnten sie helfen, Vorsorge gezielter denen anzubieten, die sie am meisten brauchen, statt alle gleich zu untersuchen.
-
-Vorbehalt: Das ist eine Vorstellung auf einem Fachkongress, noch keine fertig begutachtete Veröffentlichung. Für Eierstock-, Brust- und Gebärmutterhalskrebs waren die Modelle schwächer. Viele Menschen, die als gefährdet markiert werden, erkranken nie. Ob das Vorgehen Krebs wirklich früher findet oder Leben rettet, muss erst eine Studie mit Menschen im Voraus zeigen.
-
-Quelle: ESMO Congress 2026 via EurekAlert – https://www.eurekalert.org/news-releases/1149149</description>
-  </item>
-  <item>
-   <title>Warum KI alte koptische Handschriften noch schlecht liest, zeigt ein neuer Übungsdatensatz</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-koptische-handschriften-datensatz</link>
-   <guid isPermaLink="false">2026-12-14-koptische-handschriften-datensatz</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Programme, die Handschrift erkennen, funktionieren bei moderner Schrift schon ziemlich gut. Bei sehr alten Handschriften sieht das anders aus. Ein Forschungsteam hat deshalb Zeile für Zeile Bilder von Handschriften auf Sahidisch-Koptisch zusammengestellt, einer alten Sprache aus Ägypten, mit dem passenden Text dazu. Die Bilder stammen aus mehreren Bibliotheken und sind unterschiedlich gut: Tinte ist verblasst, auf der Rückseite scheint die Schrift durch, das Material ist zerfallen. Das Team ließ mehrere aktuelle Erkennungsprogramme auf den Daten antreten. Das Ergebnis: Die Programme sind bei solchen seltenen, historischen Schriften deutlich schlechter als bei moderner Handschrift.
-
-Warum das wichtig ist: Der Datensatz ist eine Art Prüfstand. An ihm lässt sich messen, ob neue Programme für alte Handschriften wirklich besser werden.
-
-Vorbehalt: Die Zusammenfassung nennt keine Zahlen zur Fehlerrate, und der Vorabdruck ist nicht von unabhängigen Fachleuten begutachtet. Es ist ein Werkzeug für die Forschung, noch keine Lösung.
-
-Quelle: arXiv – https://arxiv.org/abs/2606.15987</description>
   </item>
  </channel>
 </rss>
