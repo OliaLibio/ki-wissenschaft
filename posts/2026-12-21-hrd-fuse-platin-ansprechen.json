@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-21-hrd-fuse-platin-ansprechen",
+ "date": "2026-12-21",
+ "published": "2026-11-30",
+ "category": "gesundheit",
+ "countries": [
+  "SG"
+ ],
+ "institution": "National University of Singapore",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Genetics",
+  "url": "https://www.nature.com/articles/s41588-026-02861-y"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41588-026-02861-y",
+   "url": "https://doi.org/10.1038/s41588-026-02861-y"
+  }
+ ],
+ "de": {
+  "title": "KI liest Erbgut-Veränderungen im Tumor und sagt besser voraus, wer auf eine Chemotherapie mit Platin anspricht",
+  "summary": "Manche Tumoren können Schäden an ihrem eigenen Erbgut nicht mehr gut reparieren. Genau das macht sie oft anfällig für Chemotherapien mit Platin und für bestimmte andere Krebsmittel. Doch zu erkennen, welcher Tumor so einen Reparaturfehler hat, ist schwierig. Forschende aus Singapur haben ein KI-Programm entwickelt, das vier Arten von Erbgut-Veränderungen im Tumor gleichzeitig betrachtet, statt nur ein paar ausgewählte. Trainiert wurde es mit dem vollständig entschlüsselten Erbgut von mehr als 3.000 Tumoren verschiedener Krebsarten. Es erkannte den Reparaturfehler besser als gängige Programme. Bei der Frage, wer auf Platin anspricht, erreichte es auf einer Gütezahl von 0 bis 1 den Wert 0,79, die bisherigen Verfahren blieben unter 0,34.",
+  "why": "Eine Tumorprobe könnte später helfen, eine Therapie auszusuchen, die mit größerer Wahrscheinlichkeit wirkt, und unnötige Nebenwirkungen zu ersparen. Noch ist das nur ein Rechenmodell.",
+  "caveat": "Das Programm wurde mit gespeicherten Daten getestet, nicht an Patientinnen und Patienten, die erst danach behandelt wurden. Eine Studie im Klinikalltag steht noch aus. Vollständige Erbgutanalysen sind außerdem teuer und nicht überall verfügbar."
+ },
+ "en": {
+  "title": "AI reads genetic changes in a tumour and better predicts who will respond to platinum chemotherapy",
+  "summary": "Some tumours can no longer repair damage to their own genetic material well. This often makes them vulnerable to platinum chemotherapy and certain other cancer drugs. But telling which tumour has such a repair fault is difficult. Researchers in Singapore developed an AI program that looks at four kinds of genetic changes in the tumour at once, rather than a few preselected ones. It was trained on the fully decoded genetic material of more than 3,000 tumours of different cancer types. It recognised the repair fault better than common programs. For predicting who responds to platinum, it reached 0.79 on a quality scale from 0 to 1, while earlier methods stayed below 0.34.",
+  "why": "A tumour sample might one day help choose a therapy that is more likely to work and spare unnecessary side effects. For now it is only a computer model.",
+  "caveat": "The program was tested on stored data, not on patients who were treated afterwards. A study in everyday clinical care is still missing. Full genetic analysis is also expensive and not available everywhere."
+ },
+ "ru": {
+  "title": "ИИ читает изменения в ДНК опухоли и точнее предсказывает, кто ответит на химиотерапию платиной",
+  "summary": "Некоторые опухоли плохо исправляют повреждения собственной ДНК. Из-за этого они часто уязвимы для химиотерапии платиной и некоторых других противоопухолевых средств. Но понять, у какой опухоли есть такая поломка, трудно. Исследователи из Сингапура создали программу ИИ, которая смотрит сразу на четыре вида изменений в ДНК опухоли, а не на несколько заранее выбранных. Её обучали на полностью расшифрованной ДНК более чем 3000 опухолей разных видов рака. Поломку репарации она узнавала лучше распространённых программ. В вопросе о том, кто отреагирует на платину, она получила 0,79 по шкале качества от 0 до 1, тогда как прежние методы не дотягивали до 0,34.",
+  "why": "Образец опухоли когда-нибудь поможет выбрать терапию, которая с большей вероятностью подействует, и избежать лишних побочных эффектов. Пока это лишь расчётная модель.",
+  "caveat": "Программу проверяли на сохранённых данных, а не на пациентах, которых лечили уже после. Исследования в обычной клинической практике ещё нет. Полный анализ ДНК к тому же дорог и доступен не везде."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41588-026-02861-y/MediaObjects/41588_2026_2861_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Genetics",
+  "link": "https://www.nature.com/articles/s41588-026-02861-y"
+ }
+}

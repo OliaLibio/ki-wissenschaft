@@ -1,7 +1,142 @@
 {
- "generated": "2026-12-18T05:18:02Z",
- "count": 275,
+ "generated": "2026-12-21T05:12:13Z",
+ "count": 278,
  "posts": [
+  {
+   "id": "2026-12-21-schlaf-antidepressiva-einnahme",
+   "date": "2026-12-21",
+   "published": "2026-12-01",
+   "category": "gesundheit",
+   "countries": [
+    "US"
+   ],
+   "institution": "Massachusetts Institute of Technology (MIT)",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Biomedical Engineering",
+    "url": "https://www.nature.com/articles/s41551-026-01830-4"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41551-026-01830-4",
+     "url": "https://doi.org/10.1038/s41551-026-01830-4"
+    }
+   ],
+   "de": {
+    "title": "KI erkennt aus den Daten einer Nacht Schlaf, ob jemand Antidepressiva eingenommen hat",
+    "summary": "Viele Menschen nehmen ihre Antidepressiva nicht regelmäßig, und das kann zu Rückfällen und Klinikaufenthalten führen. Ärztinnen und Ärzte merken es oft nicht, weil Tabletten zählen oder Rezepte prüfen ungenau ist und Bluttests aufwendig sind. Forschende aus den USA haben deshalb ein KI-Programm darauf trainiert, aus Schlafdaten zu erkennen, ob in der Nacht zuvor ein Antidepressivum im Körper war. Die Daten stammten von einem Sensor am Handgelenk oder von einem Funksensor, der berührungslos die Atmung misst. Insgesamt flossen mehr als 62.000 Nächte von rund 20.000 Menschen ein, darunter etwa 1.800, die Antidepressiva nahmen. Wurden eine Nacht mit und eine ohne Medikament verglichen, ordnete die KI sie in etwa vier von fünf Fällen richtig zu. Bei einer Person mit genauen Aufzeichnungen zeigten sich auch Änderungen der Dosis nach einigen Nächten.",
+    "why": "Vielleicht lässt sich später einmal ohne Blutabnahme prüfen, ob eine Behandlung wirklich so läuft wie geplant, damit Ärztinnen früher nachfragen können. Für dich heißt das heute noch nichts: Das ist kein Gerät, das du kaufen kannst.",
+    "caveat": "Die Forschenden haben nur bereits vorhandene Daten ausgewertet, und ob jemand das Mittel nahm, wurde größtenteils von den Teilnehmenden selbst angegeben. Bei manchen älteren Mitteln und bei einem Wirkstoff namens Bupropion klappte es schlechter. Ein Mediziner von außerhalb nannte den Ansatz noch nicht praxisreif. Es braucht außerdem klare Regeln, damit niemand heimlich überwacht wird."
+   },
+   "en": {
+    "title": "AI can tell from one night of sleep data whether someone has taken an antidepressant",
+    "summary": "Many people do not take their antidepressants regularly, which can lead to relapses and hospital stays. Doctors often cannot tell, because counting pills or checking prescriptions is inaccurate and blood tests are burdensome. Researchers in the US trained an AI program to recognise from sleep data whether an antidepressant was in the body the night before. The data came from a wrist-worn sensor or from a radio sensor that measures breathing without touching the person. In total, more than 62,000 nights from about 20,000 people were used, about 1,800 of whom took antidepressants. When a night with and a night without the medicine were compared, the AI sorted them correctly in roughly four out of five cases. For one person with detailed records, changes in dose also showed up after a few nights.",
+    "why": "Perhaps one day it will be possible to check without a blood draw whether treatment is going as planned, so doctors can ask earlier. For you, this changes nothing yet: it is not a device you can buy.",
+    "caveat": "The researchers only analysed existing data, and whether people took the drug was mostly reported by the participants themselves. It worked less well for some older drugs and for one called bupropion. An outside doctor called the approach not yet ready for practice. Clear rules would also be needed so that nobody is monitored in secret."
+   },
+   "ru": {
+    "title": "ИИ определяет по данным одной ночи сна, принимал ли человек антидепрессант",
+    "summary": "Многие люди принимают антидепрессанты нерегулярно, и это может привести к рецидивам и госпитализациям. Врачи часто об этом не знают: подсчёт таблеток и проверка рецептов неточны, а анализы крови хлопотны. Исследователи из США обучили программу ИИ узнавать по данным сна, был ли в организме накануне антидепрессант. Данные поступали от датчика на запястье или от радиодатчика, который измеряет дыхание без контакта с человеком. Всего использовали более 62 000 ночей примерно у 20 000 человек, около 1800 из которых принимали антидепрессанты. Когда сравнивали ночь с лекарством и ночь без него, ИИ правильно их различал примерно в четырёх случаях из пяти. У одного человека с подробными записями через несколько ночей были заметны и изменения дозы.",
+    "why": "Возможно, когда-нибудь можно будет без анализа крови проверять, идёт ли лечение по плану, и врачи смогут раньше задавать вопросы. Для вас пока ничего не меняется: это не прибор, который можно купить.",
+    "caveat": "Исследователи анализировали только уже имеющиеся данные, а приём лекарства в основном сообщали сами участники. Для некоторых старых препаратов и для бупропиона результат был хуже. Врач со стороны назвал подход ещё не готовым к практике. Нужны и чёткие правила, чтобы за людьми никто не следил тайно."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41551-026-01830-4/MediaObjects/41551_2026_1830_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Biomedical Engineering",
+    "link": "https://www.nature.com/articles/s41551-026-01830-4"
+   }
+  },
+  {
+   "id": "2026-12-21-hrd-fuse-platin-ansprechen",
+   "date": "2026-12-21",
+   "published": "2026-11-30",
+   "category": "gesundheit",
+   "countries": [
+    "SG"
+   ],
+   "institution": "National University of Singapore",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Genetics",
+    "url": "https://www.nature.com/articles/s41588-026-02861-y"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41588-026-02861-y",
+     "url": "https://doi.org/10.1038/s41588-026-02861-y"
+    }
+   ],
+   "de": {
+    "title": "KI liest Erbgut-Veränderungen im Tumor und sagt besser voraus, wer auf eine Chemotherapie mit Platin anspricht",
+    "summary": "Manche Tumoren können Schäden an ihrem eigenen Erbgut nicht mehr gut reparieren. Genau das macht sie oft anfällig für Chemotherapien mit Platin und für bestimmte andere Krebsmittel. Doch zu erkennen, welcher Tumor so einen Reparaturfehler hat, ist schwierig. Forschende aus Singapur haben ein KI-Programm entwickelt, das vier Arten von Erbgut-Veränderungen im Tumor gleichzeitig betrachtet, statt nur ein paar ausgewählte. Trainiert wurde es mit dem vollständig entschlüsselten Erbgut von mehr als 3.000 Tumoren verschiedener Krebsarten. Es erkannte den Reparaturfehler besser als gängige Programme. Bei der Frage, wer auf Platin anspricht, erreichte es auf einer Gütezahl von 0 bis 1 den Wert 0,79, die bisherigen Verfahren blieben unter 0,34.",
+    "why": "Eine Tumorprobe könnte später helfen, eine Therapie auszusuchen, die mit größerer Wahrscheinlichkeit wirkt, und unnötige Nebenwirkungen zu ersparen. Noch ist das nur ein Rechenmodell.",
+    "caveat": "Das Programm wurde mit gespeicherten Daten getestet, nicht an Patientinnen und Patienten, die erst danach behandelt wurden. Eine Studie im Klinikalltag steht noch aus. Vollständige Erbgutanalysen sind außerdem teuer und nicht überall verfügbar."
+   },
+   "en": {
+    "title": "AI reads genetic changes in a tumour and better predicts who will respond to platinum chemotherapy",
+    "summary": "Some tumours can no longer repair damage to their own genetic material well. This often makes them vulnerable to platinum chemotherapy and certain other cancer drugs. But telling which tumour has such a repair fault is difficult. Researchers in Singapore developed an AI program that looks at four kinds of genetic changes in the tumour at once, rather than a few preselected ones. It was trained on the fully decoded genetic material of more than 3,000 tumours of different cancer types. It recognised the repair fault better than common programs. For predicting who responds to platinum, it reached 0.79 on a quality scale from 0 to 1, while earlier methods stayed below 0.34.",
+    "why": "A tumour sample might one day help choose a therapy that is more likely to work and spare unnecessary side effects. For now it is only a computer model.",
+    "caveat": "The program was tested on stored data, not on patients who were treated afterwards. A study in everyday clinical care is still missing. Full genetic analysis is also expensive and not available everywhere."
+   },
+   "ru": {
+    "title": "ИИ читает изменения в ДНК опухоли и точнее предсказывает, кто ответит на химиотерапию платиной",
+    "summary": "Некоторые опухоли плохо исправляют повреждения собственной ДНК. Из-за этого они часто уязвимы для химиотерапии платиной и некоторых других противоопухолевых средств. Но понять, у какой опухоли есть такая поломка, трудно. Исследователи из Сингапура создали программу ИИ, которая смотрит сразу на четыре вида изменений в ДНК опухоли, а не на несколько заранее выбранных. Её обучали на полностью расшифрованной ДНК более чем 3000 опухолей разных видов рака. Поломку репарации она узнавала лучше распространённых программ. В вопросе о том, кто отреагирует на платину, она получила 0,79 по шкале качества от 0 до 1, тогда как прежние методы не дотягивали до 0,34.",
+    "why": "Образец опухоли когда-нибудь поможет выбрать терапию, которая с большей вероятностью подействует, и избежать лишних побочных эффектов. Пока это лишь расчётная модель.",
+    "caveat": "Программу проверяли на сохранённых данных, а не на пациентах, которых лечили уже после. Исследования в обычной клинической практике ещё нет. Полный анализ ДНК к тому же дорог и доступен не везде."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41588-026-02861-y/MediaObjects/41588_2026_2861_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Genetics",
+    "link": "https://www.nature.com/articles/s41588-026-02861-y"
+   }
+  },
+  {
+   "id": "2026-12-21-hirnzustand-modell-epilepsie",
+   "date": "2026-12-21",
+   "published": "2026-12-03",
+   "category": "gesundheit",
+   "countries": [
+    "US"
+   ],
+   "institution": "Mayo Clinic",
+   "maturity": "lab",
+   "source": {
+    "name": "Communications AI & Computing",
+    "url": "https://www.nature.com/articles/s44488-026-00036-6"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s44488-026-00036-6",
+     "url": "https://doi.org/10.1038/s44488-026-00036-6"
+    }
+   ],
+   "de": {
+    "title": "KI lernt aus Hirnströmen von Epilepsie-Patienten ein gemeinsames Muster, das vor Anfällen auftritt",
+    "summary": "Bei manchen Menschen mit Epilepsie helfen Medikamente nicht, und Anfälle kommen ohne Vorwarnung. Um sie besser zu verstehen, haben Forschende aus den USA ein KI-Modell mit den Hirnströmen von 45 Patientinnen und Patienten trainiert. Deren Gehirnaktivität wurde ohnehin direkt im Kopf gemessen, weil sie für ihre Behandlung Elektroden eingesetzt bekommen hatten. Das Modell sah dabei Aufzeichnungen aus mehr als einem Jahr, zusammengerechnet 405 Tage. Es lernte, die Zustände des Gehirns so zu ordnen, dass sich Menschen miteinander vergleichen lassen. Bei 13 weiteren Patienten, deren Daten das Modell vorher nie gesehen hatte, fand es ein ähnliches Aktivitätsmuster in den etwa vier Stunden vor einem Anfall.",
+    "why": "Wenn sich so etwas bestätigt, könnten Geräte später einmal rechtzeitig sanft ins Gehirn eingreifen, bevor ein Anfall beginnt. Das ist aber noch Grundlagenforschung.",
+    "caveat": "Es ist nur ein Machbarkeitsnachweis, mit wenigen Patienten und Daten aus der Vergangenheit. Vorhersagen, wann ein Anfall kommt, wurde nicht gezeigt. Die Autorinnen und Autoren sagen selbst, dass noch viel Arbeit nötig ist."
+   },
+   "en": {
+    "title": "AI learns a shared pattern in the brain activity of epilepsy patients that appears before seizures",
+    "summary": "For some people with epilepsy, medicines do not help and seizures strike without warning. To understand them better, researchers in the US trained an AI model on brain signals from 45 patients. Their brain activity was already being measured directly inside the head, because they had electrodes implanted for their treatment. The model saw recordings adding up to 405 days. It learned to organise brain states in a way that lets different people be compared. In 13 further patients whose data the model had never seen, it found a similar activity pattern in the roughly four hours before a seizure.",
+    "why": "If this holds up, devices might one day gently step in before a seizure starts. For now this is basic research.",
+    "caveat": "It is only a proof of concept, with few patients and data from the past. Predicting when a seizure will come was not shown. The authors themselves say much work remains."
+   },
+   "ru": {
+    "title": "ИИ нашёл у больных эпилепсией общий узор мозговой активности, который появляется перед приступами",
+    "summary": "У некоторых людей с эпилепсией лекарства не помогают, а приступы приходят без предупреждения. Чтобы лучше их понять, исследователи из США обучили модель ИИ на мозговых сигналах 45 пациентов. Активность их мозга и так измеряли напрямую внутри головы, потому что им для лечения установили электроды. Модель увидела записи общей длиной 405 дней. Она научилась упорядочивать состояния мозга так, чтобы разных людей можно было сравнивать. У ещё 13 пациентов, чьих данных модель раньше не видела, она нашла похожий узор активности примерно за четыре часа до приступа.",
+    "why": "Если это подтвердится, приборы когда-нибудь смогут мягко вмешиваться до начала приступа. Пока это фундаментальное исследование.",
+    "caveat": "Это лишь доказательство возможности: мало пациентов и данные из прошлого. Предсказание времени приступа не показано. Сами авторы говорят, что нужна ещё большая работа."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44488-026-00036-6/MediaObjects/44488_2026_36_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Communications AI & Computing",
+    "link": "https://www.nature.com/articles/s44488-026-00036-6"
+   }
+  },
   {
    "published": "2026-12-17",
    "countries": [

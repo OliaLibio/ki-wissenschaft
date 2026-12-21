@@ -6,6 +6,48 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>KI erkennt aus den Daten einer Nacht Schlaf, ob jemand Antidepressiva eingenommen hat</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-schlaf-antidepressiva-einnahme</link>
+   <guid isPermaLink="false">2026-12-21-schlaf-antidepressiva-einnahme</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Viele Menschen nehmen ihre Antidepressiva nicht regelmäßig, und das kann zu Rückfällen und Klinikaufenthalten führen. Ärztinnen und Ärzte merken es oft nicht, weil Tabletten zählen oder Rezepte prüfen ungenau ist und Bluttests aufwendig sind. Forschende aus den USA haben deshalb ein KI-Programm darauf trainiert, aus Schlafdaten zu erkennen, ob in der Nacht zuvor ein Antidepressivum im Körper war. Die Daten stammten von einem Sensor am Handgelenk oder von einem Funksensor, der berührungslos die Atmung misst. Insgesamt flossen mehr als 62.000 Nächte von rund 20.000 Menschen ein, darunter etwa 1.800, die Antidepressiva nahmen. Wurden eine Nacht mit und eine ohne Medikament verglichen, ordnete die KI sie in etwa vier von fünf Fällen richtig zu. Bei einer Person mit genauen Aufzeichnungen zeigten sich auch Änderungen der Dosis nach einigen Nächten.
+
+Warum das wichtig ist: Vielleicht lässt sich später einmal ohne Blutabnahme prüfen, ob eine Behandlung wirklich so läuft wie geplant, damit Ärztinnen früher nachfragen können. Für dich heißt das heute noch nichts: Das ist kein Gerät, das du kaufen kannst.
+
+Vorbehalt: Die Forschenden haben nur bereits vorhandene Daten ausgewertet, und ob jemand das Mittel nahm, wurde größtenteils von den Teilnehmenden selbst angegeben. Bei manchen älteren Mitteln und bei einem Wirkstoff namens Bupropion klappte es schlechter. Ein Mediziner von außerhalb nannte den Ansatz noch nicht praxisreif. Es braucht außerdem klare Regeln, damit niemand heimlich überwacht wird.
+
+Quelle: Nature Biomedical Engineering – https://www.nature.com/articles/s41551-026-01830-4</description>
+  </item>
+  <item>
+   <title>KI liest Erbgut-Veränderungen im Tumor und sagt besser voraus, wer auf eine Chemotherapie mit Platin anspricht</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-hrd-fuse-platin-ansprechen</link>
+   <guid isPermaLink="false">2026-12-21-hrd-fuse-platin-ansprechen</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Manche Tumoren können Schäden an ihrem eigenen Erbgut nicht mehr gut reparieren. Genau das macht sie oft anfällig für Chemotherapien mit Platin und für bestimmte andere Krebsmittel. Doch zu erkennen, welcher Tumor so einen Reparaturfehler hat, ist schwierig. Forschende aus Singapur haben ein KI-Programm entwickelt, das vier Arten von Erbgut-Veränderungen im Tumor gleichzeitig betrachtet, statt nur ein paar ausgewählte. Trainiert wurde es mit dem vollständig entschlüsselten Erbgut von mehr als 3.000 Tumoren verschiedener Krebsarten. Es erkannte den Reparaturfehler besser als gängige Programme. Bei der Frage, wer auf Platin anspricht, erreichte es auf einer Gütezahl von 0 bis 1 den Wert 0,79, die bisherigen Verfahren blieben unter 0,34.
+
+Warum das wichtig ist: Eine Tumorprobe könnte später helfen, eine Therapie auszusuchen, die mit größerer Wahrscheinlichkeit wirkt, und unnötige Nebenwirkungen zu ersparen. Noch ist das nur ein Rechenmodell.
+
+Vorbehalt: Das Programm wurde mit gespeicherten Daten getestet, nicht an Patientinnen und Patienten, die erst danach behandelt wurden. Eine Studie im Klinikalltag steht noch aus. Vollständige Erbgutanalysen sind außerdem teuer und nicht überall verfügbar.
+
+Quelle: Nature Genetics – https://www.nature.com/articles/s41588-026-02861-y</description>
+  </item>
+  <item>
+   <title>KI lernt aus Hirnströmen von Epilepsie-Patienten ein gemeinsames Muster, das vor Anfällen auftritt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-hirnzustand-modell-epilepsie</link>
+   <guid isPermaLink="false">2026-12-21-hirnzustand-modell-epilepsie</guid>
+   <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Bei manchen Menschen mit Epilepsie helfen Medikamente nicht, und Anfälle kommen ohne Vorwarnung. Um sie besser zu verstehen, haben Forschende aus den USA ein KI-Modell mit den Hirnströmen von 45 Patientinnen und Patienten trainiert. Deren Gehirnaktivität wurde ohnehin direkt im Kopf gemessen, weil sie für ihre Behandlung Elektroden eingesetzt bekommen hatten. Das Modell sah dabei Aufzeichnungen aus mehr als einem Jahr, zusammengerechnet 405 Tage. Es lernte, die Zustände des Gehirns so zu ordnen, dass sich Menschen miteinander vergleichen lassen. Bei 13 weiteren Patienten, deren Daten das Modell vorher nie gesehen hatte, fand es ein ähnliches Aktivitätsmuster in den etwa vier Stunden vor einem Anfall.
+
+Warum das wichtig ist: Wenn sich so etwas bestätigt, könnten Geräte später einmal rechtzeitig sanft ins Gehirn eingreifen, bevor ein Anfall beginnt. Das ist aber noch Grundlagenforschung.
+
+Vorbehalt: Es ist nur ein Machbarkeitsnachweis, mit wenigen Patienten und Daten aus der Vergangenheit. Vorhersagen, wann ein Anfall kommt, wurde nicht gezeigt. Die Autorinnen und Autoren sagen selbst, dass noch viel Arbeit nötig ist.
+
+Quelle: Communications AI &amp; Computing – https://www.nature.com/articles/s44488-026-00036-6</description>
+  </item>
+  <item>
    <title>Kamera plus Mikrofon: Wann es der Tierbeobachtung per KI wirklich hilft, Bild und Ton zu kombinieren</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-wildtier-ki-bild-ton-kombinieren-uebersicht</link>
    <guid isPermaLink="false">2026-12-18-wildtier-ki-bild-ton-kombinieren-uebersicht</guid>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Wenn die Verfeinerung billig wird, können Küstenregione
 Vorbehalt: Die KI ahmt eine bestimmte Rechnung nach und ist nur so gut wie diese. Genaue Fehlerzahlen und die Gültigkeit in anderen Meeresregionen bleiben zu prüfen.
 
 Quelle: npj Climate and Atmospheric Science – https://doi.org/10.1038/s41612-026-01545-y</description>
-  </item>
-  <item>
-   <title>KI findet Speiseröhrenkrebs auf gewöhnlichen CT-Bildern der Brust, auch ohne Kontrastmittel</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-speiseroehrenkrebs-ct-eagle</link>
-   <guid isPermaLink="false">2026-12-11-speiseroehrenkrebs-ct-eagle</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Speiseröhrenkrebs wird oft spät entdeckt, weil man dafür bisher eine Spiegelung braucht, die kaum jemand ohne Beschwerden machen lässt. Ein Team aus China und den USA hat eine KI trainiert, die Krebs und Vorstufen auf Röntgen-Schichtbildern (CT) der Brust erkennt, bei denen kein Kontrastmittel gespritzt wurde. Solche Bilder entstehen ohnehin millionenfach, etwa bei der Früherkennung von Lungenkrebs. Die KI lernte an gut 6.800 Patienten und wurde dann an mehr als 80.000 Menschen in zwölf Kliniken in drei Ländern geprüft. Bei vorhandenen Aufnahmen erkannte sie rund 90 Prozent der Krebsfälle und schlug bei knapp 98,5 Prozent der Gesunden zu Recht keinen Alarm. Vorstufen fand sie deutlich seltener, in etwa der Hälfte der Fälle.
-
-Warum das wichtig ist: Wenn ohnehin gemachte Aufnahmen nebenbei Hinweise auf Speiseröhrenkrebs liefern, könnten Betroffene früher zur Spiegelung geschickt werden, ohne dass jemand extra untersucht werden muss.
-
-Vorbehalt: Ein Teil der Prüfung lief auf bereits vorhandenen Aufnahmen. Bei Vorstufen ist die Trefferquote deutlich niedriger, und auch bei einem guten Wert bleiben bei vielen Untersuchten einzelne Fehlalarme. Ob Menschen dadurch länger leben, wurde nicht gezeigt.
-
-Quelle: Nature Medicine – https://www.nature.com/articles/s41591-026-04656-4</description>
-  </item>
-  <item>
-   <title>KI-Assistent hilft Ärztinnen und Ärzten, seltene Krankheiten häufiger richtig zu erkennen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-seltene-krankheiten-radar-sprachmodell</link>
-   <guid isPermaLink="false">2026-12-11-seltene-krankheiten-radar-sprachmodell</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Wer eine seltene Krankheit hat, wartet oft viele Monate oder Jahre auf die richtige Diagnose, weil kaum ein Arzt all diese Leiden kennt. Forschende aus China, Singapur, Großbritannien und Australien haben deshalb ein Sprachmodell, also ein KI-Programm, das Texte versteht und schreibt, speziell für diese Aufgabe trainiert. Es lernte an rund 49.000 veröffentlichten Krankengeschichten und an gut 100.000 künstlich erzeugten, und es ist frei verfügbar. In einem Test per Los verglichen die Forschenden Ärztinnen und Ärzte, die das Programm nutzen durften, mit solchen, die nur im Internet suchten. Mit dem Programm lagen sie um gut 21 Prozentpunkte häufiger richtig. Außerdem sahen sich die Forschenden rückblickend Akten aus einer Klinik an: In gut 60 Prozent der Fälle hatte das Programm die spätere Diagnose unter seinen fünf ersten Vorschlägen, bevor die Ärzte sie in den Akten überhaupt erwogen. Im Schnitt wäre das fast zwei Monate früher gewesen.
-
-Warum das wichtig ist: Bei seltenen Krankheiten zählt jeder Monat, weil Betroffene sonst unnötige Untersuchungen und falsche Behandlungen durchlaufen. Ein solches Programm könnte Ärzten als zweite Meinung dienen, die auch an Exotisches denkt. Die Entscheidung bleibt bei den Fachleuten.
-
-Vorbehalt: Die Zeitersparnis wurde nur rückblickend aus Akten einer Klinik berechnet, nicht im echten Praxisalltag erprobt. Der Test mit Ärzten maß, wie oft sie richtig lagen, nicht, ob es den Patienten danach besser ging. Zugelassen ist das Programm nirgends.
-
-Quelle: Nature Medicine – https://www.nature.com/articles/s41591-026-04765-0</description>
-  </item>
-  <item>
-   <title>KI erkennt männliche Schimpansen an ihren Rufen, aber nur in sechs von zehn Fällen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-11-schimpansen-pant-hoot-individuen</link>
-   <guid isPermaLink="false">2026-12-11-schimpansen-pant-hoot-individuen</guid>
-   <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Schimpansen leben in Gruppen, die sich ständig teilen und wieder zusammenfinden. Deshalb ist es nützlich, wenn man schon von weitem hören kann, wer ruft. Forschende aus Osnabrück wollten wissen, ob ein Computerprogramm einzelne Männchen an ihrem „Pant-Hoot“ erkennen kann, einem lauten, langen Ruf, der über weite Strecken trägt. Sie nutzten gut 500 Aufnahmen von elf Männchen aus einem Nationalpark in Gabun, aufgenommen an 85 verschiedenen Tagen. Ein Programm, das zuvor mit vielen Vogel- und Tierlauten vortrainiert worden war, ordnete die Rufe an neuen Tagen in etwa 6 von 10 Fällen dem richtigen Männchen zu. Ein herkömmlicher Ansatz mit klassischen Klangmerkmalen kam nur auf etwa 4 von 10. Dabei schien vor allem zu zählen, wie sich die Klangenergie auf hohe und tiefe Töne verteilt.
-
-Warum das wichtig ist: Die Studie ist ein Schritt, um Tierstimmen für die Forschung nutzbar zu machen: Wer weiß, welches Tier ruft, kann Gruppen und Wanderungen verfolgen, ohne die Tiere zu stören. Sie zeigt auch, dass Schimpansen sich tatsächlich in ihren Stimmen unterscheiden.
-
-Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es sind nur elf Männchen, und eine Trefferquote von rund 60 Prozent ist weit von sicherer Erkennung entfernt. Der Abstand zum Mikrofon und Hintergrundgeräusche könnten die Unterschiede mit beeinflusst haben. Ob Schimpansen selbst auf diese Merkmale achten, wurde nicht getestet.
-
-Quelle: arXiv (Vorabdruck) – https://arxiv.org/abs/2612.14438</description>
   </item>
  </channel>
 </rss>

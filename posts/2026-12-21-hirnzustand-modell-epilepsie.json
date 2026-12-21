@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-21-hirnzustand-modell-epilepsie",
+ "date": "2026-12-21",
+ "published": "2026-12-03",
+ "category": "gesundheit",
+ "countries": [
+  "US"
+ ],
+ "institution": "Mayo Clinic",
+ "maturity": "lab",
+ "source": {
+  "name": "Communications AI & Computing",
+  "url": "https://www.nature.com/articles/s44488-026-00036-6"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s44488-026-00036-6",
+   "url": "https://doi.org/10.1038/s44488-026-00036-6"
+  }
+ ],
+ "de": {
+  "title": "KI lernt aus Hirnströmen von Epilepsie-Patienten ein gemeinsames Muster, das vor Anfällen auftritt",
+  "summary": "Bei manchen Menschen mit Epilepsie helfen Medikamente nicht, und Anfälle kommen ohne Vorwarnung. Um sie besser zu verstehen, haben Forschende aus den USA ein KI-Modell mit den Hirnströmen von 45 Patientinnen und Patienten trainiert. Deren Gehirnaktivität wurde ohnehin direkt im Kopf gemessen, weil sie für ihre Behandlung Elektroden eingesetzt bekommen hatten. Das Modell sah dabei Aufzeichnungen aus mehr als einem Jahr, zusammengerechnet 405 Tage. Es lernte, die Zustände des Gehirns so zu ordnen, dass sich Menschen miteinander vergleichen lassen. Bei 13 weiteren Patienten, deren Daten das Modell vorher nie gesehen hatte, fand es ein ähnliches Aktivitätsmuster in den etwa vier Stunden vor einem Anfall.",
+  "why": "Wenn sich so etwas bestätigt, könnten Geräte später einmal rechtzeitig sanft ins Gehirn eingreifen, bevor ein Anfall beginnt. Das ist aber noch Grundlagenforschung.",
+  "caveat": "Es ist nur ein Machbarkeitsnachweis, mit wenigen Patienten und Daten aus der Vergangenheit. Vorhersagen, wann ein Anfall kommt, wurde nicht gezeigt. Die Autorinnen und Autoren sagen selbst, dass noch viel Arbeit nötig ist."
+ },
+ "en": {
+  "title": "AI learns a shared pattern in the brain activity of epilepsy patients that appears before seizures",
+  "summary": "For some people with epilepsy, medicines do not help and seizures strike without warning. To understand them better, researchers in the US trained an AI model on brain signals from 45 patients. Their brain activity was already being measured directly inside the head, because they had electrodes implanted for their treatment. The model saw recordings adding up to 405 days. It learned to organise brain states in a way that lets different people be compared. In 13 further patients whose data the model had never seen, it found a similar activity pattern in the roughly four hours before a seizure.",
+  "why": "If this holds up, devices might one day gently step in before a seizure starts. For now this is basic research.",
+  "caveat": "It is only a proof of concept, with few patients and data from the past. Predicting when a seizure will come was not shown. The authors themselves say much work remains."
+ },
+ "ru": {
+  "title": "ИИ нашёл у больных эпилепсией общий узор мозговой активности, который появляется перед приступами",
+  "summary": "У некоторых людей с эпилепсией лекарства не помогают, а приступы приходят без предупреждения. Чтобы лучше их понять, исследователи из США обучили модель ИИ на мозговых сигналах 45 пациентов. Активность их мозга и так измеряли напрямую внутри головы, потому что им для лечения установили электроды. Модель увидела записи общей длиной 405 дней. Она научилась упорядочивать состояния мозга так, чтобы разных людей можно было сравнивать. У ещё 13 пациентов, чьих данных модель раньше не видела, она нашла похожий узор активности примерно за четыре часа до приступа.",
+  "why": "Если это подтвердится, приборы когда-нибудь смогут мягко вмешиваться до начала приступа. Пока это фундаментальное исследование.",
+  "caveat": "Это лишь доказательство возможности: мало пациентов и данные из прошлого. Предсказание времени приступа не показано. Сами авторы говорят, что нужна ещё большая работа."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs44488-026-00036-6/MediaObjects/44488_2026_36_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Communications AI & Computing",
+  "link": "https://www.nature.com/articles/s44488-026-00036-6"
+ }
+}
