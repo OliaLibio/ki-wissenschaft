@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-18",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of North Dakota",
+ "maturity": "review",
+ "source": {
+  "name": "Future Transportation (MDPI)",
+  "url": "https://www.mdpi.com/2673-7590/6/6/319"
+ },
+ "more": [],
+ "de": {
+  "title": "Wildunfälle verhindern mit KI-Kameras am Straßenrand: Im Test erkennen sie Tiere oft schlecht, und ob sie Unfälle verringern, ist noch nicht belegt",
+  "summary": "Jedes Jahr kollidieren Autos mit Rehen, Hirschen und anderen großen Tieren. Neue Warnanlagen sollen helfen: Eine Kamera am Straßenrand erkennt per KI ein Tier und schaltet ein Warnschild ein, damit Fahrer bremsen. Forschende aus den USA haben dazu die Fachliteratur durchgesehen, rund 45 Arbeiten wurden genauer ausgewertet. Auf dem Papier sehen die Erkennungsprogramme sehr gut aus, in der Praxis weniger: Ein Programm für Hasen und eines für Rehe schnitten in der Gesamtwertung fast perfekt ab, lösten aber bei einer Einstellung in 21 und 58 von 100 Fällen Fehlalarm aus. Wird es strenger eingestellt, übersieht es dafür mehr Tiere. An einer echten Straße erkannte ein Programm nur etwa drei von zehn Tieren. Hitze über 32 Grad verschlechterte die Wärmebildkameras. Und: Keine einzige KI-Anlage wurde bisher daraufhin geprüft, ob es damit tatsächlich weniger Unfälle gibt.",
+  "why": "Ein Schild, das aufleuchtet, ist noch kein Beweis für mehr Sicherheit. Bewährt haben sich bisher vor allem lange Zäune, die bei großen Tieren mehr als 80 Prozent der Zusammenstöße verhinderten. Wenn ein Warnschild aufleuchtet, lohnt es sich trotzdem, langsamer zu fahren.",
+  "caveat": "Es ist ein Überblick, den die Autoren selbst nicht als vollständige Auswertung bezeichnen; die Auswahl der Arbeiten war nicht streng nach festen Regeln. Die Tests an der Straße stammen alle von einem einzigen Ort, und es ging vor allem um Hirsche und andere große Huftiere."
+ },
+ "en": {
+  "title": "Preventing wildlife collisions with AI roadside cameras: in tests they often detect animals poorly, and whether they cut crashes is still unproven",
+  "summary": "Every year cars collide with deer and other large animals. New warning systems are meant to help: a roadside camera uses AI to spot an animal and switches on a warning sign so drivers slow down. A team in the United States went through the research literature and examined about 45 studies more closely. On paper the detection programs look excellent; in practice less so. One program for hares and one for roe deer scored almost perfectly overall, yet at one setting they raised false alarms in 21 and 58 of every 100 cases. Set more strictly, they miss more animals instead. On a real road, one program recognised only about three in ten animals. Heat above 32 degrees Celsius made thermal cameras worse. And no AI-based system has yet been tested on whether it actually reduces crashes.",
+  "why": "A sign that lights up is not proof of safety. So far the best-proven measure is long fencing, which prevented more than 80 percent of collisions with large animals. If a warning sign does light up, it is still wise to slow down.",
+  "caveat": "This is an overview that the authors themselves do not call a complete systematic review, and the studies were not chosen by strict rules. All the roadside tests came from a single site and mostly concerned deer and other large hoofed animals."
+ },
+ "ru": {
+  "title": "Предотвращение аварий с дикими животными с помощью ИИ-камер у дороги: в тестах они часто плохо замечают зверей, а сокращают ли они аварии, пока не доказано",
+  "summary": "Каждый год автомобили сталкиваются с оленями и другими крупными животными. Новые системы предупреждения должны помочь: камера у дороги с помощью ИИ замечает животное и включает знак, чтобы водители притормозили. Исследователи из США изучили научную литературу и подробнее разобрали около 45 работ. На бумаге программы распознавания выглядят отлично, на практике хуже: программы для зайцев и косуль в общей оценке почти идеальны, но при одной из настроек давали ложную тревогу в 21 и 58 случаях из 100. При более строгой настройке они зато чаще пропускают зверей. На настоящей дороге одна программа узнавала только около трёх животных из десяти. Жара выше 32 градусов ухудшала работу тепловизоров. И ни одну ИИ-систему пока не проверили на главный вопрос: действительно ли с ней аварий становится меньше.",
+  "why": "Загоревшийся знак ещё не доказывает безопасность. Лучше всего пока проявили себя длинные заборы: они предотвращали более 80 процентов столкновений с крупными животными. Если знак всё же загорелся, стоит сбавить скорость.",
+  "caveat": "Это обзор, который сами авторы не называют полным систематическим; работы отбирались не по строгим правилам. Все дорожные испытания проводились в одном месте и в основном касались оленей и других крупных копытных."
+ },
+ "image": {
+  "src": "https://www.mdpi.com/futuretransp/futuretransp-06-00319/article_deploy/html/images/futuretransp-06-00319-g001.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Future Transportation",
+  "link": "https://www.mdpi.com/2673-7590/6/6/319"
+ },
+ "id": "2026-12-23-wildunfall-ki-warnsysteme",
+ "date": "2026-12-23",
+ "category": "tiere"
+}

@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-08",
+ "countries": [
+  "DE"
+ ],
+ "institution": "Universität zu Lübeck",
+ "maturity": "lab",
+ "source": {
+  "name": "AI and Precision Agriculture (MDPI)",
+  "url": "https://www.mdpi.com/3043-1204/1/2/7"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Kamera erkennt Wildschweine auf dem Feld und vertreibt sie mit Tönen, getestet nur an einem kurzen Video",
+  "summary": "Wildschweine, Rehe und Füchse richten auf Feldern Schäden an. Forschende aus Deutschland haben ein kleines System gebaut, das für billige Rechner wie einen Raspberry Pi gedacht ist: Eine Kamera filmt das Feld, eine KI erkennt sechs Tierarten, und sobald ein Tier mehrere Bilder lang sicher erkannt wird, spielt ein Lautsprecher ein Abschreckgeräusch ab. Trainiert wurde mit mehr als 50.000 markierten Tieren auf Fotos. Beim Test mit einem etwa halbstündigen Video löste die Anlage bei 20 von 23 Tierauftritten den Ton aus (bei einer zweiten Programmvariante 21 von 23) und bei 43 Szenen ohne Tier kein einziges Mal. Die Variante, die auf einem fertig vortrainierten Programm aufbaute, verwechselte allerdings in vielen Einzelbildern andere Dinge mit Tieren.",
+  "why": "Billige, selbstgebaute Wildschutz-Technik könnte Landwirten helfen, ohne Zäune oder Dauerpatrouillen. Dass sich die Programmvarianten so unterschiedlich verhalten, zeigt, wie wichtig Tests unter Praxisbedingungen sind.",
+  "caveat": "Getestet wurde nur an einem rund 30 Minuten langen Video, das auf einem Tablet abgespielt wurde, und auf einem normalen Rechner statt auf dem Zielgerät. Die Zahl der Testszenen ist klein, und bei Dauereinsatz könnten sich Tiere an die Töne gewöhnen."
+ },
+ "en": {
+  "title": "An AI camera spots wild boar in fields and scares them off with sounds, tested only on a short video",
+  "summary": "Wild boar, deer and foxes damage crops. Researchers in Germany built a small system meant for cheap computers such as a Raspberry Pi: a camera watches the field, an AI recognises six animal species, and once an animal has been reliably spotted over several frames, a loudspeaker plays a deterrent sound. It was trained on more than 50,000 marked animals in photos. In a test with a video of about half an hour, the system triggered the sound in 20 of 23 animal appearances (21 of 23 for a second program variant) and never in 43 scenes without an animal. The variant built on a ready-made pretrained program, however, mistook other things for animals in many single frames.",
+  "why": "Cheap, home-built wildlife protection could help farmers without fences or constant patrols. That the two variants behave so differently shows why tests under real conditions matter.",
+  "caveat": "It was tested on only one video of about 30 minutes, shown on a tablet, and on an ordinary computer rather than the target device. The number of test scenes is small, and with long-term use animals may get used to the sounds."
+ },
+ "ru": {
+  "title": "ИИ-камера замечает на поле кабанов и отпугивает их звуком, но проверена лишь на коротком видео",
+  "summary": "Кабаны, олени и лисы портят посевы. Исследователи из Германии создали небольшую систему для недорогих компьютеров вроде Raspberry Pi: камера следит за полем, ИИ узнаёт шесть видов животных, и когда зверя уверенно видно на нескольких кадрах подряд, динамик включает отпугивающий звук. Систему обучали на более чем 50 тысячах размеченных животных на фотографиях. В тесте на видео длиной около получаса сигнал сработал в 20 из 23 появлений животных (у второго варианта программы в 21 из 23) и ни разу в 43 сценах без животных. Вариант на основе готовой предобученной программы, правда, на многих отдельных кадрах принимал за зверей посторонние предметы.",
+  "why": "Дешёвая самодельная защита от диких животных могла бы помочь фермерам без заборов и постоянных обходов. То, что два варианта ведут себя так по-разному, показывает, как важны проверки в реальных условиях.",
+  "caveat": "Тест шёл лишь на одном видео длиной около 30 минут, показанном на планшете, и на обычном компьютере, а не на целевом устройстве. Сцен для проверки мало, а при долгом использовании животные могут привыкнуть к звукам."
+ },
+ "image": {
+  "src": "https://www.mdpi.com/aipa/aipa-01-00007/article_deploy/html/images/aipa-01-00007-g001.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, AI and Precision Agriculture",
+  "link": "https://www.mdpi.com/3043-1204/1/2/7"
+ },
+ "id": "2026-12-23-acker-wildtiere-vertreiben-ki",
+ "date": "2026-12-23",
+ "category": "tiere"
+}

@@ -6,6 +6,48 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>Wildunfälle verhindern mit KI-Kameras am Straßenrand: Im Test erkennen sie Tiere oft schlecht, und ob sie Unfälle verringern, ist noch nicht belegt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-wildunfall-ki-warnsysteme</link>
+   <guid isPermaLink="false">2026-12-23-wildunfall-ki-warnsysteme</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Jedes Jahr kollidieren Autos mit Rehen, Hirschen und anderen großen Tieren. Neue Warnanlagen sollen helfen: Eine Kamera am Straßenrand erkennt per KI ein Tier und schaltet ein Warnschild ein, damit Fahrer bremsen. Forschende aus den USA haben dazu die Fachliteratur durchgesehen, rund 45 Arbeiten wurden genauer ausgewertet. Auf dem Papier sehen die Erkennungsprogramme sehr gut aus, in der Praxis weniger: Ein Programm für Hasen und eines für Rehe schnitten in der Gesamtwertung fast perfekt ab, lösten aber bei einer Einstellung in 21 und 58 von 100 Fällen Fehlalarm aus. Wird es strenger eingestellt, übersieht es dafür mehr Tiere. An einer echten Straße erkannte ein Programm nur etwa drei von zehn Tieren. Hitze über 32 Grad verschlechterte die Wärmebildkameras. Und: Keine einzige KI-Anlage wurde bisher daraufhin geprüft, ob es damit tatsächlich weniger Unfälle gibt.
+
+Warum das wichtig ist: Ein Schild, das aufleuchtet, ist noch kein Beweis für mehr Sicherheit. Bewährt haben sich bisher vor allem lange Zäune, die bei großen Tieren mehr als 80 Prozent der Zusammenstöße verhinderten. Wenn ein Warnschild aufleuchtet, lohnt es sich trotzdem, langsamer zu fahren.
+
+Vorbehalt: Es ist ein Überblick, den die Autoren selbst nicht als vollständige Auswertung bezeichnen; die Auswahl der Arbeiten war nicht streng nach festen Regeln. Die Tests an der Straße stammen alle von einem einzigen Ort, und es ging vor allem um Hirsche und andere große Huftiere.
+
+Quelle: Future Transportation (MDPI) – https://www.mdpi.com/2673-7590/6/6/319</description>
+  </item>
+  <item>
+   <title>Kamerafallen-KI für Afrika, die man selbst betreibt: Sie erkennt neun von zehn Tieren richtig, ein Vergleichsprogramm nur gut die Hälfte</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-kamerafallen-afrika-selbst-betreiben</link>
+   <guid isPermaLink="false">2026-12-23-kamerafallen-afrika-selbst-betreiben</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wer in Schutzgebieten Kamerafallen aufstellt, bekommt Tausende Fotos, die jemand sichten muss. Viele Programme laufen nur über Internetdienste großer Anbieter, was in abgelegenen Gebieten schwierig ist. Ein Vorabdruck beschreibt ein System, das die Naturschützer selbst auf eigenen Rechnern betreiben können, ganz ohne Grafikkarte. Es meldet nach etwa sechs Sekunden, welches Tier auf einem hochgeladenen Foto zu sehen ist. Getestet wurde es an über 31.000 Fotos aus Kenia, Namibia und Malawi, die nicht zum Training gehört hatten. Das Programm bestimmte die Art in neun von zehn Fotos richtig. Zwei Vergleichsprogramme kamen nur auf etwa die Hälfte, eines vergab bei nur 57 von 100 Fotos überhaupt eine Art. Fünf Organisationen in Großbritannien und Kenia nutzen das System bereits.
+
+Warum das wichtig ist: Wenn Schutzgebiete Fotos selbst und schnell auswerten können, lassen sich zum Beispiel Wilderer oder bedrohte Tiere früher bemerken, ohne dass Daten ins Ausland geschickt werden müssen.
+
+Vorbehalt: Es ist ein Vorabdruck, den noch keine Fachleute unabhängig geprüft haben. Die sechs Sekunden stammen aus Tests am Schreibtisch, nicht aus dem Feld. Das Programm kennt 33 Tiergruppen, und nur bei 26 davon wurde geprüft, wie viele Tiere es findet. Pro Minute schafft es nur 19 Bilder.
+
+Quelle: arXiv-Vorabdruck – https://arxiv.org/abs/2611.18751</description>
+  </item>
+  <item>
+   <title>KI-Kamera erkennt Wildschweine auf dem Feld und vertreibt sie mit Tönen, getestet nur an einem kurzen Video</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-acker-wildtiere-vertreiben-ki</link>
+   <guid isPermaLink="false">2026-12-23-acker-wildtiere-vertreiben-ki</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>tiere</category>
+   <description>Wildschweine, Rehe und Füchse richten auf Feldern Schäden an. Forschende aus Deutschland haben ein kleines System gebaut, das für billige Rechner wie einen Raspberry Pi gedacht ist: Eine Kamera filmt das Feld, eine KI erkennt sechs Tierarten, und sobald ein Tier mehrere Bilder lang sicher erkannt wird, spielt ein Lautsprecher ein Abschreckgeräusch ab. Trainiert wurde mit mehr als 50.000 markierten Tieren auf Fotos. Beim Test mit einem etwa halbstündigen Video löste die Anlage bei 20 von 23 Tierauftritten den Ton aus (bei einer zweiten Programmvariante 21 von 23) und bei 43 Szenen ohne Tier kein einziges Mal. Die Variante, die auf einem fertig vortrainierten Programm aufbaute, verwechselte allerdings in vielen Einzelbildern andere Dinge mit Tieren.
+
+Warum das wichtig ist: Billige, selbstgebaute Wildschutz-Technik könnte Landwirten helfen, ohne Zäune oder Dauerpatrouillen. Dass sich die Programmvarianten so unterschiedlich verhalten, zeigt, wie wichtig Tests unter Praxisbedingungen sind.
+
+Vorbehalt: Getestet wurde nur an einem rund 30 Minuten langen Video, das auf einem Tablet abgespielt wurde, und auf einem normalen Rechner statt auf dem Zielgerät. Die Zahl der Testszenen ist klein, und bei Dauereinsatz könnten sich Tiere an die Töne gewöhnen.
+
+Quelle: AI and Precision Agriculture (MDPI) – https://www.mdpi.com/3043-1204/1/2/7</description>
+  </item>
+  <item>
    <title>KI schätzt aus Handelsbriefen, wo zehn verschollene Städte der Bronzezeit in Anatolien gelegen haben könnten</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-21-verlorene-staedte-anatolien-handelstafeln</link>
    <guid isPermaLink="false">2026-12-21-verlorene-staedte-anatolien-handelstafeln</guid>
@@ -802,48 +844,6 @@ Warum das wichtig ist: So ein Werkzeug könnte helfen, Eingriffe in Wälder und 
 Vorbehalt: Das ist ein Vorabdruck für eine Fachtagung und noch nicht von unabhängigen Fachleuten geprüft. Die Firma Planet Labs, deren Bilder verwendet wurden, hat die Arbeit mitfinanziert. Getestet wurde an Veränderungen, die lange dauern, etwa Bauprojekte; für plötzliche Ereignisse ist das nicht gedacht.
 
 Quelle: arXiv / NeurIPS 2026 – https://arxiv.org/abs/2611.16000</description>
-  </item>
-  <item>
-   <title>Bluttest mit KI findet Bauchspeicheldrüsenkrebs im Frühstadium in 87 von 100 Fällen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-pankreas-bluttest-panxeon</link>
-   <guid isPermaLink="false">2026-12-14-pankreas-bluttest-panxeon</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Bauchspeicheldrüsenkrebs wird bei etwa neun von zehn Betroffenen erst spät entdeckt, deshalb überleben nur rund 14 Prozent die ersten fünf Jahre. Ein Forschungsteam aus den USA hat nun einen Bluttest entwickelt, der früher Alarm schlagen soll. Er misst drei Dinge im Blut: zwei Arten winziger Erbgut-Schnipsel, sogenannte microRNAs (kleine Moleküle, die in Zellen Gene ein- und ausschalten), und einen schon länger bekannten Eiweißwert namens CA19-9. Eine KI verrechnet alle drei Messwerte zu einer einzigen Risikozahl. Getestet wurde das bei knapp 1.800 Menschen in den USA, Europa und Asien, auch bei Menschen mit erblich erhöhtem Risiko, mit Zysten oder chronischer Entzündung der Bauchspeicheldrüse. Im Frühstadium (Stadium 1 und 2) erkannte der Test den Krebs in etwa 87 Prozent der Fälle.
-
-Warum das wichtig ist: Wer erblich vorbelastet ist, wird heute meist mit Bildgebung überwacht, was aufwendig ist. Ein Bluttest könnte diese Kontrollen ergänzen und anzeigen, bei wem sich eine genauere Untersuchung lohnt. Für die allgemeine Bevölkerung ist er noch nicht gedacht.
-
-Vorbehalt: Der Test ist noch nicht zugelassen. Bei Menschen mit hohem Risiko schlug er in 16 von 100 Fällen fälschlich an, bei Menschen mit niedrigem Risiko in 3 von 100. Die Ergebnisse zu Zysten beruhen auf einer kleinen Gruppe. Der Leiter der Studie berät eine Firma, die die Rechte an dem Test erwerben kann.
-
-Quelle: City of Hope via EurekAlert – https://www.eurekalert.org/news-releases/1143614</description>
-  </item>
-  <item>
-   <title>Laserbehandlung gegen Beschwerden nach den Wechseljahren: Gegenüber einer Scheinbehandlung brachte sie kaum etwas</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-mythos-vaginallaser-wechseljahre</link>
-   <guid isPermaLink="false">2026-12-14-mythos-vaginallaser-wechseljahre</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Nach den Wechseljahren leiden viele Frauen unter trockener, empfindlicher Scheide, Schmerzen beim Sex oder Beschwerden beim Wasserlassen. Kliniken bieten dagegen Laser- und ähnliche Geräte an, die das Gewebe anregen sollen. Ein dänisches Team hat alle Tests gesammelt und gemeinsam ausgewertet: 28 Studien mit gut 1.300 Frauen. In diesen Studien wurden die Frauen per Los entweder richtig behandelt oder mit einem Gerät, das nur so tat, als wirke es. Das Ergebnis: Bei Trockenheit, Schmerzen beim Sex, Reizungen und Harnproblemen machte der echte Laser wahrscheinlich kaum einen Unterschied zur Scheinbehandlung. Die Zufriedenheit war allerdings bei den Frauen mit echter Behandlung eher höher, woran das liegt, ist unklar.
-
-Warum das wichtig ist: Wer überlegt, für eine Laserbehandlung viel Geld auszugeben, sollte wissen, dass ihr Nutzen nicht belegt ist. Es lohnt sich, mit der Frauenärztin über bewährte Mittel wie Gleitmittel oder örtliche Hormoncremes zu sprechen.
-
-Vorbehalt: Die Studien dauerten nur etwa drei bis sechs Monate. Seltene oder späte Schäden kann man so nicht erkennen, deshalb ist die Sicherheit nicht abschließend geklärt. Deutliche Schäden fanden sich nicht. Ob der Laser besser oder schlechter als Hormoncremes oder Gleitmittel ist, lässt sich aus den Daten nicht sagen.
-
-Quelle: Cochrane (Pressemitteilung) – https://www.cochrane.org/about-us/news/vaginal-laser-devices-menopause-symptoms-show-no-clear-benefit</description>
-  </item>
-  <item>
-   <title>Verengte Halsschlagader öffnen, damit das Denken wieder besser wird: In einem Los-Versuch half das nicht</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-mythos-halsschlagader-denken</link>
-   <guid isPermaLink="false">2026-12-14-mythos-halsschlagader-denken</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Die Halsschlagadern im Nacken versorgen das Gehirn mit Blut. Sind sie stark verengt, liegt der Gedanke nahe, dass das Gehirn schlechter arbeitet und dass sich das Denken bessert, wenn man die Engstelle per Operation oder Stütze öffnet. Ein US-Team hat das in einem Versuch mit 291 Menschen geprüft, die eine stark verengte Halsschlagader hatten, aber noch keinen Schlaganfall. Per Los bekamen die einen zusätzlich zur Behandlung mit Medikamenten einen Eingriff, die anderen nur Medikamente. Nach einem Jahr testeten die Forschenden das Denken. Die Gruppe mit Eingriff schnitt nicht besser ab als die Gruppe mit reinen Medikamenten. In beiden Gruppen verbesserten sich die Werte sogar leicht.
-
-Warum das wichtig ist: Eine Halsschlagader-Operation kann aus anderen Gründen sinnvoll sein, etwa um Schlaganfälle zu verhindern. Gegen nachlassendes Denken sollte man sich davon aber keine Besserung versprechen.
-
-Vorbehalt: Nur ein Jahr Beobachtung, und es ging um Menschen ohne bisherigen Schlaganfall. Bei nur 51 Teilnehmenden war das Denken zu Beginn bereits spürbar schlechter, deshalb ist die Aussage für diese Gruppe ungenau. Die Studie wurde von staatlicher Seite bezahlt, ein Pharmaunternehmen stellte nur ein Cholesterinmittel bereit.
-
-Quelle: JAMA (Fachartikel) – https://jamanetwork.com/journals/jama/fullarticle/2854196</description>
   </item>
  </channel>
 </rss>

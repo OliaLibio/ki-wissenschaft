@@ -1,0 +1,40 @@
+{
+ "published": "2026-11-11",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Vorabdruck (arXiv)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv-Vorabdruck",
+  "url": "https://arxiv.org/abs/2611.18751"
+ },
+ "more": [],
+ "de": {
+  "title": "Kamerafallen-KI für Afrika, die man selbst betreibt: Sie erkennt neun von zehn Tieren richtig, ein Vergleichsprogramm nur gut die Hälfte",
+  "summary": "Wer in Schutzgebieten Kamerafallen aufstellt, bekommt Tausende Fotos, die jemand sichten muss. Viele Programme laufen nur über Internetdienste großer Anbieter, was in abgelegenen Gebieten schwierig ist. Ein Vorabdruck beschreibt ein System, das die Naturschützer selbst auf eigenen Rechnern betreiben können, ganz ohne Grafikkarte. Es meldet nach etwa sechs Sekunden, welches Tier auf einem hochgeladenen Foto zu sehen ist. Getestet wurde es an über 31.000 Fotos aus Kenia, Namibia und Malawi, die nicht zum Training gehört hatten. Das Programm bestimmte die Art in neun von zehn Fotos richtig. Zwei Vergleichsprogramme kamen nur auf etwa die Hälfte, eines vergab bei nur 57 von 100 Fotos überhaupt eine Art. Fünf Organisationen in Großbritannien und Kenia nutzen das System bereits.",
+  "why": "Wenn Schutzgebiete Fotos selbst und schnell auswerten können, lassen sich zum Beispiel Wilderer oder bedrohte Tiere früher bemerken, ohne dass Daten ins Ausland geschickt werden müssen.",
+  "caveat": "Es ist ein Vorabdruck, den noch keine Fachleute unabhängig geprüft haben. Die sechs Sekunden stammen aus Tests am Schreibtisch, nicht aus dem Feld. Das Programm kennt 33 Tiergruppen, und nur bei 26 davon wurde geprüft, wie viele Tiere es findet. Pro Minute schafft es nur 19 Bilder."
+ },
+ "en": {
+  "title": "Camera-trap AI for Africa that conservationists run themselves: it names nine of ten animals correctly, a comparison program only about half",
+  "summary": "Anyone who sets up camera traps in nature reserves ends up with thousands of photos that somebody has to go through. Many programs only work through internet services of big providers, which is hard in remote areas. A preprint describes a system that conservationists can run on their own computers, even without a graphics card. It reports which animal is in an uploaded photo after about six seconds. It was tested on more than 31,000 photos from Kenya, Namibia and Malawi that were not part of its training. The program got the species right in nine of ten photos. Two comparison programs managed only about half, and one assigned a species to just 57 of 100 photos at all. Five organisations in the United Kingdom and Kenya already use the system.",
+  "why": "If reserves can analyse photos themselves and quickly, they can notice poachers or threatened animals sooner, without sending data abroad.",
+  "caveat": "This is a preprint that independent experts have not yet reviewed. The six seconds come from desk tests, not the field. The program knows 33 animal groups, and for only 26 of them was it checked how many animals it finds. It handles just 19 images a minute."
+ },
+ "ru": {
+  "title": "ИИ для фотоловушек в Африке, который можно запускать самим: верно называет девять животных из десяти, программа для сравнения только около половины",
+  "summary": "Кто ставит в заповедниках фотоловушки, получает тысячи снимков, которые кто-то должен просмотреть. Многие программы работают только через интернет-сервисы крупных компаний, что трудно в отдалённых районах. В препринте описана система, которую защитники природы могут запускать на собственных компьютерах, даже без видеокарты. Она сообщает, какое животное на загруженном снимке, примерно через шесть секунд. Её проверили более чем на 31 тысяче снимков из Кении, Намибии и Малави, которых не было в обучении. Программа верно определила вид на девяти снимках из десяти. Две программы для сравнения справились лишь примерно с половиной, а одна вообще назвала вид только на 57 снимках из 100. Систему уже используют пять организаций в Великобритании и Кении.",
+  "why": "Если заповедники смогут быстро анализировать снимки сами, они раньше заметят браконьеров или редких животных, не отправляя данные за границу.",
+  "caveat": "Это препринт, который независимые специалисты ещё не проверили. Шесть секунд получены в испытаниях за столом, а не в поле. Программа знает 33 группы животных, и только для 26 из них проверено, сколько животных она находит. Она обрабатывает лишь 19 снимков в минуту."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/011_Plains_zebra_eye_close-up_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/960px-011_Plains_zebra_eye_close-up_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+  "kind": "photo",
+  "credit": "Foto: Giles Laurent, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:011_Plains_zebra_eye_close-up_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ "id": "2026-12-23-kamerafallen-afrika-selbst-betreiben",
+ "date": "2026-12-23",
+ "category": "tiere"
+}
