@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-23-sizilien-steininschriften-zeichen",
+ "date": "2026-12-23",
+ "published": "2026-12-15",
+ "category": "archaeologie",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschende (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+  "url": "https://arxiv.org/abs/2612.24718"
+ },
+ "more": [],
+ "de": {
+  "title": "27 KI-Programme lesen Buchstaben auf antiken Steininschriften aus Sizilien: Etwa drei von vier Zeichen werden richtig erkannt",
+  "summary": "Auf Sizilien sind viele Inschriften in Stein erhalten, die Griechen und Römer vor rund 2.000 Jahren und mehr hinterlassen haben. Sie zu lesen ist mühsam, denn die Steine sind verwittert, die Fotos oft schlecht beleuchtet oder schief aufgenommen. Ein Forschungsteam hat nun 27 verschiedene, neuere Bilderkennungsprogramme gegeneinander antreten lassen. Sie sollten auf Fotos solcher Steine erst finden, wo ein Buchstabe sitzt, und dann sagen, welcher es ist. Als Maß dient ein Wert zwischen 0 und 1, bei dem 1 fehlerfreie Arbeit bedeutet. Das beste Ergebnis lag beim Finden der Buchstaben bei 0,73 und beim Bestimmen bei 0,76. Das ist brauchbar, aber weit von fehlerfrei entfernt.",
+  "why": "Wer Inschriften per Computer vorsortieren kann, spart Fachleuten viel Handarbeit und macht große Sammlungen leichter durchsuchbar. Die Studie zeigt auch ehrlich, was heute schon geht und was nicht.",
+  "caveat": "Die Fotos stammen nur aus Sizilien und enthalten nur griechische und lateinische Schrift. Nur ein Teil der Bilder war von Hand beschriftet. Die Studie ist ein Vorabdruck und wurde noch nicht von unabhängigen Fachleuten geprüft."
+ },
+ "en": {
+  "title": "27 AI programs read letters on ancient stone inscriptions from Sicily: about three in four characters are recognised correctly",
+  "summary": "Many Greek and Roman inscriptions carved in stone survive on Sicily, some more than 2,000 years old. Reading them is hard because the stones are weathered and the photos are often badly lit or taken at an angle. A research team has now pitted 27 recent image-recognition programs against each other. On photos of such stones they first had to find where a letter sits and then say which letter it is. The score runs from 0 to 1, where 1 means no mistakes. The best results were 0.73 for finding letters and 0.76 for identifying them. That is useful, but far from error-free.",
+  "why": "If computers can pre-sort inscriptions, experts save a lot of manual work and large collections become easier to search. The study also shows honestly what works today and what does not.",
+  "caveat": "The photos come only from Sicily and contain only Greek and Latin writing. Only some of the images had been labelled by hand. This is a preprint that independent experts have not yet reviewed."
+ },
+ "ru": {
+  "title": "27 ИИ-программ читают буквы на античных каменных надписях Сицилии: примерно три знака из четырёх распознаются верно",
+  "summary": "На Сицилии сохранилось много надписей, высеченных греками и римлянами в камне, некоторым больше 2000 лет. Читать их трудно: камни выветрены, а фотографии часто сделаны при плохом свете или под углом. Исследовательская группа сравнила 27 современных программ распознавания изображений. На снимках таких камней им нужно было сначала найти, где находится буква, а затем сказать, какая это буква. Оценка идёт от 0 до 1, где 1 означает работу без ошибок. Лучшие результаты: 0,73 при поиске букв и 0,76 при их определении. Это полезно, но далеко от безошибочного.",
+  "why": "Если компьютер может предварительно разбирать надписи, специалисты экономят много ручной работы, а большие коллекции проще искать. Исследование честно показывает, что уже получается, а что нет.",
+  "caveat": "Снимки только с Сицилии и только с греческими и латинскими буквами. Лишь часть изображений была размечена вручную. Это препринт, независимые специалисты его ещё не проверяли."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2612.24718v1/images_eval_detr_resnet101_dc5/eval1.png",
+  "kind": "figure",
+  "credit": "Abbildung 2 der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2612.24718"
+ }
+}

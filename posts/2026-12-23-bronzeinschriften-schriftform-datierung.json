@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-23-bronzeinschriften-schriftform-datierung",
+ "date": "2026-12-23",
+ "published": "2026-12-05",
+ "category": "archaeologie",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschende (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+  "url": "https://arxiv.org/abs/2612.09105"
+ },
+ "more": [],
+ "de": {
+  "title": "Verrät die Form der Schriftzeichen das Alter chinesischer Bronzegefäße? Nur ein bisschen, und vieles liegt an der Art der Abbildung",
+  "summary": "Auf alten chinesischen Bronzegefäßen stehen Inschriften, und Fachleute datieren die Gefäße unter anderem danach, welche Zeichen vorkommen. Ein Forschungsteam wollte wissen, ob zusätzlich die bloße Form der Zeichen etwas über das Alter verrät. Dafür ließ es ein Bilderkennungsprogramm rund 18.000 Zeichenbilder ansehen und stufte damit Gefäße in acht Zeitabschnitte ein. Auf den ersten Blick brachte die Form einen Gewinn von gut fünf Prozentpunkten gegenüber dem reinen Zeichenvergleich. Dann fiel auf: Die Bilder sind teils Abreibungen, teils Handnachzeichnungen, und das Mischverhältnis ändert sich von Epoche zu Epoche. Bei den Nachzeichnungen brachte die Form gar nichts. Bei den Abreibungen blieb ein kleiner Gewinn. Einfache Maße wie die Proportionen der Zeichen erklärten fast genauso viel.",
+  "why": "Das Beispiel zeigt, wie leicht ein Computer Hinweise nutzt, die mit der eigentlichen Frage nichts zu tun haben, etwa wie ein Bild angefertigt wurde. Gute Forschung prüft das nach.",
+  "caveat": "Der Zusatznutzen der KI ist am Ende klein und nicht bei allen Testläufen gleich. Die Ergebnisse gelten nur für diese eine Datenbank und die gewählten acht Zeitabschnitte. Es ist ein Vorabdruck ohne unabhängige Prüfung."
+ },
+ "en": {
+  "title": "Does the shape of characters reveal the age of Chinese bronze vessels? Only a little, and much depends on how the image was made",
+  "summary": "Ancient Chinese bronze vessels carry inscriptions, and experts date the vessels partly by which characters appear. A research team asked whether the mere shape of the characters tells us anything more about age. An image-recognition program looked at about 18,000 character images and sorted vessels into eight time periods. At first the shape seemed to add a little over five percentage points compared with simply comparing which characters occur. Then the team noticed that the images are partly ink rubbings and partly hand tracings, and the mix changes from period to period. For tracings, shape added nothing. For rubbings, a small gain remained. Simple measures such as the proportions of the characters explained almost as much.",
+  "why": "The example shows how easily a computer can pick up clues unrelated to the real question, such as how a picture was produced. Good research checks for this.",
+  "caveat": "In the end the extra benefit of AI is small and not the same in every test run. The results apply only to this one database and the chosen eight periods. It is a preprint without independent review."
+ },
+ "ru": {
+  "title": "Говорит ли форма знаков о возрасте китайских бронзовых сосудов? Совсем немного, и многое зависит от способа получения изображения",
+  "summary": "На древних китайских бронзовых сосудах есть надписи, и специалисты датируют сосуды в том числе по тому, какие знаки в них встречаются. Исследовательская группа спросила, говорит ли сама форма знаков что-то ещё о возрасте. Программа распознавания изображений просмотрела около 18 000 изображений знаков и отнесла сосуды к одному из восьми периодов. Сначала форма давала прибавку чуть больше пяти процентных пунктов по сравнению с простым сопоставлением набора знаков. Затем заметили, что изображения частично являются оттисками, а частично перерисовками от руки, и соотношение меняется от эпохи к эпохе. На перерисовках форма не дала ничего. На оттисках осталась небольшая прибавка. Простые показатели вроде пропорций знаков объясняли почти столько же.",
+  "why": "Пример показывает, как легко компьютер использует подсказки, не связанные с настоящим вопросом, например способ создания картинки. Хорошее исследование это проверяет.",
+  "caveat": "В итоге дополнительная польза ИИ мала и не одинакова во всех тестах. Результаты относятся только к этой базе данных и выбранным восьми периодам. Это препринт без независимой проверки."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2612.09105v1/markers.png",
+  "kind": "figure",
+  "credit": "Abbildung der Studie, arXiv",
+  "link": "https://arxiv.org/abs/2612.09105"
+ }
+}

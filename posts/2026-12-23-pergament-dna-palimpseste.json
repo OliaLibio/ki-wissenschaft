@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-23-pergament-dna-palimpseste",
+ "date": "2026-12-23",
+ "published": "2026-07-21",
+ "category": "archaeologie",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschende (Anthology of Computers and the Humanities)",
+ "maturity": "lab",
+ "source": {
+  "name": "Anthology of Computers and the Humanities, Band 5",
+  "url": "https://anthology.ach.org/volumes/vol0005/the-manuscript-as-dataset-biological-evidence-and/"
+ },
+ "more": [],
+ "de": {
+  "title": "Kann Erbgut im Pergament verraten, ob eine Handschrift abgeschabt und neu beschrieben wurde? KI findet bisher keinen Unterschied",
+  "summary": "Im Mittelalter war Pergament, also Papier aus Tierhaut, teuer. Deshalb schabte man alte Schrift manchmal ab und schrieb neu darüber, das nennt man Palimpsest. Eine Studie fragt, ob man das den Seiten auch ansehen kann, ohne sie zu beschädigen: am Erbgut der Tiere, aus deren Haut das Pergament gemacht wurde. Dafür wurde Erbgut von der Oberfläche der Blätter abgebürstet und gelesen. Das Ergebnis war zunächst, dass abgeschabte und nur einmal beschriebene Blätter fast gleiche Erbgutmuster haben. Das Abschaben zerstört das Erbgut also nicht. Dann wurden lernende Computerprogramme darauf trainiert, beide Arten zu unterscheiden. Sie schafften das mit dem Erbgut allein nicht zuverlässig.",
+  "why": "Auch ein Ergebnis wie dieses ist nützlich: Es zeigt, dass diese Spur für die Frage nach wiederverwendetem Pergament nicht taugt, und spart anderen Teams den Versuch.",
+  "caveat": "Die Ergebnisse sind ausdrücklich vorläufig. Auf der Seite stehen weder Zahl der Blätter noch Trefferquoten, wie gut oder schlecht die Programme waren, lässt sich dort also nicht beurteilen."
+ },
+ "en": {
+  "title": "Can DNA in parchment reveal whether a manuscript was scraped and rewritten? AI so far finds no difference",
+  "summary": "In the Middle Ages parchment, which is writing material made from animal skin, was expensive. So old writing was sometimes scraped off and written over, which is called a palimpsest. A study asks whether this can be detected without damaging the pages, by looking at the DNA of the animals whose skin became the parchment. DNA was brushed from the surface of the leaves and read. At first the result was that scraped and single-use leaves have almost identical DNA patterns, so scraping does not destroy the DNA. Learning computer programs were then trained to tell the two kinds apart. With DNA alone they could not do so reliably.",
+  "why": "A result like this is useful too: it shows this clue does not work for spotting reused parchment and saves other teams the attempt.",
+  "caveat": "The results are explicitly preliminary. The page gives neither the number of leaves nor hit rates, so how well or badly the programs did cannot be judged from it."
+ },
+ "ru": {
+  "title": "Может ли ДНК в пергаменте показать, соскабливали ли рукопись и писали ли заново? ИИ пока не находит разницы",
+  "summary": "В Средние века пергамент, то есть писчий материал из шкур животных, был дорог. Поэтому старый текст иногда соскабливали и писали поверх, это называется палимпсест. Исследование спрашивает, можно ли распознать это без повреждения страниц по ДНК животных, из чьей кожи сделан пергамент. ДНК счищали кисточкой с поверхности листов и расшифровывали. Сначала оказалось, что у соскобленных и однократно использованных листов почти одинаковые ДНК-профили, то есть соскабливание ДНК не разрушает. Затем обучали программы машинного обучения различать два вида листов. Только по ДНК им не удалось сделать это надёжно.",
+  "why": "Такой результат тоже полезен: он показывает, что этот признак не годится для поиска повторно использованного пергамента, и избавляет других от лишней попытки.",
+  "caveat": "Результаты прямо названы предварительными. На странице нет ни числа листов, ни показателей точности, поэтому оценить, насколько хорошо или плохо работали программы, нельзя."
+ },
+ "image": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Archimedes_Palimpsest.jpg",
+  "kind": "photo",
+  "credit": "Foto: Matthew Kon, gemeinfrei (USA), Wikimedia Commons (Seite aus einem Palimpsest, nicht aus der Studie)",
+  "link": "https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg"
+ }
+}
