@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T05:12:26Z",
- "count": 296,
+ "generated": "2026-12-23T05:15:12Z",
+ "count": 299,
  "posts": [
   {
    "published": "2026-12-18",
@@ -43,6 +43,51 @@
    "category": "tiere"
   },
   {
+   "published": "2026-09-17",
+   "countries": [
+    "DE"
+   ],
+   "institution": "Technische Universität Hamburg, Helmholtz-Zentrum Hereon, DFKI",
+   "maturity": "study",
+   "source": {
+    "name": "Journal of Chemical Information and Modeling",
+    "url": "https://doi.org/10.1021/acs.jcim.6c00961"
+   },
+   "more": [
+    {
+     "name": "PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663859"
+    }
+   ],
+   "de": {
+    "title": "Sprachprogramme sagen Eigenschaften von Molekülen voraus, aber ohne Hinweis auf den Stoffnamen fällt die Trefferquote teils auf die Hälfte",
+    "summary": "Chemikerinnen und Chemiker möchten oft vorab wissen, wie sich ein Stoff verhält, etwa wie gut er sich in Wasser löst. Immer häufiger probieren sie dafür KI-Sprachprogramme aus, denen man einige Beispiele zeigt und dann nach einem weiteren Stoff fragt. Forschende aus Deutschland haben geprüft, ob die guten Ergebnisse wirklich auf Verstehen beruhen oder darauf, dass die Programme die Daten schon aus dem Internet kennen. Sie testeten neun Varianten bekannter Sprachprogramme an drei Standardaufgaben. Dann nahmen sie den Programmen schrittweise Hinweise weg, zum Beispiel den Namen der gesuchten Eigenschaft. Wörtlich auswendig gelernte Zahlen fanden sie kaum. Doch bei einer Aufgabe, der Fettlöslichkeit, sank die Leistung eines Programms ohne Namenshinweis von etwa 72 auf 35 Prozent. Bei der Wasserlöslichkeit blieb sie fast gleich. Gegenüber einfachen, speziell dafür gebauten Rechenverfahren der Chemie schnitten die Sprachprogramme nicht besser ab.",
+    "why": "Wenn ein Sprachprogramm in einem Chemietest glänzt, heißt das nicht automatisch, dass es chemische Zusammenhänge begriffen hat. Teils hilft ihm Vorwissen aus dem Training, teils nicht. Für die Arbeit in Laboren sind darum eigens trainierte Rechenverfahren bisher die sicherere Wahl.",
+    "caveat": "Die Forschenden haben jede Einstellung nur zweimal durchgespielt, deshalb sind kleinere Unterschiede mit Vorsicht zu lesen. Getestet wurden nur drei ältere Standardaufgaben und nur Stoffe, die als Textzeichenfolge beschrieben sind. Was die Programme im Training gesehen haben, ist nicht öffentlich, daher lässt sich Auswendiglernen weder beweisen noch ganz ausschließen. Neuere Programme könnten sich anders verhalten."
+   },
+   "en": {
+    "title": "Language models predict molecule properties, but without a hint of the substance's name, hit rates drop by up to half",
+    "summary": "Chemists often want to know in advance how a substance behaves, for example how well it dissolves in water. More and more, they try AI language models for this: show them a few examples, then ask about another substance. Researchers in Germany checked whether the good results really rest on understanding or on the programs already knowing the data from the internet. They tested nine variants of well-known language models on three standard tasks. Then they took away clues step by step, such as the name of the property being asked for. They found hardly any numbers learned word for word. But on one task, fat solubility, one program's performance fell from about 72 to 35 percent without the name hint. For water solubility it stayed almost the same. Compared with simple, purpose-built calculation methods from chemistry, the language models did not do better.",
+    "why": "When a language model shines in a chemistry test, that does not automatically mean it has grasped chemical relationships. Sometimes prior knowledge from training helps it, sometimes not. For lab work, specially trained calculation methods remain the safer choice for now.",
+    "caveat": "The researchers ran each setting only twice, so smaller differences should be read with caution. Only three older standard tasks were tested, and only substances described as text strings. What the programs saw in training is not public, so memorizing can be neither proven nor fully ruled out. Newer programs might behave differently."
+   },
+   "ru": {
+    "title": "Языковые модели предсказывают свойства молекул, но без подсказки с названием вещества точность местами падает почти вдвое",
+    "summary": "Химикам часто нужно заранее знать, как поведёт себя вещество, например насколько хорошо оно растворяется в воде. Всё чаще для этого пробуют языковые модели ИИ: им показывают несколько примеров и спрашивают про другое вещество. Исследователи из Германии проверили, основаны ли хорошие результаты на понимании или на том, что программы уже знают эти данные из интернета. Они испытали девять вариантов известных языковых моделей на трёх стандартных задачах. Затем шаг за шагом убирали подсказки, например название искомого свойства. Дословно заученных чисел почти не нашлось. Но в одной задаче, о растворимости в жирах, результат одной программы без названия упал примерно с 72 до 35 процентов. В задаче о растворимости в воде он остался почти прежним. По сравнению с простыми специально созданными расчётными методами химии языковые модели лучше не оказались.",
+    "why": "Если языковая модель блестяще проходит тест по химии, это ещё не значит, что она поняла химические связи. Иногда ей помогают знания из обучения, иногда нет. Для работы в лабораториях специально обученные расчётные методы пока надёжнее.",
+    "caveat": "Исследователи прогнали каждую настройку только дважды, поэтому небольшие различия нужно читать осторожно. Проверили лишь три более старые стандартные задачи и только вещества, описанные текстовой строкой. Что программы видели при обучении, неизвестно, поэтому заучивание нельзя ни доказать, ни полностью исключить. Новые программы могут вести себя иначе."
+   },
+   "image": {
+    "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/58e9/13663859/d2faccd7f156/ci6c00961_0001.webp",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Journal of Chemical Information and Modeling",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663859"
+   },
+   "id": "2026-12-23-llm-molekuel-eigenschaften-blind",
+   "date": "2026-12-23",
+   "category": "grenzen"
+  },
+  {
    "published": "2026-11-11",
    "countries": [
     "INT"
@@ -81,6 +126,91 @@
    "id": "2026-12-23-kamerafallen-afrika-selbst-betreiben",
    "date": "2026-12-23",
    "category": "tiere"
+  },
+  {
+   "published": "2026-07-09",
+   "countries": [
+    "AU"
+   ],
+   "institution": "Queensland University of Technology",
+   "maturity": "study",
+   "source": {
+    "name": "BMC Medicine via EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1135258"
+   },
+   "more": [
+    {
+     "name": "BMC Medicine",
+     "url": "https://doi.org/10.1186/s12916-026-04981-y"
+    }
+   ],
+   "de": {
+    "title": "Zwei beliebte Datensätze für KI-Vorhersagen zu Schlaganfall und Diabetes haben keine nachprüfbare Herkunft, trotzdem nutzen 125 Studien sie",
+    "summary": "Damit eine KI Krankheitsrisiken vorhersagen kann, braucht sie Beispieldaten von Patientinnen und Patienten. Forschende aus Australien haben sich zwei auf der Plattform Kaggle viel heruntergeladene Datensätze zu Schlaganfall und Diabetes genauer angesehen. Kaggle ist eine Internetseite, auf der jeder Daten hochladen kann. Das Team prüfte, wie oft die Daten in der Forschung benutzt werden, und legte einen Fragenkatalog für gute Berichte über KI-Medizin an, der neun Punkte zur Herkunft von Daten enthält. Keiner der neun Punkte war erfüllt: Es gibt fast keine Angaben dazu, wer die Daten wann und wie erhoben hat und ob sie echte Menschen abbilden. Trotzdem fanden die Forschenden 125 Fachartikel, die diese Daten verwendet haben. Mindestens drei darauf aufbauende Vorhersageprogramme gelten als im Einsatz erprobt, eines taucht in einem Patent für ein medizinisches Gerät auf. 86 Übersichtsartikel haben die Programme zitiert, sieben Artikel wurden zurückgezogen.",
+    "why": "Eine Studie mit hohen Trefferquoten ist nur so gut wie die Daten, mit denen sie arbeitet. Wenn niemand sagen kann, woher die Daten kommen, sagt auch eine beeindruckende Zahl wenig über echte Patientinnen und Patienten aus.",
+    "caveat": "Untersucht wurden nur zwei Datensätze, es sagt nichts darüber, wie es bei anderen steht. Dass die Herkunft nicht belegt ist, beweist auch nicht, dass die Daten erfunden sind. Und ob die Programme tatsächlich bei Menschen eingesetzt werden, ist nur für wenige Fälle belegt."
+   },
+   "en": {
+    "title": "Two popular datasets for AI predictions of stroke and diabetes have no verifiable origin, yet 125 studies use them",
+    "summary": "For an AI to predict disease risks, it needs example data from patients. Researchers in Australia took a closer look at two widely downloaded datasets on stroke and diabetes from the platform Kaggle, a website where anyone can upload data. The team checked how often the data are used in research and applied a checklist for good reporting in medical AI that includes nine points on where data come from. None of the nine points was met: there is almost no information on who collected the data, when and how, or whether they represent real people. Even so, the researchers found 125 scientific articles that used the data. At least three prediction programs built on them are considered to have evidence of clinical use, and one appears in a patent for a medical device. 86 review articles cited the programs, and seven articles have been retracted.",
+    "why": "A study with high hit rates is only as good as the data it works with. If nobody can say where the data come from, even an impressive number says little about real patients.",
+    "caveat": "Only two datasets were examined, which says nothing about others. A missing proof of origin also does not prove the data are made up. And whether the programs are actually used on people is documented for only a few cases."
+   },
+   "ru": {
+    "title": "У двух популярных наборов данных для ИИ-прогнозов по инсульту и диабету нет проверяемого происхождения, но их используют 125 исследований",
+    "summary": "Чтобы ИИ мог предсказывать риски болезней, ему нужны примеры данных о пациентах. Исследователи из Австралии внимательно изучили два широко скачиваемых набора данных об инсульте и диабете с платформы Kaggle, сайта, куда может загрузить данные любой желающий. Команда проверила, как часто эти данные используются в науке, и применила перечень требований к хорошим отчётам об ИИ в медицине, в котором есть девять пунктов о происхождении данных. Ни один из девяти пунктов не выполнен: почти нет сведений о том, кто, когда и как собрал данные и отражают ли они реальных людей. Тем не менее исследователи нашли 125 научных статей, использовавших эти данные. По меньшей мере три построенные на них программы прогнозирования имеют признаки клинического применения, одна упомянута в патенте на медицинское устройство. 86 обзорных статей ссылались на эти программы, семь статей отозваны.",
+    "why": "Исследование с высокой точностью хорошо ровно настолько, насколько хороши его данные. Если никто не может сказать, откуда они взялись, даже впечатляющая цифра мало говорит о реальных пациентах.",
+    "caveat": "Изучены только два набора данных, о других это ничего не говорит. Отсутствие подтверждённого происхождения не доказывает, что данные выдуманы. А применение программ к людям подтверждено лишь в немногих случаях."
+   },
+   "image": {
+    "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/4aaa731c-7814-4a5e-9950-996eee9ed60b/Rendition/low-res/Content/Public",
+    "kind": "press",
+    "credit": "Bild: Queensland University of Technology",
+    "link": "https://www.eurekalert.org/news-releases/1135258"
+   },
+   "id": "2026-12-23-kaggle-daten-schlaganfall-diabetes",
+   "date": "2026-12-23",
+   "category": "grenzen"
+  },
+  {
+   "published": "2026-12-17",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Shanghai Artificial Intelligence Laboratory",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+    "url": "https://arxiv.org/abs/2612.29183"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Agenten sollen Erdbeobachtungsdaten wie Profis aufbereiten: Nur etwa jedes siebte Ergebnis erreicht Expertenniveau",
+    "summary": "Wer etwas über Klima, Meere oder Böden herausfinden will, muss zuerst Messdaten aus ganz verschiedenen Quellen, etwa Satelliten und Messstationen, zu einem brauchbaren Datensatz zusammenbauen. Das ist mühsame Arbeit in vielen Schritten. Ein Forschungsteam aus China wollte wissen, ob KI-Agenten, also Sprachprogramme, die selbstständig Programme schreiben und ausführen, das schon zuverlässig können. Dafür haben sie 40 Aufgaben aus veröffentlichten Studien zu sieben Themen der Erdforschung zusammengestellt. Die Rechenwege waren dabei vorgegeben, die Agenten mussten sie nur sauber umsetzen. Die Ergebnisse wurden nicht gegen eine einzige Musterlösung geprüft, sondern mit Datensätzen von Fachleuten und mit unabhängigen Beobachtungen verglichen. Getestet wurden 11 Sprachprogramme in 17 Varianten. Etwa 59 Prozent der Ergebnisse bestanden die Prüfung, ob sie wissenschaftlich stimmig sind. Aber nur 15 Prozent erreichten die Qualität der Expertendatensätze oder besser, und nur 0,7 Prozent waren besser als diese.",
+    "why": "KI kann Forschenden viel Routinearbeit abnehmen, aber bei langen Arbeitsketten mit vielen Zwischenschritten schleichen sich Fehler ein. Wenn jemand behauptet, eine KI habe die Daten für eine Klimastudie „einfach so“ aufbereitet, lohnt sich die Frage, wer das Ergebnis nachgeprüft hat.",
+    "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es sind nur 40 Aufgaben, und es ist offen, wie typisch sie für die tägliche Arbeit in der Erdforschung sind. Die Programme entwickeln sich schnell weiter, neuere Versionen könnten besser abschneiden. Dass ein Ergebnis nicht Expertenniveau erreicht, heißt auch nicht, dass es unbrauchbar ist."
+   },
+   "en": {
+    "title": "AI agents asked to prepare Earth-observation data like professionals: only about one result in seven reaches expert level",
+    "summary": "Anyone who wants to learn something about climate, oceans or soils first has to assemble measurements from very different sources, such as satellites and weather stations, into a usable dataset. It is laborious work with many steps. A research team from China wanted to know whether AI agents, meaning language models that write and run programs on their own, can already do this reliably. They put together 40 tasks drawn from published studies across seven Earth-science topics. The methods were prescribed; the agents only had to carry them out cleanly. Results were not checked against a single model answer but compared with datasets made by experts and with independent observations. The team tested 11 language models in 17 variants. About 59 percent of the results passed the check for being scientifically consistent. But only 15 percent reached the quality of the expert datasets or better, and just 0.7 percent were better than them.",
+    "why": "AI can take a lot of routine work off researchers' hands, but in long chains of many steps, mistakes creep in. When someone claims an AI simply prepared the data for a climate study, it is worth asking who checked the result.",
+    "caveat": "This is a preprint that other experts have not yet checked. It covers only 40 tasks, and it is unclear how typical they are of everyday Earth-science work. The programs improve quickly, and newer versions might do better. A result that falls short of expert level is also not necessarily useless."
+   },
+   "ru": {
+    "title": "ИИ-агентам поручили готовить данные наблюдений за Землёй, как профессионалам: только каждый седьмой результат достигает уровня экспертов",
+    "summary": "Чтобы узнать что-то о климате, океанах или почвах, сначала нужно собрать измерения из очень разных источников, например со спутников и метеостанций, в пригодный набор данных. Это кропотливая работа из множества шагов. Команда исследователей из Китая захотела выяснить, умеют ли ИИ-агенты, то есть языковые модели, которые сами пишут и запускают программы, делать это надёжно. Они составили 40 задач из опубликованных работ по семи темам наук о Земле. Методы были заданы заранее, агентам оставалось лишь аккуратно их выполнить. Результаты сравнивали не с одним образцовым ответом, а с наборами данных, подготовленными специалистами, и с независимыми наблюдениями. Проверили 11 языковых моделей в 17 вариантах. Около 59 процентов результатов прошли проверку на научную согласованность. Но только 15 процентов достигли качества экспертных наборов данных или выше, и всего 0,7 процента оказались лучше них.",
+    "why": "ИИ может снять с исследователей много рутины, но в длинных цепочках из многих шагов накапливаются ошибки. Когда кто-то говорит, что ИИ «просто так» подготовил данные для климатического исследования, стоит спросить, кто проверил результат.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. Задач всего 40, и неясно, насколько они типичны для повседневной работы в науках о Земле. Программы быстро совершенствуются, новые версии могут справляться лучше. А результат ниже уровня экспертов не обязательно бесполезен."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2612.29183v1/atmosphere_agent_panel.png",
+    "kind": "figure",
+    "credit": "Abbildung aus der Studie (Beispiel Atmosphäre), arXiv",
+    "link": "https://arxiv.org/abs/2612.29183"
+   },
+   "id": "2026-12-23-earthdatabench-erdsystem-daten",
+   "date": "2026-12-23",
+   "category": "grenzen"
   },
   {
    "published": "2026-12-08",

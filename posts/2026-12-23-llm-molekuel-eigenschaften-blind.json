@@ -1,0 +1,45 @@
+{
+ "published": "2026-09-17",
+ "countries": [
+  "DE"
+ ],
+ "institution": "Technische Universität Hamburg, Helmholtz-Zentrum Hereon, DFKI",
+ "maturity": "study",
+ "source": {
+  "name": "Journal of Chemical Information and Modeling",
+  "url": "https://doi.org/10.1021/acs.jcim.6c00961"
+ },
+ "more": [
+  {
+   "name": "PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663859"
+  }
+ ],
+ "de": {
+  "title": "Sprachprogramme sagen Eigenschaften von Molekülen voraus, aber ohne Hinweis auf den Stoffnamen fällt die Trefferquote teils auf die Hälfte",
+  "summary": "Chemikerinnen und Chemiker möchten oft vorab wissen, wie sich ein Stoff verhält, etwa wie gut er sich in Wasser löst. Immer häufiger probieren sie dafür KI-Sprachprogramme aus, denen man einige Beispiele zeigt und dann nach einem weiteren Stoff fragt. Forschende aus Deutschland haben geprüft, ob die guten Ergebnisse wirklich auf Verstehen beruhen oder darauf, dass die Programme die Daten schon aus dem Internet kennen. Sie testeten neun Varianten bekannter Sprachprogramme an drei Standardaufgaben. Dann nahmen sie den Programmen schrittweise Hinweise weg, zum Beispiel den Namen der gesuchten Eigenschaft. Wörtlich auswendig gelernte Zahlen fanden sie kaum. Doch bei einer Aufgabe, der Fettlöslichkeit, sank die Leistung eines Programms ohne Namenshinweis von etwa 72 auf 35 Prozent. Bei der Wasserlöslichkeit blieb sie fast gleich. Gegenüber einfachen, speziell dafür gebauten Rechenverfahren der Chemie schnitten die Sprachprogramme nicht besser ab.",
+  "why": "Wenn ein Sprachprogramm in einem Chemietest glänzt, heißt das nicht automatisch, dass es chemische Zusammenhänge begriffen hat. Teils hilft ihm Vorwissen aus dem Training, teils nicht. Für die Arbeit in Laboren sind darum eigens trainierte Rechenverfahren bisher die sicherere Wahl.",
+  "caveat": "Die Forschenden haben jede Einstellung nur zweimal durchgespielt, deshalb sind kleinere Unterschiede mit Vorsicht zu lesen. Getestet wurden nur drei ältere Standardaufgaben und nur Stoffe, die als Textzeichenfolge beschrieben sind. Was die Programme im Training gesehen haben, ist nicht öffentlich, daher lässt sich Auswendiglernen weder beweisen noch ganz ausschließen. Neuere Programme könnten sich anders verhalten."
+ },
+ "en": {
+  "title": "Language models predict molecule properties, but without a hint of the substance's name, hit rates drop by up to half",
+  "summary": "Chemists often want to know in advance how a substance behaves, for example how well it dissolves in water. More and more, they try AI language models for this: show them a few examples, then ask about another substance. Researchers in Germany checked whether the good results really rest on understanding or on the programs already knowing the data from the internet. They tested nine variants of well-known language models on three standard tasks. Then they took away clues step by step, such as the name of the property being asked for. They found hardly any numbers learned word for word. But on one task, fat solubility, one program's performance fell from about 72 to 35 percent without the name hint. For water solubility it stayed almost the same. Compared with simple, purpose-built calculation methods from chemistry, the language models did not do better.",
+  "why": "When a language model shines in a chemistry test, that does not automatically mean it has grasped chemical relationships. Sometimes prior knowledge from training helps it, sometimes not. For lab work, specially trained calculation methods remain the safer choice for now.",
+  "caveat": "The researchers ran each setting only twice, so smaller differences should be read with caution. Only three older standard tasks were tested, and only substances described as text strings. What the programs saw in training is not public, so memorizing can be neither proven nor fully ruled out. Newer programs might behave differently."
+ },
+ "ru": {
+  "title": "Языковые модели предсказывают свойства молекул, но без подсказки с названием вещества точность местами падает почти вдвое",
+  "summary": "Химикам часто нужно заранее знать, как поведёт себя вещество, например насколько хорошо оно растворяется в воде. Всё чаще для этого пробуют языковые модели ИИ: им показывают несколько примеров и спрашивают про другое вещество. Исследователи из Германии проверили, основаны ли хорошие результаты на понимании или на том, что программы уже знают эти данные из интернета. Они испытали девять вариантов известных языковых моделей на трёх стандартных задачах. Затем шаг за шагом убирали подсказки, например название искомого свойства. Дословно заученных чисел почти не нашлось. Но в одной задаче, о растворимости в жирах, результат одной программы без названия упал примерно с 72 до 35 процентов. В задаче о растворимости в воде он остался почти прежним. По сравнению с простыми специально созданными расчётными методами химии языковые модели лучше не оказались.",
+  "why": "Если языковая модель блестяще проходит тест по химии, это ещё не значит, что она поняла химические связи. Иногда ей помогают знания из обучения, иногда нет. Для работы в лабораториях специально обученные расчётные методы пока надёжнее.",
+  "caveat": "Исследователи прогнали каждую настройку только дважды, поэтому небольшие различия нужно читать осторожно. Проверили лишь три более старые стандартные задачи и только вещества, описанные текстовой строкой. Что программы видели при обучении, неизвестно, поэтому заучивание нельзя ни доказать, ни полностью исключить. Новые программы могут вести себя иначе."
+ },
+ "image": {
+  "src": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/58e9/13663859/d2faccd7f156/ci6c00961_0001.webp",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Journal of Chemical Information and Modeling",
+  "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13663859"
+ },
+ "id": "2026-12-23-llm-molekuel-eigenschaften-blind",
+ "date": "2026-12-23",
+ "category": "grenzen"
+}

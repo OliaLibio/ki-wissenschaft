@@ -20,6 +20,20 @@ Vorbehalt: Es ist ein Überblick, den die Autoren selbst nicht als vollständige
 Quelle: Future Transportation (MDPI) – https://www.mdpi.com/2673-7590/6/6/319</description>
   </item>
   <item>
+   <title>Sprachprogramme sagen Eigenschaften von Molekülen voraus, aber ohne Hinweis auf den Stoffnamen fällt die Trefferquote teils auf die Hälfte</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-llm-molekuel-eigenschaften-blind</link>
+   <guid isPermaLink="false">2026-12-23-llm-molekuel-eigenschaften-blind</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Chemikerinnen und Chemiker möchten oft vorab wissen, wie sich ein Stoff verhält, etwa wie gut er sich in Wasser löst. Immer häufiger probieren sie dafür KI-Sprachprogramme aus, denen man einige Beispiele zeigt und dann nach einem weiteren Stoff fragt. Forschende aus Deutschland haben geprüft, ob die guten Ergebnisse wirklich auf Verstehen beruhen oder darauf, dass die Programme die Daten schon aus dem Internet kennen. Sie testeten neun Varianten bekannter Sprachprogramme an drei Standardaufgaben. Dann nahmen sie den Programmen schrittweise Hinweise weg, zum Beispiel den Namen der gesuchten Eigenschaft. Wörtlich auswendig gelernte Zahlen fanden sie kaum. Doch bei einer Aufgabe, der Fettlöslichkeit, sank die Leistung eines Programms ohne Namenshinweis von etwa 72 auf 35 Prozent. Bei der Wasserlöslichkeit blieb sie fast gleich. Gegenüber einfachen, speziell dafür gebauten Rechenverfahren der Chemie schnitten die Sprachprogramme nicht besser ab.
+
+Warum das wichtig ist: Wenn ein Sprachprogramm in einem Chemietest glänzt, heißt das nicht automatisch, dass es chemische Zusammenhänge begriffen hat. Teils hilft ihm Vorwissen aus dem Training, teils nicht. Für die Arbeit in Laboren sind darum eigens trainierte Rechenverfahren bisher die sicherere Wahl.
+
+Vorbehalt: Die Forschenden haben jede Einstellung nur zweimal durchgespielt, deshalb sind kleinere Unterschiede mit Vorsicht zu lesen. Getestet wurden nur drei ältere Standardaufgaben und nur Stoffe, die als Textzeichenfolge beschrieben sind. Was die Programme im Training gesehen haben, ist nicht öffentlich, daher lässt sich Auswendiglernen weder beweisen noch ganz ausschließen. Neuere Programme könnten sich anders verhalten.
+
+Quelle: Journal of Chemical Information and Modeling – https://doi.org/10.1021/acs.jcim.6c00961</description>
+  </item>
+  <item>
    <title>Kamerafallen-KI für Afrika, die man selbst betreibt: Sie erkennt neun von zehn Tieren richtig, ein Vergleichsprogramm nur gut die Hälfte</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-kamerafallen-afrika-selbst-betreiben</link>
    <guid isPermaLink="false">2026-12-23-kamerafallen-afrika-selbst-betreiben</guid>
@@ -32,6 +46,34 @@ Warum das wichtig ist: Wenn Schutzgebiete Fotos selbst und schnell auswerten kö
 Vorbehalt: Es ist ein Vorabdruck, den noch keine Fachleute unabhängig geprüft haben. Die sechs Sekunden stammen aus Tests am Schreibtisch, nicht aus dem Feld. Das Programm kennt 33 Tiergruppen, und nur bei 26 davon wurde geprüft, wie viele Tiere es findet. Pro Minute schafft es nur 19 Bilder.
 
 Quelle: arXiv-Vorabdruck – https://arxiv.org/abs/2611.18751</description>
+  </item>
+  <item>
+   <title>Zwei beliebte Datensätze für KI-Vorhersagen zu Schlaganfall und Diabetes haben keine nachprüfbare Herkunft, trotzdem nutzen 125 Studien sie</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-kaggle-daten-schlaganfall-diabetes</link>
+   <guid isPermaLink="false">2026-12-23-kaggle-daten-schlaganfall-diabetes</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Damit eine KI Krankheitsrisiken vorhersagen kann, braucht sie Beispieldaten von Patientinnen und Patienten. Forschende aus Australien haben sich zwei auf der Plattform Kaggle viel heruntergeladene Datensätze zu Schlaganfall und Diabetes genauer angesehen. Kaggle ist eine Internetseite, auf der jeder Daten hochladen kann. Das Team prüfte, wie oft die Daten in der Forschung benutzt werden, und legte einen Fragenkatalog für gute Berichte über KI-Medizin an, der neun Punkte zur Herkunft von Daten enthält. Keiner der neun Punkte war erfüllt: Es gibt fast keine Angaben dazu, wer die Daten wann und wie erhoben hat und ob sie echte Menschen abbilden. Trotzdem fanden die Forschenden 125 Fachartikel, die diese Daten verwendet haben. Mindestens drei darauf aufbauende Vorhersageprogramme gelten als im Einsatz erprobt, eines taucht in einem Patent für ein medizinisches Gerät auf. 86 Übersichtsartikel haben die Programme zitiert, sieben Artikel wurden zurückgezogen.
+
+Warum das wichtig ist: Eine Studie mit hohen Trefferquoten ist nur so gut wie die Daten, mit denen sie arbeitet. Wenn niemand sagen kann, woher die Daten kommen, sagt auch eine beeindruckende Zahl wenig über echte Patientinnen und Patienten aus.
+
+Vorbehalt: Untersucht wurden nur zwei Datensätze, es sagt nichts darüber, wie es bei anderen steht. Dass die Herkunft nicht belegt ist, beweist auch nicht, dass die Daten erfunden sind. Und ob die Programme tatsächlich bei Menschen eingesetzt werden, ist nur für wenige Fälle belegt.
+
+Quelle: BMC Medicine via EurekAlert – https://www.eurekalert.org/news-releases/1135258</description>
+  </item>
+  <item>
+   <title>KI-Agenten sollen Erdbeobachtungsdaten wie Profis aufbereiten: Nur etwa jedes siebte Ergebnis erreicht Expertenniveau</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-earthdatabench-erdsystem-daten</link>
+   <guid isPermaLink="false">2026-12-23-earthdatabench-erdsystem-daten</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>grenzen</category>
+   <description>Wer etwas über Klima, Meere oder Böden herausfinden will, muss zuerst Messdaten aus ganz verschiedenen Quellen, etwa Satelliten und Messstationen, zu einem brauchbaren Datensatz zusammenbauen. Das ist mühsame Arbeit in vielen Schritten. Ein Forschungsteam aus China wollte wissen, ob KI-Agenten, also Sprachprogramme, die selbstständig Programme schreiben und ausführen, das schon zuverlässig können. Dafür haben sie 40 Aufgaben aus veröffentlichten Studien zu sieben Themen der Erdforschung zusammengestellt. Die Rechenwege waren dabei vorgegeben, die Agenten mussten sie nur sauber umsetzen. Die Ergebnisse wurden nicht gegen eine einzige Musterlösung geprüft, sondern mit Datensätzen von Fachleuten und mit unabhängigen Beobachtungen verglichen. Getestet wurden 11 Sprachprogramme in 17 Varianten. Etwa 59 Prozent der Ergebnisse bestanden die Prüfung, ob sie wissenschaftlich stimmig sind. Aber nur 15 Prozent erreichten die Qualität der Expertendatensätze oder besser, und nur 0,7 Prozent waren besser als diese.
+
+Warum das wichtig ist: KI kann Forschenden viel Routinearbeit abnehmen, aber bei langen Arbeitsketten mit vielen Zwischenschritten schleichen sich Fehler ein. Wenn jemand behauptet, eine KI habe die Daten für eine Klimastudie „einfach so“ aufbereitet, lohnt sich die Frage, wer das Ergebnis nachgeprüft hat.
+
+Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es sind nur 40 Aufgaben, und es ist offen, wie typisch sie für die tägliche Arbeit in der Erdforschung sind. Die Programme entwickeln sich schnell weiter, neuere Versionen könnten besser abschneiden. Dass ein Ergebnis nicht Expertenniveau erreicht, heißt auch nicht, dass es unbrauchbar ist.
+
+Quelle: arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet) – https://arxiv.org/abs/2612.29183</description>
   </item>
   <item>
    <title>KI-Kamera erkennt Wildschweine auf dem Feld und vertreibt sie mit Tönen, getestet nur an einem kurzen Video</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Neue Technik ist nicht für jedes Tier die richtige. Für
 Vorbehalt: Das war ein einzelner Versuch an einem Ort mit nur wenigen Tieren. Ob andere Kameras, andere Jahreszeiten oder anderer Wald zu besseren Ergebnissen führen würden, wurde nicht geprüft.
 
 Quelle: Ecological Solutions and Evidence (Wiley) – https://doi.org/10.1002/2688-8319.70376</description>
-  </item>
-  <item>
-   <title>Wurden Kinder im frühmittelalterlichen Wien neben Mächtigen begraben? Ein Computermodell findet dafür keinen Beleg</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-awarenzeit-graeber-ki-vorhersage</link>
-   <guid isPermaLink="false">2026-12-16-awarenzeit-graeber-ki-vorhersage</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Auf einem Gräberfeld aus der Awarenzeit in Wien, etwa 1.300 Jahre alt, liegen auch viele Kinder und Jugendliche. Man fragt sich, ob sie bewusst in der Nähe höhergestellter Menschen bestattet wurden. Ein Forscher hat das mit einem lernfähigen Computermodell geprüft. Er gab dem Programm für 56 Kinder- und Jugendgräber und 136 mögliche Vergleichsgräber neun Merkmale, etwa den Abstand zu Gräbern mit Waffen, zum nächsten Nachbargrab und die Grabtiefe. Das Modell sollte lernen, wo solche Kindergräber liegen. Ein KI-Assistent half bei Vorbereitung, Rechnung und Dokumentation. Das Ergebnis: Das Modell traf kaum besser als Raten, und der Abstand zu höherrangigen Gräbern spielte gar keine Rolle. Auffälliger war die Nähe zu Gräbern mit Waffen.
-
-Warum das wichtig ist: Die Studie zeigt, dass eine neue Methode auch ein nüchternes Nein liefern kann. Ein häufiger Eindruck, hier „Kinder liegen bei den Mächtigen“, hielt der Überprüfung nicht stand.
-
-Vorbehalt: Es ist ein Vorabdruck, den noch niemand unabhängig geprüft hat, und er stammt von einer einzelnen Person. Es geht nur um ein Gräberfeld mit wenigen Gräbern. Dass das Modell nichts findet, heißt nicht, dass es nichts zu finden gab. Der Autor schlägt selbst Vergleiche mit anderen Gräberfeldern vor.
-
-Quelle: Zenodo (Vorabdruck) – https://zenodo.org/records/24638910</description>
-  </item>
-  <item>
-   <title>KI kombiniert mehrere Spuren im Blut, findet aber im Frühstadium erst knapp jeden dritten Krebs</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-unite-bluttest-erbgut-fragmente</link>
-   <guid isPermaLink="false">2026-12-14-unite-bluttest-erbgut-fragmente</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Tumore geben winzige Erbgut-Bruchstücke ins Blut ab. Daraus einen Krebstest zu machen, ist schwer, weil jedes einzelne Anzeichen schwach ist. Ein britisches Team hat deshalb eine KI namens UNITE entwickelt, die mehrere Hinweise zugleich auswertet: wie lang die Bruchstücke sind, wie sich das über das Erbgut verteilt, welche Bausteine an ihren Enden sitzen und ob ganze Abschnitte zu oft oder zu selten vorkommen. Dafür genügt eine vergleichsweise günstige, grobe Erbgut-Analyse. Trainiert und getestet wurde mit mehr als 2.000 Blutproben von Menschen mit 26 verschiedenen Krebsarten und von Menschen ohne Krebs. Bei 95 von 100 Gesunden gab der Test richtig Entwarnung. Über alle Stadien hinweg fand er 47 Prozent der Krebsfälle, im Frühstadium (Stadium I und II) 31 Prozent.
-
-Warum das wichtig ist: Der Ansatz zeigt, dass mehrere schwache Hinweise zusammen mehr sagen als jeder allein. Langfristig könnten solche Tests bestehende Vorsorge ergänzen, ersetzen sollen sie sie nicht.
-
-Vorbehalt: Das ist eine Machbarkeitsstudie. Der Test verpasst noch viele Krebsfälle, gerade frühe, die man am dringendsten finden will. Ob er Veränderungen im Zeitverlauf verfolgen kann, wurde nicht geprüft. Vor einem Einsatz in der Praxis braucht es weitere Tests.
-
-Quelle: Queen Mary University of London – https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/ai-combines-multiple-dna-clues-to-improve-cancer-detection-from-blood.html</description>
-  </item>
-  <item>
-   <title>KI findet auf Satellitenbildern der ganzen Erde Veränderungen wie Rodung oder Bauprojekte und sagt voraus, wann sie fertig sind</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-14-satelliten-bauprojekte-vorhersage</link>
-   <guid isPermaLink="false">2026-12-14-satelliten-bauprojekte-vorhersage</guid>
-   <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Satelliten fotografieren die Erde fast täglich, doch niemand kann diese Bilderflut von Hand durchsehen, um etwa neue Rodungen oder Baustellen zu entdecken. Ein US-Team hat dafür eine KI gebaut, die Satellitenbilder desselben Orts im Abstand eines Jahres vergleicht. Man kann ihr in normalen Worten sagen, wonach sie suchen soll, etwa nach neuen Wohngebieten, und sie muss dafür nicht eigens trainiert werden. Zum Lernen diente eine Sammlung von mehr als 21.000 Orten auf sechs Kontinenten mit 64 Arten von Veränderungen und rund zwei Millionen Bildern. Nach Angaben der Forschenden waren über neun von zehn gefundenen Veränderungen echt. Bei der Frage, wann ein Projekt fertig wird, lag die KI im Mittel nur drei Tage daneben, sogar wenn die Fertigstellung noch neun Monate entfernt war.
-
-Warum das wichtig ist: So ein Werkzeug könnte helfen, Eingriffe in Wälder und Landschaften früher zu bemerken, statt erst, wenn sie abgeschlossen sind.
-
-Vorbehalt: Das ist ein Vorabdruck für eine Fachtagung und noch nicht von unabhängigen Fachleuten geprüft. Die Firma Planet Labs, deren Bilder verwendet wurden, hat die Arbeit mitfinanziert. Getestet wurde an Veränderungen, die lange dauern, etwa Bauprojekte; für plötzliche Ereignisse ist das nicht gedacht.
-
-Quelle: arXiv / NeurIPS 2026 – https://arxiv.org/abs/2611.16000</description>
   </item>
  </channel>
 </rss>

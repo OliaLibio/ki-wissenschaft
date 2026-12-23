@@ -1,0 +1,45 @@
+{
+ "published": "2026-07-09",
+ "countries": [
+  "AU"
+ ],
+ "institution": "Queensland University of Technology",
+ "maturity": "study",
+ "source": {
+  "name": "BMC Medicine via EurekAlert",
+  "url": "https://www.eurekalert.org/news-releases/1135258"
+ },
+ "more": [
+  {
+   "name": "BMC Medicine",
+   "url": "https://doi.org/10.1186/s12916-026-04981-y"
+  }
+ ],
+ "de": {
+  "title": "Zwei beliebte Datensätze für KI-Vorhersagen zu Schlaganfall und Diabetes haben keine nachprüfbare Herkunft, trotzdem nutzen 125 Studien sie",
+  "summary": "Damit eine KI Krankheitsrisiken vorhersagen kann, braucht sie Beispieldaten von Patientinnen und Patienten. Forschende aus Australien haben sich zwei auf der Plattform Kaggle viel heruntergeladene Datensätze zu Schlaganfall und Diabetes genauer angesehen. Kaggle ist eine Internetseite, auf der jeder Daten hochladen kann. Das Team prüfte, wie oft die Daten in der Forschung benutzt werden, und legte einen Fragenkatalog für gute Berichte über KI-Medizin an, der neun Punkte zur Herkunft von Daten enthält. Keiner der neun Punkte war erfüllt: Es gibt fast keine Angaben dazu, wer die Daten wann und wie erhoben hat und ob sie echte Menschen abbilden. Trotzdem fanden die Forschenden 125 Fachartikel, die diese Daten verwendet haben. Mindestens drei darauf aufbauende Vorhersageprogramme gelten als im Einsatz erprobt, eines taucht in einem Patent für ein medizinisches Gerät auf. 86 Übersichtsartikel haben die Programme zitiert, sieben Artikel wurden zurückgezogen.",
+  "why": "Eine Studie mit hohen Trefferquoten ist nur so gut wie die Daten, mit denen sie arbeitet. Wenn niemand sagen kann, woher die Daten kommen, sagt auch eine beeindruckende Zahl wenig über echte Patientinnen und Patienten aus.",
+  "caveat": "Untersucht wurden nur zwei Datensätze, es sagt nichts darüber, wie es bei anderen steht. Dass die Herkunft nicht belegt ist, beweist auch nicht, dass die Daten erfunden sind. Und ob die Programme tatsächlich bei Menschen eingesetzt werden, ist nur für wenige Fälle belegt."
+ },
+ "en": {
+  "title": "Two popular datasets for AI predictions of stroke and diabetes have no verifiable origin, yet 125 studies use them",
+  "summary": "For an AI to predict disease risks, it needs example data from patients. Researchers in Australia took a closer look at two widely downloaded datasets on stroke and diabetes from the platform Kaggle, a website where anyone can upload data. The team checked how often the data are used in research and applied a checklist for good reporting in medical AI that includes nine points on where data come from. None of the nine points was met: there is almost no information on who collected the data, when and how, or whether they represent real people. Even so, the researchers found 125 scientific articles that used the data. At least three prediction programs built on them are considered to have evidence of clinical use, and one appears in a patent for a medical device. 86 review articles cited the programs, and seven articles have been retracted.",
+  "why": "A study with high hit rates is only as good as the data it works with. If nobody can say where the data come from, even an impressive number says little about real patients.",
+  "caveat": "Only two datasets were examined, which says nothing about others. A missing proof of origin also does not prove the data are made up. And whether the programs are actually used on people is documented for only a few cases."
+ },
+ "ru": {
+  "title": "У двух популярных наборов данных для ИИ-прогнозов по инсульту и диабету нет проверяемого происхождения, но их используют 125 исследований",
+  "summary": "Чтобы ИИ мог предсказывать риски болезней, ему нужны примеры данных о пациентах. Исследователи из Австралии внимательно изучили два широко скачиваемых набора данных об инсульте и диабете с платформы Kaggle, сайта, куда может загрузить данные любой желающий. Команда проверила, как часто эти данные используются в науке, и применила перечень требований к хорошим отчётам об ИИ в медицине, в котором есть девять пунктов о происхождении данных. Ни один из девяти пунктов не выполнен: почти нет сведений о том, кто, когда и как собрал данные и отражают ли они реальных людей. Тем не менее исследователи нашли 125 научных статей, использовавших эти данные. По меньшей мере три построенные на них программы прогнозирования имеют признаки клинического применения, одна упомянута в патенте на медицинское устройство. 86 обзорных статей ссылались на эти программы, семь статей отозваны.",
+  "why": "Исследование с высокой точностью хорошо ровно настолько, насколько хороши его данные. Если никто не может сказать, откуда они взялись, даже впечатляющая цифра мало говорит о реальных пациентах.",
+  "caveat": "Изучены только два набора данных, о других это ничего не говорит. Отсутствие подтверждённого происхождения не доказывает, что данные выдуманы. А применение программ к людям подтверждено лишь в немногих случаях."
+ },
+ "image": {
+  "src": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/4aaa731c-7814-4a5e-9950-996eee9ed60b/Rendition/low-res/Content/Public",
+  "kind": "press",
+  "credit": "Bild: Queensland University of Technology",
+  "link": "https://www.eurekalert.org/news-releases/1135258"
+ },
+ "id": "2026-12-23-kaggle-daten-schlaganfall-diabetes",
+ "date": "2026-12-23",
+ "category": "grenzen"
+}

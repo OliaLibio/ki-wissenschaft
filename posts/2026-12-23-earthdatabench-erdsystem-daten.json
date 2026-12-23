@@ -1,0 +1,40 @@
+{
+ "published": "2026-12-17",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Shanghai Artificial Intelligence Laboratory",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet)",
+  "url": "https://arxiv.org/abs/2612.29183"
+ },
+ "more": [],
+ "de": {
+  "title": "KI-Agenten sollen Erdbeobachtungsdaten wie Profis aufbereiten: Nur etwa jedes siebte Ergebnis erreicht Expertenniveau",
+  "summary": "Wer etwas über Klima, Meere oder Böden herausfinden will, muss zuerst Messdaten aus ganz verschiedenen Quellen, etwa Satelliten und Messstationen, zu einem brauchbaren Datensatz zusammenbauen. Das ist mühsame Arbeit in vielen Schritten. Ein Forschungsteam aus China wollte wissen, ob KI-Agenten, also Sprachprogramme, die selbstständig Programme schreiben und ausführen, das schon zuverlässig können. Dafür haben sie 40 Aufgaben aus veröffentlichten Studien zu sieben Themen der Erdforschung zusammengestellt. Die Rechenwege waren dabei vorgegeben, die Agenten mussten sie nur sauber umsetzen. Die Ergebnisse wurden nicht gegen eine einzige Musterlösung geprüft, sondern mit Datensätzen von Fachleuten und mit unabhängigen Beobachtungen verglichen. Getestet wurden 11 Sprachprogramme in 17 Varianten. Etwa 59 Prozent der Ergebnisse bestanden die Prüfung, ob sie wissenschaftlich stimmig sind. Aber nur 15 Prozent erreichten die Qualität der Expertendatensätze oder besser, und nur 0,7 Prozent waren besser als diese.",
+  "why": "KI kann Forschenden viel Routinearbeit abnehmen, aber bei langen Arbeitsketten mit vielen Zwischenschritten schleichen sich Fehler ein. Wenn jemand behauptet, eine KI habe die Daten für eine Klimastudie „einfach so“ aufbereitet, lohnt sich die Frage, wer das Ergebnis nachgeprüft hat.",
+  "caveat": "Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es sind nur 40 Aufgaben, und es ist offen, wie typisch sie für die tägliche Arbeit in der Erdforschung sind. Die Programme entwickeln sich schnell weiter, neuere Versionen könnten besser abschneiden. Dass ein Ergebnis nicht Expertenniveau erreicht, heißt auch nicht, dass es unbrauchbar ist."
+ },
+ "en": {
+  "title": "AI agents asked to prepare Earth-observation data like professionals: only about one result in seven reaches expert level",
+  "summary": "Anyone who wants to learn something about climate, oceans or soils first has to assemble measurements from very different sources, such as satellites and weather stations, into a usable dataset. It is laborious work with many steps. A research team from China wanted to know whether AI agents, meaning language models that write and run programs on their own, can already do this reliably. They put together 40 tasks drawn from published studies across seven Earth-science topics. The methods were prescribed; the agents only had to carry them out cleanly. Results were not checked against a single model answer but compared with datasets made by experts and with independent observations. The team tested 11 language models in 17 variants. About 59 percent of the results passed the check for being scientifically consistent. But only 15 percent reached the quality of the expert datasets or better, and just 0.7 percent were better than them.",
+  "why": "AI can take a lot of routine work off researchers' hands, but in long chains of many steps, mistakes creep in. When someone claims an AI simply prepared the data for a climate study, it is worth asking who checked the result.",
+  "caveat": "This is a preprint that other experts have not yet checked. It covers only 40 tasks, and it is unclear how typical they are of everyday Earth-science work. The programs improve quickly, and newer versions might do better. A result that falls short of expert level is also not necessarily useless."
+ },
+ "ru": {
+  "title": "ИИ-агентам поручили готовить данные наблюдений за Землёй, как профессионалам: только каждый седьмой результат достигает уровня экспертов",
+  "summary": "Чтобы узнать что-то о климате, океанах или почвах, сначала нужно собрать измерения из очень разных источников, например со спутников и метеостанций, в пригодный набор данных. Это кропотливая работа из множества шагов. Команда исследователей из Китая захотела выяснить, умеют ли ИИ-агенты, то есть языковые модели, которые сами пишут и запускают программы, делать это надёжно. Они составили 40 задач из опубликованных работ по семи темам наук о Земле. Методы были заданы заранее, агентам оставалось лишь аккуратно их выполнить. Результаты сравнивали не с одним образцовым ответом, а с наборами данных, подготовленными специалистами, и с независимыми наблюдениями. Проверили 11 языковых моделей в 17 вариантах. Около 59 процентов результатов прошли проверку на научную согласованность. Но только 15 процентов достигли качества экспертных наборов данных или выше, и всего 0,7 процента оказались лучше них.",
+  "why": "ИИ может снять с исследователей много рутины, но в длинных цепочках из многих шагов накапливаются ошибки. Когда кто-то говорит, что ИИ «просто так» подготовил данные для климатического исследования, стоит спросить, кто проверил результат.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Задач всего 40, и неясно, насколько они типичны для повседневной работы в науках о Земле. Программы быстро совершенствуются, новые версии могут справляться лучше. А результат ниже уровня экспертов не обязательно бесполезен."
+ },
+ "image": {
+  "src": "https://arxiv.org/html/2612.29183v1/atmosphere_agent_panel.png",
+  "kind": "figure",
+  "credit": "Abbildung aus der Studie (Beispiel Atmosphäre), arXiv",
+  "link": "https://arxiv.org/abs/2612.29183"
+ },
+ "id": "2026-12-23-earthdatabench-erdsystem-daten",
+ "date": "2026-12-23",
+ "category": "grenzen"
+}
