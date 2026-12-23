@@ -20,6 +20,20 @@ Vorbehalt: Es ist ein Überblick, den die Autoren selbst nicht als vollständige
 Quelle: Future Transportation (MDPI) – https://www.mdpi.com/2673-7590/6/6/319</description>
   </item>
   <item>
+   <title>Wenn die KI im Sprechzimmer mitredet: Nierentransplantierte wollen wissen, wer am Ende entscheidet</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-transplantation-ki-entscheidungshilfe-patienten</link>
+   <guid isPermaLink="false">2026-12-23-transplantation-ki-entscheidungshilfe-patienten</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>In manchen Kliniken schlägt ein KI-Programm Ärztinnen und Ärzten Entscheidungen vor, etwa zur Behandlung nach einer Transplantation. Wie erleben das die Patienten? Forschende in Deutschland haben 31 Menschen mit transplantierter Niere über ein halbes Jahr hinweg dreimal ausführlich befragt. Viele hielten die KI für den besseren Datenverarbeiter und waren verunsichert, wenn sie anderer Meinung war als ihre Ärztin. Sie vermissten, dass ihre eigenen Anstrengungen im Alltag nicht berücksichtigt wurden, und es war oft unklar, wer verantwortlich ist. Gut kam an, wenn die Empfehlung gemeinsam am Bildschirm besprochen wurde, schlecht, wenn sie nur kurz gezeigt wurde.
+
+Warum das wichtig ist: Die Studie zeigt, dass eine gute KI allein nicht reicht. Patienten möchten wissen, welche Rolle die KI spielt, wer entscheidet und dass sie mitreden dürfen.
+
+Vorbehalt: Es wurden nur 31 Menschen an einer einzigen Klinik befragt. Die Studie sagt nichts darüber, ob die KI die Behandlung besser macht, sondern nur, wie sie erlebt wird.
+
+Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03575-5</description>
+  </item>
+  <item>
    <title>27 KI-Programme lesen Buchstaben auf antiken Steininschriften aus Sizilien: Etwa drei von vier Zeichen werden richtig erkannt</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-sizilien-steininschriften-zeichen</link>
    <guid isPermaLink="false">2026-12-23-sizilien-steininschriften-zeichen</guid>
@@ -46,6 +60,76 @@ Warum das wichtig ist: Auch ein Ergebnis wie dieses ist nützlich: Es zeigt, das
 Vorbehalt: Die Ergebnisse sind ausdrücklich vorläufig. Auf der Seite stehen weder Zahl der Blätter noch Trefferquoten, wie gut oder schlecht die Programme waren, lässt sich dort also nicht beurteilen.
 
 Quelle: Anthology of Computers and the Humanities, Band 5 – https://anthology.ach.org/volumes/vol0005/the-manuscript-as-dataset-biological-evidence-and/</description>
+  </item>
+  <item>
+   <title>Hirnscan-KI hilft Neurologen, Parkinson von zwei ähnlichen Krankheiten zu unterscheiden, in einem Testaufbau am Computer</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-parkinson-ki-mrt-neurologen</link>
+   <guid isPermaLink="false">2026-12-23-parkinson-ki-mrt-neurologen</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Parkinson lässt sich am Anfang leicht mit zwei selteneren Krankheiten verwechseln, die ähnlich aussehen, aber schneller fortschreiten und anders behandelt werden müssen. Ein KI-Programm wertet dafür spezielle Aufnahmen des Gehirns aus und gibt eine Einschätzung ab. Forschende aus den USA wollten wissen, ob das Ärztinnen und Ärzten wirklich hilft. 22 Neurologen beurteilten per Los in zwei Gruppen eingeteilt am Computer 75 Patientenfälle mit Krankenakte, Hirnbild und Videos der Untersuchung. Die Hälfte bekam zusätzlich die KI-Einschätzung. Mit KI lagen sie in etwa 96 von 100 Fällen richtig, ohne KI in etwa 82 von 100. Bei den Fehldiagnosen „Parkinson“ lag der Unterschied etwa beim Vierfachen.
+
+Warum das wichtig ist: Eine frühe, richtige Diagnose entscheidet darüber, welche Behandlung und welche Beratung Betroffene bekommen. Die Studie zeigt, wie eine KI als zweite Meinung dienen kann.
+
+Vorbehalt: Die KI-Einschätzung war in allen getesteten Fällen richtig, im Alltag liegt sie aber nicht immer richtig. Es waren nur 22 Ärzte und 75 Fälle an einem Zentrum, die Bewertung geschah am Computer und nicht an echten Patienten. Ob Patienten dadurch bessere Verläufe haben, ist offen.
+
+Quelle: npj Parkinson&#x27;s Disease – https://www.nature.com/articles/s41531-026-01698-w</description>
+  </item>
+  <item>
+   <title>Testosteron bei US-Männern: Kein weiterer Abwärtstrend, die Werte lagen zuletzt sogar etwas höher</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-mythos-testosteron-sinkt</link>
+   <guid isPermaLink="false">2026-12-23-mythos-testosteron-sinkt</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Seit Jahren heißt es, Männer hätten heute weniger des Hormons Testosteron als ihre Väter und Großväter. Frühere Untersuchungen hatten tatsächlich einen Rückgang gezeigt. Forschende aus den USA wollten wissen, ob sich dieser Trend bis heute fortsetzt. Dafür haben sie Messwerte von gut 4.400 erwachsenen Männern aus einer großen, regelmäßig wiederholten Gesundheitsbefragung der USA verglichen: einmal aus den Jahren 2011 bis 2016, einmal aus 2021 bis 2023. Wer morgens zur Untersuchung kam, wurde im Labor genau gemessen. Das Ergebnis: Nach dem Herausrechnen von Alter, Körpergewicht und Rauchen lag der Durchschnitt zuletzt nicht niedriger, sondern etwas höher, etwa 7 Prozent. Der Anteil der Männer mit auffallend niedrigem Wert blieb mit etwa jedem Fünften gleich.
+
+Warum das wichtig ist: Die Schlagzeile vom ständigen Hormonschwund lässt sich mit diesen Daten nicht bestätigen. Wer sich Sorgen macht, sollte aber nicht Statistik, sondern Beschwerden zum Maßstab nehmen und sie ärztlich abklären lassen. Ein ungesunder Lebensstil und Übergewicht senken den Spiegel nachweislich.
+
+Vorbehalt: Die Daten stammen aus zwei getrennten Zeiträumen, dazwischen fehlen die Jahre 2017 bis 2020. Verglichen wurden verschiedene Männer, nicht dieselben über die Zeit. Ob manche Männer 2021 bis 2023 Testosteron als Medikament nahmen, war nicht erfasst und könnte den Anstieg mit erklären. Gegenüber dem Zeitraum 2015/16 allein war der Unterschied nach strenger Prüfung nicht mehr eindeutig. Die Studie gilt nur für die USA.
+
+Quelle: Endocrine – https://doi.org/10.1007/s12020-026-04873-4</description>
+  </item>
+  <item>
+   <title>Der „Fluch der Schlagzeuger“ ist ein Mythos: In Metal-Bands sterben eher die Sänger früher</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-mythos-schlagzeuger-fluch</link>
+   <guid isPermaLink="false">2026-12-23-mythos-schlagzeuger-fluch</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>In dem Kultfilm „This Is Spinal Tap“ sterben die Schlagzeuger einer Band reihenweise, und viele halten das für einen echten Aberglauben der Rockwelt. Zwei Forschende aus Deutschland haben das zur Weihnachtszeit mit ernster Statistik nachgeprüft. Sie nutzten ein von Fans gepflegtes Online-Archiv für Heavy Metal und werteten über 600.000 Bandmitglieder aus rund 170.000 Bands aus, die zwischen 1950 und 2025 gespielt haben, dazu fast 8.000 Todesfälle. Das Ergebnis: Schlagzeuger starben nicht häufiger als Gitarristen und Bassisten, ihre Sterberate war sogar die niedrigste der drei. Auffällig höher lag sie bei den Sängern, etwa ein Viertel über den Gitarristen. Das galt für Männer, bei Sängerinnen zeigte sich kein Unterschied.
+
+Warum das wichtig ist: Ein Fluch an einem Instrument lässt sich in den Daten nicht finden. Wenn Berufsrisiken von Musikern wirklich etwas zeigen, dann eher für die Frontleute. Warum, sagt die Studie nicht. Für den Alltag heißt das vor allem: Aus einer eingängigen Geschichte folgt noch keine Tatsache.
+
+Vorbehalt: Die Todesfälle stammen aus einem Archiv, das Freiwillige pflegen. Es fehlen sicher Einträge, die Sterberaten sind eher zu niedrig. Raucher, Alkohol, Drogen oder Lebensumstände konnten kaum herausgerechnet werden. Der Unterschied bei den Sängern ist ein Zusammenhang, kein Beleg für eine Ursache. Die Studie betrifft nur Metal-Bands und ist ein bewusst augenzwinkernder Beitrag der Weihnachtsausgabe, aber methodisch regulär durchgeführt.
+
+Quelle: The BMJ (Weihnachtsausgabe) – https://doi.org/10.1136/bmj-2026-101536</description>
+  </item>
+  <item>
+   <title>Bewegungs-Anstupser für ältere Frauen: Mehr Aktivität, aber nicht weniger Herzinfarkte und Schlaganfälle</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-mythos-bewegungsprogramm-aeltere-frauen-herz</link>
+   <guid isPermaLink="false">2026-12-23-mythos-bewegungsprogramm-aeltere-frauen-herz</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>mythen</category>
+   <description>Bewegung gilt als gut fürs Herz, und so liegt der Gedanke nahe, schon ein sanfter Anstoß könne Herzinfarkte und Schlaganfälle verhindern. In den USA haben Forschende das an fast 50.000 Frauen geprüft, im Schnitt knapp 80 Jahre alt. Per Los wurde entschieden, wer ein Programm bekam: Rundbriefe, kurze monatliche Motivations-Anrufe, E-Mails und eine Webseite, alles aus der Ferne und ohne persönliches Training. Die anderen Frauen bekamen nichts. Nach etwa neun Jahren hatten die Frauen im Programm sich laut eigener Angabe etwas mehr bewegt. Herzinfarkte, Schlaganfälle und Herztodesfälle traten aber in beiden Gruppen praktisch gleich oft auf, bei etwa 2,9 von 100 Frauen pro Jahr.
+
+Warum das wichtig ist: Das Ergebnis heißt nicht, dass Bewegung im Alter nutzlos ist. Es zeigt, dass ein leichtes Anstupser-Programm nicht reicht, um das Herz messbar zu schützen. Wer sich selbst mehr bewegt, tut dem Körper aber auch aus anderen Gründen gut, etwa für Beweglichkeit und Sicherheit im Alltag.
+
+Vorbehalt: Der Zuwachs an Bewegung war klein und wurde nur per Fragebogen erfragt, also aus der Erinnerung. Vielleicht hätte ein stärkeres, persönlicheres Programm mehr bewirkt. Viele Frauen waren schon aktiv oder bereits in medizinischer Behandlung, und die Gruppe war wenig vielfältig, die meisten waren weiß. Die Studie sagt deshalb nichts darüber, was kräftiges, regelmäßiges Training bewirkt.
+
+Quelle: JAMA Cardiology – https://doi.org/10.1001/jamacardio.2026.5721</description>
+  </item>
+  <item>
+   <title>KI erkennt auf Mammografie-Bildern Hinweise auf Bluthochdruck und Schlaganfall, aber noch nicht zuverlässig genug für die Praxis</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-mammographie-herz-kreislauf-ki</link>
+   <guid isPermaLink="false">2026-12-23-mammographie-herz-kreislauf-ki</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Frauen ab etwa 50 werden regelmäßig geröntgt, um Brustkrebs zu finden. Diese Bilder zeigen aber mehr als die Brust, etwa Verkalkungen in Blutgefäßen. Forschende aus Israel haben deshalb eine KI mit fast 100.000 Mammografien von knapp 30.000 Frauen angelernt, Herz-Kreislauf-Erkrankungen zu erkennen. Am besten gelang das beim Schlaganfall: Wenn man der KI eine Frau mit und eine ohne Schlaganfall zeigte, erkannte sie in etwa 86 von 100 Fällen die betroffene. Bei Bluthochdruck waren es etwa 79, bei Durchblutungsstörungen des Herzens etwa 78 von 100.
+
+Warum das wichtig ist: Wenn sich das bestätigt, könnten Röntgenbilder, die ohnehin gemacht werden, Frauen zusätzlich auf ein Risiko für Herz und Gefäße aufmerksam machen, ohne zusätzliche Untersuchung.
+
+Vorbehalt: Die Auswertung geschah rückblickend an Daten aus einem Zentrum und wurde auf einem Kongress vorgestellt, nicht in einer Fachzeitschrift geprüft. Die KI ist eine frühe Version und macht noch zu viele Fehler in beide Richtungen. Sie ersetzt keine übliche Vorsorge.
+
+Quelle: Europäische Gesellschaft für Kardiologie (Pressemitteilung) – https://www.escardio.org/news/press/press-releases/ai-could-help-detect-common-cardiovascular-diseases-from-mammograms/</description>
   </item>
   <item>
    <title>Sprachprogramme sagen Eigenschaften von Molekülen voraus, aber ohne Hinweis auf den Stoffnamen fällt die Trefferquote teils auf die Hälfte</title>
@@ -102,6 +186,34 @@ Warum das wichtig ist: Eine Studie mit hohen Trefferquoten ist nur so gut wie di
 Vorbehalt: Untersucht wurden nur zwei Datensätze, es sagt nichts darüber, wie es bei anderen steht. Dass die Herkunft nicht belegt ist, beweist auch nicht, dass die Daten erfunden sind. Und ob die Programme tatsächlich bei Menschen eingesetzt werden, ist nur für wenige Fälle belegt.
 
 Quelle: BMC Medicine via EurekAlert – https://www.eurekalert.org/news-releases/1135258</description>
+  </item>
+  <item>
+   <title>KI schätzt, welche älteren Herzschwäche-Patienten nach der Klinik ihre Selbstständigkeit verlieren könnten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-herzschwaeche-selbststaendigkeit-ki</link>
+   <guid isPermaLink="false">2026-12-23-herzschwaeche-selbststaendigkeit-ki</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Wer als älterer Mensch mit Herzschwäche das Krankenhaus lebend verlässt, ist nicht automatisch wieder selbstständig. Viele brauchen später Hilfe im Alltag, doch meist wird nur das Sterberisiko abgeschätzt. Forschende aus Japan haben deshalb die Daten von über 6.000 Menschen ab 65 ausgewertet, die wegen Herzschwäche im Krankenhaus waren und davor selbstständig lebten. Ein Programm lernte aus Angaben wie Gehtempo, Handkraft und Alltagsfähigkeiten beim Entlassen, vorherzusagen, wie es ein Jahr später aussieht: selbstständig, deutlich schwächer oder gestorben. Es war besser als ein gängiger Schwäche-Fragebogen. Bei rund 1.700 Menschen sagte es ein geringes Sterberisiko, aber ein hohes Risiko voraus, die Selbstständigkeit zu verlieren, und tatsächlich traf das bei etwa 57 Prozent von ihnen zu.
+
+Warum das wichtig ist: Für viele ältere Menschen zählt nicht nur, wie lange sie leben, sondern ob sie ihr Leben selbst gestalten können. Eine solche Einschätzung könnte helfen, Reha und Unterstützung früher gezielt anzubieten.
+
+Vorbehalt: Das Programm wurde mit japanischen Registerdaten entwickelt. Bisher ist es ein Prototyp. Erst weitere Studien müssen zeigen, ob Entscheidungen mit seiner Hilfe den Patienten wirklich nützen.
+
+Quelle: Juntendo University (Pressemitteilung) – https://en.juntendo.ac.jp/highlights/news/nid1498</description>
+  </item>
+  <item>
+   <title>Gesichts-KI für seltene Erbkrankheiten erkennt Menschen nicht-europäischer Herkunft deutlich besser, wenn sie auch mit deren Fotos trainiert wird</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-gesichtserkennung-seltene-krankheiten-vielfalt</link>
+   <guid isPermaLink="false">2026-12-23-gesichtserkennung-seltene-krankheiten-vielfalt</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>gesundheit</category>
+   <description>Manche seltene Erbkrankheiten verändern die Gesichtszüge auf typische Weise, und erfahrene Ärztinnen und Ärzte erkennen darin oft einen ersten Hinweis. Es gibt KI-Programme, die Porträtfotos von Patienten vergleichen und Verdachtsdiagnosen vorschlagen. Das Problem: Sie wurden bisher überwiegend mit Fotos von Menschen europäischer Herkunft angelernt. Ein internationales Team unter Beteiligung von Bonn hat deshalb eine weltweite Fotodatenbank aufgebaut, mit knapp 11.000 Porträts von rund 8.300 Patienten und 581 seltenen Krankheiten, darunter über 1.400 bisher unveröffentlichte Bilder. Dann haben die Forschenden geprüft, was passiert, wenn die KI auch mit Fotos von Menschen anderer Herkunft lernt. Das Ergebnis: Bei Patienten nicht-europäischer Herkunft stieg die Trefferquote für die richtige Diagnose an erster Stelle um gut 17 Prozentpunkte, ohne dass sie bei Patienten europäischer Herkunft schlechter wurde.
+
+Warum das wichtig ist: Wenn ein Hilfsmittel nur mit einem Teil der Menschen geübt hat, hilft es dem Rest weniger. Diese Studie zeigt, dass sich dieses Ungleichgewicht mit vielfältigeren Daten verkleinern lässt. Für Familien, die lange auf eine Diagnose warten, wäre das ein Fortschritt.
+
+Vorbehalt: Es handelt sich um eine Auswertung vorhandener Bilder, nicht um einen Test in der Praxis. Das Programm soll Ärztinnen und Ärzte unterstützen und ersetzt weder eine Untersuchung noch einen Gentest. Auch nach der Verbesserung bleiben Unterschiede zwischen den Gruppen möglich.
+
+Quelle: Nature Genetics – https://www.nature.com/articles/s41588-026-02868-5</description>
   </item>
   <item>
    <title>KI rechnet Luftqualität für ganz Europa mehr als 200-mal schneller als das Physikmodell, das sie nachahmt</title>
@@ -732,118 +844,6 @@ Warum das wichtig ist: Wenn ein Programm nicht nur „Schmerz“ sagt, sondern a
 Vorbehalt: Wie gut das Programm Schmerz erkennt, schwankte je nach Videosammlung: Ein Gütemaß, bei dem 1,0 perfekt wäre, lag zwischen 0,67 und 0,80. Verglichen wurde nur mit einer einzigen Schmerzskala. Eine Anwendung für den Stall oder die Klinik ist erst in Entwicklung.
 
 Quelle: International Journal of Computer Vision via EurekAlert – https://www.eurekalert.org/news-releases/1140449</description>
-  </item>
-  <item>
-   <title>KI sortiert griechische Tonscherben nach ihrem Ton, trifft aber erst etwa jeden zweiten Fall</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-olynthos-scherben-ki-pilot</link>
-   <guid isPermaLink="false">2026-12-16-olynthos-scherben-ki-pilot</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Wer in Griechenland gräbt, findet Tonscherben, und Fachleute sortieren sie unter anderem danach, aus welchem Ton sie gemacht sind. Das verrät, wo Töpfe hergestellt und gehandelt wurden, braucht aber viel Erfahrung. Ein britisch-amerikanisches Team wollte deshalb ausprobieren, ob ein Computer das lernen kann. Dafür fotografierte es die frischen Bruchflächen von Scherben aus der antiken Stadt Olynthos in 24-facher Vergrößerung, sodass man Sand und Steinchen im Ton sieht. Mit diesen Fotos trainierten die Forschenden verschiedene Programme, die Scherben sechs Warengruppen zuordnen sollten. Einfache Verfahren lagen kaum über dem Zufall. Bessere, auf Bilder spezialisierte Programme trafen im Durchschnitt über die Gruppen etwa in vier von zehn Fällen, und die richtige Gruppe war bei etwa acht von zehn Scherben unter den zwei wahrscheinlichsten Tipps.
-
-Warum das wichtig ist: Archäologische Teams haben oft Tausende Scherben und zu wenige Fachleute. Ein Programm, das Freiwilligen beim Vorsortieren hilft, würde Fachleuten Zeit für anderes lassen. Die Studie zeigt, wie weit man davon noch entfernt ist.
-
-Vorbehalt: Das war eine kleine Vorstudie mit wenigen Scherben, und die Aufgabe selbst war nur ein Test. Gemessen daran, dass bei sechs Gruppen reines Raten etwa jeden sechsten Fall richtig träfe, ist das Ergebnis noch nicht brauchbar für die Praxis. Das Team schreibt selbst, dass es viel mehr Material und Kontrollen mit Gesteinsuntersuchungen braucht.
-
-Quelle: Internet Archaeology – https://intarch.ac.uk/journal/issue74/13/index.html</description>
-  </item>
-  <item>
-   <title>KI-Vorhersagen für Nierenleiden wirken oft zu gut, weil die Programme heimlich Antworten vorab sehen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-nierenleiden-ki-datenleck</link>
-   <guid isPermaLink="false">2026-12-16-nierenleiden-ki-datenleck</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Viele Studien melden, dass KI-Programme eine chronische Nierenerkrankung schon früh sehr treffsicher erkennen. Ein Forschungsteam hat 19 solcher Studien durchgesehen und gefragt: Wurde sauber getrennt, was das Programm zum Lernen und was es zum Prüfen bekam? Oft nicht. Dann sickern Informationen aus der Prüfung in das Training, so als hätte man vor einer Klassenarbeit schon die Lösungen gelesen. Das nennt man Datenleck. Studien mit vielen solchen Lecks gaben im Schnitt etwa 95 Prozent Treffsicherheit an, Studien ohne Lecks nur etwa 80 Prozent. Außerdem waren bei mehr als vier von fünf Merkmalen, die als wichtig galten, die Befunde zwischen den Studien nicht verlässlich.
-
-Warum das wichtig ist: Wenn du von einer KI hörst, die eine Krankheit mit 95 Prozent erkennt, lohnt die Frage, ob sie an wirklich neuen Fällen geprüft wurde. Sonst sind die Zahlen oft zu schön.
-
-Vorbehalt: Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Es ging nur um 19 Studien zu einer einzigen Krankheit, und der Wert für die Lecks stammt aus einem eigens entwickelten Bewertungsschema.
-
-Quelle: arXiv: Data Leakage in Early Chronic Kidney Disease Prediction – https://arxiv.org/abs/2607.11963</description>
-  </item>
-  <item>
-   <title>Cholesterinsenker im Alter absetzen: kurzfristig meist unproblematisch, auf Dauer aber ein kleines Risiko</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-mythos-statine-absetzen-aeltere</link>
-   <guid isPermaLink="false">2026-12-16-mythos-statine-absetzen-aeltere</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Statine sind Tabletten, die das Cholesterin im Blut senken und vor Herzinfarkt und Schlaganfall schützen sollen. Viele ältere Menschen nehmen sie schon seit Jahren, obwohl sie nie einen Herzinfarkt hatten, und fragen sich, ob sie das noch brauchen. Ein Forschungsteam aus der Schweiz, Frankreich und den Niederlanden hat das nun geprüft. Fast 1.900 Menschen ab 70 Jahren, die mehrere chronische Krankheiten hatten, wurden per Los in zwei Gruppen eingeteilt: Die einen setzten ihr Statin ab, die anderen nahmen es weiter. Die Forschenden beobachteten sie etwa zwei Jahre, zum Teil bis zu vier Jahre. Nach zwei Jahren hatten die Absetzer nicht mehr Herzinfarkte, Schlaganfälle oder Todesfälle als die anderen. Im weiteren Verlauf wuchs der Abstand aber: Bei etwa 13 von 100 in der Absetz-Gruppe, aber bei etwa 9 von 100 in der Weiter-Gruppe trat eines dieser Ereignisse auf. Lebensqualität, Muskelschmerzen und Stürze unterschieden sich nicht.
-
-Warum das wichtig ist: Die Tabletten sind nicht automatisch ein Dauerauftrag, aber ein Absetzen ist auch kein Freibrief. Wer älter ist und ein Statin ohne bisherige Herzkrankheit nimmt, kann mit der Hausärztin oder dem Hausarzt besprechen, ob Weiternehmen oder Absetzen besser passt. Auf keinen Fall sollte man es auf eigene Faust tun.
-
-Vorbehalt: Die Ergebnisse gelten nur für Menschen ohne bekannte Herz-Kreislauf-Erkrankung. Wer schon einen Herzinfarkt, Schlaganfall oder Stent hatte, ist nicht gemeint. Die Teilnehmenden und das Ärzteteam wussten, wer das Mittel nahm, und etwa jeder Siebte wechselte in die andere Gruppe. Die Forschenden sagen selbst, dass die Studie keine allgemeine Empfehlung zum Absetzen begründet.
-
-Quelle: American Heart Association (Pressemitteilung) – https://newsroom.heart.org/news/discontinuing-statins-generally-safe-for-older-adults-without-heart-disease</description>
-  </item>
-  <item>
-   <title>Sich zum Lächeln zwingen: Einmal hebt es die Stimmung ein wenig, ständiges Lächeln auf Befehl eher nicht</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-mythos-gezwungenes-laecheln</link>
-   <guid isPermaLink="false">2026-12-16-mythos-gezwungenes-laecheln</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Der Rat „Lächle einfach, dann geht es dir besser“ hält sich hartnäckig, auch im Berufsleben, wo Menschen oft freundlich schauen müssen. Ein Forschungsteam aus den USA hat das in einem Online-Versuch mit gut 1.100 Menschen geprüft. Die Teilnehmenden sahen schöne Bilder, etwa Kätzchen, oder unschöne, etwa Tierquälerei. Dabei lächelten sie bewusst oder ließen ihr Gesicht frei. Das taten sie einmal oder zehnmal, manchen wurde mit einem Geldabzug gedroht, wenn sie nicht richtig lächelten. Bei unschönen Bildern hob ein einziges gespieltes Lächeln die Stimmung ein wenig. Wurde oft gelächelt, schwand dieser Effekt, und mit Geldandrohung verschwand er ganz. Bei schönen Bildern brachte das Lächeln wenig, und wer wiederholt oder unter Druck lächelte, war eher gereizt oder verärgert.
-
-Warum das wichtig ist: Ein kurzes, freiwilliges Lächeln in einem schlechten Moment kann ein kleiner Stimmungsheber sein. Dauerlächeln auf Befehl, etwa im Job, scheint dagegen eher zu zermürben als aufzubauen.
-
-Vorbehalt: Das war ein Online-Versuch mit Bildern, kein Test im echten Arbeitsalltag, und die Geldstrafe war nur angedroht. Es ist eine einzelne Studie, und die Stimmung wurde nur per Selbstauskunft erfasst. Außenstehende Fachleute meinen, es könnte auch einfach Genervtsein sein.
-
-Quelle: University of Florida (Pressemitteilung, EurekAlert) – https://www.eurekalert.org/news-releases/1150435</description>
-  </item>
-  <item>
-   <title>Aspirin gegen Demenz: Ein Hinweis bei einer kleinen Gruppe, aber noch kein Grund, es zu schlucken</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-mythos-aspirin-demenz</link>
-   <guid isPermaLink="false">2026-12-16-mythos-aspirin-demenz</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>mythen</category>
-   <description>Immer wieder heißt es, eine kleine Aspirin pro Tag könne das Gehirn schützen. Frühere große Studien mit älteren Menschen haben das allerdings insgesamt nicht bestätigt. Ein Forschungsteam aus Australien hat deshalb die Daten einer dieser Studien noch einmal genauer angesehen, mit mehr als 13.500 Teilnehmenden. Sie fragten, ob Aspirin vielleicht bei Menschen hilft, deren Erbanlagen auf eine bestimmte Zahl an Blutplättchen, also winzigen Zellen für die Blutgerinnung, hindeuten. Bei dem Fünftel mit den höchsten Werten bekamen 1 von 100 Aspirin-Einnehmenden eine Demenz, aber 3,3 von 100 in der Scheinmittel-Gruppe. Im selben Fünftel kam es mit Aspirin aber auch doppelt so oft zu schweren Blutungen: bei 4,4 von 100 statt bei 2,1 von 100.
-
-Warum das wichtig ist: Aspirin zur Vorbeugung gegen Demenz einzunehmen ist weiterhin nicht belegt. Wer erwägt, es dafür zu nehmen, sollte das mit einer Ärztin oder einem Arzt besprechen, denn Blutungen sind ein echtes Risiko.
-
-Vorbehalt: Das ist eine nachträgliche Auswertung einer Untergruppe, bei der schnell Zufallstreffer entstehen. Sie muss in anderen Studien bestätigt werden. Die Forschenden raten selbst davon ab, wegen dieses Ergebnisses mit Aspirin anzufangen. Die „70 Prozent weniger“ sind ein Verhältnis; der tatsächliche Unterschied beträgt gut 2 von 100 Menschen.
-
-Quelle: Monash University (Pressemitteilung) – https://www.monash.edu/news/articles/genetic-analysis-reveals-potential-benefit-of-aspirin-for-reducing-dementia-risk</description>
-  </item>
-  <item>
-   <title>Wälder wiederherstellen: KI soll der natürlichen Erholung helfen, nicht das Baumpflanzen ersetzen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-ki-waldrestaurierung-natuerliche-erholung</link>
-   <guid isPermaLink="false">2026-12-16-ki-waldrestaurierung-natuerliche-erholung</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Wenn Wald zerstört wurde, denken viele zuerst ans Bäumepflanzen. Forschende aus Brasilien argumentieren in einem Fachartikel, dass man Wälder nicht wie ein Bauprojekt wieder zusammensetzen kann. Oft erholt sich ein Wald von selbst, wenn man ihn lässt und schützt, denn so bilden sich ganz von allein passende Mischungen aus Pflanzen und Tieren. Die KI sehen sie als Werkzeug, das zum Beispiel hilft zu erkennen, wo sich Wald von allein erholen kann und wo nachgeholfen werden muss. Zugleich warnen sie vor Fallstricken: KI ist nicht neutral, denn ihre Ergebnisse hängen von den Daten und den Wertungen ab, die man ihr mitgibt. Sie könnte Baumarten bevorzugen, über die viel bekannt ist, und seltene Arten übersehen. Und sie könnte dazu verleiten, einfach mehr Bäume zu pflanzen, statt der Natur Zeit zu lassen.
-
-Warum das wichtig ist: Es lohnt sich zu fragen, wer ein Wiederaufforstungsprojekt plant und wie. Mehr gepflanzte Bäume sind nicht automatisch mehr Wald.
-
-Vorbehalt: Es ist ein Meinungs- und Konzeptartikel ohne eigene Messungen oder Zahlen. Ob der Ansatz in der Praxis besser funktioniert, muss sich erst zeigen.
-
-Quelle: Trends in Ecology &amp; Evolution – https://doi.org/10.1016/j.tree.2026.08.008</description>
-  </item>
-  <item>
-   <title>KI-Text-Erkennungsprogramme urteilen über denselben Fachtext höchst unterschiedlich, wenn er sprachlich überarbeitet wird</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-ki-textdetektoren-lektorat</link>
-   <guid isPermaLink="false">2026-12-16-ki-textdetektoren-lektorat</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Programme, die erkennen sollen, ob ein Text von einer KI stammt, werden auch bei wissenschaftlichen Arbeiten eingesetzt. Manche Studien meinten, sie hielten Texte von Menschen, die nicht Muttersprachler sind, öfter fälschlich für KI-Texte. Aber vielleicht liegt das nur am Thema oder Stil. Ein Forschungsteam nutzte deshalb eine Sammlung von mehr als 135.000 Textpaaren: dieselbe Arbeit einmal im Original, einmal nach dem sprachlichen Lektorat durch Muttersprachler. Autorin und Inhalt blieben gleich, nur der Stil änderte sich. Getestet wurden 13 frei verfügbare Erkennungsprogramme. Der Anteil menschlicher Texte, die fälschlich als KI galten, lag je nach Programm zwischen 0 und 100 Prozent. Und dieselben Änderungen ließen die KI-Wertung bei manchen Programmen steigen und bei anderen sinken.
-
-Warum das wichtig ist: Ein Urteil „das war eine KI“ von so einem Programm ist kein Beweis. Wer damit Forschende oder Studierende verdächtigt, kann sich irren, und das trifft vor allem Menschen, die Englisch als Fremdsprache schreiben.
-
-Vorbehalt: Es ist ein Vorabdruck ohne unabhängige Prüfung. Gekaufte Programme und echte KI-Vergleichstexte waren nicht dabei, deshalb lässt sich keine allgemeine Fehlerquote nennen. Dass der Stil allein alles erklärt, behaupten die Autoren selbst nicht.
-
-Quelle: arXiv: Style as a Confound – https://arxiv.org/abs/2608.26710</description>
-  </item>
-  <item>
-   <title>KI für die Pflanzenzüchtung: Von elf geprüften Systemen wurde keines unabhängig in einem Zuchtprogramm getestet</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-ki-pflanzenzuechtung-nicht-geprueft</link>
-   <guid isPermaLink="false">2026-12-16-ki-pflanzenzuechtung-nicht-geprueft</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Eine neue Getreide- oder Gemüsesorte zu züchten dauert oft 10 bis 15 Jahre. Viele hoffen, dass KI das beschleunigt, auch damit Pflanzen besser mit Hitze und Trockenheit zurechtkommen. Forschende aus Südkorea und den USA haben deshalb nachgesehen, wie gut die Versprechen belegt sind. Sie haben vier Arten von KI-Modellen verglichen, darunter Sprachmodelle ähnlich wie Chatbots, und elf typische Systeme daraufhin angeschaut, wie gründlich sie überprüft wurden. Das Ergebnis ist ernüchternd: Keines der elf Systeme war unabhängig in einem echten Zuchtprogramm oder im Feldversuch getestet worden. Die Sprachmodelle wurden meist nur mit Testfragen geprüft, die ihre eigenen Entwickler gestellt hatten. Eine Studie, die zeigt, dass mit ihrer Hilfe geplante Kreuzungen tatsächlich bessere Pflanzen ergeben, fand das Team nicht.
-
-Warum das wichtig ist: Meldungen, dass KI die Landwirtschaft von morgen sichert, sind oft noch Versprechen. Bevor sie Sorten für den Klimawandel liefern kann, muss sie sich auf dem Acker bewähren.
-
-Vorbehalt: Das ist eine Übersicht über vorhandene Arbeiten, kein eigener Versuch. Fehlende Prüfungen heißen nicht, dass die Systeme schlecht sind, sondern nur, dass man es noch nicht weiß. Das vorgeschlagene Arbeitsmodell mit menschlicher Kontrolle ist bisher nur ein Konzept.
-
-Quelle: Molecular Plant – https://doi.org/10.1016/j.molp.2026.10.020</description>
   </item>
  </channel>
 </rss>

@@ -1,0 +1,44 @@
+{
+ "published": "2026-12-16",
+ "countries": [
+  "US"
+ ],
+ "institution": "Women's Health Initiative (USA)",
+ "maturity": "clinical",
+ "evidence": "rct",
+ "verdict": "busted",
+ "source": {
+  "name": "JAMA Cardiology",
+  "url": "https://doi.org/10.1001/jamacardio.2026.5721"
+ },
+ "de": {
+  "myth": "Wenn man ältere Menschen aus der Ferne zu etwas mehr Bewegung anstupst, bekommen sie seltener Herzinfarkt und Schlaganfall.",
+  "title": "Bewegungs-Anstupser für ältere Frauen: Mehr Aktivität, aber nicht weniger Herzinfarkte und Schlaganfälle",
+  "summary": "Bewegung gilt als gut fürs Herz, und so liegt der Gedanke nahe, schon ein sanfter Anstoß könne Herzinfarkte und Schlaganfälle verhindern. In den USA haben Forschende das an fast 50.000 Frauen geprüft, im Schnitt knapp 80 Jahre alt. Per Los wurde entschieden, wer ein Programm bekam: Rundbriefe, kurze monatliche Motivations-Anrufe, E-Mails und eine Webseite, alles aus der Ferne und ohne persönliches Training. Die anderen Frauen bekamen nichts. Nach etwa neun Jahren hatten die Frauen im Programm sich laut eigener Angabe etwas mehr bewegt. Herzinfarkte, Schlaganfälle und Herztodesfälle traten aber in beiden Gruppen praktisch gleich oft auf, bei etwa 2,9 von 100 Frauen pro Jahr.",
+  "why": "Das Ergebnis heißt nicht, dass Bewegung im Alter nutzlos ist. Es zeigt, dass ein leichtes Anstupser-Programm nicht reicht, um das Herz messbar zu schützen. Wer sich selbst mehr bewegt, tut dem Körper aber auch aus anderen Gründen gut, etwa für Beweglichkeit und Sicherheit im Alltag.",
+  "caveat": "Der Zuwachs an Bewegung war klein und wurde nur per Fragebogen erfragt, also aus der Erinnerung. Vielleicht hätte ein stärkeres, persönlicheres Programm mehr bewirkt. Viele Frauen waren schon aktiv oder bereits in medizinischer Behandlung, und die Gruppe war wenig vielfältig, die meisten waren weiß. Die Studie sagt deshalb nichts darüber, was kräftiges, regelmäßiges Training bewirkt."
+ },
+ "en": {
+  "myth": "If you nudge older people from a distance to move a little more, they get fewer heart attacks and strokes.",
+  "title": "Activity nudges for older women: more movement, but no fewer heart attacks and strokes",
+  "summary": "Exercise is considered good for the heart, so it seems logical that even a gentle push could prevent heart attacks and strokes. Researchers in the USA tested this on almost 50,000 women, on average nearly 80 years old. A lottery decided who got a programme: newsletters, short monthly motivational phone calls, emails and a website, all remote and with no personal coaching. The other women received nothing. After about nine years, the women in the programme said they had moved somewhat more. But heart attacks, strokes and deaths from heart disease occurred about equally often in both groups, at around 2.9 per 100 women per year.",
+  "why": "The result does not mean exercise is useless in old age. It shows that a light nudge programme is not enough to measurably protect the heart. Moving more yourself is still good for the body for other reasons, such as mobility and safety in daily life.",
+  "caveat": "The increase in activity was small and only asked about in questionnaires, so from memory. A stronger, more personal programme might have achieved more. Many women were already active or already under medical treatment, and the group was not very diverse, most were white. The study therefore says nothing about what vigorous, regular training achieves."
+ },
+ "ru": {
+  "myth": "Если издалека подталкивать пожилых людей чуть больше двигаться, у них будет меньше инфарктов и инсультов.",
+  "title": "Мотивация к движению для пожилых женщин: двигаться стали больше, но инфарктов и инсультов не стало меньше",
+  "summary": "Движение считается полезным для сердца, поэтому кажется логичным, что даже мягкий толчок может предотвратить инфаркты и инсульты. В США это проверили почти на 50 000 женщин, в среднем почти 80 лет. Жребий решал, кто получит программу: рассылки, короткие ежемесячные мотивирующие звонки, электронные письма и сайт, всё на расстоянии и без личных тренировок. Остальные женщины ничего не получали. Через примерно девять лет женщины из программы по собственным словам стали немного больше двигаться. Но инфаркты, инсульты и смерти от болезней сердца в обеих группах случались почти одинаково часто, около 2,9 на 100 женщин в год.",
+  "why": "Результат не значит, что движение в старости бесполезно. Он показывает, что лёгкой программы-подталкивания недостаточно, чтобы заметно защитить сердце. Но двигаться самим всё равно полезно по другим причинам, например для подвижности и безопасности в быту.",
+  "caveat": "Прирост активности был небольшим и выяснялся только анкетами, то есть по памяти. Более сильная и личная программа могла бы дать больше. Многие женщины уже были активны или уже лечились, а группа была не слишком разнообразной, в основном белые женщины. Поэтому исследование ничего не говорит о том, что даёт интенсивная регулярная тренировка."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Senior-3336451_1920.jpg/960px-Senior-3336451_1920.jpg",
+  "kind": "photo",
+  "credit": "Foto: pasja1000, CC0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Senior-3336451_1920.jpg"
+ },
+ "id": "2026-12-23-mythos-bewegungsprogramm-aeltere-frauen-herz",
+ "date": "2026-12-23",
+ "category": "mythen"
+}

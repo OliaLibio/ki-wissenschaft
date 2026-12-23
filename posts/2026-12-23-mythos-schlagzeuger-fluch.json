@@ -1,0 +1,50 @@
+{
+ "published": "2026-12-14",
+ "countries": [
+  "DE"
+ ],
+ "institution": "Universität Mannheim (Deutschland)",
+ "maturity": "study",
+ "evidence": "cohort",
+ "verdict": "busted",
+ "source": {
+  "name": "The BMJ (Weihnachtsausgabe)",
+  "url": "https://doi.org/10.1136/bmj-2026-101536"
+ },
+ "more": [
+  {
+   "name": "BMJ Group, Pressemitteilung",
+   "url": "https://bmjgroup.com/vocalists-not-drummers-face-highest-risk-of-death-in-heavy-metal-bands/"
+  }
+ ],
+ "de": {
+  "myth": "Schlagzeuger in Rockbands sterben früher als alle anderen, so wie es der Film „This Is Spinal Tap“ als Fluch erzählt.",
+  "title": "Der „Fluch der Schlagzeuger“ ist ein Mythos: In Metal-Bands sterben eher die Sänger früher",
+  "summary": "In dem Kultfilm „This Is Spinal Tap“ sterben die Schlagzeuger einer Band reihenweise, und viele halten das für einen echten Aberglauben der Rockwelt. Zwei Forschende aus Deutschland haben das zur Weihnachtszeit mit ernster Statistik nachgeprüft. Sie nutzten ein von Fans gepflegtes Online-Archiv für Heavy Metal und werteten über 600.000 Bandmitglieder aus rund 170.000 Bands aus, die zwischen 1950 und 2025 gespielt haben, dazu fast 8.000 Todesfälle. Das Ergebnis: Schlagzeuger starben nicht häufiger als Gitarristen und Bassisten, ihre Sterberate war sogar die niedrigste der drei. Auffällig höher lag sie bei den Sängern, etwa ein Viertel über den Gitarristen. Das galt für Männer, bei Sängerinnen zeigte sich kein Unterschied.",
+  "why": "Ein Fluch an einem Instrument lässt sich in den Daten nicht finden. Wenn Berufsrisiken von Musikern wirklich etwas zeigen, dann eher für die Frontleute. Warum, sagt die Studie nicht. Für den Alltag heißt das vor allem: Aus einer eingängigen Geschichte folgt noch keine Tatsache.",
+  "caveat": "Die Todesfälle stammen aus einem Archiv, das Freiwillige pflegen. Es fehlen sicher Einträge, die Sterberaten sind eher zu niedrig. Raucher, Alkohol, Drogen oder Lebensumstände konnten kaum herausgerechnet werden. Der Unterschied bei den Sängern ist ein Zusammenhang, kein Beleg für eine Ursache. Die Studie betrifft nur Metal-Bands und ist ein bewusst augenzwinkernder Beitrag der Weihnachtsausgabe, aber methodisch regulär durchgeführt."
+ },
+ "en": {
+  "myth": "Drummers in rock bands die earlier than everyone else, as the film \"This Is Spinal Tap\" jokes with its drummer curse.",
+  "title": "The \"drummer curse\" is a myth: in metal bands it is the singers who die earlier",
+  "summary": "In the cult film \"This Is Spinal Tap\", the band's drummers keep dying, and many people treat it as a real superstition of the rock world. Two researchers in Germany checked it with serious statistics for the Christmas season. They used a fan-maintained online archive of heavy metal and analysed more than 600,000 band members from around 170,000 bands active between 1950 and 2025, along with almost 8,000 deaths. The result: drummers did not die more often than guitarists and bassists, and their death rate was actually the lowest of the three. It was clearly higher among singers, about a quarter above guitarists. That held for men; among women singers there was no difference.",
+  "why": "A curse tied to one instrument does not show up in the data. If musicians' occupational risks show anything, it is more about the frontmen. The study does not say why. For everyday life, the lesson is mainly that a catchy story is not yet a fact.",
+  "caveat": "The deaths come from an archive kept by volunteers. Entries are surely missing, so death rates are probably too low. Smoking, alcohol, drugs or living conditions could hardly be taken into account. The difference among singers is an association, not proof of a cause. The study covers metal bands only and is a deliberately tongue-in-cheek Christmas-issue paper, but carried out with regular methods."
+ },
+ "ru": {
+  "myth": "Барабанщики рок-групп умирают раньше остальных, как в фильме «Это Spinal Tap» шутят про проклятие барабанщиков.",
+  "title": "«Проклятие барабанщиков» - миф: в метал-группах раньше умирают скорее вокалисты",
+  "summary": "В культовом фильме «Это Spinal Tap» барабанщики группы один за другим умирают, и многие считают это настоящим суеверием рок-мира. Двое исследователей из Германии проверили это перед Рождеством серьёзной статистикой. Они взяли онлайн-архив хеви-метала, который ведут поклонники, и проанализировали более 600 000 участников примерно 170 000 групп, игравших с 1950 по 2025 год, и почти 8000 смертей. Результат: барабанщики умирали не чаще гитаристов и басистов, а их показатель был даже самым низким из трёх. Заметно выше он оказался у вокалистов, примерно на четверть выше, чем у гитаристов. Это относилось к мужчинам, у женщин-вокалисток разницы не было.",
+  "why": "Проклятие, связанное с одним инструментом, в данных не находится. Если профессиональные риски музыкантов о чём-то говорят, то скорее о frontmen. Почему так, исследование не объясняет. Для повседневной жизни главный вывод: яркая история ещё не факт.",
+  "caveat": "Данные о смертях взяты из архива, который ведут волонтёры. Часть записей наверняка отсутствует, поэтому показатели смертности, вероятно, занижены. Курение, алкоголь, наркотики и условия жизни почти не удалось учесть. Разница у вокалистов - связь, а не доказательство причины. Исследование охватывает только метал-группы и является намеренно шутливой работой рождественского номера, но выполнено обычными методами."
+ },
+ "image": {
+  "src": "https://bmjgroup.com/wp-content/uploads/2026/12/GettyImages-683681532-scaled.jpg",
+  "kind": "press",
+  "credit": "Bild: BMJ Group",
+  "link": "https://bmjgroup.com/vocalists-not-drummers-face-highest-risk-of-death-in-heavy-metal-bands/"
+ },
+ "id": "2026-12-23-mythos-schlagzeuger-fluch",
+ "date": "2026-12-23",
+ "category": "mythen"
+}

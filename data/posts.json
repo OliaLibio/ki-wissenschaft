@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T05:16:27Z",
- "count": 305,
+ "generated": "2026-12-23T05:22:45Z",
+ "count": 313,
  "posts": [
   {
    "published": "2026-12-18",
@@ -41,6 +41,51 @@
    "id": "2026-12-23-wildunfall-ki-warnsysteme",
    "date": "2026-12-23",
    "category": "tiere"
+  },
+  {
+   "id": "2026-12-23-transplantation-ki-entscheidungshilfe-patienten",
+   "date": "2026-12-23",
+   "published": "2026-12-09",
+   "category": "gesundheit",
+   "countries": [
+    "DE"
+   ],
+   "institution": "Universitätsklinikum Regensburg, Friedrich-Alexander-Universität Erlangen-Nürnberg",
+   "maturity": "study",
+   "source": {
+    "name": "npj Digital Medicine",
+    "url": "https://www.nature.com/articles/s41746-026-03575-5"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41746-026-03575-5",
+     "url": "https://doi.org/10.1038/s41746-026-03575-5"
+    }
+   ],
+   "de": {
+    "title": "Wenn die KI im Sprechzimmer mitredet: Nierentransplantierte wollen wissen, wer am Ende entscheidet",
+    "summary": "In manchen Kliniken schlägt ein KI-Programm Ärztinnen und Ärzten Entscheidungen vor, etwa zur Behandlung nach einer Transplantation. Wie erleben das die Patienten? Forschende in Deutschland haben 31 Menschen mit transplantierter Niere über ein halbes Jahr hinweg dreimal ausführlich befragt. Viele hielten die KI für den besseren Datenverarbeiter und waren verunsichert, wenn sie anderer Meinung war als ihre Ärztin. Sie vermissten, dass ihre eigenen Anstrengungen im Alltag nicht berücksichtigt wurden, und es war oft unklar, wer verantwortlich ist. Gut kam an, wenn die Empfehlung gemeinsam am Bildschirm besprochen wurde, schlecht, wenn sie nur kurz gezeigt wurde.",
+    "why": "Die Studie zeigt, dass eine gute KI allein nicht reicht. Patienten möchten wissen, welche Rolle die KI spielt, wer entscheidet und dass sie mitreden dürfen.",
+    "caveat": "Es wurden nur 31 Menschen an einer einzigen Klinik befragt. Die Studie sagt nichts darüber, ob die KI die Behandlung besser macht, sondern nur, wie sie erlebt wird."
+   },
+   "en": {
+    "title": "When AI joins the consultation: kidney transplant patients want to know who makes the final call",
+    "summary": "In some hospitals an AI program suggests decisions to doctors, for example on treatment after a transplant. How do patients experience this? Researchers in Germany interviewed 31 people with a transplanted kidney three times in depth over half a year. Many saw the AI as the better data processor and felt unsure when it disagreed with their doctor. They missed that their own daily efforts were not taken into account, and it was often unclear who was responsible. It went well when the recommendation was discussed together on screen, and badly when it was only shown briefly.",
+    "why": "The study shows that a good AI alone is not enough. Patients want to know what role the AI plays, who decides, and that they can take part in the conversation.",
+    "caveat": "Only 31 people at a single hospital were interviewed. The study says nothing about whether the AI improves treatment, only how it is experienced."
+   },
+   "ru": {
+    "title": "Когда ИИ участвует в приёме: пациенты с пересаженной почкой хотят знать, кто принимает решение",
+    "summary": "В некоторых клиниках программа ИИ предлагает врачам решения, например о лечении после трансплантации. Как это воспринимают пациенты? Исследователи в Германии трижды в течение полугода подробно опросили 31 человека с пересаженной почкой. Многие считали ИИ лучшим обработчиком данных и терялись, если он расходился во мнении с врачом. Им не хватало учёта их собственных усилий в повседневной жизни, а кто отвечает за решение, часто было неясно. Хорошо работало совместное обсуждение рекомендации на экране, плохо — когда её лишь коротко показывали.",
+    "why": "Исследование показывает, что одного хорошего ИИ мало. Пациенты хотят знать, какую роль играет ИИ, кто решает и что они могут участвовать в разговоре.",
+    "caveat": "Опросили лишь 31 человека в одной клинике. Исследование не говорит, улучшает ли ИИ лечение, а лишь то, как его воспринимают."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kidney_for_transplant_from_live_donor.jpg/960px-Kidney_for_transplant_from_live_donor.jpg",
+    "kind": "photo",
+    "credit": "Foto: Rmarlin, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Kidney_for_transplant_from_live_donor.jpg"
+   }
   },
   {
    "id": "2026-12-23-sizilien-steininschriften-zeichen",
@@ -120,6 +165,229 @@
     "kind": "photo",
     "credit": "Foto: Matthew Kon, gemeinfrei (USA), Wikimedia Commons (Seite aus einem Palimpsest, nicht aus der Studie)",
     "link": "https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg"
+   }
+  },
+  {
+   "id": "2026-12-23-parkinson-ki-mrt-neurologen",
+   "date": "2026-12-23",
+   "published": "2026-12-18",
+   "category": "gesundheit",
+   "countries": [
+    "US"
+   ],
+   "institution": "Neurologische Forschungszentren in den USA",
+   "maturity": "study",
+   "source": {
+    "name": "npj Parkinson's Disease",
+    "url": "https://www.nature.com/articles/s41531-026-01698-w"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41531-026-01698-w",
+     "url": "https://doi.org/10.1038/s41531-026-01698-w"
+    }
+   ],
+   "de": {
+    "title": "Hirnscan-KI hilft Neurologen, Parkinson von zwei ähnlichen Krankheiten zu unterscheiden, in einem Testaufbau am Computer",
+    "summary": "Parkinson lässt sich am Anfang leicht mit zwei selteneren Krankheiten verwechseln, die ähnlich aussehen, aber schneller fortschreiten und anders behandelt werden müssen. Ein KI-Programm wertet dafür spezielle Aufnahmen des Gehirns aus und gibt eine Einschätzung ab. Forschende aus den USA wollten wissen, ob das Ärztinnen und Ärzten wirklich hilft. 22 Neurologen beurteilten per Los in zwei Gruppen eingeteilt am Computer 75 Patientenfälle mit Krankenakte, Hirnbild und Videos der Untersuchung. Die Hälfte bekam zusätzlich die KI-Einschätzung. Mit KI lagen sie in etwa 96 von 100 Fällen richtig, ohne KI in etwa 82 von 100. Bei den Fehldiagnosen „Parkinson“ lag der Unterschied etwa beim Vierfachen.",
+    "why": "Eine frühe, richtige Diagnose entscheidet darüber, welche Behandlung und welche Beratung Betroffene bekommen. Die Studie zeigt, wie eine KI als zweite Meinung dienen kann.",
+    "caveat": "Die KI-Einschätzung war in allen getesteten Fällen richtig, im Alltag liegt sie aber nicht immer richtig. Es waren nur 22 Ärzte und 75 Fälle an einem Zentrum, die Bewertung geschah am Computer und nicht an echten Patienten. Ob Patienten dadurch bessere Verläufe haben, ist offen."
+   },
+   "en": {
+    "title": "Brain-scan AI helps neurologists tell Parkinson's from two look-alike diseases, in a computer-based test",
+    "summary": "At the start, Parkinson's disease is easily confused with two rarer diseases that look similar but progress faster and need different care. An AI program analyses special brain scans and gives an assessment. Researchers in the USA wanted to know whether this really helps doctors. 22 neurologists, randomly split into two groups, judged 75 patient cases on a computer using records, brain images and videos of the exam. Half also received the AI's assessment. With the AI they were right in about 96 of 100 cases, without it in about 82 of 100. For wrongly diagnosing Parkinson's, the difference was about fourfold.",
+    "why": "An early, correct diagnosis decides which treatment and advice patients get. The study shows how an AI could serve as a second opinion.",
+    "caveat": "The AI's assessment was correct in all tested cases, which will not always be true in real life. There were only 22 doctors and 75 cases from one centre, judged on a computer rather than with real patients. Whether patients end up better off is unknown."
+   },
+   "ru": {
+    "title": "ИИ по снимкам мозга помогает неврологам отличать болезнь Паркинсона от двух похожих болезней, в тесте на компьютере",
+    "summary": "В начале болезнь Паркинсона легко спутать с двумя более редкими болезнями, которые выглядят похоже, но быстрее прогрессируют и требуют другого лечения. Программа ИИ анализирует специальные снимки мозга и даёт оценку. Исследователи из США хотели узнать, правда ли это помогает врачам. 22 невролога, разделённые по жребию на две группы, разбирали на компьютере 75 случаев по медицинским данным, снимкам мозга и видео осмотра. Половина получала и оценку ИИ. С ИИ они были правы примерно в 96 случаях из 100, без него примерно в 82. По ошибочному диагнозу «Паркинсон» разница была примерно в четыре раза.",
+    "why": "Ранний верный диагноз определяет, какое лечение и какие советы получит пациент. Исследование показывает, как ИИ может служить вторым мнением.",
+    "caveat": "Оценка ИИ была верной во всех проверенных случаях, в жизни так будет не всегда. Участвовали лишь 22 врача и 75 случаев из одного центра, оценка шла на компьютере, а не на живых пациентах. Лучше ли станет пациентам, неизвестно."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41531-026-01698-w/MediaObjects/41531_2026_1698_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, npj Parkinson's Disease",
+    "link": "https://www.nature.com/articles/s41531-026-01698-w"
+   }
+  },
+  {
+   "published": "2026-11-26",
+   "countries": [
+    "US"
+   ],
+   "institution": "Northwestern University, Feinberg School of Medicine (USA)",
+   "maturity": "study",
+   "evidence": "single",
+   "verdict": "partly",
+   "source": {
+    "name": "Endocrine",
+    "url": "https://doi.org/10.1007/s12020-026-04873-4"
+   },
+   "de": {
+    "myth": "Der Testosteronspiegel von Männern sinkt von Jahrzehnt zu Jahrzehnt immer weiter.",
+    "title": "Testosteron bei US-Männern: Kein weiterer Abwärtstrend, die Werte lagen zuletzt sogar etwas höher",
+    "summary": "Seit Jahren heißt es, Männer hätten heute weniger des Hormons Testosteron als ihre Väter und Großväter. Frühere Untersuchungen hatten tatsächlich einen Rückgang gezeigt. Forschende aus den USA wollten wissen, ob sich dieser Trend bis heute fortsetzt. Dafür haben sie Messwerte von gut 4.400 erwachsenen Männern aus einer großen, regelmäßig wiederholten Gesundheitsbefragung der USA verglichen: einmal aus den Jahren 2011 bis 2016, einmal aus 2021 bis 2023. Wer morgens zur Untersuchung kam, wurde im Labor genau gemessen. Das Ergebnis: Nach dem Herausrechnen von Alter, Körpergewicht und Rauchen lag der Durchschnitt zuletzt nicht niedriger, sondern etwas höher, etwa 7 Prozent. Der Anteil der Männer mit auffallend niedrigem Wert blieb mit etwa jedem Fünften gleich.",
+    "why": "Die Schlagzeile vom ständigen Hormonschwund lässt sich mit diesen Daten nicht bestätigen. Wer sich Sorgen macht, sollte aber nicht Statistik, sondern Beschwerden zum Maßstab nehmen und sie ärztlich abklären lassen. Ein ungesunder Lebensstil und Übergewicht senken den Spiegel nachweislich.",
+    "caveat": "Die Daten stammen aus zwei getrennten Zeiträumen, dazwischen fehlen die Jahre 2017 bis 2020. Verglichen wurden verschiedene Männer, nicht dieselben über die Zeit. Ob manche Männer 2021 bis 2023 Testosteron als Medikament nahmen, war nicht erfasst und könnte den Anstieg mit erklären. Gegenüber dem Zeitraum 2015/16 allein war der Unterschied nach strenger Prüfung nicht mehr eindeutig. Die Studie gilt nur für die USA."
+   },
+   "en": {
+    "myth": "Men's testosterone levels keep falling from one decade to the next.",
+    "title": "Testosterone in US men: no further downward trend, levels were even slightly higher recently",
+    "summary": "For years it has been said that men have less of the hormone testosterone than their fathers and grandfathers. Earlier studies did show a decline. Researchers in the USA wanted to know whether that trend continues today. They compared laboratory measurements from just over 4,400 adult men in a large, regularly repeated US health survey: once from 2011 to 2016 and once from 2021 to 2023. All were examined in the morning and measured carefully in the lab. After accounting for age, body weight and smoking, the average was not lower in the latest period but slightly higher, by about 7 percent. The share of men with a clearly low value stayed the same at roughly one in five.",
+    "why": "The headline about ever-shrinking hormone levels cannot be confirmed with these data. But if you are worried, go by symptoms rather than statistics and have them checked by a doctor. An unhealthy lifestyle and excess weight are known to lower levels.",
+    "caveat": "The data come from two separate periods, with 2017 to 2020 missing in between. Different men were compared, not the same men over time. Whether some men took testosterone as medicine in 2021 to 2023 was not recorded and could partly explain the rise. Compared with 2015/16 alone, the difference was no longer clear after strict testing. The study covers the USA only."
+   },
+   "ru": {
+    "myth": "Уровень тестостерона у мужчин с каждым десятилетием продолжает падать.",
+    "title": "Тестостерон у мужчин в США: дальнейшего падения нет, в последние годы уровень был даже чуть выше",
+    "summary": "Уже много лет говорят, что у мужчин сегодня меньше гормона тестостерона, чем у их отцов и дедов. Прежние исследования действительно показывали снижение. Исследователи из США захотели узнать, продолжается ли эта тенденция. Они сравнили лабораторные измерения примерно 4400 взрослых мужчин из большого, регулярно повторяемого опроса о здоровье в США: одни данные за 2011-2016 годы, другие за 2021-2023. Все приходили на обследование утром, и уровень гормона точно измеряли в лаборатории. После поправки на возраст, вес и курение средний уровень в последний период был не ниже, а немного выше, примерно на 7 процентов. Доля мужчин с заметно низким значением осталась прежней, около каждого пятого.",
+    "why": "Заголовок о вечно тающем гормоне по этим данным подтвердить нельзя. Но если вас что-то беспокоит, ориентируйтесь на самочувствие, а не на статистику, и обратитесь к врачу. Нездоровый образ жизни и лишний вес, как известно, снижают уровень.",
+    "caveat": "Данные взяты из двух отдельных периодов, годы 2017-2020 между ними отсутствуют. Сравнивали разных мужчин, а не одних и тех же с течением времени. Принимали ли некоторые мужчины в 2021-2023 годах тестостерон как лекарство, не учитывалось, и это может частично объяснять рост. По сравнению только с 2015-2016 годами разница после строгой проверки уже не была однозначной. Исследование охватывает только США."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs12020-026-04873-4/MediaObjects/12020_2026_4873_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Endocrine",
+    "link": "https://link.springer.com/article/10.1007/s12020-026-04873-4"
+   },
+   "id": "2026-12-23-mythos-testosteron-sinkt",
+   "date": "2026-12-23",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-12-14",
+   "countries": [
+    "DE"
+   ],
+   "institution": "Universität Mannheim (Deutschland)",
+   "maturity": "study",
+   "evidence": "cohort",
+   "verdict": "busted",
+   "source": {
+    "name": "The BMJ (Weihnachtsausgabe)",
+    "url": "https://doi.org/10.1136/bmj-2026-101536"
+   },
+   "more": [
+    {
+     "name": "BMJ Group, Pressemitteilung",
+     "url": "https://bmjgroup.com/vocalists-not-drummers-face-highest-risk-of-death-in-heavy-metal-bands/"
+    }
+   ],
+   "de": {
+    "myth": "Schlagzeuger in Rockbands sterben früher als alle anderen, so wie es der Film „This Is Spinal Tap“ als Fluch erzählt.",
+    "title": "Der „Fluch der Schlagzeuger“ ist ein Mythos: In Metal-Bands sterben eher die Sänger früher",
+    "summary": "In dem Kultfilm „This Is Spinal Tap“ sterben die Schlagzeuger einer Band reihenweise, und viele halten das für einen echten Aberglauben der Rockwelt. Zwei Forschende aus Deutschland haben das zur Weihnachtszeit mit ernster Statistik nachgeprüft. Sie nutzten ein von Fans gepflegtes Online-Archiv für Heavy Metal und werteten über 600.000 Bandmitglieder aus rund 170.000 Bands aus, die zwischen 1950 und 2025 gespielt haben, dazu fast 8.000 Todesfälle. Das Ergebnis: Schlagzeuger starben nicht häufiger als Gitarristen und Bassisten, ihre Sterberate war sogar die niedrigste der drei. Auffällig höher lag sie bei den Sängern, etwa ein Viertel über den Gitarristen. Das galt für Männer, bei Sängerinnen zeigte sich kein Unterschied.",
+    "why": "Ein Fluch an einem Instrument lässt sich in den Daten nicht finden. Wenn Berufsrisiken von Musikern wirklich etwas zeigen, dann eher für die Frontleute. Warum, sagt die Studie nicht. Für den Alltag heißt das vor allem: Aus einer eingängigen Geschichte folgt noch keine Tatsache.",
+    "caveat": "Die Todesfälle stammen aus einem Archiv, das Freiwillige pflegen. Es fehlen sicher Einträge, die Sterberaten sind eher zu niedrig. Raucher, Alkohol, Drogen oder Lebensumstände konnten kaum herausgerechnet werden. Der Unterschied bei den Sängern ist ein Zusammenhang, kein Beleg für eine Ursache. Die Studie betrifft nur Metal-Bands und ist ein bewusst augenzwinkernder Beitrag der Weihnachtsausgabe, aber methodisch regulär durchgeführt."
+   },
+   "en": {
+    "myth": "Drummers in rock bands die earlier than everyone else, as the film \"This Is Spinal Tap\" jokes with its drummer curse.",
+    "title": "The \"drummer curse\" is a myth: in metal bands it is the singers who die earlier",
+    "summary": "In the cult film \"This Is Spinal Tap\", the band's drummers keep dying, and many people treat it as a real superstition of the rock world. Two researchers in Germany checked it with serious statistics for the Christmas season. They used a fan-maintained online archive of heavy metal and analysed more than 600,000 band members from around 170,000 bands active between 1950 and 2025, along with almost 8,000 deaths. The result: drummers did not die more often than guitarists and bassists, and their death rate was actually the lowest of the three. It was clearly higher among singers, about a quarter above guitarists. That held for men; among women singers there was no difference.",
+    "why": "A curse tied to one instrument does not show up in the data. If musicians' occupational risks show anything, it is more about the frontmen. The study does not say why. For everyday life, the lesson is mainly that a catchy story is not yet a fact.",
+    "caveat": "The deaths come from an archive kept by volunteers. Entries are surely missing, so death rates are probably too low. Smoking, alcohol, drugs or living conditions could hardly be taken into account. The difference among singers is an association, not proof of a cause. The study covers metal bands only and is a deliberately tongue-in-cheek Christmas-issue paper, but carried out with regular methods."
+   },
+   "ru": {
+    "myth": "Барабанщики рок-групп умирают раньше остальных, как в фильме «Это Spinal Tap» шутят про проклятие барабанщиков.",
+    "title": "«Проклятие барабанщиков» - миф: в метал-группах раньше умирают скорее вокалисты",
+    "summary": "В культовом фильме «Это Spinal Tap» барабанщики группы один за другим умирают, и многие считают это настоящим суеверием рок-мира. Двое исследователей из Германии проверили это перед Рождеством серьёзной статистикой. Они взяли онлайн-архив хеви-метала, который ведут поклонники, и проанализировали более 600 000 участников примерно 170 000 групп, игравших с 1950 по 2025 год, и почти 8000 смертей. Результат: барабанщики умирали не чаще гитаристов и басистов, а их показатель был даже самым низким из трёх. Заметно выше он оказался у вокалистов, примерно на четверть выше, чем у гитаристов. Это относилось к мужчинам, у женщин-вокалисток разницы не было.",
+    "why": "Проклятие, связанное с одним инструментом, в данных не находится. Если профессиональные риски музыкантов о чём-то говорят, то скорее о frontmen. Почему так, исследование не объясняет. Для повседневной жизни главный вывод: яркая история ещё не факт.",
+    "caveat": "Данные о смертях взяты из архива, который ведут волонтёры. Часть записей наверняка отсутствует, поэтому показатели смертности, вероятно, занижены. Курение, алкоголь, наркотики и условия жизни почти не удалось учесть. Разница у вокалистов - связь, а не доказательство причины. Исследование охватывает только метал-группы и является намеренно шутливой работой рождественского номера, но выполнено обычными методами."
+   },
+   "image": {
+    "src": "https://bmjgroup.com/wp-content/uploads/2026/12/GettyImages-683681532-scaled.jpg",
+    "kind": "press",
+    "credit": "Bild: BMJ Group",
+    "link": "https://bmjgroup.com/vocalists-not-drummers-face-highest-risk-of-death-in-heavy-metal-bands/"
+   },
+   "id": "2026-12-23-mythos-schlagzeuger-fluch",
+   "date": "2026-12-23",
+   "category": "mythen"
+  },
+  {
+   "published": "2026-12-16",
+   "countries": [
+    "US"
+   ],
+   "institution": "Women's Health Initiative (USA)",
+   "maturity": "clinical",
+   "evidence": "rct",
+   "verdict": "busted",
+   "source": {
+    "name": "JAMA Cardiology",
+    "url": "https://doi.org/10.1001/jamacardio.2026.5721"
+   },
+   "de": {
+    "myth": "Wenn man ältere Menschen aus der Ferne zu etwas mehr Bewegung anstupst, bekommen sie seltener Herzinfarkt und Schlaganfall.",
+    "title": "Bewegungs-Anstupser für ältere Frauen: Mehr Aktivität, aber nicht weniger Herzinfarkte und Schlaganfälle",
+    "summary": "Bewegung gilt als gut fürs Herz, und so liegt der Gedanke nahe, schon ein sanfter Anstoß könne Herzinfarkte und Schlaganfälle verhindern. In den USA haben Forschende das an fast 50.000 Frauen geprüft, im Schnitt knapp 80 Jahre alt. Per Los wurde entschieden, wer ein Programm bekam: Rundbriefe, kurze monatliche Motivations-Anrufe, E-Mails und eine Webseite, alles aus der Ferne und ohne persönliches Training. Die anderen Frauen bekamen nichts. Nach etwa neun Jahren hatten die Frauen im Programm sich laut eigener Angabe etwas mehr bewegt. Herzinfarkte, Schlaganfälle und Herztodesfälle traten aber in beiden Gruppen praktisch gleich oft auf, bei etwa 2,9 von 100 Frauen pro Jahr.",
+    "why": "Das Ergebnis heißt nicht, dass Bewegung im Alter nutzlos ist. Es zeigt, dass ein leichtes Anstupser-Programm nicht reicht, um das Herz messbar zu schützen. Wer sich selbst mehr bewegt, tut dem Körper aber auch aus anderen Gründen gut, etwa für Beweglichkeit und Sicherheit im Alltag.",
+    "caveat": "Der Zuwachs an Bewegung war klein und wurde nur per Fragebogen erfragt, also aus der Erinnerung. Vielleicht hätte ein stärkeres, persönlicheres Programm mehr bewirkt. Viele Frauen waren schon aktiv oder bereits in medizinischer Behandlung, und die Gruppe war wenig vielfältig, die meisten waren weiß. Die Studie sagt deshalb nichts darüber, was kräftiges, regelmäßiges Training bewirkt."
+   },
+   "en": {
+    "myth": "If you nudge older people from a distance to move a little more, they get fewer heart attacks and strokes.",
+    "title": "Activity nudges for older women: more movement, but no fewer heart attacks and strokes",
+    "summary": "Exercise is considered good for the heart, so it seems logical that even a gentle push could prevent heart attacks and strokes. Researchers in the USA tested this on almost 50,000 women, on average nearly 80 years old. A lottery decided who got a programme: newsletters, short monthly motivational phone calls, emails and a website, all remote and with no personal coaching. The other women received nothing. After about nine years, the women in the programme said they had moved somewhat more. But heart attacks, strokes and deaths from heart disease occurred about equally often in both groups, at around 2.9 per 100 women per year.",
+    "why": "The result does not mean exercise is useless in old age. It shows that a light nudge programme is not enough to measurably protect the heart. Moving more yourself is still good for the body for other reasons, such as mobility and safety in daily life.",
+    "caveat": "The increase in activity was small and only asked about in questionnaires, so from memory. A stronger, more personal programme might have achieved more. Many women were already active or already under medical treatment, and the group was not very diverse, most were white. The study therefore says nothing about what vigorous, regular training achieves."
+   },
+   "ru": {
+    "myth": "Если издалека подталкивать пожилых людей чуть больше двигаться, у них будет меньше инфарктов и инсультов.",
+    "title": "Мотивация к движению для пожилых женщин: двигаться стали больше, но инфарктов и инсультов не стало меньше",
+    "summary": "Движение считается полезным для сердца, поэтому кажется логичным, что даже мягкий толчок может предотвратить инфаркты и инсульты. В США это проверили почти на 50 000 женщин, в среднем почти 80 лет. Жребий решал, кто получит программу: рассылки, короткие ежемесячные мотивирующие звонки, электронные письма и сайт, всё на расстоянии и без личных тренировок. Остальные женщины ничего не получали. Через примерно девять лет женщины из программы по собственным словам стали немного больше двигаться. Но инфаркты, инсульты и смерти от болезней сердца в обеих группах случались почти одинаково часто, около 2,9 на 100 женщин в год.",
+    "why": "Результат не значит, что движение в старости бесполезно. Он показывает, что лёгкой программы-подталкивания недостаточно, чтобы заметно защитить сердце. Но двигаться самим всё равно полезно по другим причинам, например для подвижности и безопасности в быту.",
+    "caveat": "Прирост активности был небольшим и выяснялся только анкетами, то есть по памяти. Более сильная и личная программа могла бы дать больше. Многие женщины уже были активны или уже лечились, а группа была не слишком разнообразной, в основном белые женщины. Поэтому исследование ничего не говорит о том, что даёт интенсивная регулярная тренировка."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Senior-3336451_1920.jpg/960px-Senior-3336451_1920.jpg",
+    "kind": "photo",
+    "credit": "Foto: pasja1000, CC0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Senior-3336451_1920.jpg"
+   },
+   "id": "2026-12-23-mythos-bewegungsprogramm-aeltere-frauen-herz",
+   "date": "2026-12-23",
+   "category": "mythen"
+  },
+  {
+   "id": "2026-12-23-mammographie-herz-kreislauf-ki",
+   "date": "2026-12-23",
+   "published": "2026-08-27",
+   "category": "gesundheit",
+   "countries": [
+    "IL"
+   ],
+   "institution": "Sheba Medical Center und Universität Tel Aviv, Israel",
+   "maturity": "preprint",
+   "source": {
+    "name": "Europäische Gesellschaft für Kardiologie (Pressemitteilung)",
+    "url": "https://www.escardio.org/news/press/press-releases/ai-could-help-detect-common-cardiovascular-diseases-from-mammograms/"
+   },
+   "more": [],
+   "de": {
+    "title": "KI erkennt auf Mammografie-Bildern Hinweise auf Bluthochdruck und Schlaganfall, aber noch nicht zuverlässig genug für die Praxis",
+    "summary": "Frauen ab etwa 50 werden regelmäßig geröntgt, um Brustkrebs zu finden. Diese Bilder zeigen aber mehr als die Brust, etwa Verkalkungen in Blutgefäßen. Forschende aus Israel haben deshalb eine KI mit fast 100.000 Mammografien von knapp 30.000 Frauen angelernt, Herz-Kreislauf-Erkrankungen zu erkennen. Am besten gelang das beim Schlaganfall: Wenn man der KI eine Frau mit und eine ohne Schlaganfall zeigte, erkannte sie in etwa 86 von 100 Fällen die betroffene. Bei Bluthochdruck waren es etwa 79, bei Durchblutungsstörungen des Herzens etwa 78 von 100.",
+    "why": "Wenn sich das bestätigt, könnten Röntgenbilder, die ohnehin gemacht werden, Frauen zusätzlich auf ein Risiko für Herz und Gefäße aufmerksam machen, ohne zusätzliche Untersuchung.",
+    "caveat": "Die Auswertung geschah rückblickend an Daten aus einem Zentrum und wurde auf einem Kongress vorgestellt, nicht in einer Fachzeitschrift geprüft. Die KI ist eine frühe Version und macht noch zu viele Fehler in beide Richtungen. Sie ersetzt keine übliche Vorsorge."
+   },
+   "en": {
+    "title": "AI finds hints of high blood pressure and stroke on mammograms, but not yet reliably enough for practice",
+    "summary": "Women from around 50 are regularly X-rayed to look for breast cancer. These images show more than the breast, for example hardened blood vessels. Researchers in Israel trained an AI on nearly 100,000 mammograms from almost 30,000 women to recognise cardiovascular conditions. It worked best for stroke: shown one woman with and one without a stroke, it picked the affected one in about 86 of 100 cases. For high blood pressure it was about 79, for reduced blood flow to the heart about 78 of 100.",
+    "why": "If confirmed, X-rays that are taken anyway could also alert women to heart and vessel risks, without an extra examination.",
+    "caveat": "The analysis looked back at data from one centre and was presented at a congress, not checked by a scientific journal. The AI is an early version and still makes too many mistakes in both directions. It does not replace usual check-ups."
+   },
+   "ru": {
+    "title": "ИИ находит на маммограммах признаки высокого давления и инсульта, но для практики пока недостаточно надёжен",
+    "summary": "Женщинам примерно с 50 лет регулярно делают рентген для поиска рака груди. Но снимки показывают больше, чем грудь, например отвердевшие сосуды. Исследователи из Израиля обучили ИИ почти на 100 000 маммограмм примерно 30 000 женщин распознавать болезни сердца и сосудов. Лучше всего получилось с инсультом: если показать ИИ женщину с инсультом и без, он выбирал пострадавшую примерно в 86 случаях из 100. Для высокого давления это было около 79, для недостаточного кровотока в сердце около 78 из 100.",
+    "why": "Если это подтвердится, снимки, которые и так делают, могли бы заодно подсказывать женщинам о рисках для сердца и сосудов без дополнительного обследования.",
+    "caveat": "Анализ был ретроспективным, по данным одного центра, и представлен на конгрессе, а не проверен научным журналом. ИИ — ранняя версия и ещё слишком часто ошибается в обе стороны. Он не заменяет обычные проверки."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mammography_MLO_view_showing_vascular_calcification_of_the_breast.jpg/960px-Mammography_MLO_view_showing_vascular_calcification_of_the_breast.jpg",
+    "kind": "photo",
+    "credit": "Foto: Cerevisae, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Mammography_MLO_view_showing_vascular_calcification_of_the_breast.jpg"
    }
   },
   {
@@ -290,6 +558,97 @@
    "id": "2026-12-23-kaggle-daten-schlaganfall-diabetes",
    "date": "2026-12-23",
    "category": "grenzen"
+  },
+  {
+   "id": "2026-12-23-herzschwaeche-selbststaendigkeit-ki",
+   "date": "2026-12-23",
+   "published": "2026-08-20",
+   "category": "gesundheit",
+   "countries": [
+    "JP"
+   ],
+   "institution": "Juntendo-Universität, Japan",
+   "maturity": "study",
+   "source": {
+    "name": "Juntendo University (Pressemitteilung)",
+    "url": "https://en.juntendo.ac.jp/highlights/news/nid1498"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1016/j.cardfail.2026.08.005",
+     "url": "https://doi.org/10.1016/j.cardfail.2026.08.005"
+    }
+   ],
+   "de": {
+    "title": "KI schätzt, welche älteren Herzschwäche-Patienten nach der Klinik ihre Selbstständigkeit verlieren könnten",
+    "summary": "Wer als älterer Mensch mit Herzschwäche das Krankenhaus lebend verlässt, ist nicht automatisch wieder selbstständig. Viele brauchen später Hilfe im Alltag, doch meist wird nur das Sterberisiko abgeschätzt. Forschende aus Japan haben deshalb die Daten von über 6.000 Menschen ab 65 ausgewertet, die wegen Herzschwäche im Krankenhaus waren und davor selbstständig lebten. Ein Programm lernte aus Angaben wie Gehtempo, Handkraft und Alltagsfähigkeiten beim Entlassen, vorherzusagen, wie es ein Jahr später aussieht: selbstständig, deutlich schwächer oder gestorben. Es war besser als ein gängiger Schwäche-Fragebogen. Bei rund 1.700 Menschen sagte es ein geringes Sterberisiko, aber ein hohes Risiko voraus, die Selbstständigkeit zu verlieren, und tatsächlich traf das bei etwa 57 Prozent von ihnen zu.",
+    "why": "Für viele ältere Menschen zählt nicht nur, wie lange sie leben, sondern ob sie ihr Leben selbst gestalten können. Eine solche Einschätzung könnte helfen, Reha und Unterstützung früher gezielt anzubieten.",
+    "caveat": "Das Programm wurde mit japanischen Registerdaten entwickelt. Bisher ist es ein Prototyp. Erst weitere Studien müssen zeigen, ob Entscheidungen mit seiner Hilfe den Patienten wirklich nützen."
+   },
+   "en": {
+    "title": "AI estimates which older heart failure patients may lose their independence after hospital",
+    "summary": "An older person with heart failure who leaves hospital alive is not automatically independent again. Many need help in daily life later, yet usually only the risk of death is estimated. Researchers in Japan therefore analysed data from more than 6,000 people aged 65 and over who had been in hospital for heart failure and had lived independently before. A program learned from details at discharge, such as walking speed, grip strength and everyday abilities, to predict how things look a year later: independent, much weaker, or dead. It beat a common frailty questionnaire. For about 1,700 people it predicted a low risk of dying but a high risk of losing independence, and this indeed happened to about 57 percent of them.",
+    "why": "For many older people it matters not only how long they live but whether they can run their own lives. Such an estimate could help offer rehabilitation and support earlier and more precisely.",
+    "caveat": "The program was built on Japanese registry data and is so far a prototype. Further studies must show whether decisions guided by it actually benefit patients."
+   },
+   "ru": {
+    "title": "ИИ оценивает, кто из пожилых пациентов с сердечной недостаточностью после больницы может потерять самостоятельность",
+    "summary": "Пожилой человек с сердечной недостаточностью, выписанный живым, не всегда снова становится самостоятельным. Многим потом нужна помощь в быту, но обычно оценивают лишь риск смерти. Исследователи из Японии проанализировали данные более 6000 человек старше 65 лет, лежавших в больнице с сердечной недостаточностью и до этого живших самостоятельно. Программа училась по данным при выписке, например скорости ходьбы, силе рук и бытовым навыкам, предсказывать состояние через год: самостоятельность, заметная слабость или смерть. Она оказалась лучше распространённой анкеты на хрупкость. Для примерно 1700 человек она предсказала низкий риск смерти, но высокий риск потери самостоятельности, и это действительно случилось примерно с 57 процентами из них.",
+    "why": "Многим пожилым важно не только сколько они проживут, но и смогут ли сами вести свою жизнь. Такая оценка могла бы помочь раньше и точнее предлагать реабилитацию и поддержку.",
+    "caveat": "Программа создана на японских данных регистра и пока остаётся прототипом. Нужны новые исследования, чтобы выяснить, приносит ли польза решениям, принятым с её помощью."
+   },
+   "image": {
+    "src": "https://en.juntendo.ac.jp/highlights/wp-content/uploads/2026/10/JNTND_148_3_Infographic_Oct_07_2026-1024x576.jpg",
+    "kind": "press",
+    "credit": "Bild: Juntendo University",
+    "link": "https://en.juntendo.ac.jp/highlights/news/nid1498"
+   }
+  },
+  {
+   "id": "2026-12-23-gesichtserkennung-seltene-krankheiten-vielfalt",
+   "date": "2026-12-23",
+   "published": "2026-12-18",
+   "category": "gesundheit",
+   "countries": [
+    "DE",
+    "INT"
+   ],
+   "institution": "Universitätsklinikum Bonn, Universität Bonn, Universitätsklinikum Köln und internationale Partner",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Genetics",
+    "url": "https://www.nature.com/articles/s41588-026-02868-5"
+   },
+   "more": [
+    {
+     "name": "DOI 10.1038/s41588-026-02868-5",
+     "url": "https://doi.org/10.1038/s41588-026-02868-5"
+    }
+   ],
+   "de": {
+    "title": "Gesichts-KI für seltene Erbkrankheiten erkennt Menschen nicht-europäischer Herkunft deutlich besser, wenn sie auch mit deren Fotos trainiert wird",
+    "summary": "Manche seltene Erbkrankheiten verändern die Gesichtszüge auf typische Weise, und erfahrene Ärztinnen und Ärzte erkennen darin oft einen ersten Hinweis. Es gibt KI-Programme, die Porträtfotos von Patienten vergleichen und Verdachtsdiagnosen vorschlagen. Das Problem: Sie wurden bisher überwiegend mit Fotos von Menschen europäischer Herkunft angelernt. Ein internationales Team unter Beteiligung von Bonn hat deshalb eine weltweite Fotodatenbank aufgebaut, mit knapp 11.000 Porträts von rund 8.300 Patienten und 581 seltenen Krankheiten, darunter über 1.400 bisher unveröffentlichte Bilder. Dann haben die Forschenden geprüft, was passiert, wenn die KI auch mit Fotos von Menschen anderer Herkunft lernt. Das Ergebnis: Bei Patienten nicht-europäischer Herkunft stieg die Trefferquote für die richtige Diagnose an erster Stelle um gut 17 Prozentpunkte, ohne dass sie bei Patienten europäischer Herkunft schlechter wurde.",
+    "why": "Wenn ein Hilfsmittel nur mit einem Teil der Menschen geübt hat, hilft es dem Rest weniger. Diese Studie zeigt, dass sich dieses Ungleichgewicht mit vielfältigeren Daten verkleinern lässt. Für Familien, die lange auf eine Diagnose warten, wäre das ein Fortschritt.",
+    "caveat": "Es handelt sich um eine Auswertung vorhandener Bilder, nicht um einen Test in der Praxis. Das Programm soll Ärztinnen und Ärzte unterstützen und ersetzt weder eine Untersuchung noch einen Gentest. Auch nach der Verbesserung bleiben Unterschiede zwischen den Gruppen möglich."
+   },
+   "en": {
+    "title": "Face-analysis AI for rare genetic diseases works much better for people of non-European ancestry once it is trained on their photos too",
+    "summary": "Some rare genetic diseases change facial features in typical ways, and experienced doctors often see in them a first clue. There are AI programs that compare portrait photos of patients and suggest possible diagnoses. The problem is that they were mostly trained on photos of people of European ancestry. An international team including researchers from Bonn therefore built a global photo database with almost 11,000 portraits of about 8,300 patients and 581 rare conditions, including more than 1,400 previously unpublished images. Then they tested what happens when the AI also learns from photos of people of other ancestries. For patients of non-European ancestry, the chance that the right diagnosis came out on top rose by more than 17 percentage points, without getting worse for patients of European ancestry.",
+    "why": "A tool that has only practised on part of the population helps everyone else less. This study shows that more varied data can narrow that gap. For families waiting years for a diagnosis, that would be progress.",
+    "caveat": "This is an analysis of existing images, not a test in everyday care. The program is meant to support doctors and replaces neither an examination nor a genetic test. Differences between groups may remain even after the improvement."
+   },
+   "ru": {
+    "title": "ИИ для редких наследственных болезней по лицу заметно точнее для людей неевропейского происхождения, если обучать его и на их фотографиях",
+    "summary": "Некоторые редкие наследственные болезни типичным образом меняют черты лица, и опытные врачи часто видят в этом первую подсказку. Есть программы ИИ, которые сравнивают портретные фото пациентов и предлагают возможные диагнозы. Проблема в том, что их в основном обучали на фотографиях людей европейского происхождения. Международная группа с участием исследователей из Бонна создала мировую базу фотографий: почти 11 000 портретов примерно 8300 пациентов и 581 редкое заболевание, в том числе более 1400 неопубликованных снимков. Затем проверили, что будет, если ИИ учится и на фото людей другого происхождения. У пациентов неевропейского происхождения шанс, что верный диагноз окажется на первом месте, вырос более чем на 17 процентных пунктов, а у пациентов европейского происхождения не ухудшился.",
+    "why": "Инструмент, тренировавшийся лишь на части людей, меньше помогает остальным. Исследование показывает, что более разнообразные данные сокращают этот разрыв. Семьям, которые годами ждут диагноза, это дало бы шанс.",
+    "caveat": "Это анализ уже имеющихся снимков, а не проверка в реальной практике. Программа призвана помогать врачам и не заменяет ни осмотр, ни генетический тест. Различия между группами могут сохраниться и после улучшения."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41588-026-02868-5/MediaObjects/41588_2026_2868_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Genetics",
+    "link": "https://www.nature.com/articles/s41588-026-02868-5"
+   }
   },
   {
    "published": "2026-10-30",

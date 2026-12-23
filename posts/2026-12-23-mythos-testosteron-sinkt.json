@@ -1,0 +1,44 @@
+{
+ "published": "2026-11-26",
+ "countries": [
+  "US"
+ ],
+ "institution": "Northwestern University, Feinberg School of Medicine (USA)",
+ "maturity": "study",
+ "evidence": "single",
+ "verdict": "partly",
+ "source": {
+  "name": "Endocrine",
+  "url": "https://doi.org/10.1007/s12020-026-04873-4"
+ },
+ "de": {
+  "myth": "Der Testosteronspiegel von Männern sinkt von Jahrzehnt zu Jahrzehnt immer weiter.",
+  "title": "Testosteron bei US-Männern: Kein weiterer Abwärtstrend, die Werte lagen zuletzt sogar etwas höher",
+  "summary": "Seit Jahren heißt es, Männer hätten heute weniger des Hormons Testosteron als ihre Väter und Großväter. Frühere Untersuchungen hatten tatsächlich einen Rückgang gezeigt. Forschende aus den USA wollten wissen, ob sich dieser Trend bis heute fortsetzt. Dafür haben sie Messwerte von gut 4.400 erwachsenen Männern aus einer großen, regelmäßig wiederholten Gesundheitsbefragung der USA verglichen: einmal aus den Jahren 2011 bis 2016, einmal aus 2021 bis 2023. Wer morgens zur Untersuchung kam, wurde im Labor genau gemessen. Das Ergebnis: Nach dem Herausrechnen von Alter, Körpergewicht und Rauchen lag der Durchschnitt zuletzt nicht niedriger, sondern etwas höher, etwa 7 Prozent. Der Anteil der Männer mit auffallend niedrigem Wert blieb mit etwa jedem Fünften gleich.",
+  "why": "Die Schlagzeile vom ständigen Hormonschwund lässt sich mit diesen Daten nicht bestätigen. Wer sich Sorgen macht, sollte aber nicht Statistik, sondern Beschwerden zum Maßstab nehmen und sie ärztlich abklären lassen. Ein ungesunder Lebensstil und Übergewicht senken den Spiegel nachweislich.",
+  "caveat": "Die Daten stammen aus zwei getrennten Zeiträumen, dazwischen fehlen die Jahre 2017 bis 2020. Verglichen wurden verschiedene Männer, nicht dieselben über die Zeit. Ob manche Männer 2021 bis 2023 Testosteron als Medikament nahmen, war nicht erfasst und könnte den Anstieg mit erklären. Gegenüber dem Zeitraum 2015/16 allein war der Unterschied nach strenger Prüfung nicht mehr eindeutig. Die Studie gilt nur für die USA."
+ },
+ "en": {
+  "myth": "Men's testosterone levels keep falling from one decade to the next.",
+  "title": "Testosterone in US men: no further downward trend, levels were even slightly higher recently",
+  "summary": "For years it has been said that men have less of the hormone testosterone than their fathers and grandfathers. Earlier studies did show a decline. Researchers in the USA wanted to know whether that trend continues today. They compared laboratory measurements from just over 4,400 adult men in a large, regularly repeated US health survey: once from 2011 to 2016 and once from 2021 to 2023. All were examined in the morning and measured carefully in the lab. After accounting for age, body weight and smoking, the average was not lower in the latest period but slightly higher, by about 7 percent. The share of men with a clearly low value stayed the same at roughly one in five.",
+  "why": "The headline about ever-shrinking hormone levels cannot be confirmed with these data. But if you are worried, go by symptoms rather than statistics and have them checked by a doctor. An unhealthy lifestyle and excess weight are known to lower levels.",
+  "caveat": "The data come from two separate periods, with 2017 to 2020 missing in between. Different men were compared, not the same men over time. Whether some men took testosterone as medicine in 2021 to 2023 was not recorded and could partly explain the rise. Compared with 2015/16 alone, the difference was no longer clear after strict testing. The study covers the USA only."
+ },
+ "ru": {
+  "myth": "Уровень тестостерона у мужчин с каждым десятилетием продолжает падать.",
+  "title": "Тестостерон у мужчин в США: дальнейшего падения нет, в последние годы уровень был даже чуть выше",
+  "summary": "Уже много лет говорят, что у мужчин сегодня меньше гормона тестостерона, чем у их отцов и дедов. Прежние исследования действительно показывали снижение. Исследователи из США захотели узнать, продолжается ли эта тенденция. Они сравнили лабораторные измерения примерно 4400 взрослых мужчин из большого, регулярно повторяемого опроса о здоровье в США: одни данные за 2011-2016 годы, другие за 2021-2023. Все приходили на обследование утром, и уровень гормона точно измеряли в лаборатории. После поправки на возраст, вес и курение средний уровень в последний период был не ниже, а немного выше, примерно на 7 процентов. Доля мужчин с заметно низким значением осталась прежней, около каждого пятого.",
+  "why": "Заголовок о вечно тающем гормоне по этим данным подтвердить нельзя. Но если вас что-то беспокоит, ориентируйтесь на самочувствие, а не на статистику, и обратитесь к врачу. Нездоровый образ жизни и лишний вес, как известно, снижают уровень.",
+  "caveat": "Данные взяты из двух отдельных периодов, годы 2017-2020 между ними отсутствуют. Сравнивали разных мужчин, а не одних и тех же с течением времени. Принимали ли некоторые мужчины в 2021-2023 годах тестостерон как лекарство, не учитывалось, и это может частично объяснять рост. По сравнению только с 2015-2016 годами разница после строгой проверки уже не была однозначной. Исследование охватывает только США."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs12020-026-04873-4/MediaObjects/12020_2026_4873_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Endocrine",
+  "link": "https://link.springer.com/article/10.1007/s12020-026-04873-4"
+ },
+ "id": "2026-12-23-mythos-testosteron-sinkt",
+ "date": "2026-12-23",
+ "category": "mythen"
+}
