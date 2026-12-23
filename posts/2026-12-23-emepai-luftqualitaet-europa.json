@@ -1,0 +1,39 @@
+{
+ "published": "2026-10-30",
+ "countries": [
+  "NO"
+ ],
+ "institution": "Norwegisches Meteorologisches Institut",
+ "maturity": "preprint",
+ "source": {
+  "name": "EGUsphere (Vorabdruck, in Begutachtung bei Geoscientific Model Development)",
+  "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5855/"
+ },
+ "de": {
+  "title": "KI rechnet Luftqualität für ganz Europa mehr als 200-mal schneller als das Physikmodell, das sie nachahmt",
+  "summary": "Wie sauber die Luft in Europa in den nächsten Tagen ist, berechnen Fachleute mit aufwendigen Chemie-Programmen, die große Rechner lange beschäftigen. Ein norwegisches Institut hat nun eine KI namens EMEPai trainiert, die das Ergebnis eines solchen Programms nachahmt. Sie liefert alle drei Stunden Werte für fünf Schadstoffe, darunter Stickstoffdioxid, Ozon und Feinstaub, bis zu vier Tage im Voraus. Eine Vorhersage dauert nur Sekunden auf einer Grafikkarte, der gesamte Ablauf ist laut dem Vorabdruck 230- bis 460-mal schneller als beim Vorbild. Gegen Messwerte war sie besser als dessen Rückrechnung und in einem Testbetrieb ähnlich gut oder besser als der Vorhersagedienst des europäischen Copernicus-Programms.",
+  "why": "Wenn Luftvorhersagen so billig werden, könnten sie öfter, feiner und für mehr Regionen berechnet werden und Warnungen genauer machen.",
+  "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute abschließend geprüft haben. Bei Schwefeldioxid und bei besonders hohen Schadstoffwerten ist die KI schwächer. Der Testzeitraum für den Vergleich reichte nur von etwa November 2025 bis Juni 2026 und enthielt kaum Ozon-Saison. Kritische Gutachter bemängelten zudem, dass natürliche Quellen wie Staub, Meersalz oder Brände fehlen und die Aussage „ähnlich gut oder besser“ zu breit sei."
+ },
+ "en": {
+  "title": "AI computes air quality for all of Europe more than 200 times faster than the physics model it imitates",
+  "summary": "How clean Europe's air will be in the next few days is worked out with complex chemistry programs that keep large computers busy for a long time. A Norwegian institute has now trained an AI called EMEPai that imitates the output of such a program. It gives values every three hours for five pollutants, including nitrogen dioxide, ozone and fine dust, up to four days ahead. One forecast takes only seconds on a graphics card, and according to the preprint the whole workflow is 230 to 460 times faster than the original. Against measurements it did better than the original's back-calculation, and in a trial run it was about as good as or better than the forecast service of the European Copernicus programme.",
+  "why": "If air forecasts become this cheap, they could be calculated more often, in finer detail and for more regions, making warnings more precise.",
+  "caveat": "This is a preprint that independent experts have not finished reviewing. The AI is weaker for sulphur dioxide and for very high pollution levels. The comparison period only ran from about November 2025 to June 2026 and hardly covered the ozone season. Critical reviewers also noted that natural sources such as dust, sea salt or fires are missing and that the claim \"as good or better\" is too broad."
+ },
+ "ru": {
+  "title": "ИИ считает качество воздуха для всей Европы более чем в 200 раз быстрее, чем физическая модель, которую он имитирует",
+  "summary": "Насколько чистым будет воздух в Европе в ближайшие дни, считают сложные химические программы, которые надолго занимают большие компьютеры. Норвежский институт обучил ИИ EMEPai, который имитирует результат такой программы. Он выдаёт значения каждые три часа по пяти загрязняющим веществам, включая диоксид азота, озон и мелкую пыль, на срок до четырёх дней. Один прогноз занимает секунды на видеокарте, а весь процесс, по данным препринта, быстрее оригинала в 230–460 раз. По сравнению с измерениями он оказался лучше пересчёта оригинала, а в пробной эксплуатации примерно так же хорош или лучше прогнозной службы европейской программы Copernicus.",
+  "why": "Если прогнозы воздуха станут такими дешёвыми, их можно будет считать чаще, подробнее и для большего числа регионов, а предупреждения станут точнее.",
+  "caveat": "Это препринт, который независимые специалисты ещё не завершили проверять. Для диоксида серы и очень высоких уровней загрязнения ИИ слабее. Период сравнения был лишь с ноября 2025 по июнь 2026 года и почти не охватывал сезон озона. Критичные рецензенты также отметили, что естественные источники вроде пыли, морской соли или пожаров не учтены, а формулировка «так же хорош или лучше» слишком широка."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Smog_%28Satellite_picture%29.jpg/960px-Smog_%28Satellite_picture%29.jpg",
+  "kind": "photo",
+  "credit": "Foto: Alexander Gerst, CC BY-SA 2.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Smog_(Satellite_picture).jpg"
+ },
+ "id": "2026-12-23-emepai-luftqualitaet-europa",
+ "date": "2026-12-23",
+ "category": "klima"
+}

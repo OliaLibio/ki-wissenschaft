@@ -1,0 +1,39 @@
+{
+ "published": "2026-12-08",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Nanjing University / FuYao Intelligence (Beijing)",
+ "maturity": "study",
+ "source": {
+  "name": "Geoscientific Model Development",
+  "url": "https://gmd.copernicus.org/articles/19/11629/2026/"
+ },
+ "de": {
+  "title": "KI sagt Feinstaub im Raum Peking in Sekunden voraus und schlägt kurzfristig ein europäisches Vorhersagesystem",
+  "summary": "Ob man morgen gefahrlos draußen joggen kann, hängt auch von der Luft ab. Solche Luftqualitäts-Vorhersagen werden meist mit riesigen Physik-Rechenprogrammen erstellt, die viel Zeit und Rechenleistung brauchen. Forschende aus China haben stattdessen eine KI namens BiXiao gebaut, die für den Großraum Peking Wetterdaten mit Messwerten von Luftmessstationen zusammenbringt. Eine 72-Stunden-Vorhersage für sechs Schadstoffe dauert damit etwa 30 Sekunden auf einer einzigen Grafikkarte. Für die ersten sechs Stunden war der Fehler bei Feinstaub deutlich kleiner als beim Vorhersagedienst des europäischen Copernicus-Programms, bei der Feinstaubsorte PM2,5 (winzige Teilchen, die tief in die Lunge gelangen) etwa halb so groß. In zwei ausgewählten Smog-Episoden schnitt die KI auch besser ab als ein klassisches Physikmodell.",
+  "why": "Schnellere und genauere Luftvorhersagen könnten Warnungen vor Smog früher und lokaler machen, etwa für Schulen oder Menschen mit Asthma.",
+  "caveat": "Der Vorsprung schmilzt mit der Zeit: Bei 72 Stunden Vorhersage war die KI kaum noch besser als der Vergleichsdienst. Getestet wurde nur im Raum Peking, mit Daten von 78 Messstationen. Die Autorinnen und Autoren weisen selbst darauf hin, dass der Vorteil zum Teil daher kommen kann, dass die KI die aktuellen Messwerte kennt. Einige Beteiligte sind mit einer Firma verbunden, die an dem Modell beteiligt ist."
+ },
+ "en": {
+  "title": "AI forecasts air pollution around Beijing in seconds and beats a European forecast service in the short term",
+  "summary": "Whether it is safe to go jogging tomorrow also depends on the air. Air-quality forecasts are usually made with huge physics-based computer programs that need a lot of time and computing power. Researchers in China built an AI called BiXiao instead, which combines weather data with readings from air-monitoring stations for the Beijing region. A 72-hour forecast for six pollutants takes about 30 seconds on a single graphics card. For the first six hours, its error for fine dust was clearly smaller than that of the European Copernicus forecast service, roughly half as large for PM2.5 (tiny particles that reach deep into the lungs). In two chosen smog episodes, the AI also did better than a classic physics model.",
+  "why": "Faster and more precise air forecasts could make smog warnings earlier and more local, for example for schools or people with asthma.",
+  "caveat": "The advantage fades over time: at 72 hours ahead the AI was barely better than the comparison service. It was only tested around Beijing, with data from 78 monitoring stations. The authors themselves note that part of the advantage may come from the AI knowing the current measurements. Some of the authors are linked to a company involved in the model."
+ },
+ "ru": {
+  "title": "ИИ за секунды прогнозирует загрязнение воздуха под Пекином и в краткосрочной перспективе опережает европейскую службу",
+  "summary": "Можно ли завтра безопасно бегать на улице, зависит и от воздуха. Прогнозы качества воздуха обычно делают огромные физические программы, которым нужно много времени и вычислительной мощности. Исследователи из Китая вместо этого создали ИИ BiXiao, который для региона Пекина объединяет данные о погоде с показаниями станций, измеряющих воздух. Прогноз на 72 часа по шести загрязняющим веществам занимает около 30 секунд на одной видеокарте. В первые шесть часов ошибка по мелкой пыли была заметно меньше, чем у прогнозной службы европейской программы Copernicus, для PM2,5 (крошечных частиц, проникающих глубоко в лёгкие) примерно вдвое. В двух выбранных эпизодах смога ИИ также справился лучше классической физической модели.",
+  "why": "Более быстрые и точные прогнозы воздуха могли бы сделать предупреждения о смоге более ранними и местными, например для школ или людей с астмой.",
+  "caveat": "Преимущество со временем тает: на 72 часа вперёд ИИ был почти не лучше службы сравнения. Проверяли только в районе Пекина, по данным 78 станций. Сами авторы отмечают, что часть преимущества может объясняться тем, что ИИ знает текущие измерения. Некоторые авторы связаны с компанией, участвующей в разработке модели."
+ },
+ "image": {
+  "src": "https://gmd.copernicus.org/articles/19/11629/2026/gmd-19-11629-2026-f02-web.png",
+  "kind": "figure",
+  "credit": "Abbildung 2 der Studie, Geoscientific Model Development",
+  "link": "https://gmd.copernicus.org/articles/19/11629/2026/"
+ },
+ "id": "2026-12-23-bixiao-luftqualitaet-peking",
+ "date": "2026-12-23",
+ "category": "klima"
+}

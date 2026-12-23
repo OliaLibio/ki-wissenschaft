@@ -20,6 +20,34 @@ Vorbehalt: Es ist ein Überblick, den die Autoren selbst nicht als vollständige
 Quelle: Future Transportation (MDPI) – https://www.mdpi.com/2673-7590/6/6/319</description>
   </item>
   <item>
+   <title>27 KI-Programme lesen Buchstaben auf antiken Steininschriften aus Sizilien: Etwa drei von vier Zeichen werden richtig erkannt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-sizilien-steininschriften-zeichen</link>
+   <guid isPermaLink="false">2026-12-23-sizilien-steininschriften-zeichen</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Auf Sizilien sind viele Inschriften in Stein erhalten, die Griechen und Römer vor rund 2.000 Jahren und mehr hinterlassen haben. Sie zu lesen ist mühsam, denn die Steine sind verwittert, die Fotos oft schlecht beleuchtet oder schief aufgenommen. Ein Forschungsteam hat nun 27 verschiedene, neuere Bilderkennungsprogramme gegeneinander antreten lassen. Sie sollten auf Fotos solcher Steine erst finden, wo ein Buchstabe sitzt, und dann sagen, welcher es ist. Als Maß dient ein Wert zwischen 0 und 1, bei dem 1 fehlerfreie Arbeit bedeutet. Das beste Ergebnis lag beim Finden der Buchstaben bei 0,73 und beim Bestimmen bei 0,76. Das ist brauchbar, aber weit von fehlerfrei entfernt.
+
+Warum das wichtig ist: Wer Inschriften per Computer vorsortieren kann, spart Fachleuten viel Handarbeit und macht große Sammlungen leichter durchsuchbar. Die Studie zeigt auch ehrlich, was heute schon geht und was nicht.
+
+Vorbehalt: Die Fotos stammen nur aus Sizilien und enthalten nur griechische und lateinische Schrift. Nur ein Teil der Bilder war von Hand beschriftet. Die Studie ist ein Vorabdruck und wurde noch nicht von unabhängigen Fachleuten geprüft.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2612.24718</description>
+  </item>
+  <item>
+   <title>Kann Erbgut im Pergament verraten, ob eine Handschrift abgeschabt und neu beschrieben wurde? KI findet bisher keinen Unterschied</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-pergament-dna-palimpseste</link>
+   <guid isPermaLink="false">2026-12-23-pergament-dna-palimpseste</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Im Mittelalter war Pergament, also Papier aus Tierhaut, teuer. Deshalb schabte man alte Schrift manchmal ab und schrieb neu darüber, das nennt man Palimpsest. Eine Studie fragt, ob man das den Seiten auch ansehen kann, ohne sie zu beschädigen: am Erbgut der Tiere, aus deren Haut das Pergament gemacht wurde. Dafür wurde Erbgut von der Oberfläche der Blätter abgebürstet und gelesen. Das Ergebnis war zunächst, dass abgeschabte und nur einmal beschriebene Blätter fast gleiche Erbgutmuster haben. Das Abschaben zerstört das Erbgut also nicht. Dann wurden lernende Computerprogramme darauf trainiert, beide Arten zu unterscheiden. Sie schafften das mit dem Erbgut allein nicht zuverlässig.
+
+Warum das wichtig ist: Auch ein Ergebnis wie dieses ist nützlich: Es zeigt, dass diese Spur für die Frage nach wiederverwendetem Pergament nicht taugt, und spart anderen Teams den Versuch.
+
+Vorbehalt: Die Ergebnisse sind ausdrücklich vorläufig. Auf der Seite stehen weder Zahl der Blätter noch Trefferquoten, wie gut oder schlecht die Programme waren, lässt sich dort also nicht beurteilen.
+
+Quelle: Anthology of Computers and the Humanities, Band 5 – https://anthology.ach.org/volumes/vol0005/the-manuscript-as-dataset-biological-evidence-and/</description>
+  </item>
+  <item>
    <title>Sprachprogramme sagen Eigenschaften von Molekülen voraus, aber ohne Hinweis auf den Stoffnamen fällt die Trefferquote teils auf die Hälfte</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-llm-molekuel-eigenschaften-blind</link>
    <guid isPermaLink="false">2026-12-23-llm-molekuel-eigenschaften-blind</guid>
@@ -32,6 +60,20 @@ Warum das wichtig ist: Wenn ein Sprachprogramm in einem Chemietest glänzt, hei�
 Vorbehalt: Die Forschenden haben jede Einstellung nur zweimal durchgespielt, deshalb sind kleinere Unterschiede mit Vorsicht zu lesen. Getestet wurden nur drei ältere Standardaufgaben und nur Stoffe, die als Textzeichenfolge beschrieben sind. Was die Programme im Training gesehen haben, ist nicht öffentlich, daher lässt sich Auswendiglernen weder beweisen noch ganz ausschließen. Neuere Programme könnten sich anders verhalten.
 
 Quelle: Journal of Chemical Information and Modeling – https://doi.org/10.1021/acs.jcim.6c00961</description>
+  </item>
+  <item>
+   <title>Korallenkrankheiten: KI soll helfen, erste Warnzeichen zu finden, bevor das Gewebe stirbt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-korallenkrankheiten-ki-fruehwarnung</link>
+   <guid isPermaLink="false">2026-12-23-korallenkrankheiten-ki-fruehwarnung</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wenn bei einer Koralle ein Stück Gewebe abstirbt, sind die Spuren der Ursache oft schon verwischt. Dabei beginnen Veränderungen bei den Mikroben, die mit der Koralle zusammenleben, womöglich schon vorher. Forschende der University of Miami haben in einem Übersichtsartikel beschrieben, wie man das mit KI klären könnte. Der Plan: Korallen über längere Zeit begleiten, einzelne Zellen und Gewebestellen untersuchen und die KI Messwerte aus dem Erbgut mit Gewebebildern zusammenbringen lassen. Wenn eine Veränderung immer wieder vor dem sichtbaren Schaden auftaucht, kann man im Experiment testen, ob sie die Krankheit auslöst oder nur ein Frühwarnzeichen ist.
+
+Warum das wichtig ist: Gäbe es verlässliche Frühwarnzeichen, könnten Riff-Verantwortliche gezielter entscheiden, was sie wann untersuchen, und Riffe schützen, von denen Fischerei, Tourismus und Küstenorte leben.
+
+Vorbehalt: Das ist ein Übersichtsartikel mit einem Vorschlag, keine Studie mit belegten Ergebnissen. Noch ist kein Warnzeichen bestätigt. Die Forschenden betonen selbst, dass Experimente nötig bleiben, um Ursache, Frühzeichen und Folge zu unterscheiden.
+
+Quelle: Trends in Microbiology (via Phys.org) – https://phys.org/news/2026-12-ai-scientists-uncover-coral-disease.html</description>
   </item>
   <item>
    <title>Kamerafallen-KI für Afrika, die man selbst betreibt: Sie erkennt neun von zehn Tieren richtig, ein Vergleichsprogramm nur gut die Hälfte</title>
@@ -62,6 +104,20 @@ Vorbehalt: Untersucht wurden nur zwei Datensätze, es sagt nichts darüber, wie 
 Quelle: BMC Medicine via EurekAlert – https://www.eurekalert.org/news-releases/1135258</description>
   </item>
   <item>
+   <title>KI rechnet Luftqualität für ganz Europa mehr als 200-mal schneller als das Physikmodell, das sie nachahmt</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-emepai-luftqualitaet-europa</link>
+   <guid isPermaLink="false">2026-12-23-emepai-luftqualitaet-europa</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Wie sauber die Luft in Europa in den nächsten Tagen ist, berechnen Fachleute mit aufwendigen Chemie-Programmen, die große Rechner lange beschäftigen. Ein norwegisches Institut hat nun eine KI namens EMEPai trainiert, die das Ergebnis eines solchen Programms nachahmt. Sie liefert alle drei Stunden Werte für fünf Schadstoffe, darunter Stickstoffdioxid, Ozon und Feinstaub, bis zu vier Tage im Voraus. Eine Vorhersage dauert nur Sekunden auf einer Grafikkarte, der gesamte Ablauf ist laut dem Vorabdruck 230- bis 460-mal schneller als beim Vorbild. Gegen Messwerte war sie besser als dessen Rückrechnung und in einem Testbetrieb ähnlich gut oder besser als der Vorhersagedienst des europäischen Copernicus-Programms.
+
+Warum das wichtig ist: Wenn Luftvorhersagen so billig werden, könnten sie öfter, feiner und für mehr Regionen berechnet werden und Warnungen genauer machen.
+
+Vorbehalt: Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute abschließend geprüft haben. Bei Schwefeldioxid und bei besonders hohen Schadstoffwerten ist die KI schwächer. Der Testzeitraum für den Vergleich reichte nur von etwa November 2025 bis Juni 2026 und enthielt kaum Ozon-Saison. Kritische Gutachter bemängelten zudem, dass natürliche Quellen wie Staub, Meersalz oder Brände fehlen und die Aussage „ähnlich gut oder besser“ zu breit sei.
+
+Quelle: EGUsphere (Vorabdruck, in Begutachtung bei Geoscientific Model Development) – https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5855/</description>
+  </item>
+  <item>
    <title>KI-Agenten sollen Erdbeobachtungsdaten wie Profis aufbereiten: Nur etwa jedes siebte Ergebnis erreicht Expertenniveau</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-earthdatabench-erdsystem-daten</link>
    <guid isPermaLink="false">2026-12-23-earthdatabench-erdsystem-daten</guid>
@@ -74,6 +130,34 @@ Warum das wichtig ist: KI kann Forschenden viel Routinearbeit abnehmen, aber bei
 Vorbehalt: Das ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Es sind nur 40 Aufgaben, und es ist offen, wie typisch sie für die tägliche Arbeit in der Erdforschung sind. Die Programme entwickeln sich schnell weiter, neuere Versionen könnten besser abschneiden. Dass ein Ergebnis nicht Expertenniveau erreicht, heißt auch nicht, dass es unbrauchbar ist.
 
 Quelle: arXiv (Vorabdruck, noch nicht von Fachleuten begutachtet) – https://arxiv.org/abs/2612.29183</description>
+  </item>
+  <item>
+   <title>Verrät die Form der Schriftzeichen das Alter chinesischer Bronzegefäße? Nur ein bisschen, und vieles liegt an der Art der Abbildung</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-bronzeinschriften-schriftform-datierung</link>
+   <guid isPermaLink="false">2026-12-23-bronzeinschriften-schriftform-datierung</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Auf alten chinesischen Bronzegefäßen stehen Inschriften, und Fachleute datieren die Gefäße unter anderem danach, welche Zeichen vorkommen. Ein Forschungsteam wollte wissen, ob zusätzlich die bloße Form der Zeichen etwas über das Alter verrät. Dafür ließ es ein Bilderkennungsprogramm rund 18.000 Zeichenbilder ansehen und stufte damit Gefäße in acht Zeitabschnitte ein. Auf den ersten Blick brachte die Form einen Gewinn von gut fünf Prozentpunkten gegenüber dem reinen Zeichenvergleich. Dann fiel auf: Die Bilder sind teils Abreibungen, teils Handnachzeichnungen, und das Mischverhältnis ändert sich von Epoche zu Epoche. Bei den Nachzeichnungen brachte die Form gar nichts. Bei den Abreibungen blieb ein kleiner Gewinn. Einfache Maße wie die Proportionen der Zeichen erklärten fast genauso viel.
+
+Warum das wichtig ist: Das Beispiel zeigt, wie leicht ein Computer Hinweise nutzt, die mit der eigentlichen Frage nichts zu tun haben, etwa wie ein Bild angefertigt wurde. Gute Forschung prüft das nach.
+
+Vorbehalt: Der Zusatznutzen der KI ist am Ende klein und nicht bei allen Testläufen gleich. Die Ergebnisse gelten nur für diese eine Datenbank und die gewählten acht Zeitabschnitte. Es ist ein Vorabdruck ohne unabhängige Prüfung.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2612.09105</description>
+  </item>
+  <item>
+   <title>KI sagt Feinstaub im Raum Peking in Sekunden voraus und schlägt kurzfristig ein europäisches Vorhersagesystem</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-23-bixiao-luftqualitaet-peking</link>
+   <guid isPermaLink="false">2026-12-23-bixiao-luftqualitaet-peking</guid>
+   <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Ob man morgen gefahrlos draußen joggen kann, hängt auch von der Luft ab. Solche Luftqualitäts-Vorhersagen werden meist mit riesigen Physik-Rechenprogrammen erstellt, die viel Zeit und Rechenleistung brauchen. Forschende aus China haben stattdessen eine KI namens BiXiao gebaut, die für den Großraum Peking Wetterdaten mit Messwerten von Luftmessstationen zusammenbringt. Eine 72-Stunden-Vorhersage für sechs Schadstoffe dauert damit etwa 30 Sekunden auf einer einzigen Grafikkarte. Für die ersten sechs Stunden war der Fehler bei Feinstaub deutlich kleiner als beim Vorhersagedienst des europäischen Copernicus-Programms, bei der Feinstaubsorte PM2,5 (winzige Teilchen, die tief in die Lunge gelangen) etwa halb so groß. In zwei ausgewählten Smog-Episoden schnitt die KI auch besser ab als ein klassisches Physikmodell.
+
+Warum das wichtig ist: Schnellere und genauere Luftvorhersagen könnten Warnungen vor Smog früher und lokaler machen, etwa für Schulen oder Menschen mit Asthma.
+
+Vorbehalt: Der Vorsprung schmilzt mit der Zeit: Bei 72 Stunden Vorhersage war die KI kaum noch besser als der Vergleichsdienst. Getestet wurde nur im Raum Peking, mit Daten von 78 Messstationen. Die Autorinnen und Autoren weisen selbst darauf hin, dass der Vorteil zum Teil daher kommen kann, dass die KI die aktuellen Messwerte kennt. Einige Beteiligte sind mit einer Firma verbunden, die an dem Modell beteiligt ist.
+
+Quelle: Geoscientific Model Development – https://gmd.copernicus.org/articles/19/11629/2026/</description>
   </item>
   <item>
    <title>KI-Kamera erkennt Wildschweine auf dem Feld und vertreibt sie mit Tönen, getestet nur an einem kurzen Video</title>
@@ -760,90 +844,6 @@ Warum das wichtig ist: Meldungen, dass KI die Landwirtschaft von morgen sichert,
 Vorbehalt: Das ist eine Übersicht über vorhandene Arbeiten, kein eigener Versuch. Fehlende Prüfungen heißen nicht, dass die Systeme schlecht sind, sondern nur, dass man es noch nicht weiß. Das vorgeschlagene Arbeitsmodell mit menschlicher Kontrolle ist bisher nur ein Konzept.
 
 Quelle: Molecular Plant – https://doi.org/10.1016/j.molp.2026.10.020</description>
-  </item>
-  <item>
-   <title>Vier Labore, derselbe Katalysator, abweichende Messwerte: Das erschwert das Lernen für KI</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-katalysator-labore-widersprechen-sich</link>
-   <guid isPermaLink="false">2026-12-16-katalysator-labore-widersprechen-sich</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Immer öfter sollen KI-Programme Stoffe finden, die chemische Reaktionen beschleunigen, sogenannte Katalysatoren. Dafür lernen sie aus Messwerten, die Labore in aller Welt gesammelt haben. Aber sind diese Werte vergleichbar? Vier Labore in den USA haben das geprüft. Sie bekamen denselben Katalysator, der Kohlendioxid in Kohlenmonoxid umwandelt, und arbeiteten nach abgesprochenen Vorschriften. Trotzdem fielen die Ergebnisse unterschiedlich aus, etwa bei der Menge an Kohlenmonoxid und am unerwünschten Nebenprodukt Methan. Zusammenhänge, die in einem einzelnen Labor klar zu sehen waren, ließen sich über mehrere Labore hinweg statistisch nicht mehr sicher belegen. Als eine wichtige Ursache nennen die Forschenden unter anderem die Wärmeführung im Reaktor. Als die Abläufe weiter vereinheitlicht wurden, passten die Ergebnisse besser zusammen.
-
-Warum das wichtig ist: Eine KI ist nur so gut wie die Daten, aus denen sie lernt. Wenn selbst gleiche Proben in verschiedenen Laboren verschiedene Werte liefern, kann ein Programm falsche Muster lernen. Gute Ergebnisse brauchen also vergleichbare Messungen.
-
-Vorbehalt: Untersucht wurde nur ein einziger Katalysator in vier Laboren. Ob andere Reaktionen ähnlich stark streuen, zeigt die Studie nicht. Dass ein Programm mit solchen Daten tatsächlich schlechter vorhersagt, wurde nicht gemessen, nur dass die Daten auseinanderlaufen.
-
-Quelle: Nature Catalysis – https://doi.org/10.1038/s41929-026-01559-y</description>
-  </item>
-  <item>
-   <title>KI schätzt aus einem gewöhnlichen Röntgenbild der Brust, wie gebrechlich ein älterer Mensch ist</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-gebrechlichkeit-roentgen-thorax</link>
-   <guid isPermaLink="false">2026-12-16-gebrechlichkeit-roentgen-thorax</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Gebrechlichkeit bedeutet, dass der Körper im Alter weniger Reserven hat: Man ist schwächer, langsamer und bei einer Krankheit oder einem Sturz schneller in Gefahr. Sie früh zu erkennen ist wichtig, aber aufwendig, weil Fachleute dafür lange Tests und Gespräche brauchen. Forschende aus Südkorea haben deshalb eine KI auf Röntgenbilder der Brust angesetzt, die ohnehin oft gemacht werden. Sie lernte mit mehreren Tausend Aufnahmen von Menschen, deren Gebrechlichkeit zuvor von Ärzten eingeschätzt worden war. Bei neuen Patienten erkannte sie die Gebrechlichkeit mit einer Trefferquote von 0,85 auf einer Skala bis 1, das ist gut, aber nicht perfekt. Außerdem hing ihre Einschätzung mit Muskelschwund, geringer Handkraft und Gedächtnisproblemen zusammen, und wer von der KI als gebrechlich eingestuft wurde, starb in den Folgejahren deutlich häufiger. Das zeigte sich auch in Daten aus einem Krankenhaus in den USA.
-
-Warum das wichtig ist: Viele ältere Menschen bekommen irgendwann ein Röntgenbild der Brust. Wenn daraus nebenbei ein Hinweis auf Gebrechlichkeit entstünde, könnten Ärzte früher raten, Muskeln zu trainieren, besser zu essen oder Medikamente zu überprüfen.
-
-Vorbehalt: Die Studie wertete vorhandene Daten im Nachhinein aus. Ob Menschen durch so einen Hinweis tatsächlich gesünder bleiben, wurde nicht geprüft. Die Treffsicherheit ist nicht perfekt, und die KI ersetzt keine gründliche Untersuchung.
-
-Quelle: npj Digital Medicine – https://www.nature.com/articles/s41746-026-03567-5</description>
-  </item>
-  <item>
-   <title>KI hilft Pathologen, schon während einer Krebsoperation schneller zu erkennen, ob Tumorgewebe vorliegt</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-crisp-schnellschnitt-op</link>
-   <guid isPermaLink="false">2026-12-16-crisp-schnellschnitt-op</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Wenn Chirurginnen und Chirurgen einen Tumor entfernen, schicken sie oft noch während der Operation eine Gewebeprobe ins Labor. Dort wird sie schockgefroren, in hauchdünne Scheiben geschnitten und unter dem Mikroskop beurteilt, damit der Eingriff gleich passend weitergehen kann. Das muss sehr schnell gehen und ist schwierig, weil die gefrorenen Proben unschärfer aussehen als normale Proben. Ein Team aus Hongkong und Südchina hat eine KI mit über 100.000 solcher Gefrierschnitte aus zehn Kliniken trainiert. Sie wurde zunächst an gespeicherten Bildern und danach bei mehr als 3.000 Patientinnen und Patienten in laufenden Operationen geprüft. Nach Angaben der Forschenden lieferte sie in gut neun von zehn Fällen eine Einschätzung, die die Entscheidung im Operationssaal unterstützte. Zusammen mit den Pathologen sank deren Arbeitsaufwand um etwa ein Drittel, und winzige Tumorabsiedlungen in Lymphknoten wurden mit 87,5 Prozent Genauigkeit erkannt.
-
-Warum das wichtig ist: Je schneller und sicherer Ärzte schon während der Operation wissen, was im Gewebe steckt, desto seltener muss man später noch einmal operieren oder zu viel entfernen. Wenn sich das bestätigt, könnte es auch Kliniken helfen, in denen erfahrene Pathologen knapp sind.
-
-Vorbehalt: Geprüft wurde in Kliniken in China, ob das auch anderswo gleich gut klappt, ist offen. Die Zahl zu den winzigen Absiedlungen beruht auf sehr wenigen Fällen. Es ist ein Hilfsmittel für Fachleute, kein Ersatz für sie.
-
-Quelle: Nature Medicine – https://www.nature.com/articles/s41591-026-04703-0</description>
-  </item>
-  <item>
-   <title>Unterwassermikrofone und KI zählen die Explosionen der Dynamitfischerei: im Schnitt eine alle gut 60 Minuten</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-bombenfischerei-unterwassermikrofone</link>
-   <guid isPermaLink="false">2026-12-16-bombenfischerei-unterwassermikrofone</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Manche Fischer in Indonesien sprengen Fische mit selbstgebauten Bomben aus dem Wasser. Das ist die zerstörerischste Art zu fischen, weil sie Korallenriffe zertrümmert. Wie oft das passiert, wusste bisher niemand genau, denn die Täter handeln im Verborgenen und die Gebiete sind riesig. Forschende aus Indonesien und Großbritannien haben deshalb Unterwassermikrofone in einer Inselgruppe vor Sulawesi ausgebracht und 16 Monate lang mitgehört, insgesamt über 3.600 Stunden Aufnahmen. Eine KI hat darin nach dem typischen Knall einer Explosion gesucht und etwa 3.570 Detonationen gefunden und geprüft, im Schnitt eine alle gut 60 Minuten. Hochgerechnet wären das rund 8.500 Explosionen im Jahr. Mit der KI war ein Monat Tonaufnahmen in etwa vier Stunden ausgewertet. Außerdem zeigte sich, dass an Freitagen, dem Gebetstag, deutlich weniger gesprengt wurde, und bei Sturm ebenfalls.
-
-Warum das wichtig ist: Wer weiß, wann und wo gesprengt wird, kann Kontrollen gezielter einsetzen, statt blind auf dem Meer zu patrouillieren. Für Riffe, von denen viele Menschen und unzählige Tierarten leben, kann das den Unterschied machen.
-
-Vorbehalt: Das war eine Pilotstudie in einer einzigen Region. Die Zahl von 8.500 Explosionen im Jahr und die geschätzte zerstörte Rifffläche sind Hochrechnungen. Wer die Bomben zündet, verrät die Aufnahme nicht.
-
-Quelle: Remote Sensing in Ecology and Conservation – https://doi.org/10.1002/rse2.70093</description>
-  </item>
-  <item>
-   <title>KI sucht aus 50 Millionen Stoffen Düfte heraus, die Honigbienen fernhalten sollen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-bienen-abwehrstoffe-ml</link>
-   <guid isPermaLink="false">2026-12-16-bienen-abwehrstoffe-ml</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Auf Feldern mit gespritzten Pflanzen geraten Honigbienen leicht mit Pflanzenschutzmitteln in Kontakt. Hilfreich wäre ein Duftstoff, den Bienen meiden und der sie von behandelten Stellen fernhält. Ein Team aus den USA hat dafür ein Computerprogramm trainiert: Es lernte, welche chemischen Bauformen von Düften Bienen abstoßen, und bekam dafür vorhandene Beobachtungen sowie neue Versuche mit Honigbienen und Fruchtfliegen. Danach durchsuchte das Programm mehr als 50 Millionen Stoffe und schlug rund 130 als besonders abschreckend vor. Sieben davon testeten die Forschenden mit frei fliegenden Bienen: Alle sieben hielten die Tiere von Honigwaben fern, ohne ihnen zu schaden.
-
-Warum das wichtig ist: Bienen bestäuben einen großen Teil unserer Nahrungspflanzen und leiden unter Pflanzenschutzmitteln. Ein Duftstoff, der sie von behandelten Pflanzen fernhält, wäre eine Möglichkeit, sie zu schützen. Dass die KI so viele Stoffe in kurzer Zeit vorsortieren kann, spart im Labor viel Suche.
-
-Vorbehalt: Getestet wurden nur sieben Stoffe, und zwar an Honigwaben, nicht auf Feldern mit echten Pflanzenschutzmitteln. Ob sie auch dort wirken und anderen Insekten nicht schaden, ist offen. Mehrere Autoren melden ein Patent auf die Stoffe, die Studie wurde von einem Chemiekonzern mitfinanziert.
-
-Quelle: eLife via UC Riverside – https://news.ucr.edu/articles/2026/09/24/machine-learning-helps-identify-chemicals-repel-honey-bees-pesticides</description>
-  </item>
-  <item>
-   <title>Drohne und KI fanden im Wald keinen einzigen Baummarder, wohl aber Rehe und Grauhörnchen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-16-baummarder-drohne-ki</link>
-   <guid isPermaLink="false">2026-12-16-baummarder-drohne-ki</guid>
-   <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Baummarder sind scheue Tiere, die in Wäldern schwer zu zählen sind. In Südengland wurden einige von ihnen wieder angesiedelt und mit Sendern am Halsband ausgestattet, sodass ihr Aufenthaltsort bekannt war. Ein britisches Team nutzte das, um zu prüfen, ob eine Drohne mit Bild- und Wärmekamera und ein Computerprogramm zur Auswertung die Tiere aufspüren können. Das Ergebnis war ernüchternd: Weder auf den normalen Bildern noch auf den Wärmebildern wurde ein Baummarder entdeckt oder erkannt. Größere und häufigere Tiere wie Rehe und Grauhörnchen fand das Programm dagegen recht gut.
-
-Warum das wichtig ist: Neue Technik ist nicht für jedes Tier die richtige. Für kleine, seltene Tiere im dichten Wald sind Drohnen offenbar keine gute Lösung, während sie sich für größere Arten eher eignen. Solche ehrlichen Fehlschläge helfen, Geld und Zeit für Tierschutz sinnvoller einzusetzen.
-
-Vorbehalt: Das war ein einzelner Versuch an einem Ort mit nur wenigen Tieren. Ob andere Kameras, andere Jahreszeiten oder anderer Wald zu besseren Ergebnissen führen würden, wurde nicht geprüft.
-
-Quelle: Ecological Solutions and Evidence (Wiley) – https://doi.org/10.1002/2688-8319.70376</description>
   </item>
  </channel>
 </rss>

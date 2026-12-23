@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T05:15:12Z",
- "count": 299,
+ "generated": "2026-12-23T05:16:27Z",
+ "count": 305,
  "posts": [
   {
    "published": "2026-12-18",
@@ -41,6 +41,86 @@
    "id": "2026-12-23-wildunfall-ki-warnsysteme",
    "date": "2026-12-23",
    "category": "tiere"
+  },
+  {
+   "id": "2026-12-23-sizilien-steininschriften-zeichen",
+   "date": "2026-12-23",
+   "published": "2026-12-15",
+   "category": "archaeologie",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschende (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2612.24718"
+   },
+   "more": [],
+   "de": {
+    "title": "27 KI-Programme lesen Buchstaben auf antiken Steininschriften aus Sizilien: Etwa drei von vier Zeichen werden richtig erkannt",
+    "summary": "Auf Sizilien sind viele Inschriften in Stein erhalten, die Griechen und Römer vor rund 2.000 Jahren und mehr hinterlassen haben. Sie zu lesen ist mühsam, denn die Steine sind verwittert, die Fotos oft schlecht beleuchtet oder schief aufgenommen. Ein Forschungsteam hat nun 27 verschiedene, neuere Bilderkennungsprogramme gegeneinander antreten lassen. Sie sollten auf Fotos solcher Steine erst finden, wo ein Buchstabe sitzt, und dann sagen, welcher es ist. Als Maß dient ein Wert zwischen 0 und 1, bei dem 1 fehlerfreie Arbeit bedeutet. Das beste Ergebnis lag beim Finden der Buchstaben bei 0,73 und beim Bestimmen bei 0,76. Das ist brauchbar, aber weit von fehlerfrei entfernt.",
+    "why": "Wer Inschriften per Computer vorsortieren kann, spart Fachleuten viel Handarbeit und macht große Sammlungen leichter durchsuchbar. Die Studie zeigt auch ehrlich, was heute schon geht und was nicht.",
+    "caveat": "Die Fotos stammen nur aus Sizilien und enthalten nur griechische und lateinische Schrift. Nur ein Teil der Bilder war von Hand beschriftet. Die Studie ist ein Vorabdruck und wurde noch nicht von unabhängigen Fachleuten geprüft."
+   },
+   "en": {
+    "title": "27 AI programs read letters on ancient stone inscriptions from Sicily: about three in four characters are recognised correctly",
+    "summary": "Many Greek and Roman inscriptions carved in stone survive on Sicily, some more than 2,000 years old. Reading them is hard because the stones are weathered and the photos are often badly lit or taken at an angle. A research team has now pitted 27 recent image-recognition programs against each other. On photos of such stones they first had to find where a letter sits and then say which letter it is. The score runs from 0 to 1, where 1 means no mistakes. The best results were 0.73 for finding letters and 0.76 for identifying them. That is useful, but far from error-free.",
+    "why": "If computers can pre-sort inscriptions, experts save a lot of manual work and large collections become easier to search. The study also shows honestly what works today and what does not.",
+    "caveat": "The photos come only from Sicily and contain only Greek and Latin writing. Only some of the images had been labelled by hand. This is a preprint that independent experts have not yet reviewed."
+   },
+   "ru": {
+    "title": "27 ИИ-программ читают буквы на античных каменных надписях Сицилии: примерно три знака из четырёх распознаются верно",
+    "summary": "На Сицилии сохранилось много надписей, высеченных греками и римлянами в камне, некоторым больше 2000 лет. Читать их трудно: камни выветрены, а фотографии часто сделаны при плохом свете или под углом. Исследовательская группа сравнила 27 современных программ распознавания изображений. На снимках таких камней им нужно было сначала найти, где находится буква, а затем сказать, какая это буква. Оценка идёт от 0 до 1, где 1 означает работу без ошибок. Лучшие результаты: 0,73 при поиске букв и 0,76 при их определении. Это полезно, но далеко от безошибочного.",
+    "why": "Если компьютер может предварительно разбирать надписи, специалисты экономят много ручной работы, а большие коллекции проще искать. Исследование честно показывает, что уже получается, а что нет.",
+    "caveat": "Снимки только с Сицилии и только с греческими и латинскими буквами. Лишь часть изображений была размечена вручную. Это препринт, независимые специалисты его ещё не проверяли."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2612.24718v1/images_eval_detr_resnet101_dc5/eval1.png",
+    "kind": "figure",
+    "credit": "Abbildung 2 der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2612.24718"
+   }
+  },
+  {
+   "id": "2026-12-23-pergament-dna-palimpseste",
+   "date": "2026-12-23",
+   "published": "2026-07-21",
+   "category": "archaeologie",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschende (Anthology of Computers and the Humanities)",
+   "maturity": "lab",
+   "source": {
+    "name": "Anthology of Computers and the Humanities, Band 5",
+    "url": "https://anthology.ach.org/volumes/vol0005/the-manuscript-as-dataset-biological-evidence-and/"
+   },
+   "more": [],
+   "de": {
+    "title": "Kann Erbgut im Pergament verraten, ob eine Handschrift abgeschabt und neu beschrieben wurde? KI findet bisher keinen Unterschied",
+    "summary": "Im Mittelalter war Pergament, also Papier aus Tierhaut, teuer. Deshalb schabte man alte Schrift manchmal ab und schrieb neu darüber, das nennt man Palimpsest. Eine Studie fragt, ob man das den Seiten auch ansehen kann, ohne sie zu beschädigen: am Erbgut der Tiere, aus deren Haut das Pergament gemacht wurde. Dafür wurde Erbgut von der Oberfläche der Blätter abgebürstet und gelesen. Das Ergebnis war zunächst, dass abgeschabte und nur einmal beschriebene Blätter fast gleiche Erbgutmuster haben. Das Abschaben zerstört das Erbgut also nicht. Dann wurden lernende Computerprogramme darauf trainiert, beide Arten zu unterscheiden. Sie schafften das mit dem Erbgut allein nicht zuverlässig.",
+    "why": "Auch ein Ergebnis wie dieses ist nützlich: Es zeigt, dass diese Spur für die Frage nach wiederverwendetem Pergament nicht taugt, und spart anderen Teams den Versuch.",
+    "caveat": "Die Ergebnisse sind ausdrücklich vorläufig. Auf der Seite stehen weder Zahl der Blätter noch Trefferquoten, wie gut oder schlecht die Programme waren, lässt sich dort also nicht beurteilen."
+   },
+   "en": {
+    "title": "Can DNA in parchment reveal whether a manuscript was scraped and rewritten? AI so far finds no difference",
+    "summary": "In the Middle Ages parchment, which is writing material made from animal skin, was expensive. So old writing was sometimes scraped off and written over, which is called a palimpsest. A study asks whether this can be detected without damaging the pages, by looking at the DNA of the animals whose skin became the parchment. DNA was brushed from the surface of the leaves and read. At first the result was that scraped and single-use leaves have almost identical DNA patterns, so scraping does not destroy the DNA. Learning computer programs were then trained to tell the two kinds apart. With DNA alone they could not do so reliably.",
+    "why": "A result like this is useful too: it shows this clue does not work for spotting reused parchment and saves other teams the attempt.",
+    "caveat": "The results are explicitly preliminary. The page gives neither the number of leaves nor hit rates, so how well or badly the programs did cannot be judged from it."
+   },
+   "ru": {
+    "title": "Может ли ДНК в пергаменте показать, соскабливали ли рукопись и писали ли заново? ИИ пока не находит разницы",
+    "summary": "В Средние века пергамент, то есть писчий материал из шкур животных, был дорог. Поэтому старый текст иногда соскабливали и писали поверх, это называется палимпсест. Исследование спрашивает, можно ли распознать это без повреждения страниц по ДНК животных, из чьей кожи сделан пергамент. ДНК счищали кисточкой с поверхности листов и расшифровывали. Сначала оказалось, что у соскобленных и однократно использованных листов почти одинаковые ДНК-профили, то есть соскабливание ДНК не разрушает. Затем обучали программы машинного обучения различать два вида листов. Только по ДНК им не удалось сделать это надёжно.",
+    "why": "Такой результат тоже полезен: он показывает, что этот признак не годится для поиска повторно использованного пергамента, и избавляет других от лишней попытки.",
+    "caveat": "Результаты прямо названы предварительными. На странице нет ни числа листов, ни показателей точности, поэтому оценить, насколько хорошо или плохо работали программы, нельзя."
+   },
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Archimedes_Palimpsest.jpg",
+    "kind": "photo",
+    "credit": "Foto: Matthew Kon, gemeinfrei (USA), Wikimedia Commons (Seite aus einem Palimpsest, nicht aus der Studie)",
+    "link": "https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg"
+   }
   },
   {
    "published": "2026-09-17",
@@ -86,6 +166,45 @@
    "id": "2026-12-23-llm-molekuel-eigenschaften-blind",
    "date": "2026-12-23",
    "category": "grenzen"
+  },
+  {
+   "published": "2026-12-07",
+   "countries": [
+    "US"
+   ],
+   "institution": "University of Miami, Rosenstiel School",
+   "maturity": "review",
+   "source": {
+    "name": "Trends in Microbiology (via Phys.org)",
+    "url": "https://phys.org/news/2026-12-ai-scientists-uncover-coral-disease.html"
+   },
+   "de": {
+    "title": "Korallenkrankheiten: KI soll helfen, erste Warnzeichen zu finden, bevor das Gewebe stirbt",
+    "summary": "Wenn bei einer Koralle ein Stück Gewebe abstirbt, sind die Spuren der Ursache oft schon verwischt. Dabei beginnen Veränderungen bei den Mikroben, die mit der Koralle zusammenleben, womöglich schon vorher. Forschende der University of Miami haben in einem Übersichtsartikel beschrieben, wie man das mit KI klären könnte. Der Plan: Korallen über längere Zeit begleiten, einzelne Zellen und Gewebestellen untersuchen und die KI Messwerte aus dem Erbgut mit Gewebebildern zusammenbringen lassen. Wenn eine Veränderung immer wieder vor dem sichtbaren Schaden auftaucht, kann man im Experiment testen, ob sie die Krankheit auslöst oder nur ein Frühwarnzeichen ist.",
+    "why": "Gäbe es verlässliche Frühwarnzeichen, könnten Riff-Verantwortliche gezielter entscheiden, was sie wann untersuchen, und Riffe schützen, von denen Fischerei, Tourismus und Küstenorte leben.",
+    "caveat": "Das ist ein Übersichtsartikel mit einem Vorschlag, keine Studie mit belegten Ergebnissen. Noch ist kein Warnzeichen bestätigt. Die Forschenden betonen selbst, dass Experimente nötig bleiben, um Ursache, Frühzeichen und Folge zu unterscheiden."
+   },
+   "en": {
+    "title": "Coral disease: AI is meant to help find first warning signs before tissue dies",
+    "summary": "When a patch of coral tissue dies, the clues to the cause are often already hard to find. Yet changes in the microbes that live with the coral may begin earlier. Researchers at the University of Miami have described in a review article how AI could help clarify this. The plan: follow corals over a longer time, examine single cells and tissue spots, and let AI link measurements from the genes with tissue images. If a change keeps showing up before visible damage, experiments can test whether it triggers the disease or is only an early warning sign.",
+    "why": "Reliable early warning signs could help reef managers decide more precisely what to examine and when, and protect reefs that fisheries, tourism and coastal towns depend on.",
+    "caveat": "This is a review article with a proposal, not a study with proven results. No warning sign has been confirmed yet. The researchers themselves stress that experiments remain necessary to tell cause, early sign and consequence apart."
+   },
+   "ru": {
+    "title": "Болезни кораллов: ИИ должен помочь найти первые признаки до гибели ткани",
+    "summary": "Когда у коралла отмирает участок ткани, следы причины часто уже трудно найти. Между тем изменения у микробов, живущих вместе с кораллом, возможно, начинаются раньше. Исследователи из Университета Майами описали в обзорной статье, как это мог бы прояснить ИИ. План такой: долго наблюдать за кораллами, изучать отдельные клетки и участки ткани, а ИИ пусть сопоставляет измерения по генам с изображениями ткани. Если изменение снова и снова появляется до видимого повреждения, в эксперименте можно проверить, вызывает ли оно болезнь или это лишь ранний сигнал.",
+    "why": "Надёжные ранние признаки помогли бы управляющим рифами точнее решать, что и когда исследовать, и защищать рифы, от которых зависят рыболовство, туризм и прибрежные города.",
+    "caveat": "Это обзорная статья с предложением, а не исследование с доказанными результатами. Ни один признак пока не подтверждён. Сами исследователи подчёркивают, что эксперименты по-прежнему нужны, чтобы отличить причину, ранний признак и следствие."
+   },
+   "image": {
+    "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/coral-2.jpg",
+    "kind": "press",
+    "credit": "Bild: Unsplash/CC0, über Phys.org",
+    "link": "https://phys.org/news/2026-12-ai-scientists-uncover-coral-disease.html"
+   },
+   "id": "2026-12-23-korallenkrankheiten-ki-fruehwarnung",
+   "date": "2026-12-23",
+   "category": "klima"
   },
   {
    "published": "2026-11-11",
@@ -173,6 +292,45 @@
    "category": "grenzen"
   },
   {
+   "published": "2026-10-30",
+   "countries": [
+    "NO"
+   ],
+   "institution": "Norwegisches Meteorologisches Institut",
+   "maturity": "preprint",
+   "source": {
+    "name": "EGUsphere (Vorabdruck, in Begutachtung bei Geoscientific Model Development)",
+    "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5855/"
+   },
+   "de": {
+    "title": "KI rechnet Luftqualität für ganz Europa mehr als 200-mal schneller als das Physikmodell, das sie nachahmt",
+    "summary": "Wie sauber die Luft in Europa in den nächsten Tagen ist, berechnen Fachleute mit aufwendigen Chemie-Programmen, die große Rechner lange beschäftigen. Ein norwegisches Institut hat nun eine KI namens EMEPai trainiert, die das Ergebnis eines solchen Programms nachahmt. Sie liefert alle drei Stunden Werte für fünf Schadstoffe, darunter Stickstoffdioxid, Ozon und Feinstaub, bis zu vier Tage im Voraus. Eine Vorhersage dauert nur Sekunden auf einer Grafikkarte, der gesamte Ablauf ist laut dem Vorabdruck 230- bis 460-mal schneller als beim Vorbild. Gegen Messwerte war sie besser als dessen Rückrechnung und in einem Testbetrieb ähnlich gut oder besser als der Vorhersagedienst des europäischen Copernicus-Programms.",
+    "why": "Wenn Luftvorhersagen so billig werden, könnten sie öfter, feiner und für mehr Regionen berechnet werden und Warnungen genauer machen.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute abschließend geprüft haben. Bei Schwefeldioxid und bei besonders hohen Schadstoffwerten ist die KI schwächer. Der Testzeitraum für den Vergleich reichte nur von etwa November 2025 bis Juni 2026 und enthielt kaum Ozon-Saison. Kritische Gutachter bemängelten zudem, dass natürliche Quellen wie Staub, Meersalz oder Brände fehlen und die Aussage „ähnlich gut oder besser“ zu breit sei."
+   },
+   "en": {
+    "title": "AI computes air quality for all of Europe more than 200 times faster than the physics model it imitates",
+    "summary": "How clean Europe's air will be in the next few days is worked out with complex chemistry programs that keep large computers busy for a long time. A Norwegian institute has now trained an AI called EMEPai that imitates the output of such a program. It gives values every three hours for five pollutants, including nitrogen dioxide, ozone and fine dust, up to four days ahead. One forecast takes only seconds on a graphics card, and according to the preprint the whole workflow is 230 to 460 times faster than the original. Against measurements it did better than the original's back-calculation, and in a trial run it was about as good as or better than the forecast service of the European Copernicus programme.",
+    "why": "If air forecasts become this cheap, they could be calculated more often, in finer detail and for more regions, making warnings more precise.",
+    "caveat": "This is a preprint that independent experts have not finished reviewing. The AI is weaker for sulphur dioxide and for very high pollution levels. The comparison period only ran from about November 2025 to June 2026 and hardly covered the ozone season. Critical reviewers also noted that natural sources such as dust, sea salt or fires are missing and that the claim \"as good or better\" is too broad."
+   },
+   "ru": {
+    "title": "ИИ считает качество воздуха для всей Европы более чем в 200 раз быстрее, чем физическая модель, которую он имитирует",
+    "summary": "Насколько чистым будет воздух в Европе в ближайшие дни, считают сложные химические программы, которые надолго занимают большие компьютеры. Норвежский институт обучил ИИ EMEPai, который имитирует результат такой программы. Он выдаёт значения каждые три часа по пяти загрязняющим веществам, включая диоксид азота, озон и мелкую пыль, на срок до четырёх дней. Один прогноз занимает секунды на видеокарте, а весь процесс, по данным препринта, быстрее оригинала в 230–460 раз. По сравнению с измерениями он оказался лучше пересчёта оригинала, а в пробной эксплуатации примерно так же хорош или лучше прогнозной службы европейской программы Copernicus.",
+    "why": "Если прогнозы воздуха станут такими дешёвыми, их можно будет считать чаще, подробнее и для большего числа регионов, а предупреждения станут точнее.",
+    "caveat": "Это препринт, который независимые специалисты ещё не завершили проверять. Для диоксида серы и очень высоких уровней загрязнения ИИ слабее. Период сравнения был лишь с ноября 2025 по июнь 2026 года и почти не охватывал сезон озона. Критичные рецензенты также отметили, что естественные источники вроде пыли, морской соли или пожаров не учтены, а формулировка «так же хорош или лучше» слишком широка."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Smog_%28Satellite_picture%29.jpg/960px-Smog_%28Satellite_picture%29.jpg",
+    "kind": "photo",
+    "credit": "Foto: Alexander Gerst, CC BY-SA 2.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Smog_(Satellite_picture).jpg"
+   },
+   "id": "2026-12-23-emepai-luftqualitaet-europa",
+   "date": "2026-12-23",
+   "category": "klima"
+  },
+  {
    "published": "2026-12-17",
    "countries": [
     "CN"
@@ -211,6 +369,85 @@
    "id": "2026-12-23-earthdatabench-erdsystem-daten",
    "date": "2026-12-23",
    "category": "grenzen"
+  },
+  {
+   "id": "2026-12-23-bronzeinschriften-schriftform-datierung",
+   "date": "2026-12-23",
+   "published": "2026-12-05",
+   "category": "archaeologie",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschende (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2612.09105"
+   },
+   "more": [],
+   "de": {
+    "title": "Verrät die Form der Schriftzeichen das Alter chinesischer Bronzegefäße? Nur ein bisschen, und vieles liegt an der Art der Abbildung",
+    "summary": "Auf alten chinesischen Bronzegefäßen stehen Inschriften, und Fachleute datieren die Gefäße unter anderem danach, welche Zeichen vorkommen. Ein Forschungsteam wollte wissen, ob zusätzlich die bloße Form der Zeichen etwas über das Alter verrät. Dafür ließ es ein Bilderkennungsprogramm rund 18.000 Zeichenbilder ansehen und stufte damit Gefäße in acht Zeitabschnitte ein. Auf den ersten Blick brachte die Form einen Gewinn von gut fünf Prozentpunkten gegenüber dem reinen Zeichenvergleich. Dann fiel auf: Die Bilder sind teils Abreibungen, teils Handnachzeichnungen, und das Mischverhältnis ändert sich von Epoche zu Epoche. Bei den Nachzeichnungen brachte die Form gar nichts. Bei den Abreibungen blieb ein kleiner Gewinn. Einfache Maße wie die Proportionen der Zeichen erklärten fast genauso viel.",
+    "why": "Das Beispiel zeigt, wie leicht ein Computer Hinweise nutzt, die mit der eigentlichen Frage nichts zu tun haben, etwa wie ein Bild angefertigt wurde. Gute Forschung prüft das nach.",
+    "caveat": "Der Zusatznutzen der KI ist am Ende klein und nicht bei allen Testläufen gleich. Die Ergebnisse gelten nur für diese eine Datenbank und die gewählten acht Zeitabschnitte. Es ist ein Vorabdruck ohne unabhängige Prüfung."
+   },
+   "en": {
+    "title": "Does the shape of characters reveal the age of Chinese bronze vessels? Only a little, and much depends on how the image was made",
+    "summary": "Ancient Chinese bronze vessels carry inscriptions, and experts date the vessels partly by which characters appear. A research team asked whether the mere shape of the characters tells us anything more about age. An image-recognition program looked at about 18,000 character images and sorted vessels into eight time periods. At first the shape seemed to add a little over five percentage points compared with simply comparing which characters occur. Then the team noticed that the images are partly ink rubbings and partly hand tracings, and the mix changes from period to period. For tracings, shape added nothing. For rubbings, a small gain remained. Simple measures such as the proportions of the characters explained almost as much.",
+    "why": "The example shows how easily a computer can pick up clues unrelated to the real question, such as how a picture was produced. Good research checks for this.",
+    "caveat": "In the end the extra benefit of AI is small and not the same in every test run. The results apply only to this one database and the chosen eight periods. It is a preprint without independent review."
+   },
+   "ru": {
+    "title": "Говорит ли форма знаков о возрасте китайских бронзовых сосудов? Совсем немного, и многое зависит от способа получения изображения",
+    "summary": "На древних китайских бронзовых сосудах есть надписи, и специалисты датируют сосуды в том числе по тому, какие знаки в них встречаются. Исследовательская группа спросила, говорит ли сама форма знаков что-то ещё о возрасте. Программа распознавания изображений просмотрела около 18 000 изображений знаков и отнесла сосуды к одному из восьми периодов. Сначала форма давала прибавку чуть больше пяти процентных пунктов по сравнению с простым сопоставлением набора знаков. Затем заметили, что изображения частично являются оттисками, а частично перерисовками от руки, и соотношение меняется от эпохи к эпохе. На перерисовках форма не дала ничего. На оттисках осталась небольшая прибавка. Простые показатели вроде пропорций знаков объясняли почти столько же.",
+    "why": "Пример показывает, как легко компьютер использует подсказки, не связанные с настоящим вопросом, например способ создания картинки. Хорошее исследование это проверяет.",
+    "caveat": "В итоге дополнительная польза ИИ мала и не одинакова во всех тестах. Результаты относятся только к этой базе данных и выбранным восьми периодам. Это препринт без независимой проверки."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2612.09105v1/markers.png",
+    "kind": "figure",
+    "credit": "Abbildung der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2612.09105"
+   }
+  },
+  {
+   "published": "2026-12-08",
+   "countries": [
+    "CN"
+   ],
+   "institution": "Nanjing University / FuYao Intelligence (Beijing)",
+   "maturity": "study",
+   "source": {
+    "name": "Geoscientific Model Development",
+    "url": "https://gmd.copernicus.org/articles/19/11629/2026/"
+   },
+   "de": {
+    "title": "KI sagt Feinstaub im Raum Peking in Sekunden voraus und schlägt kurzfristig ein europäisches Vorhersagesystem",
+    "summary": "Ob man morgen gefahrlos draußen joggen kann, hängt auch von der Luft ab. Solche Luftqualitäts-Vorhersagen werden meist mit riesigen Physik-Rechenprogrammen erstellt, die viel Zeit und Rechenleistung brauchen. Forschende aus China haben stattdessen eine KI namens BiXiao gebaut, die für den Großraum Peking Wetterdaten mit Messwerten von Luftmessstationen zusammenbringt. Eine 72-Stunden-Vorhersage für sechs Schadstoffe dauert damit etwa 30 Sekunden auf einer einzigen Grafikkarte. Für die ersten sechs Stunden war der Fehler bei Feinstaub deutlich kleiner als beim Vorhersagedienst des europäischen Copernicus-Programms, bei der Feinstaubsorte PM2,5 (winzige Teilchen, die tief in die Lunge gelangen) etwa halb so groß. In zwei ausgewählten Smog-Episoden schnitt die KI auch besser ab als ein klassisches Physikmodell.",
+    "why": "Schnellere und genauere Luftvorhersagen könnten Warnungen vor Smog früher und lokaler machen, etwa für Schulen oder Menschen mit Asthma.",
+    "caveat": "Der Vorsprung schmilzt mit der Zeit: Bei 72 Stunden Vorhersage war die KI kaum noch besser als der Vergleichsdienst. Getestet wurde nur im Raum Peking, mit Daten von 78 Messstationen. Die Autorinnen und Autoren weisen selbst darauf hin, dass der Vorteil zum Teil daher kommen kann, dass die KI die aktuellen Messwerte kennt. Einige Beteiligte sind mit einer Firma verbunden, die an dem Modell beteiligt ist."
+   },
+   "en": {
+    "title": "AI forecasts air pollution around Beijing in seconds and beats a European forecast service in the short term",
+    "summary": "Whether it is safe to go jogging tomorrow also depends on the air. Air-quality forecasts are usually made with huge physics-based computer programs that need a lot of time and computing power. Researchers in China built an AI called BiXiao instead, which combines weather data with readings from air-monitoring stations for the Beijing region. A 72-hour forecast for six pollutants takes about 30 seconds on a single graphics card. For the first six hours, its error for fine dust was clearly smaller than that of the European Copernicus forecast service, roughly half as large for PM2.5 (tiny particles that reach deep into the lungs). In two chosen smog episodes, the AI also did better than a classic physics model.",
+    "why": "Faster and more precise air forecasts could make smog warnings earlier and more local, for example for schools or people with asthma.",
+    "caveat": "The advantage fades over time: at 72 hours ahead the AI was barely better than the comparison service. It was only tested around Beijing, with data from 78 monitoring stations. The authors themselves note that part of the advantage may come from the AI knowing the current measurements. Some of the authors are linked to a company involved in the model."
+   },
+   "ru": {
+    "title": "ИИ за секунды прогнозирует загрязнение воздуха под Пекином и в краткосрочной перспективе опережает европейскую службу",
+    "summary": "Можно ли завтра безопасно бегать на улице, зависит и от воздуха. Прогнозы качества воздуха обычно делают огромные физические программы, которым нужно много времени и вычислительной мощности. Исследователи из Китая вместо этого создали ИИ BiXiao, который для региона Пекина объединяет данные о погоде с показаниями станций, измеряющих воздух. Прогноз на 72 часа по шести загрязняющим веществам занимает около 30 секунд на одной видеокарте. В первые шесть часов ошибка по мелкой пыли была заметно меньше, чем у прогнозной службы европейской программы Copernicus, для PM2,5 (крошечных частиц, проникающих глубоко в лёгкие) примерно вдвое. В двух выбранных эпизодах смога ИИ также справился лучше классической физической модели.",
+    "why": "Более быстрые и точные прогнозы воздуха могли бы сделать предупреждения о смоге более ранними и местными, например для школ или людей с астмой.",
+    "caveat": "Преимущество со временем тает: на 72 часа вперёд ИИ был почти не лучше службы сравнения. Проверяли только в районе Пекина, по данным 78 станций. Сами авторы отмечают, что часть преимущества может объясняться тем, что ИИ знает текущие измерения. Некоторые авторы связаны с компанией, участвующей в разработке модели."
+   },
+   "image": {
+    "src": "https://gmd.copernicus.org/articles/19/11629/2026/gmd-19-11629-2026-f02-web.png",
+    "kind": "figure",
+    "credit": "Abbildung 2 der Studie, Geoscientific Model Development",
+    "link": "https://gmd.copernicus.org/articles/19/11629/2026/"
+   },
+   "id": "2026-12-23-bixiao-luftqualitaet-peking",
+   "date": "2026-12-23",
+   "category": "klima"
   },
   {
    "published": "2026-12-08",

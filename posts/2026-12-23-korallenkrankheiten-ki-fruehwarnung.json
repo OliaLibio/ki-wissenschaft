@@ -1,0 +1,39 @@
+{
+ "published": "2026-12-07",
+ "countries": [
+  "US"
+ ],
+ "institution": "University of Miami, Rosenstiel School",
+ "maturity": "review",
+ "source": {
+  "name": "Trends in Microbiology (via Phys.org)",
+  "url": "https://phys.org/news/2026-12-ai-scientists-uncover-coral-disease.html"
+ },
+ "de": {
+  "title": "Korallenkrankheiten: KI soll helfen, erste Warnzeichen zu finden, bevor das Gewebe stirbt",
+  "summary": "Wenn bei einer Koralle ein Stück Gewebe abstirbt, sind die Spuren der Ursache oft schon verwischt. Dabei beginnen Veränderungen bei den Mikroben, die mit der Koralle zusammenleben, womöglich schon vorher. Forschende der University of Miami haben in einem Übersichtsartikel beschrieben, wie man das mit KI klären könnte. Der Plan: Korallen über längere Zeit begleiten, einzelne Zellen und Gewebestellen untersuchen und die KI Messwerte aus dem Erbgut mit Gewebebildern zusammenbringen lassen. Wenn eine Veränderung immer wieder vor dem sichtbaren Schaden auftaucht, kann man im Experiment testen, ob sie die Krankheit auslöst oder nur ein Frühwarnzeichen ist.",
+  "why": "Gäbe es verlässliche Frühwarnzeichen, könnten Riff-Verantwortliche gezielter entscheiden, was sie wann untersuchen, und Riffe schützen, von denen Fischerei, Tourismus und Küstenorte leben.",
+  "caveat": "Das ist ein Übersichtsartikel mit einem Vorschlag, keine Studie mit belegten Ergebnissen. Noch ist kein Warnzeichen bestätigt. Die Forschenden betonen selbst, dass Experimente nötig bleiben, um Ursache, Frühzeichen und Folge zu unterscheiden."
+ },
+ "en": {
+  "title": "Coral disease: AI is meant to help find first warning signs before tissue dies",
+  "summary": "When a patch of coral tissue dies, the clues to the cause are often already hard to find. Yet changes in the microbes that live with the coral may begin earlier. Researchers at the University of Miami have described in a review article how AI could help clarify this. The plan: follow corals over a longer time, examine single cells and tissue spots, and let AI link measurements from the genes with tissue images. If a change keeps showing up before visible damage, experiments can test whether it triggers the disease or is only an early warning sign.",
+  "why": "Reliable early warning signs could help reef managers decide more precisely what to examine and when, and protect reefs that fisheries, tourism and coastal towns depend on.",
+  "caveat": "This is a review article with a proposal, not a study with proven results. No warning sign has been confirmed yet. The researchers themselves stress that experiments remain necessary to tell cause, early sign and consequence apart."
+ },
+ "ru": {
+  "title": "Болезни кораллов: ИИ должен помочь найти первые признаки до гибели ткани",
+  "summary": "Когда у коралла отмирает участок ткани, следы причины часто уже трудно найти. Между тем изменения у микробов, живущих вместе с кораллом, возможно, начинаются раньше. Исследователи из Университета Майами описали в обзорной статье, как это мог бы прояснить ИИ. План такой: долго наблюдать за кораллами, изучать отдельные клетки и участки ткани, а ИИ пусть сопоставляет измерения по генам с изображениями ткани. Если изменение снова и снова появляется до видимого повреждения, в эксперименте можно проверить, вызывает ли оно болезнь или это лишь ранний сигнал.",
+  "why": "Надёжные ранние признаки помогли бы управляющим рифами точнее решать, что и когда исследовать, и защищать рифы, от которых зависят рыболовство, туризм и прибрежные города.",
+  "caveat": "Это обзорная статья с предложением, а не исследование с доказанными результатами. Ни один признак пока не подтверждён. Сами исследователи подчёркивают, что эксперименты по-прежнему нужны, чтобы отличить причину, ранний признак и следствие."
+ },
+ "image": {
+  "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/coral-2.jpg",
+  "kind": "press",
+  "credit": "Bild: Unsplash/CC0, über Phys.org",
+  "link": "https://phys.org/news/2026-12-ai-scientists-uncover-coral-disease.html"
+ },
+ "id": "2026-12-23-korallenkrankheiten-ki-fruehwarnung",
+ "date": "2026-12-23",
+ "category": "klima"
+}
