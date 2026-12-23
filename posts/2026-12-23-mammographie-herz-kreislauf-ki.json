@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-23-mammographie-herz-kreislauf-ki",
+ "date": "2026-12-23",
+ "published": "2026-08-27",
+ "category": "gesundheit",
+ "countries": [
+  "IL"
+ ],
+ "institution": "Sheba Medical Center und Universität Tel Aviv, Israel",
+ "maturity": "preprint",
+ "source": {
+  "name": "Europäische Gesellschaft für Kardiologie (Pressemitteilung)",
+  "url": "https://www.escardio.org/news/press/press-releases/ai-could-help-detect-common-cardiovascular-diseases-from-mammograms/"
+ },
+ "more": [],
+ "de": {
+  "title": "KI erkennt auf Mammografie-Bildern Hinweise auf Bluthochdruck und Schlaganfall, aber noch nicht zuverlässig genug für die Praxis",
+  "summary": "Frauen ab etwa 50 werden regelmäßig geröntgt, um Brustkrebs zu finden. Diese Bilder zeigen aber mehr als die Brust, etwa Verkalkungen in Blutgefäßen. Forschende aus Israel haben deshalb eine KI mit fast 100.000 Mammografien von knapp 30.000 Frauen angelernt, Herz-Kreislauf-Erkrankungen zu erkennen. Am besten gelang das beim Schlaganfall: Wenn man der KI eine Frau mit und eine ohne Schlaganfall zeigte, erkannte sie in etwa 86 von 100 Fällen die betroffene. Bei Bluthochdruck waren es etwa 79, bei Durchblutungsstörungen des Herzens etwa 78 von 100.",
+  "why": "Wenn sich das bestätigt, könnten Röntgenbilder, die ohnehin gemacht werden, Frauen zusätzlich auf ein Risiko für Herz und Gefäße aufmerksam machen, ohne zusätzliche Untersuchung.",
+  "caveat": "Die Auswertung geschah rückblickend an Daten aus einem Zentrum und wurde auf einem Kongress vorgestellt, nicht in einer Fachzeitschrift geprüft. Die KI ist eine frühe Version und macht noch zu viele Fehler in beide Richtungen. Sie ersetzt keine übliche Vorsorge."
+ },
+ "en": {
+  "title": "AI finds hints of high blood pressure and stroke on mammograms, but not yet reliably enough for practice",
+  "summary": "Women from around 50 are regularly X-rayed to look for breast cancer. These images show more than the breast, for example hardened blood vessels. Researchers in Israel trained an AI on nearly 100,000 mammograms from almost 30,000 women to recognise cardiovascular conditions. It worked best for stroke: shown one woman with and one without a stroke, it picked the affected one in about 86 of 100 cases. For high blood pressure it was about 79, for reduced blood flow to the heart about 78 of 100.",
+  "why": "If confirmed, X-rays that are taken anyway could also alert women to heart and vessel risks, without an extra examination.",
+  "caveat": "The analysis looked back at data from one centre and was presented at a congress, not checked by a scientific journal. The AI is an early version and still makes too many mistakes in both directions. It does not replace usual check-ups."
+ },
+ "ru": {
+  "title": "ИИ находит на маммограммах признаки высокого давления и инсульта, но для практики пока недостаточно надёжен",
+  "summary": "Женщинам примерно с 50 лет регулярно делают рентген для поиска рака груди. Но снимки показывают больше, чем грудь, например отвердевшие сосуды. Исследователи из Израиля обучили ИИ почти на 100 000 маммограмм примерно 30 000 женщин распознавать болезни сердца и сосудов. Лучше всего получилось с инсультом: если показать ИИ женщину с инсультом и без, он выбирал пострадавшую примерно в 86 случаях из 100. Для высокого давления это было около 79, для недостаточного кровотока в сердце около 78 из 100.",
+  "why": "Если это подтвердится, снимки, которые и так делают, могли бы заодно подсказывать женщинам о рисках для сердца и сосудов без дополнительного обследования.",
+  "caveat": "Анализ был ретроспективным, по данным одного центра, и представлен на конгрессе, а не проверен научным журналом. ИИ — ранняя версия и ещё слишком часто ошибается в обе стороны. Он не заменяет обычные проверки."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mammography_MLO_view_showing_vascular_calcification_of_the_breast.jpg/960px-Mammography_MLO_view_showing_vascular_calcification_of_the_breast.jpg",
+  "kind": "photo",
+  "credit": "Foto: Cerevisae, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Mammography_MLO_view_showing_vascular_calcification_of_the_breast.jpg"
+ }
+}

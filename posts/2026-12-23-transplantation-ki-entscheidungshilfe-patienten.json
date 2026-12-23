@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-23-transplantation-ki-entscheidungshilfe-patienten",
+ "date": "2026-12-23",
+ "published": "2026-12-09",
+ "category": "gesundheit",
+ "countries": [
+  "DE"
+ ],
+ "institution": "Universitätsklinikum Regensburg, Friedrich-Alexander-Universität Erlangen-Nürnberg",
+ "maturity": "study",
+ "source": {
+  "name": "npj Digital Medicine",
+  "url": "https://www.nature.com/articles/s41746-026-03575-5"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41746-026-03575-5",
+   "url": "https://doi.org/10.1038/s41746-026-03575-5"
+  }
+ ],
+ "de": {
+  "title": "Wenn die KI im Sprechzimmer mitredet: Nierentransplantierte wollen wissen, wer am Ende entscheidet",
+  "summary": "In manchen Kliniken schlägt ein KI-Programm Ärztinnen und Ärzten Entscheidungen vor, etwa zur Behandlung nach einer Transplantation. Wie erleben das die Patienten? Forschende in Deutschland haben 31 Menschen mit transplantierter Niere über ein halbes Jahr hinweg dreimal ausführlich befragt. Viele hielten die KI für den besseren Datenverarbeiter und waren verunsichert, wenn sie anderer Meinung war als ihre Ärztin. Sie vermissten, dass ihre eigenen Anstrengungen im Alltag nicht berücksichtigt wurden, und es war oft unklar, wer verantwortlich ist. Gut kam an, wenn die Empfehlung gemeinsam am Bildschirm besprochen wurde, schlecht, wenn sie nur kurz gezeigt wurde.",
+  "why": "Die Studie zeigt, dass eine gute KI allein nicht reicht. Patienten möchten wissen, welche Rolle die KI spielt, wer entscheidet und dass sie mitreden dürfen.",
+  "caveat": "Es wurden nur 31 Menschen an einer einzigen Klinik befragt. Die Studie sagt nichts darüber, ob die KI die Behandlung besser macht, sondern nur, wie sie erlebt wird."
+ },
+ "en": {
+  "title": "When AI joins the consultation: kidney transplant patients want to know who makes the final call",
+  "summary": "In some hospitals an AI program suggests decisions to doctors, for example on treatment after a transplant. How do patients experience this? Researchers in Germany interviewed 31 people with a transplanted kidney three times in depth over half a year. Many saw the AI as the better data processor and felt unsure when it disagreed with their doctor. They missed that their own daily efforts were not taken into account, and it was often unclear who was responsible. It went well when the recommendation was discussed together on screen, and badly when it was only shown briefly.",
+  "why": "The study shows that a good AI alone is not enough. Patients want to know what role the AI plays, who decides, and that they can take part in the conversation.",
+  "caveat": "Only 31 people at a single hospital were interviewed. The study says nothing about whether the AI improves treatment, only how it is experienced."
+ },
+ "ru": {
+  "title": "Когда ИИ участвует в приёме: пациенты с пересаженной почкой хотят знать, кто принимает решение",
+  "summary": "В некоторых клиниках программа ИИ предлагает врачам решения, например о лечении после трансплантации. Как это воспринимают пациенты? Исследователи в Германии трижды в течение полугода подробно опросили 31 человека с пересаженной почкой. Многие считали ИИ лучшим обработчиком данных и терялись, если он расходился во мнении с врачом. Им не хватало учёта их собственных усилий в повседневной жизни, а кто отвечает за решение, часто было неясно. Хорошо работало совместное обсуждение рекомендации на экране, плохо — когда её лишь коротко показывали.",
+  "why": "Исследование показывает, что одного хорошего ИИ мало. Пациенты хотят знать, какую роль играет ИИ, кто решает и что они могут участвовать в разговоре.",
+  "caveat": "Опросили лишь 31 человека в одной клинике. Исследование не говорит, улучшает ли ИИ лечение, а лишь то, как его воспринимают."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kidney_for_transplant_from_live_donor.jpg/960px-Kidney_for_transplant_from_live_donor.jpg",
+  "kind": "photo",
+  "credit": "Foto: Rmarlin, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Kidney_for_transplant_from_live_donor.jpg"
+ }
+}

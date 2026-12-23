@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-23-herzschwaeche-selbststaendigkeit-ki",
+ "date": "2026-12-23",
+ "published": "2026-08-20",
+ "category": "gesundheit",
+ "countries": [
+  "JP"
+ ],
+ "institution": "Juntendo-Universität, Japan",
+ "maturity": "study",
+ "source": {
+  "name": "Juntendo University (Pressemitteilung)",
+  "url": "https://en.juntendo.ac.jp/highlights/news/nid1498"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1016/j.cardfail.2026.08.005",
+   "url": "https://doi.org/10.1016/j.cardfail.2026.08.005"
+  }
+ ],
+ "de": {
+  "title": "KI schätzt, welche älteren Herzschwäche-Patienten nach der Klinik ihre Selbstständigkeit verlieren könnten",
+  "summary": "Wer als älterer Mensch mit Herzschwäche das Krankenhaus lebend verlässt, ist nicht automatisch wieder selbstständig. Viele brauchen später Hilfe im Alltag, doch meist wird nur das Sterberisiko abgeschätzt. Forschende aus Japan haben deshalb die Daten von über 6.000 Menschen ab 65 ausgewertet, die wegen Herzschwäche im Krankenhaus waren und davor selbstständig lebten. Ein Programm lernte aus Angaben wie Gehtempo, Handkraft und Alltagsfähigkeiten beim Entlassen, vorherzusagen, wie es ein Jahr später aussieht: selbstständig, deutlich schwächer oder gestorben. Es war besser als ein gängiger Schwäche-Fragebogen. Bei rund 1.700 Menschen sagte es ein geringes Sterberisiko, aber ein hohes Risiko voraus, die Selbstständigkeit zu verlieren, und tatsächlich traf das bei etwa 57 Prozent von ihnen zu.",
+  "why": "Für viele ältere Menschen zählt nicht nur, wie lange sie leben, sondern ob sie ihr Leben selbst gestalten können. Eine solche Einschätzung könnte helfen, Reha und Unterstützung früher gezielt anzubieten.",
+  "caveat": "Das Programm wurde mit japanischen Registerdaten entwickelt. Bisher ist es ein Prototyp. Erst weitere Studien müssen zeigen, ob Entscheidungen mit seiner Hilfe den Patienten wirklich nützen."
+ },
+ "en": {
+  "title": "AI estimates which older heart failure patients may lose their independence after hospital",
+  "summary": "An older person with heart failure who leaves hospital alive is not automatically independent again. Many need help in daily life later, yet usually only the risk of death is estimated. Researchers in Japan therefore analysed data from more than 6,000 people aged 65 and over who had been in hospital for heart failure and had lived independently before. A program learned from details at discharge, such as walking speed, grip strength and everyday abilities, to predict how things look a year later: independent, much weaker, or dead. It beat a common frailty questionnaire. For about 1,700 people it predicted a low risk of dying but a high risk of losing independence, and this indeed happened to about 57 percent of them.",
+  "why": "For many older people it matters not only how long they live but whether they can run their own lives. Such an estimate could help offer rehabilitation and support earlier and more precisely.",
+  "caveat": "The program was built on Japanese registry data and is so far a prototype. Further studies must show whether decisions guided by it actually benefit patients."
+ },
+ "ru": {
+  "title": "ИИ оценивает, кто из пожилых пациентов с сердечной недостаточностью после больницы может потерять самостоятельность",
+  "summary": "Пожилой человек с сердечной недостаточностью, выписанный живым, не всегда снова становится самостоятельным. Многим потом нужна помощь в быту, но обычно оценивают лишь риск смерти. Исследователи из Японии проанализировали данные более 6000 человек старше 65 лет, лежавших в больнице с сердечной недостаточностью и до этого живших самостоятельно. Программа училась по данным при выписке, например скорости ходьбы, силе рук и бытовым навыкам, предсказывать состояние через год: самостоятельность, заметная слабость или смерть. Она оказалась лучше распространённой анкеты на хрупкость. Для примерно 1700 человек она предсказала низкий риск смерти, но высокий риск потери самостоятельности, и это действительно случилось примерно с 57 процентами из них.",
+  "why": "Многим пожилым важно не только сколько они проживут, но и смогут ли сами вести свою жизнь. Такая оценка могла бы помочь раньше и точнее предлагать реабилитацию и поддержку.",
+  "caveat": "Программа создана на японских данных регистра и пока остаётся прототипом. Нужны новые исследования, чтобы выяснить, приносит ли польза решениям, принятым с её помощью."
+ },
+ "image": {
+  "src": "https://en.juntendo.ac.jp/highlights/wp-content/uploads/2026/10/JNTND_148_3_Infographic_Oct_07_2026-1024x576.jpg",
+  "kind": "press",
+  "credit": "Bild: Juntendo University",
+  "link": "https://en.juntendo.ac.jp/highlights/news/nid1498"
+ }
+}

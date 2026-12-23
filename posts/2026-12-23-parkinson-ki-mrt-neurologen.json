@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-23-parkinson-ki-mrt-neurologen",
+ "date": "2026-12-23",
+ "published": "2026-12-18",
+ "category": "gesundheit",
+ "countries": [
+  "US"
+ ],
+ "institution": "Neurologische Forschungszentren in den USA",
+ "maturity": "study",
+ "source": {
+  "name": "npj Parkinson's Disease",
+  "url": "https://www.nature.com/articles/s41531-026-01698-w"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41531-026-01698-w",
+   "url": "https://doi.org/10.1038/s41531-026-01698-w"
+  }
+ ],
+ "de": {
+  "title": "Hirnscan-KI hilft Neurologen, Parkinson von zwei ähnlichen Krankheiten zu unterscheiden, in einem Testaufbau am Computer",
+  "summary": "Parkinson lässt sich am Anfang leicht mit zwei selteneren Krankheiten verwechseln, die ähnlich aussehen, aber schneller fortschreiten und anders behandelt werden müssen. Ein KI-Programm wertet dafür spezielle Aufnahmen des Gehirns aus und gibt eine Einschätzung ab. Forschende aus den USA wollten wissen, ob das Ärztinnen und Ärzten wirklich hilft. 22 Neurologen beurteilten per Los in zwei Gruppen eingeteilt am Computer 75 Patientenfälle mit Krankenakte, Hirnbild und Videos der Untersuchung. Die Hälfte bekam zusätzlich die KI-Einschätzung. Mit KI lagen sie in etwa 96 von 100 Fällen richtig, ohne KI in etwa 82 von 100. Bei den Fehldiagnosen „Parkinson“ lag der Unterschied etwa beim Vierfachen.",
+  "why": "Eine frühe, richtige Diagnose entscheidet darüber, welche Behandlung und welche Beratung Betroffene bekommen. Die Studie zeigt, wie eine KI als zweite Meinung dienen kann.",
+  "caveat": "Die KI-Einschätzung war in allen getesteten Fällen richtig, im Alltag liegt sie aber nicht immer richtig. Es waren nur 22 Ärzte und 75 Fälle an einem Zentrum, die Bewertung geschah am Computer und nicht an echten Patienten. Ob Patienten dadurch bessere Verläufe haben, ist offen."
+ },
+ "en": {
+  "title": "Brain-scan AI helps neurologists tell Parkinson's from two look-alike diseases, in a computer-based test",
+  "summary": "At the start, Parkinson's disease is easily confused with two rarer diseases that look similar but progress faster and need different care. An AI program analyses special brain scans and gives an assessment. Researchers in the USA wanted to know whether this really helps doctors. 22 neurologists, randomly split into two groups, judged 75 patient cases on a computer using records, brain images and videos of the exam. Half also received the AI's assessment. With the AI they were right in about 96 of 100 cases, without it in about 82 of 100. For wrongly diagnosing Parkinson's, the difference was about fourfold.",
+  "why": "An early, correct diagnosis decides which treatment and advice patients get. The study shows how an AI could serve as a second opinion.",
+  "caveat": "The AI's assessment was correct in all tested cases, which will not always be true in real life. There were only 22 doctors and 75 cases from one centre, judged on a computer rather than with real patients. Whether patients end up better off is unknown."
+ },
+ "ru": {
+  "title": "ИИ по снимкам мозга помогает неврологам отличать болезнь Паркинсона от двух похожих болезней, в тесте на компьютере",
+  "summary": "В начале болезнь Паркинсона легко спутать с двумя более редкими болезнями, которые выглядят похоже, но быстрее прогрессируют и требуют другого лечения. Программа ИИ анализирует специальные снимки мозга и даёт оценку. Исследователи из США хотели узнать, правда ли это помогает врачам. 22 невролога, разделённые по жребию на две группы, разбирали на компьютере 75 случаев по медицинским данным, снимкам мозга и видео осмотра. Половина получала и оценку ИИ. С ИИ они были правы примерно в 96 случаях из 100, без него примерно в 82. По ошибочному диагнозу «Паркинсон» разница была примерно в четыре раза.",
+  "why": "Ранний верный диагноз определяет, какое лечение и какие советы получит пациент. Исследование показывает, как ИИ может служить вторым мнением.",
+  "caveat": "Оценка ИИ была верной во всех проверенных случаях, в жизни так будет не всегда. Участвовали лишь 22 врача и 75 случаев из одного центра, оценка шла на компьютере, а не на живых пациентах. Лучше ли станет пациентам, неизвестно."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41531-026-01698-w/MediaObjects/41531_2026_1698_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, npj Parkinson's Disease",
+  "link": "https://www.nature.com/articles/s41531-026-01698-w"
+ }
+}

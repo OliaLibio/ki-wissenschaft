@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-23-gesichtserkennung-seltene-krankheiten-vielfalt",
+ "date": "2026-12-23",
+ "published": "2026-12-18",
+ "category": "gesundheit",
+ "countries": [
+  "DE",
+  "INT"
+ ],
+ "institution": "Universitätsklinikum Bonn, Universität Bonn, Universitätsklinikum Köln und internationale Partner",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Genetics",
+  "url": "https://www.nature.com/articles/s41588-026-02868-5"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41588-026-02868-5",
+   "url": "https://doi.org/10.1038/s41588-026-02868-5"
+  }
+ ],
+ "de": {
+  "title": "Gesichts-KI für seltene Erbkrankheiten erkennt Menschen nicht-europäischer Herkunft deutlich besser, wenn sie auch mit deren Fotos trainiert wird",
+  "summary": "Manche seltene Erbkrankheiten verändern die Gesichtszüge auf typische Weise, und erfahrene Ärztinnen und Ärzte erkennen darin oft einen ersten Hinweis. Es gibt KI-Programme, die Porträtfotos von Patienten vergleichen und Verdachtsdiagnosen vorschlagen. Das Problem: Sie wurden bisher überwiegend mit Fotos von Menschen europäischer Herkunft angelernt. Ein internationales Team unter Beteiligung von Bonn hat deshalb eine weltweite Fotodatenbank aufgebaut, mit knapp 11.000 Porträts von rund 8.300 Patienten und 581 seltenen Krankheiten, darunter über 1.400 bisher unveröffentlichte Bilder. Dann haben die Forschenden geprüft, was passiert, wenn die KI auch mit Fotos von Menschen anderer Herkunft lernt. Das Ergebnis: Bei Patienten nicht-europäischer Herkunft stieg die Trefferquote für die richtige Diagnose an erster Stelle um gut 17 Prozentpunkte, ohne dass sie bei Patienten europäischer Herkunft schlechter wurde.",
+  "why": "Wenn ein Hilfsmittel nur mit einem Teil der Menschen geübt hat, hilft es dem Rest weniger. Diese Studie zeigt, dass sich dieses Ungleichgewicht mit vielfältigeren Daten verkleinern lässt. Für Familien, die lange auf eine Diagnose warten, wäre das ein Fortschritt.",
+  "caveat": "Es handelt sich um eine Auswertung vorhandener Bilder, nicht um einen Test in der Praxis. Das Programm soll Ärztinnen und Ärzte unterstützen und ersetzt weder eine Untersuchung noch einen Gentest. Auch nach der Verbesserung bleiben Unterschiede zwischen den Gruppen möglich."
+ },
+ "en": {
+  "title": "Face-analysis AI for rare genetic diseases works much better for people of non-European ancestry once it is trained on their photos too",
+  "summary": "Some rare genetic diseases change facial features in typical ways, and experienced doctors often see in them a first clue. There are AI programs that compare portrait photos of patients and suggest possible diagnoses. The problem is that they were mostly trained on photos of people of European ancestry. An international team including researchers from Bonn therefore built a global photo database with almost 11,000 portraits of about 8,300 patients and 581 rare conditions, including more than 1,400 previously unpublished images. Then they tested what happens when the AI also learns from photos of people of other ancestries. For patients of non-European ancestry, the chance that the right diagnosis came out on top rose by more than 17 percentage points, without getting worse for patients of European ancestry.",
+  "why": "A tool that has only practised on part of the population helps everyone else less. This study shows that more varied data can narrow that gap. For families waiting years for a diagnosis, that would be progress.",
+  "caveat": "This is an analysis of existing images, not a test in everyday care. The program is meant to support doctors and replaces neither an examination nor a genetic test. Differences between groups may remain even after the improvement."
+ },
+ "ru": {
+  "title": "ИИ для редких наследственных болезней по лицу заметно точнее для людей неевропейского происхождения, если обучать его и на их фотографиях",
+  "summary": "Некоторые редкие наследственные болезни типичным образом меняют черты лица, и опытные врачи часто видят в этом первую подсказку. Есть программы ИИ, которые сравнивают портретные фото пациентов и предлагают возможные диагнозы. Проблема в том, что их в основном обучали на фотографиях людей европейского происхождения. Международная группа с участием исследователей из Бонна создала мировую базу фотографий: почти 11 000 портретов примерно 8300 пациентов и 581 редкое заболевание, в том числе более 1400 неопубликованных снимков. Затем проверили, что будет, если ИИ учится и на фото людей другого происхождения. У пациентов неевропейского происхождения шанс, что верный диагноз окажется на первом месте, вырос более чем на 17 процентных пунктов, а у пациентов европейского происхождения не ухудшился.",
+  "why": "Инструмент, тренировавшийся лишь на части людей, меньше помогает остальным. Исследование показывает, что более разнообразные данные сокращают этот разрыв. Семьям, которые годами ждут диагноза, это дало бы шанс.",
+  "caveat": "Это анализ уже имеющихся снимков, а не проверка в реальной практике. Программа призвана помогать врачам и не заменяет ни осмотр, ни генетический тест. Различия между группами могут сохраниться и после улучшения."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41588-026-02868-5/MediaObjects/41588_2026_2868_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Genetics",
+  "link": "https://www.nature.com/articles/s41588-026-02868-5"
+ }
+}
