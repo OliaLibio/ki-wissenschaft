@@ -1,0 +1,39 @@
+{
+ "published": "2026-12-09",
+ "countries": [
+  "US"
+ ],
+ "institution": "Massachusetts Institute of Technology (MIT) und Carbon Mapper",
+ "maturity": "study",
+ "source": {
+  "name": "PNAS (Proceedings of the National Academy of Sciences), via MIT News",
+  "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+ },
+ "de": {
+  "title": "Satellitendaten verraten: Ein KI-Rechenzentrum in den USA stößt etwa 19-mal mehr Stickoxide aus als bei üblicher Abgasreinigung zu erwarten",
+  "summary": "KI-Rechenzentren brauchen viel Strom. Manche erzeugen ihn mit eigenen Gasturbinen, und deren Abgase enthalten Stickoxide, die die Atemluft belasten. Ob ein Rechenzentrum so viel ausstößt, ist von außen schwer zu prüfen, weil es oft keine Messungen am Schornstein gibt. Ein US-Team hat deshalb Daten eines NASA-Satelliten ausgewertet, der stündlich die Stickoxide in der Luft misst. Weil einzelne Aufnahmen grob und verrauscht sind, wurden sie über je zwei Wochen gemittelt und mit dem Wind verrechnet. Das Verfahren prüften die Forschenden an sieben Kraftwerken, deren Schornsteinwerte bekannt sind. Für das große Rechenzentrum Colossus 2 bei Memphis ergab sich im Schnitt etwa 870 Kilogramm Stickoxide pro Stunde, im August 2026 sogar bis zu 1.250 Kilogramm. Das ist ungefähr 19-mal so viel, wie bei Turbinen mit üblicher Abgasreinigung zu erwarten wäre.",
+  "why": "Der Beitrag zeigt, dass sich die Luftverschmutzung durch einzelne Rechenzentren aus dem All überwachen lässt, auch wenn niemand Messwerte veröffentlicht. Der Strombedarf der KI hat also eine ganz konkrete Auswirkung auf die Luft vor Ort.",
+  "caveat": "Es wurde nur eine einzige Anlage über etwa ein Jahr untersucht. Die Zahlen beruhen auf Satellitenschätzungen, die an Kraftwerken geeicht wurden, nicht auf Messungen am Schornstein dieses Rechenzentrums. Man kann daraus nicht schließen, dass jedes Rechenzentrum so viel ausstößt, denn Turbinen, Betrieb und Abgasreinigung unterscheiden sich. Außerdem rüstet die Anlage nach: Im Juli 2026 hatten 14 von 69 Turbinen eine Abgasreinigung, die laut MIT mehr als 90 Prozent der Stickoxide entfernen kann."
+ },
+ "en": {
+  "title": "Satellite data show a US AI data center emits about 19 times more nitrogen oxides than expected with standard exhaust cleaning",
+  "summary": "AI data centers need a lot of electricity. Some generate it with their own gas turbines, and the exhaust contains nitrogen oxides, which burden the air we breathe. It is hard to check from outside how much a data center emits, because there are often no measurements at the smokestack. A US team therefore analysed data from a NASA satellite that measures nitrogen oxides in the air every hour. Because single images are coarse and noisy, they were averaged over two-week periods and adjusted for wind. The researchers tested the method on seven power plants whose smokestack values are known. For the large data center Colossus 2 near Memphis, they found on average about 870 kilograms of nitrogen oxides per hour, and up to 1,250 kilograms in August 2026. That is roughly 19 times what would be expected from turbines with standard exhaust cleaning.",
+  "why": "The work shows that air pollution from individual data centers can be monitored from space even when nobody publishes measurements. The electricity demand of AI therefore has a very concrete effect on the local air.",
+  "caveat": "Only one site was studied, over about one year. The figures are satellite estimates calibrated on power plants, not measurements at this data center's own smokestack. One cannot conclude that every data center emits this much, because turbines, operation and exhaust cleaning differ. The site is also being retrofitted: in July 2026, 14 of 69 turbines had exhaust cleaning that, according to MIT, can remove more than 90 percent of nitrogen oxides."
+ },
+ "ru": {
+  "title": "Данные спутника показывают: американский ИИ-центр обработки данных выбрасывает примерно в 19 раз больше оксидов азота, чем можно ожидать при обычной очистке выхлопа",
+  "summary": "ИИ-центрам обработки данных нужно много электричества. Некоторые вырабатывают его на собственных газовых турбинах, а в их выхлопе есть оксиды азота, которые ухудшают качество воздуха. Со стороны трудно проверить, сколько выбрасывает такой центр, потому что измерений на трубе часто нет. Поэтому американская команда проанализировала данные спутника NASA, который каждый час измеряет оксиды азота в воздухе. Отдельные снимки грубые и зашумлённые, поэтому их усреднили по двухнедельным периодам и учли ветер. Метод проверили на семи электростанциях, у которых значения на трубе известны. Для крупного центра Colossus 2 около Мемфиса получилось в среднем около 870 килограммов оксидов азота в час, а в августе 2026 года до 1250 килограммов. Это примерно в 19 раз больше, чем ожидалось бы для турбин с обычной очисткой выхлопа.",
+  "why": "Работа показывает, что загрязнение воздуха отдельными центрами обработки данных можно отслеживать из космоса, даже если никто не публикует измерения. Значит, потребность ИИ в электричестве имеет вполне конкретное влияние на воздух на месте.",
+  "caveat": "Изучен только один объект, примерно за год. Цифры — это спутниковые оценки, откалиброванные по электростанциям, а не измерения на трубе самого центра. Нельзя делать вывод, что каждый центр выбрасывает столько же, ведь турбины, режим работы и очистка различаются. Кроме того, объект дооборудуется: в июле 2026 года у 14 из 69 турбин была очистка выхлопа, которая, по данным MIT, может удалять более 90 процентов оксидов азота."
+ },
+ "image": {
+  "src": "https://news.mit.edu/sites/default/files/download/202612/MIT-DataPollution-01-press.jpg",
+  "kind": "press",
+  "credit": "Bild: MIT News; Getty Images",
+  "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+ },
+ "id": "2026-12-25-rechenzentrum-stickoxide-satellit",
+ "date": "2026-12-25",
+ "category": "klima"
+}

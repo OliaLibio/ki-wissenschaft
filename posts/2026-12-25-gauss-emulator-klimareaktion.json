@@ -1,0 +1,41 @@
+{
+ "published": "2026-11-19",
+ "countries": [
+  "GB",
+  "DE",
+  "GR"
+ ],
+ "institution": "Imperial College London, Universität Reading, Universität Oxford, Karlsruher Institut für Technologie u. a.",
+ "maturity": "study",
+ "source": {
+  "name": "Geoscientific Model Development",
+  "url": "https://doi.org/10.5194/gmd-19-11001-2026"
+ },
+ "de": {
+  "title": "Lernverfahren ahmt ein Klimamodell nach und sagt die Erwärmung der nächsten fünf Jahre in Sekunden voraus, auch bei Schadstoffen in der Luft",
+  "summary": "Große Klimamodelle sind genaue, aber teure Rechenwerke: Schon eine einzige Fünf-Jahres-Simulation belegte hier etwa 80 Stunden auf einem Knoten eines Superrechners. Forschende aus Großbritannien, Deutschland und Griechenland wollten wissen, ob man die Antwort des Modells auch mit einem viel sparsameren statistischen Lernverfahren erraten kann. Sie ließen das teure Modell 80-mal laufen, jedes Mal mit anderen Einstellungen für neun Größen, darunter Kohlendioxid, Methan und Schwefel-Schadstoffe aus verschiedenen Weltregionen. Daraus lernte ein sogenannter Gauß-Prozess, eine Art Rechenvorschrift, die aus bekannten Punkten glatte Kurven samt Unsicherheit schätzt, für jedes Gitterfeld der Erde, wie sich die Temperatur in den ersten fünf Jahren ändert. Bei 18 neuen Testläufen lag der tatsächliche Wert in etwa drei von vier Gitterfeldern (76,1 Prozent) innerhalb der angegebenen Unsicherheit und in 95 Prozent innerhalb der doppelten Spanne. Die Auswertung zeigte außerdem, dass Kohlendioxid etwa 90 Prozent der Temperaturschwankungen erklärt.",
+  "why": "Solche schnellen Nachbauten könnten es erleichtern, viele Klimaschutz-Szenarien zu vergleichen, etwa was weniger Luftverschmutzung oder weniger Methan für die nächsten Jahre bedeuten würden, ohne jedes Mal einen Superrechner zu blockieren.",
+  "caveat": "Bei sehr großen, gleichzeitigen Änderungen unterschätzte das Verfahren die Erwärmung und überschätzte die kühlende Wirkung der Schadstoffe, weil dort kaum Trainingsdaten lagen. In der Arktis und Nordeuropa, wo das Wetter von Jahr zu Jahr stark schwankt, waren die Fehler größer. Es wurde nur ein einziges Klimamodell nachgebildet, und das Verfahren deckt bisher nur die ersten fünf Jahre ab."
+ },
+ "en": {
+  "title": "A learning method imitates a climate model and predicts warming over the next five years in seconds, including the effect of air pollutants",
+  "summary": "Large climate models are accurate but expensive: a single five-year simulation here took about 80 hours on one node of a supercomputer. Researchers from the UK, Germany and Greece wanted to know whether a far cheaper statistical learning method could guess the model's answer. They ran the costly model 80 times, each time with different settings for nine quantities, including carbon dioxide, methane and sulphur pollutants from different world regions. From these runs a so-called Gaussian process, a kind of recipe that estimates smooth curves and their uncertainty from known points, learned how temperature changes over the first five years in every grid cell of the Earth. In 18 new test runs, the true value lay within the stated uncertainty in about three out of four grid cells (76.1 percent), and within twice that range in 95 percent. The analysis also showed that carbon dioxide explains about 90 percent of the temperature variation.",
+  "why": "Such fast stand-ins could make it easier to compare many climate-protection scenarios, for example what less air pollution or less methane would mean for the next few years, without tying up a supercomputer each time.",
+  "caveat": "For very large, simultaneous changes the method underestimated warming and overestimated the cooling effect of pollutants, because there was hardly any training data there. In the Arctic and northern Europe, where weather varies strongly from year to year, the errors were larger. Only one climate model was imitated, and the method so far covers only the first five years."
+ },
+ "ru": {
+  "title": "Метод обучения имитирует климатическую модель и за секунды предсказывает потепление на ближайшие пять лет, в том числе с учётом загрязняющих веществ в воздухе",
+  "summary": "Большие климатические модели точны, но дороги: одна пятилетняя симуляция здесь занимала около 80 часов на одном узле суперкомпьютера. Исследователи из Великобритании, Германии и Греции хотели узнать, можно ли угадать ответ модели гораздо более дешёвым статистическим методом. Они запустили дорогую модель 80 раз, каждый раз с другими настройками девяти величин, в том числе углекислого газа, метана и серосодержащих загрязнителей из разных регионов мира. По этим запускам так называемый гауссовский процесс, своего рода правило, которое по известным точкам оценивает плавные кривые вместе с неопределённостью, научился предсказывать для каждой ячейки сетки Земли, как меняется температура в первые пять лет. В 18 новых тестовых запусках реальное значение укладывалось в указанную неопределённость примерно в трёх из четырёх ячеек (76,1 процента), а в двойной диапазон — в 95 процентах. Анализ также показал, что углекислый газ объясняет около 90 процентов колебаний температуры.",
+  "why": "Такие быстрые заменители могут упростить сравнение множества сценариев защиты климата, например что дадут менее загрязнённый воздух или меньше метана в ближайшие годы, не занимая каждый раз суперкомпьютер.",
+  "caveat": "При очень больших одновременных изменениях метод занижал потепление и завышал охлаждающий эффект загрязнителей, потому что там почти не было обучающих данных. В Арктике и Северной Европе, где погода сильно меняется от года к году, ошибки были больше. Воспроизводилась только одна климатическая модель, и метод пока охватывает лишь первые пять лет."
+ },
+ "image": {
+  "src": "https://gmd.copernicus.org/articles/19/11001/2026/gmd-19-11001-2026-f01-web.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Geoscientific Model Development (CC BY 4.0)",
+  "link": "https://gmd.copernicus.org/articles/19/11001/2026/"
+ },
+ "id": "2026-12-25-gauss-emulator-klimareaktion",
+ "date": "2026-12-25",
+ "category": "klima"
+}

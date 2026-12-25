@@ -1,0 +1,39 @@
+{
+ "published": "2026-12-16",
+ "countries": [
+  "GB"
+ ],
+ "institution": "Imperial College London, Centre for Environmental Policy",
+ "maturity": "study",
+ "source": {
+  "name": "Nature Climate Change, via Phys.org (Pressemitteilung)",
+  "url": "https://phys.org/news/2026-12-ai-global-emissions.html"
+ },
+ "de": {
+  "title": "KI und Klima bis 2040: Je nach Politik zwischen 11 Prozent mehr und 1,4 Prozent weniger CO2 als ohne KI",
+  "summary": "Ob Künstliche Intelligenz dem Klima nützt oder schadet, ist umstritten. Strom für Rechenzentren erhöht den Ausstoß, Effizienzgewinne etwa im Verkehr oder schnellere Forschung zu Energietechnik könnten ihn senken, und billigere Förderung von Öl und Gas könnte ihn wieder erhöhen. Ein Team aus Großbritannien hat diese Einflüsse nach Einschätzung von Fachleuten in Szenarien zusammengestellt und verglichen, wie sich der weltweite CO2-Ausstoß bis 2040 mit KI gegenüber einer Welt ohne KI entwickeln könnte. Wird KI nur schwach auf Klimaschutz ausgerichtet, steigen die gesamten Emissionen bis 2040 um 11 Prozent. Kommt wirksame Politik dazu, sinken sie um 1,4 Prozent. Klimamodelle, auf die sich die Politik stützt, lassen KI bisher meist außen vor.",
+  "why": "Die Studie zeigt, dass es nicht von der KI allein abhängt, sondern davon, wofür sie eingesetzt wird und welche Regeln dafür gelten. Wer über KI und Klima redet, sollte also nicht nur auf den Strombedarf schauen.",
+  "caveat": "Die Szenarien sind Gedankenspiele, keine Vorhersagen, und beruhen auf Einschätzungen zur künftigen Entwicklung der KI, ihrer Verbreitung und der Politik. Effizienzgewinne können durch höheren Verbrauch aufgezehrt werden. Die Zahlen stammen aus einer Pressemitteilung; die Studie selbst konnte ich nicht einsehen. Das Veröffentlichungsdatum ist das der Pressemitteilung."
+ },
+ "en": {
+  "title": "AI and climate to 2040: between 11 percent more and 1.4 percent less CO2 than without AI, depending on policy",
+  "summary": "Whether artificial intelligence helps or harms the climate is disputed. Electricity for data centres raises emissions, efficiency gains for example in transport or faster research on energy technology could lower them, and cheaper extraction of oil and gas could raise them again. A team from the UK put these influences together in scenarios based on expert judgement and compared how global CO2 emissions up to 2040 could develop with AI versus a world without AI. If AI is only weakly aligned with climate protection, total emissions to 2040 rise by 11 percent. With effective policy added, they fall by 1.4 percent. The climate models that policy relies on have so far mostly left AI out.",
+  "why": "The study shows that it does not depend on AI alone but on what it is used for and which rules apply. Anyone discussing AI and climate should therefore look beyond electricity demand.",
+  "caveat": "The scenarios are thought experiments, not predictions, and rest on judgements about how AI, its spread and policy will develop. Efficiency gains can be eaten up by higher consumption. The figures come from a press release; I could not view the study itself. The publication date is that of the press release."
+ },
+ "ru": {
+  "title": "ИИ и климат до 2040 года: в зависимости от политики от 11 процентов больше до 1,4 процента меньше CO2, чем без ИИ",
+  "summary": "Приносит ли искусственный интеллект пользу климату или вред, спорят. Электричество для центров обработки данных увеличивает выбросы, повышение эффективности, например на транспорте, или более быстрые исследования энергетических технологий могут их снизить, а более дешёвая добыча нефти и газа может снова повысить. Команда из Великобритании свела эти влияния в сценарии по оценкам специалистов и сравнила, как могут развиваться мировые выбросы CO2 до 2040 года с ИИ и в мире без ИИ. Если ИИ лишь слабо ориентирован на защиту климата, суммарные выбросы к 2040 году вырастают на 11 процентов. Если добавляется эффективная политика, они снижаются на 1,4 процента. Климатические модели, на которые опирается политика, пока в основном не учитывают ИИ.",
+  "why": "Исследование показывает, что всё зависит не только от самого ИИ, но и от того, для чего его используют и какие правила действуют. Тому, кто говорит об ИИ и климате, стоит смотреть не только на потребление электроэнергии.",
+  "caveat": "Сценарии — это мысленные эксперименты, а не прогнозы, и опираются на оценки того, как будут развиваться ИИ, его распространение и политика. Выигрыш в эффективности может съедаться ростом потребления. Цифры взяты из пресс-релиза; само исследование я просмотреть не смог. Дата публикации — дата пресс-релиза."
+ },
+ "image": {
+  "src": "https://scx1.b-cdn.net/csz/news/800a/2026/emissions-4.jpg",
+  "kind": "photo",
+  "credit": "Foto: Marcin Jozwiak, Pexels",
+  "link": "https://phys.org/news/2026-12-ai-global-emissions.html"
+ },
+ "id": "2026-12-25-ki-emissionen-2040-szenarien",
+ "date": "2026-12-25",
+ "category": "klima"
+}

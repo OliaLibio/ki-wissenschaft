@@ -1,7 +1,46 @@
 {
- "generated": "2026-12-25T05:14:26Z",
- "count": 316,
+ "generated": "2026-12-25T05:15:49Z",
+ "count": 320,
  "posts": [
+  {
+   "published": "2026-12-09",
+   "countries": [
+    "US"
+   ],
+   "institution": "Massachusetts Institute of Technology (MIT) und Carbon Mapper",
+   "maturity": "study",
+   "source": {
+    "name": "PNAS (Proceedings of the National Academy of Sciences), via MIT News",
+    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+   },
+   "de": {
+    "title": "Satellitendaten verraten: Ein KI-Rechenzentrum in den USA stößt etwa 19-mal mehr Stickoxide aus als bei üblicher Abgasreinigung zu erwarten",
+    "summary": "KI-Rechenzentren brauchen viel Strom. Manche erzeugen ihn mit eigenen Gasturbinen, und deren Abgase enthalten Stickoxide, die die Atemluft belasten. Ob ein Rechenzentrum so viel ausstößt, ist von außen schwer zu prüfen, weil es oft keine Messungen am Schornstein gibt. Ein US-Team hat deshalb Daten eines NASA-Satelliten ausgewertet, der stündlich die Stickoxide in der Luft misst. Weil einzelne Aufnahmen grob und verrauscht sind, wurden sie über je zwei Wochen gemittelt und mit dem Wind verrechnet. Das Verfahren prüften die Forschenden an sieben Kraftwerken, deren Schornsteinwerte bekannt sind. Für das große Rechenzentrum Colossus 2 bei Memphis ergab sich im Schnitt etwa 870 Kilogramm Stickoxide pro Stunde, im August 2026 sogar bis zu 1.250 Kilogramm. Das ist ungefähr 19-mal so viel, wie bei Turbinen mit üblicher Abgasreinigung zu erwarten wäre.",
+    "why": "Der Beitrag zeigt, dass sich die Luftverschmutzung durch einzelne Rechenzentren aus dem All überwachen lässt, auch wenn niemand Messwerte veröffentlicht. Der Strombedarf der KI hat also eine ganz konkrete Auswirkung auf die Luft vor Ort.",
+    "caveat": "Es wurde nur eine einzige Anlage über etwa ein Jahr untersucht. Die Zahlen beruhen auf Satellitenschätzungen, die an Kraftwerken geeicht wurden, nicht auf Messungen am Schornstein dieses Rechenzentrums. Man kann daraus nicht schließen, dass jedes Rechenzentrum so viel ausstößt, denn Turbinen, Betrieb und Abgasreinigung unterscheiden sich. Außerdem rüstet die Anlage nach: Im Juli 2026 hatten 14 von 69 Turbinen eine Abgasreinigung, die laut MIT mehr als 90 Prozent der Stickoxide entfernen kann."
+   },
+   "en": {
+    "title": "Satellite data show a US AI data center emits about 19 times more nitrogen oxides than expected with standard exhaust cleaning",
+    "summary": "AI data centers need a lot of electricity. Some generate it with their own gas turbines, and the exhaust contains nitrogen oxides, which burden the air we breathe. It is hard to check from outside how much a data center emits, because there are often no measurements at the smokestack. A US team therefore analysed data from a NASA satellite that measures nitrogen oxides in the air every hour. Because single images are coarse and noisy, they were averaged over two-week periods and adjusted for wind. The researchers tested the method on seven power plants whose smokestack values are known. For the large data center Colossus 2 near Memphis, they found on average about 870 kilograms of nitrogen oxides per hour, and up to 1,250 kilograms in August 2026. That is roughly 19 times what would be expected from turbines with standard exhaust cleaning.",
+    "why": "The work shows that air pollution from individual data centers can be monitored from space even when nobody publishes measurements. The electricity demand of AI therefore has a very concrete effect on the local air.",
+    "caveat": "Only one site was studied, over about one year. The figures are satellite estimates calibrated on power plants, not measurements at this data center's own smokestack. One cannot conclude that every data center emits this much, because turbines, operation and exhaust cleaning differ. The site is also being retrofitted: in July 2026, 14 of 69 turbines had exhaust cleaning that, according to MIT, can remove more than 90 percent of nitrogen oxides."
+   },
+   "ru": {
+    "title": "Данные спутника показывают: американский ИИ-центр обработки данных выбрасывает примерно в 19 раз больше оксидов азота, чем можно ожидать при обычной очистке выхлопа",
+    "summary": "ИИ-центрам обработки данных нужно много электричества. Некоторые вырабатывают его на собственных газовых турбинах, а в их выхлопе есть оксиды азота, которые ухудшают качество воздуха. Со стороны трудно проверить, сколько выбрасывает такой центр, потому что измерений на трубе часто нет. Поэтому американская команда проанализировала данные спутника NASA, который каждый час измеряет оксиды азота в воздухе. Отдельные снимки грубые и зашумлённые, поэтому их усреднили по двухнедельным периодам и учли ветер. Метод проверили на семи электростанциях, у которых значения на трубе известны. Для крупного центра Colossus 2 около Мемфиса получилось в среднем около 870 килограммов оксидов азота в час, а в августе 2026 года до 1250 килограммов. Это примерно в 19 раз больше, чем ожидалось бы для турбин с обычной очисткой выхлопа.",
+    "why": "Работа показывает, что загрязнение воздуха отдельными центрами обработки данных можно отслеживать из космоса, даже если никто не публикует измерения. Значит, потребность ИИ в электричестве имеет вполне конкретное влияние на воздух на месте.",
+    "caveat": "Изучен только один объект, примерно за год. Цифры — это спутниковые оценки, откалиброванные по электростанциям, а не измерения на трубе самого центра. Нельзя делать вывод, что каждый центр выбрасывает столько же, ведь турбины, режим работы и очистка различаются. Кроме того, объект дооборудуется: в июле 2026 года у 14 из 69 турбин была очистка выхлопа, которая, по данным MIT, может удалять более 90 процентов оксидов азота."
+   },
+   "image": {
+    "src": "https://news.mit.edu/sites/default/files/download/202612/MIT-DataPollution-01-press.jpg",
+    "kind": "press",
+    "credit": "Bild: MIT News; Getty Images",
+    "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+   },
+   "id": "2026-12-25-rechenzentrum-stickoxide-satellit",
+   "date": "2026-12-25",
+   "category": "klima"
+  },
   {
    "id": "2026-12-25-rare-disease-llm-randomisierte-studie",
    "date": "2026-12-25",
@@ -99,6 +138,125 @@
     "credit": "Bild: Asian Scientist Magazine",
     "link": "https://www.asianscientist.com/2026/12/health/a-new-ai-model-detects-early-warning-signs-of-psychosis-in-speech/"
    }
+  },
+  {
+   "published": "2026-12-16",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Imperial College London, Centre for Environmental Policy",
+   "maturity": "study",
+   "source": {
+    "name": "Nature Climate Change, via Phys.org (Pressemitteilung)",
+    "url": "https://phys.org/news/2026-12-ai-global-emissions.html"
+   },
+   "de": {
+    "title": "KI und Klima bis 2040: Je nach Politik zwischen 11 Prozent mehr und 1,4 Prozent weniger CO2 als ohne KI",
+    "summary": "Ob Künstliche Intelligenz dem Klima nützt oder schadet, ist umstritten. Strom für Rechenzentren erhöht den Ausstoß, Effizienzgewinne etwa im Verkehr oder schnellere Forschung zu Energietechnik könnten ihn senken, und billigere Förderung von Öl und Gas könnte ihn wieder erhöhen. Ein Team aus Großbritannien hat diese Einflüsse nach Einschätzung von Fachleuten in Szenarien zusammengestellt und verglichen, wie sich der weltweite CO2-Ausstoß bis 2040 mit KI gegenüber einer Welt ohne KI entwickeln könnte. Wird KI nur schwach auf Klimaschutz ausgerichtet, steigen die gesamten Emissionen bis 2040 um 11 Prozent. Kommt wirksame Politik dazu, sinken sie um 1,4 Prozent. Klimamodelle, auf die sich die Politik stützt, lassen KI bisher meist außen vor.",
+    "why": "Die Studie zeigt, dass es nicht von der KI allein abhängt, sondern davon, wofür sie eingesetzt wird und welche Regeln dafür gelten. Wer über KI und Klima redet, sollte also nicht nur auf den Strombedarf schauen.",
+    "caveat": "Die Szenarien sind Gedankenspiele, keine Vorhersagen, und beruhen auf Einschätzungen zur künftigen Entwicklung der KI, ihrer Verbreitung und der Politik. Effizienzgewinne können durch höheren Verbrauch aufgezehrt werden. Die Zahlen stammen aus einer Pressemitteilung; die Studie selbst konnte ich nicht einsehen. Das Veröffentlichungsdatum ist das der Pressemitteilung."
+   },
+   "en": {
+    "title": "AI and climate to 2040: between 11 percent more and 1.4 percent less CO2 than without AI, depending on policy",
+    "summary": "Whether artificial intelligence helps or harms the climate is disputed. Electricity for data centres raises emissions, efficiency gains for example in transport or faster research on energy technology could lower them, and cheaper extraction of oil and gas could raise them again. A team from the UK put these influences together in scenarios based on expert judgement and compared how global CO2 emissions up to 2040 could develop with AI versus a world without AI. If AI is only weakly aligned with climate protection, total emissions to 2040 rise by 11 percent. With effective policy added, they fall by 1.4 percent. The climate models that policy relies on have so far mostly left AI out.",
+    "why": "The study shows that it does not depend on AI alone but on what it is used for and which rules apply. Anyone discussing AI and climate should therefore look beyond electricity demand.",
+    "caveat": "The scenarios are thought experiments, not predictions, and rest on judgements about how AI, its spread and policy will develop. Efficiency gains can be eaten up by higher consumption. The figures come from a press release; I could not view the study itself. The publication date is that of the press release."
+   },
+   "ru": {
+    "title": "ИИ и климат до 2040 года: в зависимости от политики от 11 процентов больше до 1,4 процента меньше CO2, чем без ИИ",
+    "summary": "Приносит ли искусственный интеллект пользу климату или вред, спорят. Электричество для центров обработки данных увеличивает выбросы, повышение эффективности, например на транспорте, или более быстрые исследования энергетических технологий могут их снизить, а более дешёвая добыча нефти и газа может снова повысить. Команда из Великобритании свела эти влияния в сценарии по оценкам специалистов и сравнила, как могут развиваться мировые выбросы CO2 до 2040 года с ИИ и в мире без ИИ. Если ИИ лишь слабо ориентирован на защиту климата, суммарные выбросы к 2040 году вырастают на 11 процентов. Если добавляется эффективная политика, они снижаются на 1,4 процента. Климатические модели, на которые опирается политика, пока в основном не учитывают ИИ.",
+    "why": "Исследование показывает, что всё зависит не только от самого ИИ, но и от того, для чего его используют и какие правила действуют. Тому, кто говорит об ИИ и климате, стоит смотреть не только на потребление электроэнергии.",
+    "caveat": "Сценарии — это мысленные эксперименты, а не прогнозы, и опираются на оценки того, как будут развиваться ИИ, его распространение и политика. Выигрыш в эффективности может съедаться ростом потребления. Цифры взяты из пресс-релиза; само исследование я просмотреть не смог. Дата публикации — дата пресс-релиза."
+   },
+   "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/emissions-4.jpg",
+    "kind": "photo",
+    "credit": "Foto: Marcin Jozwiak, Pexels",
+    "link": "https://phys.org/news/2026-12-ai-global-emissions.html"
+   },
+   "id": "2026-12-25-ki-emissionen-2040-szenarien",
+   "date": "2026-12-25",
+   "category": "klima"
+  },
+  {
+   "published": "2026-11-19",
+   "countries": [
+    "GB",
+    "DE",
+    "GR"
+   ],
+   "institution": "Imperial College London, Universität Reading, Universität Oxford, Karlsruher Institut für Technologie u. a.",
+   "maturity": "study",
+   "source": {
+    "name": "Geoscientific Model Development",
+    "url": "https://doi.org/10.5194/gmd-19-11001-2026"
+   },
+   "de": {
+    "title": "Lernverfahren ahmt ein Klimamodell nach und sagt die Erwärmung der nächsten fünf Jahre in Sekunden voraus, auch bei Schadstoffen in der Luft",
+    "summary": "Große Klimamodelle sind genaue, aber teure Rechenwerke: Schon eine einzige Fünf-Jahres-Simulation belegte hier etwa 80 Stunden auf einem Knoten eines Superrechners. Forschende aus Großbritannien, Deutschland und Griechenland wollten wissen, ob man die Antwort des Modells auch mit einem viel sparsameren statistischen Lernverfahren erraten kann. Sie ließen das teure Modell 80-mal laufen, jedes Mal mit anderen Einstellungen für neun Größen, darunter Kohlendioxid, Methan und Schwefel-Schadstoffe aus verschiedenen Weltregionen. Daraus lernte ein sogenannter Gauß-Prozess, eine Art Rechenvorschrift, die aus bekannten Punkten glatte Kurven samt Unsicherheit schätzt, für jedes Gitterfeld der Erde, wie sich die Temperatur in den ersten fünf Jahren ändert. Bei 18 neuen Testläufen lag der tatsächliche Wert in etwa drei von vier Gitterfeldern (76,1 Prozent) innerhalb der angegebenen Unsicherheit und in 95 Prozent innerhalb der doppelten Spanne. Die Auswertung zeigte außerdem, dass Kohlendioxid etwa 90 Prozent der Temperaturschwankungen erklärt.",
+    "why": "Solche schnellen Nachbauten könnten es erleichtern, viele Klimaschutz-Szenarien zu vergleichen, etwa was weniger Luftverschmutzung oder weniger Methan für die nächsten Jahre bedeuten würden, ohne jedes Mal einen Superrechner zu blockieren.",
+    "caveat": "Bei sehr großen, gleichzeitigen Änderungen unterschätzte das Verfahren die Erwärmung und überschätzte die kühlende Wirkung der Schadstoffe, weil dort kaum Trainingsdaten lagen. In der Arktis und Nordeuropa, wo das Wetter von Jahr zu Jahr stark schwankt, waren die Fehler größer. Es wurde nur ein einziges Klimamodell nachgebildet, und das Verfahren deckt bisher nur die ersten fünf Jahre ab."
+   },
+   "en": {
+    "title": "A learning method imitates a climate model and predicts warming over the next five years in seconds, including the effect of air pollutants",
+    "summary": "Large climate models are accurate but expensive: a single five-year simulation here took about 80 hours on one node of a supercomputer. Researchers from the UK, Germany and Greece wanted to know whether a far cheaper statistical learning method could guess the model's answer. They ran the costly model 80 times, each time with different settings for nine quantities, including carbon dioxide, methane and sulphur pollutants from different world regions. From these runs a so-called Gaussian process, a kind of recipe that estimates smooth curves and their uncertainty from known points, learned how temperature changes over the first five years in every grid cell of the Earth. In 18 new test runs, the true value lay within the stated uncertainty in about three out of four grid cells (76.1 percent), and within twice that range in 95 percent. The analysis also showed that carbon dioxide explains about 90 percent of the temperature variation.",
+    "why": "Such fast stand-ins could make it easier to compare many climate-protection scenarios, for example what less air pollution or less methane would mean for the next few years, without tying up a supercomputer each time.",
+    "caveat": "For very large, simultaneous changes the method underestimated warming and overestimated the cooling effect of pollutants, because there was hardly any training data there. In the Arctic and northern Europe, where weather varies strongly from year to year, the errors were larger. Only one climate model was imitated, and the method so far covers only the first five years."
+   },
+   "ru": {
+    "title": "Метод обучения имитирует климатическую модель и за секунды предсказывает потепление на ближайшие пять лет, в том числе с учётом загрязняющих веществ в воздухе",
+    "summary": "Большие климатические модели точны, но дороги: одна пятилетняя симуляция здесь занимала около 80 часов на одном узле суперкомпьютера. Исследователи из Великобритании, Германии и Греции хотели узнать, можно ли угадать ответ модели гораздо более дешёвым статистическим методом. Они запустили дорогую модель 80 раз, каждый раз с другими настройками девяти величин, в том числе углекислого газа, метана и серосодержащих загрязнителей из разных регионов мира. По этим запускам так называемый гауссовский процесс, своего рода правило, которое по известным точкам оценивает плавные кривые вместе с неопределённостью, научился предсказывать для каждой ячейки сетки Земли, как меняется температура в первые пять лет. В 18 новых тестовых запусках реальное значение укладывалось в указанную неопределённость примерно в трёх из четырёх ячеек (76,1 процента), а в двойной диапазон — в 95 процентах. Анализ также показал, что углекислый газ объясняет около 90 процентов колебаний температуры.",
+    "why": "Такие быстрые заменители могут упростить сравнение множества сценариев защиты климата, например что дадут менее загрязнённый воздух или меньше метана в ближайшие годы, не занимая каждый раз суперкомпьютер.",
+    "caveat": "При очень больших одновременных изменениях метод занижал потепление и завышал охлаждающий эффект загрязнителей, потому что там почти не было обучающих данных. В Арктике и Северной Европе, где погода сильно меняется от года к году, ошибки были больше. Воспроизводилась только одна климатическая модель, и метод пока охватывает лишь первые пять лет."
+   },
+   "image": {
+    "src": "https://gmd.copernicus.org/articles/19/11001/2026/gmd-19-11001-2026-f01-web.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Geoscientific Model Development (CC BY 4.0)",
+    "link": "https://gmd.copernicus.org/articles/19/11001/2026/"
+   },
+   "id": "2026-12-25-gauss-emulator-klimareaktion",
+   "date": "2026-12-25",
+   "category": "klima"
+  },
+  {
+   "published": "2026-12-24",
+   "countries": [
+    "KZ"
+   ],
+   "institution": "Nazarbayev University, Kasachstan",
+   "maturity": "lab",
+   "source": {
+    "name": "Gas Science and Engineering, via Phys.org (Pressemitteilung)",
+    "url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html"
+   },
+   "de": {
+    "title": "Lernverfahren schätzt in Sekunden, wo das gespeicherte CO2 im Untergrund bleibt, und ersetzt Vorab-Rechnungen mit Superrechnern",
+    "summary": "Um das Klima zu schützen, soll Kohlendioxid in tiefen, salzwassergefüllten Gesteinsschichten gespeichert werden. Vorher muss man wissen, was mit dem Gas dort über Jahrhunderte passiert: Bleibt es als dichtes Gas im Gestein, löst es sich im Wasser, bleibt es in winzigen Poren hängen oder verwandelt es sich in Mineral? Das auszurechnen dauert mit vollständigen Simulationen sehr lange. Forschende aus Kasachstan haben deshalb 523 solcher Simulationen für 200 Jahre ausgeführt und damit ein Lernverfahren trainiert, das die vier Anteile direkt schätzt. Es lernte aus 418 Fällen und wurde an 105 weiteren geprüft. Für das gasförmige und das gelöste CO2 erreichte es ein Bestimmtheitsmaß von etwa 0,94, für das in Poren eingeschlossene und das mineralisch gebundene etwa 0,92 (1,0 wäre perfekt).",
+    "why": "Wer einen Speicherort aussuchen will, muss sehr viele Möglichkeiten vergleichen. Ein schneller Rechner, der grob vorsortiert, spart Zeit und Rechenkosten, bevor man die wenigen vielversprechenden Orte genau untersucht.",
+    "caveat": "Das Verfahren wurde nur an Computersimulationen getestet, nicht an echten Speicherstätten, und gilt nur für die im Modell nachgebildete Art von Gestein. Es soll Orte grob vorsortieren, nicht über den Bau entscheiden. Die Forschenden wollen es als Nächstes an Daten aus echten Feldern prüfen. Die Angaben stammen aus einer Pressemitteilung, die Zeitschrift selbst konnte ich nicht einsehen."
+   },
+   "en": {
+    "title": "A learning method estimates in seconds where stored CO2 ends up underground, replacing upfront supercomputer runs",
+    "summary": "To protect the climate, carbon dioxide is meant to be stored in deep rock layers filled with salt water. Beforehand, one needs to know what happens to the gas there over centuries: does it stay as dense gas in the rock, dissolve in the water, get stuck in tiny pores, or turn into mineral? Working this out with full simulations takes a very long time. Researchers from Kazakhstan therefore ran 523 such simulations for 200 years each and used them to train a learning method that estimates the four shares directly. It learned from 418 cases and was checked on 105 others. For the gaseous and the dissolved CO2 it reached a goodness-of-fit score of about 0.94, and for the CO2 trapped in pores and bound as mineral about 0.92 (1.0 would be perfect).",
+    "why": "Anyone choosing a storage site has to compare very many options. A fast calculator that does a rough pre-selection saves time and computing cost before the few promising sites are examined in detail.",
+    "caveat": "The method was only tested on computer simulations, not at real storage sites, and applies only to the kind of rock imitated in the model. It is meant for rough pre-screening, not for deciding on construction. The researchers plan to check it with data from real fields next. The details come from a press release; I could not view the journal itself."
+   },
+   "ru": {
+    "title": "Метод обучения за секунды оценивает, где под землёй окажется закачанный CO2, и заменяет предварительные расчёты на суперкомпьютерах",
+    "summary": "Чтобы защитить климат, углекислый газ планируют хранить в глубоких слоях породы, заполненных солёной водой. Заранее нужно знать, что будет с газом там на протяжении веков: останется ли он плотным газом в породе, растворится в воде, застрянет в мельчайших порах или превратится в минерал. Рассчитать это полными симуляциями очень долго. Поэтому исследователи из Казахстана выполнили 523 таких симуляции на 200 лет каждая и обучили на них метод, который напрямую оценивает четыре доли. Он учился на 418 случаях и проверялся на 105 других. Для газообразного и растворённого CO2 он достиг показателя соответствия около 0,94, а для CO2, застрявшего в порах и связанного в минерал, около 0,92 (1,0 было бы идеально).",
+    "why": "Тому, кто выбирает место для хранения, нужно сравнить очень много вариантов. Быстрый калькулятор, который делает грубый предварительный отбор, экономит время и затраты на расчёты, прежде чем немногие перспективные места будут изучены подробно.",
+    "caveat": "Метод проверен только на компьютерных симуляциях, а не на реальных хранилищах, и применим лишь к типу породы, который воспроизведён в модели. Он предназначен для грубого предварительного отбора, а не для решения о строительстве. Далее исследователи собираются проверить его на данных реальных месторождений. Сведения взяты из пресс-релиза; сам журнал я просмотреть не смог."
+   },
+   "image": {
+    "src": "https://scx1.b-cdn.net/csz/news/800a/2026/physics-guided-machine.jpg",
+    "kind": "press",
+    "credit": "Bild: Phys.org / Nazarbayev University",
+    "link": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html"
+   },
+   "id": "2026-12-25-co2-speicher-schnellrechner",
+   "date": "2026-12-25",
+   "category": "klima"
   },
   {
    "id": "2026-12-25-chatbots-geben-nach-patient-drueckt",

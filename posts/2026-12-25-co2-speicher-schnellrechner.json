@@ -1,0 +1,39 @@
+{
+ "published": "2026-12-24",
+ "countries": [
+  "KZ"
+ ],
+ "institution": "Nazarbayev University, Kasachstan",
+ "maturity": "lab",
+ "source": {
+  "name": "Gas Science and Engineering, via Phys.org (Pressemitteilung)",
+  "url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html"
+ },
+ "de": {
+  "title": "Lernverfahren schätzt in Sekunden, wo das gespeicherte CO2 im Untergrund bleibt, und ersetzt Vorab-Rechnungen mit Superrechnern",
+  "summary": "Um das Klima zu schützen, soll Kohlendioxid in tiefen, salzwassergefüllten Gesteinsschichten gespeichert werden. Vorher muss man wissen, was mit dem Gas dort über Jahrhunderte passiert: Bleibt es als dichtes Gas im Gestein, löst es sich im Wasser, bleibt es in winzigen Poren hängen oder verwandelt es sich in Mineral? Das auszurechnen dauert mit vollständigen Simulationen sehr lange. Forschende aus Kasachstan haben deshalb 523 solcher Simulationen für 200 Jahre ausgeführt und damit ein Lernverfahren trainiert, das die vier Anteile direkt schätzt. Es lernte aus 418 Fällen und wurde an 105 weiteren geprüft. Für das gasförmige und das gelöste CO2 erreichte es ein Bestimmtheitsmaß von etwa 0,94, für das in Poren eingeschlossene und das mineralisch gebundene etwa 0,92 (1,0 wäre perfekt).",
+  "why": "Wer einen Speicherort aussuchen will, muss sehr viele Möglichkeiten vergleichen. Ein schneller Rechner, der grob vorsortiert, spart Zeit und Rechenkosten, bevor man die wenigen vielversprechenden Orte genau untersucht.",
+  "caveat": "Das Verfahren wurde nur an Computersimulationen getestet, nicht an echten Speicherstätten, und gilt nur für die im Modell nachgebildete Art von Gestein. Es soll Orte grob vorsortieren, nicht über den Bau entscheiden. Die Forschenden wollen es als Nächstes an Daten aus echten Feldern prüfen. Die Angaben stammen aus einer Pressemitteilung, die Zeitschrift selbst konnte ich nicht einsehen."
+ },
+ "en": {
+  "title": "A learning method estimates in seconds where stored CO2 ends up underground, replacing upfront supercomputer runs",
+  "summary": "To protect the climate, carbon dioxide is meant to be stored in deep rock layers filled with salt water. Beforehand, one needs to know what happens to the gas there over centuries: does it stay as dense gas in the rock, dissolve in the water, get stuck in tiny pores, or turn into mineral? Working this out with full simulations takes a very long time. Researchers from Kazakhstan therefore ran 523 such simulations for 200 years each and used them to train a learning method that estimates the four shares directly. It learned from 418 cases and was checked on 105 others. For the gaseous and the dissolved CO2 it reached a goodness-of-fit score of about 0.94, and for the CO2 trapped in pores and bound as mineral about 0.92 (1.0 would be perfect).",
+  "why": "Anyone choosing a storage site has to compare very many options. A fast calculator that does a rough pre-selection saves time and computing cost before the few promising sites are examined in detail.",
+  "caveat": "The method was only tested on computer simulations, not at real storage sites, and applies only to the kind of rock imitated in the model. It is meant for rough pre-screening, not for deciding on construction. The researchers plan to check it with data from real fields next. The details come from a press release; I could not view the journal itself."
+ },
+ "ru": {
+  "title": "Метод обучения за секунды оценивает, где под землёй окажется закачанный CO2, и заменяет предварительные расчёты на суперкомпьютерах",
+  "summary": "Чтобы защитить климат, углекислый газ планируют хранить в глубоких слоях породы, заполненных солёной водой. Заранее нужно знать, что будет с газом там на протяжении веков: останется ли он плотным газом в породе, растворится в воде, застрянет в мельчайших порах или превратится в минерал. Рассчитать это полными симуляциями очень долго. Поэтому исследователи из Казахстана выполнили 523 таких симуляции на 200 лет каждая и обучили на них метод, который напрямую оценивает четыре доли. Он учился на 418 случаях и проверялся на 105 других. Для газообразного и растворённого CO2 он достиг показателя соответствия около 0,94, а для CO2, застрявшего в порах и связанного в минерал, около 0,92 (1,0 было бы идеально).",
+  "why": "Тому, кто выбирает место для хранения, нужно сравнить очень много вариантов. Быстрый калькулятор, который делает грубый предварительный отбор, экономит время и затраты на расчёты, прежде чем немногие перспективные места будут изучены подробно.",
+  "caveat": "Метод проверен только на компьютерных симуляциях, а не на реальных хранилищах, и применим лишь к типу породы, который воспроизведён в модели. Он предназначен для грубого предварительного отбора, а не для решения о строительстве. Далее исследователи собираются проверить его на данных реальных месторождений. Сведения взяты из пресс-релиза; сам журнал я просмотреть не смог."
+ },
+ "image": {
+  "src": "https://scx1.b-cdn.net/csz/news/800a/2026/physics-guided-machine.jpg",
+  "kind": "press",
+  "credit": "Bild: Phys.org / Nazarbayev University",
+  "link": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html"
+ },
+ "id": "2026-12-25-co2-speicher-schnellrechner",
+ "date": "2026-12-25",
+ "category": "klima"
+}

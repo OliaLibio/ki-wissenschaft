@@ -6,6 +6,20 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>Satellitendaten verraten: Ein KI-Rechenzentrum in den USA stößt etwa 19-mal mehr Stickoxide aus als bei üblicher Abgasreinigung zu erwarten</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-rechenzentrum-stickoxide-satellit</link>
+   <guid isPermaLink="false">2026-12-25-rechenzentrum-stickoxide-satellit</guid>
+   <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>KI-Rechenzentren brauchen viel Strom. Manche erzeugen ihn mit eigenen Gasturbinen, und deren Abgase enthalten Stickoxide, die die Atemluft belasten. Ob ein Rechenzentrum so viel ausstößt, ist von außen schwer zu prüfen, weil es oft keine Messungen am Schornstein gibt. Ein US-Team hat deshalb Daten eines NASA-Satelliten ausgewertet, der stündlich die Stickoxide in der Luft misst. Weil einzelne Aufnahmen grob und verrauscht sind, wurden sie über je zwei Wochen gemittelt und mit dem Wind verrechnet. Das Verfahren prüften die Forschenden an sieben Kraftwerken, deren Schornsteinwerte bekannt sind. Für das große Rechenzentrum Colossus 2 bei Memphis ergab sich im Schnitt etwa 870 Kilogramm Stickoxide pro Stunde, im August 2026 sogar bis zu 1.250 Kilogramm. Das ist ungefähr 19-mal so viel, wie bei Turbinen mit üblicher Abgasreinigung zu erwarten wäre.
+
+Warum das wichtig ist: Der Beitrag zeigt, dass sich die Luftverschmutzung durch einzelne Rechenzentren aus dem All überwachen lässt, auch wenn niemand Messwerte veröffentlicht. Der Strombedarf der KI hat also eine ganz konkrete Auswirkung auf die Luft vor Ort.
+
+Vorbehalt: Es wurde nur eine einzige Anlage über etwa ein Jahr untersucht. Die Zahlen beruhen auf Satellitenschätzungen, die an Kraftwerken geeicht wurden, nicht auf Messungen am Schornstein dieses Rechenzentrums. Man kann daraus nicht schließen, dass jedes Rechenzentrum so viel ausstößt, denn Turbinen, Betrieb und Abgasreinigung unterscheiden sich. Außerdem rüstet die Anlage nach: Im Juli 2026 hatten 14 von 69 Turbinen eine Abgasreinigung, die laut MIT mehr als 90 Prozent der Stickoxide entfernen kann.
+
+Quelle: PNAS (Proceedings of the National Academy of Sciences), via MIT News – https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208</description>
+  </item>
+  <item>
    <title>Sprach-KI hilft Ärztinnen und Ärzten, seltene Krankheiten häufiger richtig zu erkennen, als Internetsuche allein</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-rare-disease-llm-randomisierte-studie</link>
    <guid isPermaLink="false">2026-12-25-rare-disease-llm-randomisierte-studie</guid>
@@ -32,6 +46,48 @@ Warum das wichtig ist: Je früher jemand Hilfe bekommt, desto besser. Die Studie
 Vorbehalt: Die Gruppen waren ungleich groß, und es war nur eine Gesprächsaufgabe, kein Alltag. Mit 67 von 100 Treffern ist die Genauigkeit noch weit von einem Einsatz in der Praxis entfernt. Zahlen sind einem Pressebericht entnommen, da die Studienseite nicht abrufbar war. Eine Diagnose ersetzt das nie: Bei Sorgen wende dich an eine Ärztin oder einen Arzt.
 
 Quelle: npj Mental Health Research – https://www.nature.com/articles/s44184-026-00236-z</description>
+  </item>
+  <item>
+   <title>KI und Klima bis 2040: Je nach Politik zwischen 11 Prozent mehr und 1,4 Prozent weniger CO2 als ohne KI</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-ki-emissionen-2040-szenarien</link>
+   <guid isPermaLink="false">2026-12-25-ki-emissionen-2040-szenarien</guid>
+   <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Ob Künstliche Intelligenz dem Klima nützt oder schadet, ist umstritten. Strom für Rechenzentren erhöht den Ausstoß, Effizienzgewinne etwa im Verkehr oder schnellere Forschung zu Energietechnik könnten ihn senken, und billigere Förderung von Öl und Gas könnte ihn wieder erhöhen. Ein Team aus Großbritannien hat diese Einflüsse nach Einschätzung von Fachleuten in Szenarien zusammengestellt und verglichen, wie sich der weltweite CO2-Ausstoß bis 2040 mit KI gegenüber einer Welt ohne KI entwickeln könnte. Wird KI nur schwach auf Klimaschutz ausgerichtet, steigen die gesamten Emissionen bis 2040 um 11 Prozent. Kommt wirksame Politik dazu, sinken sie um 1,4 Prozent. Klimamodelle, auf die sich die Politik stützt, lassen KI bisher meist außen vor.
+
+Warum das wichtig ist: Die Studie zeigt, dass es nicht von der KI allein abhängt, sondern davon, wofür sie eingesetzt wird und welche Regeln dafür gelten. Wer über KI und Klima redet, sollte also nicht nur auf den Strombedarf schauen.
+
+Vorbehalt: Die Szenarien sind Gedankenspiele, keine Vorhersagen, und beruhen auf Einschätzungen zur künftigen Entwicklung der KI, ihrer Verbreitung und der Politik. Effizienzgewinne können durch höheren Verbrauch aufgezehrt werden. Die Zahlen stammen aus einer Pressemitteilung; die Studie selbst konnte ich nicht einsehen. Das Veröffentlichungsdatum ist das der Pressemitteilung.
+
+Quelle: Nature Climate Change, via Phys.org (Pressemitteilung) – https://phys.org/news/2026-12-ai-global-emissions.html</description>
+  </item>
+  <item>
+   <title>Lernverfahren ahmt ein Klimamodell nach und sagt die Erwärmung der nächsten fünf Jahre in Sekunden voraus, auch bei Schadstoffen in der Luft</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-gauss-emulator-klimareaktion</link>
+   <guid isPermaLink="false">2026-12-25-gauss-emulator-klimareaktion</guid>
+   <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Große Klimamodelle sind genaue, aber teure Rechenwerke: Schon eine einzige Fünf-Jahres-Simulation belegte hier etwa 80 Stunden auf einem Knoten eines Superrechners. Forschende aus Großbritannien, Deutschland und Griechenland wollten wissen, ob man die Antwort des Modells auch mit einem viel sparsameren statistischen Lernverfahren erraten kann. Sie ließen das teure Modell 80-mal laufen, jedes Mal mit anderen Einstellungen für neun Größen, darunter Kohlendioxid, Methan und Schwefel-Schadstoffe aus verschiedenen Weltregionen. Daraus lernte ein sogenannter Gauß-Prozess, eine Art Rechenvorschrift, die aus bekannten Punkten glatte Kurven samt Unsicherheit schätzt, für jedes Gitterfeld der Erde, wie sich die Temperatur in den ersten fünf Jahren ändert. Bei 18 neuen Testläufen lag der tatsächliche Wert in etwa drei von vier Gitterfeldern (76,1 Prozent) innerhalb der angegebenen Unsicherheit und in 95 Prozent innerhalb der doppelten Spanne. Die Auswertung zeigte außerdem, dass Kohlendioxid etwa 90 Prozent der Temperaturschwankungen erklärt.
+
+Warum das wichtig ist: Solche schnellen Nachbauten könnten es erleichtern, viele Klimaschutz-Szenarien zu vergleichen, etwa was weniger Luftverschmutzung oder weniger Methan für die nächsten Jahre bedeuten würden, ohne jedes Mal einen Superrechner zu blockieren.
+
+Vorbehalt: Bei sehr großen, gleichzeitigen Änderungen unterschätzte das Verfahren die Erwärmung und überschätzte die kühlende Wirkung der Schadstoffe, weil dort kaum Trainingsdaten lagen. In der Arktis und Nordeuropa, wo das Wetter von Jahr zu Jahr stark schwankt, waren die Fehler größer. Es wurde nur ein einziges Klimamodell nachgebildet, und das Verfahren deckt bisher nur die ersten fünf Jahre ab.
+
+Quelle: Geoscientific Model Development – https://doi.org/10.5194/gmd-19-11001-2026</description>
+  </item>
+  <item>
+   <title>Lernverfahren schätzt in Sekunden, wo das gespeicherte CO2 im Untergrund bleibt, und ersetzt Vorab-Rechnungen mit Superrechnern</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-co2-speicher-schnellrechner</link>
+   <guid isPermaLink="false">2026-12-25-co2-speicher-schnellrechner</guid>
+   <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+   <category>klima</category>
+   <description>Um das Klima zu schützen, soll Kohlendioxid in tiefen, salzwassergefüllten Gesteinsschichten gespeichert werden. Vorher muss man wissen, was mit dem Gas dort über Jahrhunderte passiert: Bleibt es als dichtes Gas im Gestein, löst es sich im Wasser, bleibt es in winzigen Poren hängen oder verwandelt es sich in Mineral? Das auszurechnen dauert mit vollständigen Simulationen sehr lange. Forschende aus Kasachstan haben deshalb 523 solcher Simulationen für 200 Jahre ausgeführt und damit ein Lernverfahren trainiert, das die vier Anteile direkt schätzt. Es lernte aus 418 Fällen und wurde an 105 weiteren geprüft. Für das gasförmige und das gelöste CO2 erreichte es ein Bestimmtheitsmaß von etwa 0,94, für das in Poren eingeschlossene und das mineralisch gebundene etwa 0,92 (1,0 wäre perfekt).
+
+Warum das wichtig ist: Wer einen Speicherort aussuchen will, muss sehr viele Möglichkeiten vergleichen. Ein schneller Rechner, der grob vorsortiert, spart Zeit und Rechenkosten, bevor man die wenigen vielversprechenden Orte genau untersucht.
+
+Vorbehalt: Das Verfahren wurde nur an Computersimulationen getestet, nicht an echten Speicherstätten, und gilt nur für die im Modell nachgebildete Art von Gestein. Es soll Orte grob vorsortieren, nicht über den Bau entscheiden. Die Forschenden wollen es als Nächstes an Daten aus echten Feldern prüfen. Die Angaben stammen aus einer Pressemitteilung, die Zeitschrift selbst konnte ich nicht einsehen.
+
+Quelle: Gas Science and Engineering, via Phys.org (Pressemitteilung) – https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html</description>
   </item>
   <item>
    <title>KI-Chatbots geben sichere medizinische Ratschläge auf, wenn Patienten nur genug widersprechen</title>
@@ -788,62 +844,6 @@ Warum das wichtig ist: Die Methode braucht keine Beispiele bekannter Fundstätte
 Vorbehalt: Getestet wurde nur in einem einzigen Gebiet, und die Liste der elf Vergleichsstätten wurde erst nach den Versuchen zusammengestellt. Auch Straßen, Gebäude und Felder fallen dem Programm auf und machen Arbeit. Eine Stätte wurde gar nicht gefunden. Ob es anderswo genauso gut klappt, ist offen.
 
 Quelle: Heritage (MDPI) – https://www.mdpi.com/2571-9408/9/12/531</description>
-  </item>
-  <item>
-   <title>Darmspiegelung per Kapsel: KI-Vorsortierung spart fast drei Viertel der Auswertezeit und übersieht weniger Polypen</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-kapselendoskopie-ki-lesezeit</link>
-   <guid isPermaLink="false">2026-12-18-kapselendoskopie-ki-lesezeit</guid>
-   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-   <category>gesundheit</category>
-   <description>Bei der Kapselendoskopie des Darms schluckt man eine kleine Kamera, die auf ihrem Weg durch den Darm viele Stunden Videomaterial aufnimmt. Das ist für die Patienten angenehmer als eine normale Darmspiegelung, aber für die Fachleute sehr aufwendig: Jemand muss das ganze Video ansehen und nach Polypen suchen, das sind kleine Wucherungen in der Darmschleimhaut, aus denen manchmal Krebs entstehen kann. Forschende aus Großbritannien haben in 14 Kliniken getestet, ob eine KI diese Arbeit erleichtern kann. Die KI sucht zuerst nach Auffälligkeiten, eine geschulte Pflegekraft prüft deren Vorschläge vor, und erst dann schaut eine Ärztin oder ein Arzt darauf. Verglichen wurde das Verfahren mit dem üblichen Vorgehen bei etwa 670 Patienten, deren Befunde ein Expertengremium zum Maßstab machte. Mit KI-Hilfe wurde in rund 96 von 100 Fällen richtig entschieden, ob eine weitere Darmspiegelung nötig ist, ohne KI in rund 91 von 100 Fällen. Die KI-Variante fand 86 Prozent aller Polypen, die übliche Auswertung nur 68 Prozent. Und die Ärzte brauchten im Mittel nur gut 13 statt knapp 48 Minuten pro Patient.
-
-Warum das wichtig ist: Wenn Auswerten schneller geht, können Kapseluntersuchungen leichter angeboten werden, und Wartezeiten auf eine Darmkrebs-Abklärung könnten kürzer werden. Wichtig für dich: Verdächtige Befunde werden weiterhin von Menschen geprüft, die KI ist nur ein Vorfilter.
-
-Vorbehalt: Die Studie verglich zwei Lesemethoden, aber nicht, ob Menschen dadurch am Ende seltener an Darmkrebs erkranken oder sterben. Etwa jede vierte Kapseluntersuchung war ohnehin unvollständig. Fast alle Teilnehmenden waren weiß, und an der Entwicklung des Systems waren Mitarbeiter der Herstellerfirma beteiligt.
-
-Quelle: The Lancet Digital Health – https://doi.org/10.1016/j.landig.2026.101091</description>
-  </item>
-  <item>
-   <title>Kakaoernte in Ghana: Wind und trockene Tage hängen am stärksten mit der Menge zusammen, Vorhersagen bleiben aber grob</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-kakao-ghana-klima-lernverfahren</link>
-   <guid isPermaLink="false">2026-12-18-kakao-ghana-klima-lernverfahren</guid>
-   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Ghana gehört zu den wichtigsten Kakaoländern, und Bäuerinnen und Bauern spüren, wie stark das Wetter ihre Ernte beeinflusst. Forschende aus Ghana und den USA wollten genauer wissen, welche Wetterfaktoren dabei zählen. Sie verglichen Wetter- und Bodendaten von 2011 bis 2023 mit den monatlichen Kakaomengen aus einem Bezirk und befragten außerdem 435 Bäuerinnen und Bauern. Dann ließen sie zehn Lernverfahren (Computerprogramme, die Muster in Daten finden) die monatliche Menge vorhersagen. Am stärksten hingen Wind (weniger Kakao bei mehr Wind) und die Zahl trockener Tage (mehr Kakao bei mehr trockenen Tagen) mit der Menge zusammen. Die besten Verfahren erklärten in einem Testzeitraum von zwei Jahren etwa zwei Drittel der Schwankungen. Befragt nach Problemen nannten die Bauern vor allem wechselhaftes Wetter, Schädlinge und Krankheiten; nur wenige nutzten Wetterinformationen.
-
-Warum das wichtig ist: Wetterdaten könnten Beratung für Kakaobauern verbessern, etwa bei der Planung von Arbeit. Die Studie zeigt vor allem, welche Wetterfaktoren sich lohnen, genauer zu beobachten.
-
-Vorbehalt: Die Forschenden sagen selbst, dass dies kein einsatzbereites Vorhersagesystem ist. Es sind nur Daten eines Bezirks, der Testzeitraum umfasst nur 24 Monate, und ein Zusammenhang beweist keine Ursache.
-
-Quelle: Frontiers in Agronomy – https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.1959692/full</description>
-  </item>
-  <item>
-   <title>KI-Programme, die Folgen ausgeschalteter Gene vorhersagen, scheitern bei wirklich neuen Fällen und schlagen einfache Rechenmethoden nicht verlässlich</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-genknockout-vorhersage-neue-faelle</link>
-   <guid isPermaLink="false">2026-12-18-genknockout-vorhersage-neue-faelle</guid>
-   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-   <category>grenzen</category>
-   <description>Um neue Medikamente zu finden, würde man gern am Computer vorhersagen, was in einer Zelle passiert, wenn man ein bestimmtes Gen ausschaltet. Dafür gibt es inzwischen viele KI-Programme. Ein Team einer US-Firma hat 20 solcher Programme aus sechs Bauweisen verglichen. Der Kniff: Beim üblichen Test werden die Daten zufällig in Lern- und Prüfstoff geteilt, sodass die Prüfaufgaben den Lernaufgaben oft sehr ähneln. Das Team teilte die Daten stattdessen so, dass der Prüfstoff Gene umfasste, die sich in ihrer Wirkung deutlich von allem Gelernten unterscheiden, so wie eine Klassenarbeit mit wirklich neuen Aufgaben. Ergebnis: Die Leistung sank dabei deutlich. Und komplizierte Programme, darunter solche, die auf großen Modellen für Einzelzellen-Daten aufbauen, waren nicht verlässlich besser als gut eingestellte einfache Vergleichsverfahren.
-
-Warum das wichtig ist: Eine hohe Trefferquote im Test bedeutet nur dann etwas, wenn der Test auch schwierige, neue Fälle enthält. Genau die sind bei der Suche nach Medikamenten aber interessant. Größer und komplizierter heißt bei KI nicht automatisch besser.
-
-Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben, und er stammt von einer Firma, die selbst Daten und Software für diesen Bereich anbietet. Die Kurzfassung nennt keine genauen Zahlen, wie stark die Leistung sank. Ob die Programme bei anderen Datensätzen ähnlich abschneiden, bleibt offen.
-
-Quelle: bioRxiv (Vorabdruck, noch nicht von Fachleuten begutachtet) – https://www.biorxiv.org/content/10.64898/2026.10.16.759604v1</description>
-  </item>
-  <item>
-   <title>KI unterscheidet die Mauerarten antiker Festungen in der Türkei, trennt aber grob behauene Steine noch schlecht</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-festungsmauern-steine-ki-segmentierung</link>
-   <guid isPermaLink="false">2026-12-18-festungsmauern-steine-ki-segmentierung</guid>
-   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-   <category>archaeologie</category>
-   <description>Wie eine alte Mauer gebaut ist, verrät viel über ihr Alter und ihre Erbauer: Sind die Steine glatt und quaderförmig, vieleckig ineinandergepasst oder nur grob aus dem Steinbruch gebrochen? Bisher zeichnen Fachleute das mühsam von Hand ein. Ein Team aus Deutschland hat deshalb ein Bilderkennungsprogramm darauf trainiert, die Mauerarten selbst zu markieren. Es bekommt zwei Sorten von Informationen aus 3D-Modellen, die aus vielen Fotos zusammengerechnet wurden: wie die Mauer aussieht und wie ihre Oberfläche geformt ist, also wo Fugen und Kanten verlaufen. Trainiert wurde mit rund 5.600 von Hand eingezeichneten Steinen auf knapp 1.900 Quadratmetern Mauerfläche an antiken Anlagen im Südwesten der Türkei. Mit beiden Informationen zusammen arbeitete das Programm besser als mit nur einer: Gegenüber der reinen Formauswertung war es etwa ein Zehntel genauer, gegenüber der reinen Bildauswertung rund vier Prozent.
-
-Warum das wichtig ist: Mauerarten zu bestimmen ist ein Standardwerkzeug, um Bauphasen zu erkennen und Anlagen zu datieren. Wenn ein Programm die Vorarbeit macht, bleibt Fachleuten mehr Zeit zum Deuten. Das hilft besonders bei langen Mauern, die kaum jemand Stein für Stein zeichnen kann.
-
-Vorbehalt: Getestet wurde an nur vier Mauern. Die grob behauenen Steine wurden schlecht erkannt, und das Programm sagte manchmal vieleckige Steine voraus, wo gar keine waren. Nur knapp die Hälfte der einzelnen Steine wurde sauber als eigener Stein abgetrennt. Ein fertiges Werkzeug für die Praxis ist das noch nicht.
-
-Quelle: Journal of Computer Applications in Archaeology – https://journal.caa-international.org/articles/10.5334/jcaa.341</description>
   </item>
  </channel>
 </rss>
