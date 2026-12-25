@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-25-psychose-risiko-sprache-emotionen-ki",
+ "date": "2026-12-25",
+ "published": "2026-08-20",
+ "category": "gesundheit",
+ "countries": [
+  "SG"
+ ],
+ "institution": "Nanyang Technological University und Institute of Mental Health, Singapur",
+ "maturity": "study",
+ "source": {
+  "name": "npj Mental Health Research",
+  "url": "https://www.nature.com/articles/s44184-026-00236-z"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s44184-026-00236-z",
+   "url": "https://doi.org/10.1038/s44184-026-00236-z"
+  },
+  {
+   "name": "Bericht Asian Scientist",
+   "url": "https://www.asianscientist.com/2026/12/health/a-new-ai-model-detects-early-warning-signs-of-psychosis-in-speech/"
+  }
+ ],
+ "de": {
+  "title": "KI erkennt an den Gefühlen in der Sprache junger Menschen, wer ein erhöhtes Psychose-Risiko hat",
+  "summary": "Eine Psychose, bei der Betroffene zeitweise den Bezug zur Wirklichkeit verlieren, kündigt sich oft Monate oder Jahre vorher an, aber die frühen Anzeichen sind schwer zu fassen. Forschende aus Singapur ließen gut 400 junge Menschen zwischen 14 und 29 Jahren jeweils kurz eine offene Frage beantworten, etwa 45 Sekunden lang. Rund 80 von ihnen hatten ein erhöhtes Risiko für eine Psychose, die übrigen waren gesund. Die Texte der Antworten gaben die Forschenden Sprachprogrammen, also KI, die Texte versteht. Wenn man sie direkt fragte, ob jemand gefährdet ist, lag die Trefferquote nur bei 55 von 100. Ließ man die Programme zuerst bewerten, wie viel Freude, Angst, Trauer oder Ärger in der Sprache steckt, und nutzte dann diese Werte, stieg sie auf 67 von 100. Besonders gut wurden gefährdete junge Menschen erkannt, in der besten Einstellung bis zu 93 von 100.",
+  "why": "Je früher jemand Hilfe bekommt, desto besser. Die Studie zeigt, dass schon eine kurze Antwort Hinweise liefern kann, wenn man auf die Gefühle in der Sprache achtet. Sie ist ein Schritt hin zu einer einfachen Vorabprüfung, kein Test, den man selbst machen sollte.",
+  "caveat": "Die Gruppen waren ungleich groß, und es war nur eine Gesprächsaufgabe, kein Alltag. Mit 67 von 100 Treffern ist die Genauigkeit noch weit von einem Einsatz in der Praxis entfernt. Zahlen sind einem Pressebericht entnommen, da die Studienseite nicht abrufbar war. Eine Diagnose ersetzt das nie: Bei Sorgen wende dich an eine Ärztin oder einen Arzt."
+ },
+ "en": {
+  "title": "AI picks up on the emotions in young people's speech to spot who is at higher risk of psychosis",
+  "summary": "A psychosis, in which people temporarily lose touch with reality, often announces itself months or years earlier, but the early signs are hard to pin down. Researchers in Singapore had more than 400 young people aged 14 to 29 each answer one open question for about 45 seconds. Around 80 of them were at higher risk of psychosis, the rest were healthy. The researchers fed the written-out answers to language programs, AI that understands text. When asked directly whether someone was at risk, they were right in only 55 of 100 cases. When the programs first rated how much joy, fear, sadness or anger was in the speech, and those scores were then used, this rose to 67 of 100. At-risk young people were spotted especially well, up to 93 of 100 in the best setting.",
+  "why": "The earlier someone gets help, the better. The study shows that even a short answer can carry clues if you pay attention to the emotions in the speech. It is a step towards a simple pre-check, not a test you should run on yourself.",
+  "caveat": "The groups were unequal in size, and the task was a speaking exercise, not everyday life. At 67 of 100 correct, the accuracy is still far from practical use. The numbers come from a news report because the study page could not be opened. It never replaces a diagnosis: if you are worried, talk to a doctor."
+ },
+ "ru": {
+  "title": "ИИ по эмоциям в речи молодых людей определяет, у кого повышен риск психоза",
+  "summary": "Психоз, при котором человек временно теряет связь с реальностью, часто даёт о себе знать за месяцы или годы, но ранние признаки трудно уловить. Исследователи из Сингапура попросили более 400 молодых людей от 14 до 29 лет ответить на один открытый вопрос примерно за 45 секунд. Около 80 из них имели повышенный риск психоза, остальные были здоровы. Записанные ответы исследователи отдали языковым программам, то есть ИИ, понимающему текст. Когда их спрашивали напрямую, есть ли у человека риск, они угадывали лишь в 55 случаях из 100. Когда программы сначала оценивали, сколько радости, страха, грусти или злости в речи, и эти оценки затем использовали, результат вырос до 67 из 100. Молодых людей с риском распознавали особенно хорошо, при лучшей настройке до 93 из 100.",
+  "why": "Чем раньше человек получает помощь, тем лучше. Исследование показывает, что даже короткий ответ может дать подсказки, если смотреть на эмоции в речи. Это шаг к простой предварительной проверке, а не тест, который нужно проводить на себе.",
+  "caveat": "Группы были разного размера, а задание было речевым упражнением, а не обычной жизнью. При 67 верных ответах из 100 точность ещё далека от применения на практике. Цифры взяты из новостного сообщения, так как страница исследования не открывалась. Это никогда не заменит диагноз: при беспокойстве обратитесь к врачу."
+ },
+ "image": {
+  "src": "https://www.asianscientist.com/wp-content/uploads/bfi_thumb/young-psychosis-3qhqjab6p1wt71hmfvjim8.jpg",
+  "kind": "press",
+  "credit": "Bild: Asian Scientist Magazine",
+  "link": "https://www.asianscientist.com/2026/12/health/a-new-ai-model-detects-early-warning-signs-of-psychosis-in-speech/"
+ }
+}

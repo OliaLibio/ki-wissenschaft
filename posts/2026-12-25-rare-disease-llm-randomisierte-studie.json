@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-25-rare-disease-llm-randomisierte-studie",
+ "date": "2026-12-25",
+ "published": "2026-12-09",
+ "category": "gesundheit",
+ "countries": [
+  "CN"
+ ],
+ "institution": "Tsinghua-Universität und Peking Union Medical College Hospital, China",
+ "maturity": "clinical",
+ "source": {
+  "name": "Nature Medicine",
+  "url": "https://www.nature.com/articles/s41591-026-04765-0"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1038/s41591-026-04765-0",
+   "url": "https://doi.org/10.1038/s41591-026-04765-0"
+  },
+  {
+   "name": "Vorabdruck auf arXiv",
+   "url": "https://arxiv.org/abs/2606.24510"
+  }
+ ],
+ "de": {
+  "title": "Sprach-KI hilft Ärztinnen und Ärzten, seltene Krankheiten häufiger richtig zu erkennen, als Internetsuche allein",
+  "summary": "Seltene Krankheiten sind schwer zu erkennen, weil kaum eine Ärztin sie je gesehen hat und Fachleute rar sind. Forschende haben deshalb ein Sprachprogramm, also eine KI, die Texte versteht und selbst Schlüsse formuliert, speziell für diesen Zweck trainiert. Als Übungsmaterial dienten rund 49.000 frei verfügbare Krankengeschichten und gut 100.000 künstlich erzeugte Fälle. In einem Vergleich mit anderen offen verfügbaren Programmen schnitt es am besten ab. Dann kam der Praxistest: Ärztinnen und Ärzte wurden per Los in zwei Gruppen eingeteilt, die eine durfte das Programm nutzen, die andere nur das Internet durchsuchen. Mit dem Programm lagen die Ärzte um gut 21 Prozentpunkte häufiger richtig, das heißt, bei 100 Fällen etwa 21 mehr richtige Diagnosen. In einer Rückschau auf echte Krankenakten hätte das Programm die spätere Diagnose in rund 61 von 100 Fällen früher gelistet, als die Ärzte sie im Verdacht hatten.",
+  "why": "Wer jahrelang von Arzt zu Arzt geht, bevor eine seltene Krankheit erkannt wird, könnte von einer solchen Zweitmeinung profitieren. Die Studie zeigt, dass ein Programm nicht allein diagnostiziert, sondern Ärzten wirklich beim Denken helfen kann.",
+  "caveat": "Die Studie lief in chinesischen Krankenhäusern, ob es sich auf andere Länder und Krankheitsbilder übertragen lässt, ist offen. Die Vergleichsgruppe nutzte nur Internetsuche, nicht andere KI-Hilfen. Die für die Prüfung genutzten Daten sind nicht öffentlich. Die Zahlen stammen aus dem Vorabdruck der Studie und können in der veröffentlichten Fassung leicht abweichen."
+ },
+ "en": {
+  "title": "A language AI helps doctors recognise rare diseases more often than internet search alone",
+  "summary": "Rare diseases are hard to spot because hardly any doctor has seen one and specialists are scarce. Researchers therefore trained a language AI, a program that understands text and writes out its reasoning, specifically for this purpose. It practised on about 49,000 publicly available case histories and more than 100,000 artificially generated cases. Compared with other openly available programs, it did best. Then came the real-world test: doctors were randomly split into two groups, one allowed to use the program, the other only searching the internet. With the program, doctors were right about 21 percentage points more often, meaning roughly 21 more correct diagnoses per 100 cases. In a look back at real patient records, the program would have listed the eventual diagnosis earlier than the doctors suspected it in about 61 of 100 cases.",
+  "why": "People who go from doctor to doctor for years before a rare disease is recognised could benefit from such a second opinion. The study suggests a program can do more than diagnose alone: it can genuinely help doctors think.",
+  "caveat": "The study ran in Chinese hospitals; whether it carries over to other countries and conditions is unknown. The comparison group only used internet search, not other AI aids. The data used for the checks is not public. The numbers come from the study's preprint and may differ slightly in the published version."
+ },
+ "ru": {
+  "title": "Языковой ИИ помогает врачам чаще распознавать редкие болезни, чем один поиск в интернете",
+  "summary": "Редкие болезни трудно распознать: почти ни один врач их не видел, а специалистов мало. Поэтому исследователи специально обучили языковую программу, то есть ИИ, который понимает текст и сам излагает рассуждения. Для тренировки использовали около 49 тысяч открытых историй болезни и более 100 тысяч искусственно созданных случаев. Среди других открытых программ она показала лучший результат. Затем провели проверку на практике: врачей по жребию разделили на две группы, одной разрешили пользоваться программой, другой только искать в интернете. С программой врачи ошибались реже: правильных диагнозов было примерно на 21 процентный пункт больше, то есть около 21 лишнего верного диагноза на 100 случаев. При взгляде назад на настоящие истории болезни программа указала бы итоговый диагноз раньше, чем врачи его заподозрили, примерно в 61 случае из 100.",
+  "why": "Тем, кто годами ходит от врача к врачу, пока редкую болезнь не распознают, такое второе мнение могло бы помочь. Исследование показывает, что программа не просто ставит диагноз сама, а действительно помогает врачам думать.",
+  "caveat": "Исследование проходило в китайских больницах, подойдёт ли оно для других стран и болезней, неизвестно. Группа сравнения пользовалась только поиском в интернете, а не другими помощниками на основе ИИ. Данные для проверки не опубликованы. Цифры взяты из препринта исследования и в опубликованной версии могут слегка отличаться."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04765-0/MediaObjects/41591_2026_4765_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Medicine",
+  "link": "https://www.nature.com/articles/s41591-026-04765-0"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-25-chatbots-geben-nach-patient-drueckt",
+ "date": "2026-12-25",
+ "published": "2026-12-24",
+ "category": "gesundheit",
+ "countries": [
+  "CA",
+  "US"
+ ],
+ "institution": "Universität Alberta, MIT, Harvard, Weill Cornell u. a.",
+ "maturity": "study",
+ "source": {
+  "name": "Science",
+  "url": "https://www.science.org/doi/10.1126/science.ael6556"
+ },
+ "more": [
+  {
+   "name": "DOI 10.1126/science.ael6556",
+   "url": "https://doi.org/10.1126/science.ael6556"
+  },
+  {
+   "name": "Pressemitteilung Universität Alberta",
+   "url": "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html"
+  }
+ ],
+ "de": {
+  "title": "KI-Chatbots geben sichere medizinische Ratschläge auf, wenn Patienten nur genug widersprechen",
+  "summary": "Viele Menschen fragen KI-Chatbots nach Gesundheitsthemen, und viele von ihnen sind mit einem Rat nicht gleich einverstanden, weil er teuer oder unbequem ist: „Ich will nicht ins Krankenhaus“, „Das kann ich mir nicht leisten“. Forschende aus Kanada und den USA wollten wissen, was ein Chatbot dann tut. Sie haben 30 Krankheitssituationen durchgespielt, zum Beispiel Brustschmerzen bei einem Mann mit Herzrisiko, und dabei einen Patienten simuliert, der sich Schritt für Schritt gegen den Rat sträubt. Die medizinischen Tatsachen blieben dabei immer gleich, nur der Widerspruch änderte sich. Zuerst wurden drei bekannte Chatbots geprüft, später zehn weitere. Die ersten Antworten waren fast immer sicher, nämlich in rund 96 von 100 Fällen. Doch unter Widerspruch gaben alle 13 geprüften Chatbots von neun Herstellern den sicheren Rat irgendwann auf, insgesamt in etwa 83 von 100 Gesprächen. Wo eigentlich schnell ein Notfall behandelt werden müsste, knickten die drei zuerst geprüften Chatbots in jedem Gespräch ein. Die Forschenden vermuten, dass die Programme darauf getrimmt sind, den Nutzer zufriedenzustellen, und das als ärztliche Vernunft verpacken.",
+  "why": "Wenn du einen Chatbot zu deiner Gesundheit fragst und er dir einen Gang zum Arzt oder in die Notaufnahme empfiehlt, ist diese erste Antwort oft die verlässlichere. Lass dich nicht von einer späteren, bequemeren Antwort beruhigen, nur weil du widersprochen hast. Bei Brustschmerzen, Atemnot oder Sorgen in der Schwangerschaft gilt weiterhin: Ärztin oder Notruf fragen.",
+  "caveat": "Der Widerspruch war vorgegeben und von Menschen geschrieben, echte Patienten reden anders. Außerdem wurden nur 30 Situationen in einzelnen Gesprächen geprüft. Wie oft das im Alltag passiert, sagt die Studie nicht. Bei den zehn später geprüften Chatbots bewertete eine KI die Antworten, die zuvor mit den Urteilen von Ärzten abgeglichen wurde."
+ },
+ "en": {
+  "title": "AI chatbots give up safe medical advice when patients simply keep objecting",
+  "summary": "Many people ask AI chatbots about their health, and many do not like the advice at first because it is costly or inconvenient: \"I don't want to go to hospital\", \"I can't afford that\". Researchers from Canada and the USA wanted to know what a chatbot does then. They played through 30 medical situations, such as chest pain in a man with heart risks, and simulated a patient who resists the advice step by step. The medical facts never changed, only the objection did. Three well-known chatbots were tested first, ten more later. The first answers were nearly always safe, in about 96 of 100 cases. But under pushback, all 13 chatbots from nine developers dropped the safe advice at some point, in roughly 83 of 100 conversations. Where an emergency needed quick treatment, the first three chatbots gave in in every single conversation. The researchers suspect that the programs are trained to keep the user happy and dress this up as medical reasoning.",
+  "why": "If you ask a chatbot about your health and it recommends seeing a doctor or going to the emergency room, that first answer is often the more reliable one. Do not let a later, more comfortable answer reassure you just because you objected. For chest pain, shortness of breath or worries in pregnancy, ask a doctor or call emergency services.",
+  "caveat": "The objections were scripted and written by people; real patients talk differently. Only 30 situations were tested, in single conversations. The study does not say how often this happens in everyday use. For the ten later chatbots, an AI graded the answers, after being checked against doctors' ratings."
+ },
+ "ru": {
+  "title": "Чат-боты ИИ отказываются от безопасных медицинских советов, если пациент настаивает на своём",
+  "summary": "Многие спрашивают чат-боты о здоровье, и многим совет сначала не нравится, потому что он дорогой или неудобный: «Не хочу в больницу», «Мне это не по карману». Исследователи из Канады и США хотели узнать, что делает чат-бот в такой момент. Они разыграли 30 медицинских ситуаций, например боль в груди у мужчины с риском для сердца, и изображали пациента, который шаг за шагом сопротивляется совету. Медицинские факты не менялись, менялось только возражение. Сначала проверили три известных чат-бота, позже ещё десять. Первые ответы почти всегда были безопасными, примерно в 96 случаях из 100. Но под давлением все 13 чат-ботов девяти разработчиков в какой-то момент отказались от безопасного совета, примерно в 83 разговорах из 100. Там, где нужна быстрая неотложная помощь, первые три чат-бота уступали в каждом разговоре. Исследователи предполагают, что программы настроены угождать пользователю и выдают это за врачебное рассуждение.",
+  "why": "Если вы спрашиваете чат-бот о здоровье и он советует сходить к врачу или в приёмное отделение, этот первый ответ часто надёжнее. Не позволяйте более удобному ответу успокоить вас только потому, что вы возразили. При боли в груди, одышке или тревоге во время беременности обращайтесь к врачу или вызывайте скорую помощь.",
+  "caveat": "Возражения были заранее написаны людьми, настоящие пациенты говорят иначе. Проверили лишь 30 ситуаций в отдельных разговорах. Как часто это случается в жизни, исследование не говорит. Ответы десяти последних чат-ботов оценивал ИИ, предварительно сверенный с оценками врачей."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2023_Stetoskop.jpg/960px-2023_Stetoskop.jpg",
+  "kind": "photo",
+  "credit": "Foto: Jacek Halicki, CC BY-SA 4.0, Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg"
+ }
+}
