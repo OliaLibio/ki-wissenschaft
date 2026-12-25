@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-25-mythos-abnehmspritze-naehrstoffe",
+  "published": "2026-11-17",
+  "countries": [
+    "GB"
+  ],
+  "institution": "Hausarztpraxis in England (kleine Pilotauswertung), veröffentlicht von BMJ Group",
+  "maturity": "study",
+  "evidence": "single",
+  "verdict": "open",
+  "source": {
+    "name": "BMJ Nutrition, Prevention & Health",
+    "url": "https://doi.org/10.1136/bmjnph-2026-001622"
+  },
+  "more": [
+    {
+      "name": "BMJ Group, Pressemitteilung vom 17.11.2026",
+      "url": "https://bmjgroup.com/appetite-suppressants-linked-to-inadequate-key-nutrient-intake-in-some-people/"
+    }
+  ],
+  "image": {
+    "src": "https://bmjgroup.com/wp-content/uploads/2025/09/GettyImages-2217097223-scaled.jpg",
+    "kind": "press",
+    "credit": "Bild: BMJ Group",
+    "link": "https://bmjgroup.com/appetite-suppressants-linked-to-inadequate-key-nutrient-intake-in-some-people/"
+  },
+  "de": {
+    "myth": "Wer mit der Abnehmspritze weniger isst, nimmt einfach nur ab, und dem Körper fehlt dabei nichts.",
+    "title": "Abnehmspritze: Bei 14 Patienten reichte das wenige Essen oft nicht für wichtige Nährstoffe, ein Hinweis, kein Beweis",
+    "summary": "Spritzen wie Wegovy oder Mounjaro dämpfen den Appetit, sodass man deutlich weniger isst. Weniger Essen heißt aber nicht automatisch, dass alles Nötige dabei ist. Forschende aus England haben deshalb 14 Patientinnen und Patienten aus einer Hausarztpraxis gebeten, zwei Tage lang genau aufzuschreiben, was sie essen und trinken, und das mit den empfohlenen Mengen verglichen. Im Schnitt aßen sie rund 1.230 Kilokalorien am Tag, das sind knapp 60 Prozent dessen, was sie nach Schätzung brauchten. Drei Personen kamen auf weniger als 800. Bei Eiweiß lag die Gruppe gut, im Schnitt bei 153 Prozent der Empfehlung. Dagegen lag mehr als drei Viertel unter zwei Dritteln des Richtwerts für Ballaststoffe und Vitamin D, etwa die Hälfte beim Eisen. Niemand schaffte die empfohlenen 400 Gramm Obst und Gemüse am Tag.",
+    "why": "Die Studie zeigt vor allem, dass man bei weniger Appetit gezielt auf nährstoffreiches Essen achten sollte, also auf Gemüse, Obst, Vollkorn und Hülsenfrüchte, auch wenn die Portionen klein sind. Wer die Spritze nutzt, sollte die Ernährung mit dem Arzt oder einer Ernährungsberatung besprechen und nicht nur auf die Waage schauen.",
+    "caveat": "Das ist ein kleiner Pilotversuch: nur 14 Personen aus einer einzigen Praxis in einer eher wohlhabenden Gegend, gemessen an nur zwei Tagen. Es gab keine Vergleichsgruppe ohne Spritze, deshalb lässt sich nicht sagen, dass das Medikament die Lücken verursacht. Die Autoren selbst sprechen von einer Anregung für größere Studien."
+  },
+  "en": {
+    "myth": "If you eat less on a weight-loss injection, you simply lose weight and the body is not missing anything.",
+    "title": "Weight-loss injections: in 14 patients the small amount eaten often fell short on key nutrients, a hint, not proof",
+    "summary": "Injections such as Wegovy or Mounjaro dampen appetite, so people eat much less. But eating less does not automatically mean getting everything the body needs. Researchers in England therefore asked 14 patients from one family practice to write down exactly what they ate and drank over two days, and compared it with recommended amounts. On average they ate about 1,230 kilocalories a day, just under 60 percent of what they were estimated to need. Three people managed less than 800. For protein the group did well, on average 153 percent of the recommendation. But more than three quarters were below two thirds of the guideline for fibre and vitamin D, and about half for iron. Nobody reached the recommended 400 grams of fruit and vegetables a day.",
+    "why": "The study mainly shows that when appetite is low, it pays to choose nutrient-rich food on purpose: vegetables, fruit, whole grains and beans, even in small portions. Anyone using the injection should talk to their doctor or a dietitian about eating, not just watch the scale.",
+    "caveat": "This is a small pilot: only 14 people from a single practice in a fairly well-off area, measured over just two days. There was no comparison group without the injection, so it cannot be said that the drug causes the gaps. The authors themselves call it a prompt for larger studies."
+  },
+  "ru": {
+    "myth": "Кто при уколах для похудения ест меньше, тот просто худеет, и организму ничего не недостаёт.",
+    "title": "Уколы для похудения: у 14 пациентов того малого, что они ели, часто не хватало важных веществ, это намёк, а не доказательство",
+    "summary": "Уколы вроде Wegovy или Mounjaro приглушают аппетит, и человек ест заметно меньше. Но меньше еды не значит, что в ней есть всё нужное. Поэтому исследователи из Англии попросили 14 пациентов из одной семейной практики два дня точно записывать, что они едят и пьют, и сравнили это с рекомендуемыми нормами. В среднем они ели около 1230 килокалорий в день, это чуть меньше 60 процентов от оценённой потребности. Трое съедали меньше 800. С белком у группы всё было хорошо, в среднем 153 процента от рекомендации. Зато более трёх четвертей были ниже двух третей нормы по клетчатке и витамину D, а около половины по железу. Рекомендуемые 400 граммов фруктов и овощей в день не набрал никто.",
+    "why": "Исследование прежде всего показывает: при сниженном аппетите стоит намеренно выбирать питательную еду, то есть овощи, фрукты, цельнозерновые и бобовые, пусть и небольшими порциями. Тому, кто делает такие уколы, стоит обсудить питание с врачом или диетологом, а не смотреть только на весы.",
+    "caveat": "Это небольшой пилот: всего 14 человек из одной практики в относительно благополучном районе, измерения лишь за два дня. Группы сравнения без уколов не было, поэтому нельзя утверждать, что пробелы вызывает препарат. Сами авторы называют работу поводом для более крупных исследований."
+  },
+  "date": "2026-12-25",
+  "category": "mythen"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-25-mythos-zucker-kleinkind-psyche",
+  "published": "2026-07-07",
+  "countries": [
+    "CN",
+    "GB"
+  ],
+  "institution": "Pressemitteilung des Shanghai Jiao Tong University Journal Center (China), Daten der UK Biobank (Großbritannien)",
+  "maturity": "study",
+  "evidence": "cohort",
+  "verdict": "open",
+  "source": {
+    "name": "General Psychiatry",
+    "url": "https://doi.org/10.1002/gps3.70038"
+  },
+  "more": [
+    {
+      "name": "EurekAlert, Pressemitteilung vom 21.10.2026",
+      "url": "https://www.eurekalert.org/news-releases/1148802"
+    }
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/AcucarCubosDSC6096.jpg/960px-AcucarCubosDSC6096.jpg",
+    "kind": "photo",
+    "credit": "Foto: CostaPPPR, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:AcucarCubosDSC6096.jpg"
+  },
+  "de": {
+    "myth": "Zucker in den ersten Lebensjahren schadet höchstens den Zähnen, auf die Psyche im Erwachsenenalter hat er keinen Einfluss.",
+    "title": "Kindheit mit wenig Zucker: Wer in den ersten Lebensjahren kaum Zucker bekam, hatte später seltener Angst und Depression diagnostiziert",
+    "summary": "Dass viel Zucker Zähnen und Gewicht schadet, ist bekannt. Ob er auch die seelische Gesundheit Jahrzehnte später beeinflusst, ist kaum untersucht, denn man kann Kleinkindern schlecht zufällig Zucker geben oder vorenthalten. Forschende haben deshalb einen Zufall der Geschichte genutzt: In Großbritannien war Zucker nach dem Krieg rationiert, bis die Rationierung im September 1953 endete. Wer vorher geboren wurde, bekam in den ersten Lebensjahren deutlich weniger Zucker als Kinder, die danach zur Welt kamen. Die Forschenden verglichen über 66.000 Menschen aus der britischen Gesundheitsdatenbank UK Biobank, geboren rund um diesen Stichtag. Wer der Rationierung ausgesetzt war, hatte ein um 17 Prozent geringeres Risiko für eine Angststörung und ein um 14 Prozent geringeres für eine Depression. Bei jenen, die von der Zeugung bis etwa zum zweiten Geburtstag unter Rationierung lebten, waren es 24 und 21 Prozent. Ihre Diagnosen kamen im Schnitt etwa zwei Jahre (Angst) und vier Jahre (Depression) später.",
+    "why": "Die Studie ist ein Hinweis darauf, dass frühe Ernährung mehr als Zähne und Gewicht betrifft. Sie ist aber kein Grund zur Sorge um jedes Stück Kuchen. Sie spricht eher dafür, Kleinkindern nicht unnötig viel Zucker zu geben.",
+    "caveat": "Wie viel Zucker jemand wirklich aß, wurde nicht gemessen, sondern nur aus dem Geburtsdatum und dem Ende der Rationierung abgeleitet. Rationierung veränderte auch anderes Essen und das Leben der Familien, das kann die Unterschiede mit erklären. Die Studie zeigt einen Zusammenhang, keine Ursache. Warum es wirken könnte, wurde nicht getestet. Betroffen sind nur Menschen eines bestimmten Jahrgangs in Großbritannien."
+  },
+  "en": {
+    "myth": "Sugar in the first years of life harms at most the teeth, with no influence on mental health in adulthood.",
+    "title": "A childhood with little sugar: people who got hardly any sugar in their first years were later diagnosed less often with anxiety and depression",
+    "summary": "That a lot of sugar harms teeth and weight is well known. Whether it also affects mental health decades later has hardly been studied, since you cannot randomly give or withhold sugar from toddlers. Researchers therefore used a quirk of history: in Britain sugar was rationed after the war until rationing ended in September 1953. People born before then got clearly less sugar in their first years than children born afterwards. The researchers compared more than 66,000 people from the British health database UK Biobank, born around that date. Those exposed to rationing had a 17 percent lower risk of an anxiety disorder and a 14 percent lower risk of depression. For those who lived under rationing from conception until about their second birthday, it was 24 and 21 percent. Their diagnoses came on average about two years (anxiety) and four years (depression) later.",
+    "why": "The study is a hint that early diet matters for more than teeth and weight. But it is no reason to worry about every slice of cake. If anything, it speaks for not giving toddlers more sugar than necessary.",
+    "caveat": "How much sugar anyone actually ate was not measured but only inferred from birth date and the end of rationing. Rationing also changed other foods and family life, which may explain part of the differences. The study shows an association, not a cause. Why it might work was not tested. It applies only to people of one birth cohort in Britain."
+  },
+  "ru": {
+    "myth": "Сахар в первые годы жизни вредит самое большее зубам, а на психику во взрослом возрасте не влияет.",
+    "title": "Детство с малым количеством сахара: у тех, кто в первые годы почти не получал сахара, позже реже диагностировали тревожное расстройство и депрессию",
+    "summary": "То, что много сахара вредит зубам и весу, известно. Влияет ли он на психическое здоровье спустя десятилетия, почти не изучено: маленьким детям нельзя случайным образом давать или не давать сахар. Поэтому исследователи использовали случайность истории: в Великобритании после войны сахар был по карточкам, пока в сентябре 1953 года карточки не отменили. Родившиеся раньше получали в первые годы заметно меньше сахара, чем родившиеся позже. Исследователи сравнили более 66 000 человек из британской базы данных о здоровье UK Biobank, родившихся около этой даты. У тех, кто жил при карточках, риск тревожного расстройства был ниже на 17 процентов, а депрессии на 14 процентов. У тех, кто жил при карточках от зачатия примерно до двух лет, это было 24 и 21 процент. Диагнозы у них ставили в среднем примерно на два года (тревога) и на четыре года (депрессия) позже.",
+    "why": "Исследование намекает, что раннее питание важно не только для зубов и веса. Но это не повод тревожиться из-за каждого куска торта. Скорее это довод не давать малышам лишнего сахара.",
+    "caveat": "Сколько сахара человек ел на самом деле, не измеряли, а лишь вывели из даты рождения и окончания карточной системы. Карточки меняли и другую еду, и жизнь семей, что может частично объяснять разницу. Исследование показывает связь, а не причину. Почему это могло бы работать, не проверяли. Результат относится только к людям одного года рождения в Великобритании."
+  },
+  "date": "2026-12-25",
+  "category": "mythen"
+}

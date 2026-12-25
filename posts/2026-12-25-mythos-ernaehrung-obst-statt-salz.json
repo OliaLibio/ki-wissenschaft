@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-25-mythos-ernaehrung-obst-statt-salz",
+  "published": "2026-12-16",
+  "countries": [
+    "INT",
+    "US"
+  ],
+  "institution": "University of Washington (USA), Studie zur weltweiten Krankheitslast",
+  "maturity": "study",
+  "evidence": "review",
+  "verdict": "partly",
+  "source": {
+    "name": "The Lancet Public Health",
+    "url": "https://doi.org/10.1016/S2468-2667(26)00254-9"
+  },
+  "more": [
+    {
+      "name": "Science Media Centre Spanien, Einordnung vom 16.12.2026",
+      "url": "https://sciencemediacentre.es/en/node/8453"
+    }
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Stratford_upon_Avon_Rother_Market_Square_fruit_vegetable_stall_Warwickshire_England.jpg/960px-Stratford_upon_Avon_Rother_Market_Square_fruit_vegetable_stall_Warwickshire_England.jpg",
+    "kind": "photo",
+    "credit": "Foto: Acabashi, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Stratford_upon_Avon_Rother_Market_Square_fruit_vegetable_stall_Warwickshire_England.jpg"
+  },
+  "de": {
+    "myth": "Das größte Ernährungsproblem der Welt ist, dass wir zu viel Salz und Ungesundes essen.",
+    "title": "Weltweite Ernährungsbilanz: Am meisten gesunde Lebenszeit ging durch zu wenig Obst verloren, erst danach durch zu viel Salz",
+    "summary": "Wenn es um schlechte Ernährung geht, denken viele zuerst an zu viel Salz, Zucker und Fast Food. Ein Forschungsteam aus den USA hat nun für 204 Länder berechnet, welche Essgewohnheiten Erwachsenen ab 25 Jahren die meiste gesunde Lebenszeit kosten. Es hat dafür 15 Ernährungsfaktoren wie Obst, Gemüse, Vollkorn, Nüsse, Salz und verarbeitetes Fleisch betrachtet und bestehende Daten über Essgewohnheiten mit Daten über Krankheiten und Todesfälle verknüpft. Nach dieser Rechnung hing schlechte Ernährung im Jahr 2023 mit etwa 7,3 Millionen Todesfällen zusammen, fast 14 Prozent aller Todesfälle bei Erwachsenen. Der größte Posten war überraschend zu wenig Obst: weniger als ein Prozent der Erwachsenen aß die Menge von 345 Gramm am Tag, bei der das Risiko am niedrigsten ist. An zweiter Stelle stand zu viel Salz, an dritter zu wenig Vollkorn.",
+    "why": "Für den Alltag heißt das: Es lohnt sich, nicht nur zu fragen, was man weglassen soll, sondern auch, was man mehr essen kann. Eine zusätzliche Portion Obst, Gemüse oder Vollkorn am Tag ist ein einfacher Anfang. Das Salz bleibt ein Thema, steht aber nicht allein an erster Stelle.",
+    "caveat": "Das sind Modellrechnungen, keine gezählten Einzelfälle: Die Zahl der Todesfälle schwankt in der Rechnung zwischen 3,1 und 10,7 Millionen. Für 38 von 44 betrachteten Zusammenhängen zwischen Essen und Krankheit ist die Beweislage schwach. Ob Obst selbst schützt oder Menschen, die viel Obst essen, auch sonst gesünder leben, lässt sich so nicht trennen. Die Vergleichswerte der Studie sind keine Ernährungsempfehlungen. Kinder und Menschen unter 25 sind nicht erfasst."
+  },
+  "en": {
+    "myth": "The biggest nutrition problem in the world is that we eat too much salt and unhealthy food.",
+    "title": "Global diet tally: most healthy life was lost to too little fruit, with too much salt coming second",
+    "summary": "When people talk about bad diets, many first think of too much salt, sugar and fast food. A research team from the USA has now calculated, for 204 countries, which eating habits cost adults aged 25 and over the most healthy life. It looked at 15 dietary factors such as fruit, vegetables, whole grains, nuts, salt and processed meat, and linked existing data on eating habits with data on illness and deaths. By this calculation, poor diet was tied to about 7.3 million deaths in 2023, almost 14 percent of all adult deaths. The biggest item was, surprisingly, too little fruit: fewer than one percent of adults ate the 345 grams a day at which risk is lowest. Too much salt came second and too little whole grain third.",
+    "why": "For everyday life this means it pays to ask not only what to leave out but also what to add. An extra portion of fruit, vegetables or whole grains a day is an easy start. Salt remains an issue, but it does not stand alone in first place.",
+    "caveat": "These are model calculations, not counted individual cases: the number of deaths ranges from 3.1 to 10.7 million in the estimate. For 38 of the 44 links between food and disease examined, the evidence is weak. It cannot be separated whether fruit itself protects or whether people who eat a lot of fruit also live healthier in other ways. The study's reference values are not dietary recommendations. Children and people under 25 are not covered."
+  },
+  "ru": {
+    "myth": "Главная проблема питания в мире в том, что мы едим слишком много соли и вредного.",
+    "title": "Мировой баланс питания: больше всего здоровых лет жизни отняла нехватка фруктов, и лишь на втором месте избыток соли",
+    "summary": "Когда речь о плохом питании, многие сразу думают о лишней соли, сахаре и фастфуде. Исследовательская группа из США теперь рассчитала для 204 стран, какие привычки в еде отнимают у взрослых от 25 лет больше всего здоровой жизни. Учитывались 15 факторов питания, среди них фрукты, овощи, цельное зерно, орехи, соль и переработанное мясо, а имеющиеся данные о питании сопоставлялись с данными о болезнях и смертях. По этому расчёту плохое питание в 2023 году было связано примерно с 7,3 миллиона смертей, почти 14 процентов всех смертей среди взрослых. Крупнейшей статьёй оказалась, к удивлению, нехватка фруктов: менее одного процента взрослых ели 345 граммов в день, при которых риск минимален. Второе место заняла избыточная соль, третье нехватка цельного зерна.",
+    "why": "Для повседневной жизни это значит: полезно спрашивать не только о том, от чего отказаться, но и о том, что добавить. Лишняя порция фруктов, овощей или цельнозерновых в день это простое начало. Соль остаётся проблемой, но не стоит одна на первом месте.",
+    "caveat": "Это модельные расчёты, а не подсчитанные отдельные случаи: число смертей в оценке колеблется от 3,1 до 10,7 миллиона. Для 38 из 44 рассмотренных связей между едой и болезнью доказательства слабые. Нельзя разделить, защищают ли сами фрукты или те, кто ест много фруктов, и вообще живут здоровее. Опорные значения исследования не являются рекомендациями по питанию. Дети и люди младше 25 лет не охвачены."
+  },
+  "date": "2026-12-25",
+  "category": "mythen"
+}

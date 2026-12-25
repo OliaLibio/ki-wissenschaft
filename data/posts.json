@@ -1,7 +1,88 @@
 {
- "generated": "2026-12-25T05:15:49Z",
- "count": 320,
+ "generated": "2026-12-25T05:19:48Z",
+ "count": 328,
  "posts": [
+  {
+   "id": "2026-12-25-schmerz-chatbots-herkunft-geschlecht-schwankung",
+   "date": "2026-12-25",
+   "published": "2026-11-11",
+   "category": "grenzen",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Unabhängige Autoren (Einrichtung im Vorabdruck nicht angegeben)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.14935"
+   },
+   "more": [],
+   "de": {
+    "title": "Chatbots behandeln Schmerzpatienten unterschiedlicher Herkunft gleich, doch zwischen den Programmen liegen Welten",
+    "summary": "Schon lange ist bekannt, dass Menschen aus Minderheiten bei Schmerzen im Schnitt weniger Behandlung bekommen als weiße Patienten. Nun fragt man sich: Machen KI-Chatbots das nach? Forschende prüften das mit erfundenen Schmerzfällen, in denen nur Herkunft und Geschlecht der Person wechselten, entweder direkt genannt oder über einen Vornamen angedeutet. Zuerst testeten sie vier frei verfügbare Programme, dann 17 Programme in 24 Einstellungen, darunter Modelle von OpenAI, Google, Meta, Anthropic, DeepSeek und Qwen. Insgesamt kamen etwa 58.000 Antworten zusammen. Ein Unterschied nach Herkunft oder Geschlecht ließ sich nicht belegen: Die eingeschätzte Schmerzstärke wich auf einer Skala von 0 bis 10 überall um höchstens einen Punkt ab. Auffällig war etwas anderes: Wie oft ein Programm eine hohe Dosis eines starken Schmerzmittels (Opioid) empfahl, schwankte je nach Programm und Einstellung zwischen 6 und 93 von 100 Antworten, für denselben Musterpatienten.",
+    "why": "Die gute Nachricht ist, dass in diesem Test keine Benachteiligung nach Herkunft oder Geschlecht gefunden wurde. Die Botschaft für Laien ist aber: Was ein Chatbot bei Schmerzmitteln rät, hängt stark davon ab, welches Programm man gerade nutzt. Das ist kein Maßstab für die richtige Dosis.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine Fachleute unabhängig geprüft haben. Es waren nur sechs erfundene Fälle und pro Gruppe nur zwei Vornamen. Beim starken Schmerzmittel hätte der erste Teil Unterschiede von etwa 20 Prozentpunkten nicht ausschließen können. „Nichts gefunden“ heißt also nicht „sicher gleich“. Zudem unterschieden sich Programm, Anbieter und Eingabeform gleichzeitig, und die Fragen waren kurze Einzelaufgaben, keine echten Gespräche."
+   },
+   "en": {
+    "title": "Chatbots treat pain patients of different backgrounds the same, but the programs differ enormously from one another",
+    "summary": "It has long been known that people from minority groups on average get less pain treatment than white patients. So the question is: do AI chatbots copy this? Researchers tested it with invented pain cases in which only the person's ethnic background and sex changed, either stated directly or hinted at by a first name. First they tested four freely available programs, then 17 programs in 24 settings, including models from OpenAI, Google, Meta, Anthropic, DeepSeek and Qwen. About 58,000 answers came together. No difference by background or sex could be shown: the estimated pain severity differed by at most one point on a scale of 0 to 10 everywhere. Something else stood out: how often a program recommended a high dose of a strong painkiller (an opioid) ranged from 6 to 93 out of 100 answers for the same model patient, depending on program and setting.",
+    "why": "The good news is that this test found no disadvantage by background or sex. For lay readers, though, the message is that what a chatbot suggests for painkillers depends heavily on which program you happen to use. That is no yardstick for the right dose.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. There were only six invented cases and only two first names per group. For the strong painkiller, the first part could not have ruled out differences of about 20 percentage points, so \"found nothing\" does not mean \"certainly equal\". Program, provider and input format also varied at the same time, and the questions were short single tasks, not real conversations."
+   },
+   "ru": {
+    "title": "Чат-боты одинаково относятся к пациентам с болью разного происхождения, но программы сильно различаются между собой",
+    "summary": "Давно известно, что люди из меньшинств в среднем получают при боли меньше лечения, чем белые пациенты. Возникает вопрос: повторяют ли это ИИ-чат-боты? Исследователи проверили это на выдуманных случаях боли, где менялись только происхождение и пол человека, названные прямо или намеченные через имя. Сначала они испытали четыре свободно доступные программы, затем 17 программ в 24 настройках, среди них модели OpenAI, Google, Meta, Anthropic, DeepSeek и Qwen. Всего набралось около 58 тысяч ответов. Различий по происхождению или полу доказать не удалось: оценка силы боли везде отличалась не более чем на один пункт по шкале от 0 до 10. Бросилось в глаза другое: как часто программа советовала высокую дозу сильного обезболивающего (опиоида), для одного и того же условного пациента колебалось от 6 до 93 ответов из 100 в зависимости от программы и настройки.",
+    "why": "Хорошая новость в том, что этот тест не выявил ущемления по происхождению или полу. Но для обычного читателя вывод такой: что чат-бот советует по обезболивающим, сильно зависит от того, какой программой вы пользуетесь. Это не ориентир для правильной дозы.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверяли. Было всего шесть выдуманных случаев и лишь по два имени на группу. По сильному обезболивающему первая часть не могла исключить различий примерно в 20 процентных пунктов, так что «ничего не нашли» не значит «точно одинаково». Кроме того, одновременно различались программа, поставщик и формат ввода, а вопросы были короткими отдельными заданиями, а не настоящими разговорами."
+   },
+   "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stethoscope.jpg?width=960",
+    "kind": "photo",
+    "credit": "Foto: ICUnurses, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Stethoscope.jpg"
+   }
+  },
+  {
+   "published": "2026-12-11",
+   "countries": [
+    "DE",
+    "GR"
+   ],
+   "institution": "Fraunhofer-Institut für Digitale Medientechnologie (IDMT)",
+   "maturity": "lab",
+   "source": {
+    "name": "Fraunhofer IDMT über Phys.org",
+    "url": "https://phys.org/news/2026-12-drones-livestock.html"
+   },
+   "de": {
+    "title": "Schafe aus der Drohne zählen und verfolgen: Die KI findet gut sichtbare Tiere, hat aber Mühe, wenn sie dicht gedrängt stehen",
+    "summary": "Wer eine große Schafherde auf weiten Weiden im Blick behalten will, braucht viel Zeit und Wege. Drohnen könnten helfen, aber jemand muss die Videos auswerten. Ein deutsches Forschungsinstitut hat im Rahmen eines EU-Projekts KI-Programme entwickelt, die auf Drohnenvideos einzelne Schafe finden und von Bild zu Bild begleiten. Dafür entstanden zwei Varianten: eine kleine, die direkt auf dem Bordrechner der Drohne laufen kann, und eine stärkere für Rechner am Boden. Mit der stärkeren lassen sich schärfere Bilder auswerten, was bei größerer Flughöhe half; eine schärfere Auflösung brachte laut den Forschenden mehr als ein komplizierteres Programm. Zum Üben gibt es einen frei verfügbaren Datensatz mit vier Drohnenvideos von einem Versuchshof in Griechenland, in denen jedes sichtbare Schaf in jedem Bild markiert ist, insgesamt rund 95.500 Markierungen. Zusätzlich bauten die Forschenden ein Mikrofonsystem mit acht Mikrofonen für die Drohne, das mit KI den Lärm der Propeller herausfiltern soll, damit man Tierlaute hört.",
+    "why": "Es zeigt, wie Tierhaltung und Naturschutz künftig weniger Wege und Handarbeit brauchen könnten: Eine Drohne überfliegt die Herde, und ein Programm meldet, wo ein Tier fehlt oder abseits steht. Für Laien heißt das vor allem: Das ist noch Forschung, keine Technik, die schon auf jeder Weide fliegt.",
+    "caveat": "Genaue Trefferquoten nennt die Mitteilung nicht. Gut sichtbare Schafe wurden zuverlässig verfolgt, aber die KI hat Probleme, wenn Tiere sich verdecken, dicht stehen oder aus großer Höhe winzig wirken. Das Mikrofonsystem wurde nur im Labor und am Computer getestet, noch nicht auf dem Feld. Es handelt sich um eine Mitteilung des Instituts, nicht um eine begutachtete Studie."
+   },
+   "en": {
+    "title": "Counting and following sheep from a drone: the AI finds clearly visible animals but struggles when they stand close together",
+    "summary": "Keeping an eye on a large flock of sheep across wide pastures takes a lot of time and walking. Drones could help, but someone has to go through the videos. A German research institute, working within an EU project, has built AI programs that find individual sheep in drone videos and follow them from frame to frame. There are two versions: a small one that can run directly on the drone's own computer and a stronger one for computers on the ground. The stronger one can handle sharper images, which helped at greater flying heights; according to the researchers, higher image resolution mattered more than a more complicated program. For practice there is a freely available dataset of four drone videos from a research farm in Greece, in which every visible sheep is marked in every frame, about 95,500 markings in total. The team also built a drone-mounted system of eight microphones that uses AI to filter out propeller noise so that animal sounds can be heard.",
+    "why": "It shows how livestock farming and conservation might need less walking and manual counting in future: a drone flies over the herd and a program reports which animal is missing or has wandered off. For most readers the main point is that this is still research, not technology already flying over every pasture.",
+    "caveat": "The announcement gives no exact hit rates. Clearly visible sheep were tracked reliably, but the AI struggles when animals hide each other, stand tightly packed or look tiny from high up. The microphone system has only been tested in the lab and on computer, not in the field. This is an institute announcement, not a peer-reviewed study."
+   },
+   "ru": {
+    "title": "Овец с дрона можно считать и отслеживать: ИИ хорошо находит заметных животных, но теряется, когда они стоят тесной группой",
+    "summary": "Чтобы присматривать за большим стадом овец на просторных пастбищах, нужно много времени и ходьбы. Помочь могли бы дроны, но кто-то должен просматривать видео. Немецкий исследовательский институт в рамках проекта ЕС создал программы ИИ, которые находят отдельных овец на видео с дрона и ведут их от кадра к кадру. Есть две версии: небольшая, которая может работать прямо на бортовом компьютере дрона, и более мощная для наземных компьютеров. Мощная версия справляется с более чёткими снимками, что помогало на большой высоте; по словам исследователей, высокое разрешение дало больше, чем более сложная программа. Для обучения есть свободно доступный набор из четырёх видео с дрона с опытной фермы в Греции: в нём каждая видимая овца отмечена в каждом кадре, всего около 95 500 отметок. Кроме того, команда создала систему из восьми микрофонов для дрона, где ИИ убирает шум винтов, чтобы были слышны голоса животных.",
+    "why": "Это показывает, как животноводство и охрана природы со временем могут обходиться меньшим количеством ходьбы и ручного подсчёта: дрон облетает стадо, а программа сообщает, какого животного не хватает или кто отошёл в сторону. Главное для читателя: это пока исследование, а не техника, которая уже летает над каждым пастбищем.",
+    "caveat": "В сообщении нет точных показателей попаданий. Хорошо видимых овец отслеживали надёжно, но ИИ трудно, когда животные закрывают друг друга, стоят вплотную или кажутся крошечными с большой высоты. Систему микрофонов проверяли только в лаборатории и на компьютере, не в поле. Это сообщение института, а не рецензируемое исследование."
+   },
+   "image": {
+    "src": "https://scx2.b-cdn.net/gfx/news/2026/aerial-images-of-sheep.jpg",
+    "kind": "press",
+    "credit": "Bild: Fraunhofer IDMT, über Phys.org",
+    "link": "https://phys.org/news/2026-12-drones-livestock.html"
+   },
+   "id": "2026-12-25-schafe-drohne-ki-tracking",
+   "date": "2026-12-25",
+   "category": "tiere",
+   "more": []
+  },
   {
    "published": "2026-12-09",
    "countries": [
@@ -137,6 +218,290 @@
     "kind": "press",
     "credit": "Bild: Asian Scientist Magazine",
     "link": "https://www.asianscientist.com/2026/12/health/a-new-ai-model-detects-early-warning-signs-of-psychosis-in-speech/"
+   }
+  },
+  {
+   "published": "2026-11-30",
+   "countries": [
+    "DE",
+    "NL",
+    "ES"
+   ],
+   "institution": "Universität Heidelberg",
+   "maturity": "review",
+   "source": {
+    "name": "Nature Medicine (Perspektive)",
+    "url": "https://www.nature.com/articles/s41591-026-04773-0"
+   },
+   "de": {
+    "title": "Krankheiten früher erkennen, indem man Tiere und Natur mit Sensoren und KI beobachtet: ein Vorschlag, noch kein erprobtes System",
+    "summary": "Viele Krankheiten, die Menschen treffen, kommen zuerst bei Tieren vor, etwa bei Vögeln, Wildtieren oder Nutztieren, oder werden von Mücken und Zecken übertragen. Oft fällt das erst auf, wenn schon Menschen krank sind. Forschende der Universität Heidelberg und Fachleute aus den Niederlanden und Spanien schlagen deshalb in einem Fachartikel vor, Menschen, Tiere und Umwelt gemeinsam zu überwachen. Gemeint sind etwa Mückenfallen mit Sensoren, die per KI erkennen, welche Mückenart gerade fliegt und wie viele es sind, sowie Mikrofone und Kamerafallen, die mit KI Tierbestände und Verhalten erfassen. Dazu kämen Drohnen, Bürger-Beobachtungen, Wasser- und Bodenproben mit Erbgutspuren und Satellitenbilder. Die KI würde aus all dem Hinweise zusammenrechnen, wo ein Ausbruch droht und wo Vorbeugung am meisten bringt. Als Beispiele nennen die Autoren Ebola in Zentralafrika, das West-Nil-Virus in den USA und das Rift-Valley-Fieber im Senegal, wo vorher Wildtiere, Vögel oder Nutztiere vermehrt starben.",
+    "why": "Der Gedanke dahinter: Wenn Vögel oder Wildtiere auffällig sterben oder Mücken plötzlich häufiger werden, ist das ein Frühwarnsignal, bevor Menschen erkranken. Wer Tiere und Natur schützt und beobachtet, schützt also auch die eigene Gesundheit.",
+    "caveat": "Das ist ein Meinungs- und Ideenartikel, kein Test. Ein solches System wurde noch nicht gebaut und geprüft; zuerst soll es an Mückenkrankheiten ausprobiert werden. Die Autoren nennen selbst offene Hürden: die Finanzierung, gemeinsame Regeln für Datenerfassung und Datenschutz und einen umweltfreundlichen Einsatz von KI."
+   },
+   "en": {
+    "title": "Spotting diseases earlier by watching animals and nature with sensors and AI: a proposal, not yet a tested system",
+    "summary": "Many diseases that hit people appear first in animals, such as birds, wildlife or farm animals, or are spread by mosquitoes and ticks. Often this is noticed only once people are already ill. Researchers at Heidelberg University, together with experts from the Netherlands and Spain, therefore propose in a journal article that people, animals and the environment be monitored together. They mean, for example, mosquito traps with sensors that use AI to tell which mosquito species is flying and how many there are, as well as microphones and camera traps that use AI to record animal numbers and behaviour. Drones, citizen observations, water and soil samples with traces of genetic material, and satellite images would add to this. The AI would combine all of it to show where an outbreak is looming and where prevention would help most. As examples the authors cite Ebola in Central Africa, West Nile virus in the United States and Rift Valley fever in Senegal, where wild animals, birds or livestock had died in unusual numbers beforehand.",
+    "why": "The idea behind it: when birds or wild animals die in unusual numbers, or mosquitoes suddenly become more common, that is an early warning before people fall ill. Protecting and watching animals and nature therefore also protects our own health.",
+    "caveat": "This is a perspective article of ideas, not a test. No such system has been built and checked yet; the plan is to try it first on mosquito-borne diseases. The authors themselves name open hurdles: funding, shared rules for collecting and protecting data, and a way to use AI that is kind to the environment."
+   },
+   "ru": {
+    "title": "Раньше замечать болезни, следя за животными и природой с помощью датчиков и ИИ: это предложение, а не проверенная система",
+    "summary": "Многие болезни, которыми заболевают люди, сначала появляются у животных: у птиц, диких или сельскохозяйственных животных, или передаются комарами и клещами. Часто это замечают, только когда уже заболели люди. Поэтому исследователи из Гейдельбергского университета вместе со специалистами из Нидерландов и Испании предлагают в научной статье следить за людьми, животными и окружающей средой вместе. Речь идёт, например, о ловушках для комаров с датчиками, где ИИ определяет вид летящего комара и их число, а также о микрофонах и фотоловушках, которые с помощью ИИ фиксируют численность и поведение животных. К этому добавились бы дроны, наблюдения жителей, пробы воды и почвы со следами генетического материала и спутниковые снимки. ИИ сводил бы всё вместе и показывал, где грозит вспышка и где профилактика даст больше всего. В качестве примеров авторы приводят Эболу в Центральной Африке, вирус Западного Нила в США и лихорадку Рифт-Валли в Сенегале, где перед этим необычно часто гибли дикие животные, птицы или скот.",
+    "why": "Идея в том, что необычная гибель птиц или диких животных либо внезапный рост числа комаров служит ранним сигналом до того, как заболеют люди. Значит, кто защищает и наблюдает за животными и природой, защищает и собственное здоровье.",
+    "caveat": "Это статья-перспектива с идеями, а не проверка. Такую систему ещё не построили и не испытали; сначала её хотят опробовать на болезнях, переносимых комарами. Сами авторы называют нерешённые трудности: финансирование, общие правила сбора и защиты данных и экологичное применение ИИ."
+   },
+   "image": {
+    "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04773-0/MediaObjects/41591_2026_4773_Fig1_HTML.png",
+    "kind": "figure",
+    "credit": "Abbildung 1 der Studie, Nature Medicine",
+    "link": "https://www.nature.com/articles/s41591-026-04773-0"
+   },
+   "id": "2026-12-25-one-health-sensoren-ki-fruehwarnung",
+   "date": "2026-12-25",
+   "category": "tiere",
+   "more": []
+  },
+  {
+   "id": "2026-12-25-mythos-zucker-kleinkind-psyche",
+   "published": "2026-07-07",
+   "countries": [
+    "CN",
+    "GB"
+   ],
+   "institution": "Pressemitteilung des Shanghai Jiao Tong University Journal Center (China), Daten der UK Biobank (Großbritannien)",
+   "maturity": "study",
+   "evidence": "cohort",
+   "verdict": "open",
+   "source": {
+    "name": "General Psychiatry",
+    "url": "https://doi.org/10.1002/gps3.70038"
+   },
+   "more": [
+    {
+     "name": "EurekAlert, Pressemitteilung vom 21.10.2026",
+     "url": "https://www.eurekalert.org/news-releases/1148802"
+    }
+   ],
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/AcucarCubosDSC6096.jpg/960px-AcucarCubosDSC6096.jpg",
+    "kind": "photo",
+    "credit": "Foto: CostaPPPR, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:AcucarCubosDSC6096.jpg"
+   },
+   "de": {
+    "myth": "Zucker in den ersten Lebensjahren schadet höchstens den Zähnen, auf die Psyche im Erwachsenenalter hat er keinen Einfluss.",
+    "title": "Kindheit mit wenig Zucker: Wer in den ersten Lebensjahren kaum Zucker bekam, hatte später seltener Angst und Depression diagnostiziert",
+    "summary": "Dass viel Zucker Zähnen und Gewicht schadet, ist bekannt. Ob er auch die seelische Gesundheit Jahrzehnte später beeinflusst, ist kaum untersucht, denn man kann Kleinkindern schlecht zufällig Zucker geben oder vorenthalten. Forschende haben deshalb einen Zufall der Geschichte genutzt: In Großbritannien war Zucker nach dem Krieg rationiert, bis die Rationierung im September 1953 endete. Wer vorher geboren wurde, bekam in den ersten Lebensjahren deutlich weniger Zucker als Kinder, die danach zur Welt kamen. Die Forschenden verglichen über 66.000 Menschen aus der britischen Gesundheitsdatenbank UK Biobank, geboren rund um diesen Stichtag. Wer der Rationierung ausgesetzt war, hatte ein um 17 Prozent geringeres Risiko für eine Angststörung und ein um 14 Prozent geringeres für eine Depression. Bei jenen, die von der Zeugung bis etwa zum zweiten Geburtstag unter Rationierung lebten, waren es 24 und 21 Prozent. Ihre Diagnosen kamen im Schnitt etwa zwei Jahre (Angst) und vier Jahre (Depression) später.",
+    "why": "Die Studie ist ein Hinweis darauf, dass frühe Ernährung mehr als Zähne und Gewicht betrifft. Sie ist aber kein Grund zur Sorge um jedes Stück Kuchen. Sie spricht eher dafür, Kleinkindern nicht unnötig viel Zucker zu geben.",
+    "caveat": "Wie viel Zucker jemand wirklich aß, wurde nicht gemessen, sondern nur aus dem Geburtsdatum und dem Ende der Rationierung abgeleitet. Rationierung veränderte auch anderes Essen und das Leben der Familien, das kann die Unterschiede mit erklären. Die Studie zeigt einen Zusammenhang, keine Ursache. Warum es wirken könnte, wurde nicht getestet. Betroffen sind nur Menschen eines bestimmten Jahrgangs in Großbritannien."
+   },
+   "en": {
+    "myth": "Sugar in the first years of life harms at most the teeth, with no influence on mental health in adulthood.",
+    "title": "A childhood with little sugar: people who got hardly any sugar in their first years were later diagnosed less often with anxiety and depression",
+    "summary": "That a lot of sugar harms teeth and weight is well known. Whether it also affects mental health decades later has hardly been studied, since you cannot randomly give or withhold sugar from toddlers. Researchers therefore used a quirk of history: in Britain sugar was rationed after the war until rationing ended in September 1953. People born before then got clearly less sugar in their first years than children born afterwards. The researchers compared more than 66,000 people from the British health database UK Biobank, born around that date. Those exposed to rationing had a 17 percent lower risk of an anxiety disorder and a 14 percent lower risk of depression. For those who lived under rationing from conception until about their second birthday, it was 24 and 21 percent. Their diagnoses came on average about two years (anxiety) and four years (depression) later.",
+    "why": "The study is a hint that early diet matters for more than teeth and weight. But it is no reason to worry about every slice of cake. If anything, it speaks for not giving toddlers more sugar than necessary.",
+    "caveat": "How much sugar anyone actually ate was not measured but only inferred from birth date and the end of rationing. Rationing also changed other foods and family life, which may explain part of the differences. The study shows an association, not a cause. Why it might work was not tested. It applies only to people of one birth cohort in Britain."
+   },
+   "ru": {
+    "myth": "Сахар в первые годы жизни вредит самое большее зубам, а на психику во взрослом возрасте не влияет.",
+    "title": "Детство с малым количеством сахара: у тех, кто в первые годы почти не получал сахара, позже реже диагностировали тревожное расстройство и депрессию",
+    "summary": "То, что много сахара вредит зубам и весу, известно. Влияет ли он на психическое здоровье спустя десятилетия, почти не изучено: маленьким детям нельзя случайным образом давать или не давать сахар. Поэтому исследователи использовали случайность истории: в Великобритании после войны сахар был по карточкам, пока в сентябре 1953 года карточки не отменили. Родившиеся раньше получали в первые годы заметно меньше сахара, чем родившиеся позже. Исследователи сравнили более 66 000 человек из британской базы данных о здоровье UK Biobank, родившихся около этой даты. У тех, кто жил при карточках, риск тревожного расстройства был ниже на 17 процентов, а депрессии на 14 процентов. У тех, кто жил при карточках от зачатия примерно до двух лет, это было 24 и 21 процент. Диагнозы у них ставили в среднем примерно на два года (тревога) и на четыре года (депрессия) позже.",
+    "why": "Исследование намекает, что раннее питание важно не только для зубов и веса. Но это не повод тревожиться из-за каждого куска торта. Скорее это довод не давать малышам лишнего сахара.",
+    "caveat": "Сколько сахара человек ел на самом деле, не измеряли, а лишь вывели из даты рождения и окончания карточной системы. Карточки меняли и другую еду, и жизнь семей, что может частично объяснять разницу. Исследование показывает связь, а не причину. Почему это могло бы работать, не проверяли. Результат относится только к людям одного года рождения в Великобритании."
+   },
+   "date": "2026-12-25",
+   "category": "mythen"
+  },
+  {
+   "id": "2026-12-25-mythos-multivitamin-schwangerschaft",
+   "published": "2026-12-17",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Cochrane (Übersichtsarbeit zu Studien in Ländern mit niedrigem und mittlerem Einkommen)",
+   "maturity": "review",
+   "evidence": "meta",
+   "verdict": "partly",
+   "source": {
+    "name": "Cochrane Database of Systematic Reviews",
+    "url": "https://doi.org/10.1002/14651858.CD004905.pub7"
+   },
+   "more": [
+    {
+     "name": "Cochrane, Pressemitteilung vom 17.12.2026",
+     "url": "https://www.cochrane.org/about-us/news/taking-extra-vitamins-during-pregnancy-benefits-newborns"
+    }
+   ],
+   "image": {
+    "src": "https://www.cochrane.org/sites/default/files/styles/news_2_1/public/uploads/media/images/iStock-2208460718.jpg.webp",
+    "kind": "press",
+    "credit": "Bild: Cochrane / iStock",
+    "link": "https://www.cochrane.org/about-us/news/taking-extra-vitamins-during-pregnancy-benefits-newborns"
+   },
+   "de": {
+    "myth": "In der Schwangerschaft reichen Eisen und Folsäure, ein Präparat mit vielen Vitaminen und Mineralstoffen bringt dem Baby nichts.",
+    "title": "Vitamin-Mix in der Schwangerschaft: Babys kamen etwas seltener zu klein oder zu leicht zur Welt, für die Mütter änderte sich wenig",
+    "summary": "Schwangere bekommen in vielen Ländern Eisen und Folsäure, ein Vitamin, das für die Entwicklung des Kindes wichtig ist. Manche Fachleute fragen sich, ob ein Präparat, das gleich ein Dutzend Vitamine und Mineralstoffe enthält, mehr bringt. Ein internationales Forschungsnetzwerk, das Studien nach festen Regeln sammelt und zusammenfasst, hat dazu seine Übersicht aktualisiert. Sie umfasst 26 Studien mit rund 186.000 Frauen, in denen die Frauen per Los entweder den Vitamin-Mix oder Eisen mit oder ohne Folsäure bekamen. Alle Studien stammen aus Ländern mit niedrigem oder mittlerem Einkommen. Das Ergebnis: Mit dem Vitamin-Mix kamen Babys wahrscheinlich etwas seltener mit zu niedrigem Geburtsgewicht zur Welt, die Zahl sank um 12 Prozent. Auch zu kleine Neugeborene gab es um 8 Prozent seltener. Bei Totgeburten, Blutarmut der Mütter und der Sterblichkeit der Neugeborenen zeigte sich dagegen kaum ein Unterschied.",
+    "why": "Die Behauptung, der Vitamin-Mix bringe nichts, stimmt so nicht: Für das Gewicht der Babys gab es einen kleinen, aber erkennbaren Vorteil, und schwere Nebenwirkungen wurden nicht berichtet. Gleichzeitig ist es kein Wundermittel. Wer schwanger ist, sollte Präparate mit der Ärztin oder dem Arzt besprechen, statt auf eigene Faust zu entscheiden.",
+    "caveat": "Die Studien stammen nur aus ärmeren Ländern, wo Mangelernährung häufiger ist. Für Länder wie Deutschland lässt sich das nicht einfach übertragen. Verglichen wurde nie mit einer Scheinpille, sondern immer mit Eisen, deshalb sagt die Übersicht nichts darüber, ob der Mix besser ist als gar nichts. Die Prozentzahlen sind relative Unterschiede, also Anteile am bisherigen Risiko, und keine Prozentpunkte. Bei den Müttern waren die Belege oft unsicher, ein möglicher Anstieg von Kaiserschnitten ließ sich nicht sicher einschätzen."
+   },
+   "en": {
+    "myth": "In pregnancy, iron and folic acid are enough; a supplement with many vitamins and minerals does nothing for the baby.",
+    "title": "Multivitamin mix in pregnancy: babies were slightly less often born too small or too light, little changed for the mothers",
+    "summary": "In many countries pregnant women get iron and folic acid, a vitamin that matters for the child's development. Some experts wonder whether a supplement containing a dozen vitamins and minerals at once does more. An international research network that collects and combines studies by strict rules has updated its review on this. It covers 26 trials with about 186,000 women, in which women were assigned by lottery to either the multivitamin mix or iron with or without folic acid. All trials come from low- and middle-income countries. The result: with the mix, babies were probably slightly less often born with a low birth weight, a drop of 12 percent. Babies who were too small for their age were also 8 percent less common. For stillbirths, anaemia in mothers and deaths of newborns, there was hardly any difference.",
+    "why": "The claim that the vitamin mix does nothing is not quite right: there was a small but visible advantage for the babies' weight, and no serious side effects were reported. It is also no miracle cure. If you are pregnant, discuss supplements with your doctor or midwife rather than deciding alone.",
+    "caveat": "The trials come only from poorer countries, where undernutrition is more common, so the results do not simply carry over to countries like Germany. The mix was never compared with a dummy pill, only with iron, so the review cannot say whether it beats nothing at all. The percentages are relative differences, meaning shares of the earlier risk, not percentage points. For mothers the evidence was often uncertain, and a possible rise in caesarean births could not be judged reliably."
+   },
+   "ru": {
+    "myth": "Во время беременности достаточно железа и фолиевой кислоты, а комплекс из многих витаминов и минералов ребёнку ничего не даёт.",
+    "title": "Витаминный комплекс при беременности: дети чуть реже рождались слишком маленькими или лёгкими, для матерей мало что изменилось",
+    "summary": "Во многих странах беременным дают железо и фолиевую кислоту, витамин, важный для развития ребёнка. Некоторые специалисты спрашивают себя, не даёт ли больше препарат, в котором сразу около десятка витаминов и минералов. Международная исследовательская сеть, которая по строгим правилам собирает и объединяет исследования, обновила свой обзор на эту тему. В него вошли 26 исследований примерно со 186 000 женщин: женщины по жребию получали либо витаминный комплекс, либо железо с фолиевой кислотой или без неё. Все исследования проведены в странах с низким и средним доходом. Результат: с комплексом дети, вероятно, чуть реже рождались с низким весом, на 12 процентов реже. Слишком маленьких для своего срока новорождённых тоже было на 8 процентов меньше. По мёртворождениям, малокровию у матерей и смертности новорождённых заметной разницы не было.",
+    "why": "Утверждение, что витаминный комплекс ничего не даёт, не вполне верно: для веса детей была небольшая, но заметная польза, а серьёзных побочных эффектов не отмечено. Но это и не чудодейственное средство. Беременной лучше обсудить добавки с врачом или акушеркой, а не решать самой.",
+    "caveat": "Исследования проведены только в более бедных странах, где недоедание встречается чаще, поэтому на такие страны, как Германия, результат нельзя просто перенести. Комплекс никогда не сравнивали с пустышкой, только с железом, поэтому обзор не говорит, лучше ли он, чем ничего. Проценты относительные, то есть доли от прежнего риска, а не процентные пункты. По матерям данные часто неопределённы, возможный рост числа кесаревых сечений оценить надёжно не удалось."
+   },
+   "date": "2026-12-25",
+   "category": "mythen"
+  },
+  {
+   "id": "2026-12-25-mythos-ernaehrung-obst-statt-salz",
+   "published": "2026-12-16",
+   "countries": [
+    "INT",
+    "US"
+   ],
+   "institution": "University of Washington (USA), Studie zur weltweiten Krankheitslast",
+   "maturity": "study",
+   "evidence": "review",
+   "verdict": "partly",
+   "source": {
+    "name": "The Lancet Public Health",
+    "url": "https://doi.org/10.1016/S2468-2667(26)00254-9"
+   },
+   "more": [
+    {
+     "name": "Science Media Centre Spanien, Einordnung vom 16.12.2026",
+     "url": "https://sciencemediacentre.es/en/node/8453"
+    }
+   ],
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Stratford_upon_Avon_Rother_Market_Square_fruit_vegetable_stall_Warwickshire_England.jpg/960px-Stratford_upon_Avon_Rother_Market_Square_fruit_vegetable_stall_Warwickshire_England.jpg",
+    "kind": "photo",
+    "credit": "Foto: Acabashi, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Stratford_upon_Avon_Rother_Market_Square_fruit_vegetable_stall_Warwickshire_England.jpg"
+   },
+   "de": {
+    "myth": "Das größte Ernährungsproblem der Welt ist, dass wir zu viel Salz und Ungesundes essen.",
+    "title": "Weltweite Ernährungsbilanz: Am meisten gesunde Lebenszeit ging durch zu wenig Obst verloren, erst danach durch zu viel Salz",
+    "summary": "Wenn es um schlechte Ernährung geht, denken viele zuerst an zu viel Salz, Zucker und Fast Food. Ein Forschungsteam aus den USA hat nun für 204 Länder berechnet, welche Essgewohnheiten Erwachsenen ab 25 Jahren die meiste gesunde Lebenszeit kosten. Es hat dafür 15 Ernährungsfaktoren wie Obst, Gemüse, Vollkorn, Nüsse, Salz und verarbeitetes Fleisch betrachtet und bestehende Daten über Essgewohnheiten mit Daten über Krankheiten und Todesfälle verknüpft. Nach dieser Rechnung hing schlechte Ernährung im Jahr 2023 mit etwa 7,3 Millionen Todesfällen zusammen, fast 14 Prozent aller Todesfälle bei Erwachsenen. Der größte Posten war überraschend zu wenig Obst: weniger als ein Prozent der Erwachsenen aß die Menge von 345 Gramm am Tag, bei der das Risiko am niedrigsten ist. An zweiter Stelle stand zu viel Salz, an dritter zu wenig Vollkorn.",
+    "why": "Für den Alltag heißt das: Es lohnt sich, nicht nur zu fragen, was man weglassen soll, sondern auch, was man mehr essen kann. Eine zusätzliche Portion Obst, Gemüse oder Vollkorn am Tag ist ein einfacher Anfang. Das Salz bleibt ein Thema, steht aber nicht allein an erster Stelle.",
+    "caveat": "Das sind Modellrechnungen, keine gezählten Einzelfälle: Die Zahl der Todesfälle schwankt in der Rechnung zwischen 3,1 und 10,7 Millionen. Für 38 von 44 betrachteten Zusammenhängen zwischen Essen und Krankheit ist die Beweislage schwach. Ob Obst selbst schützt oder Menschen, die viel Obst essen, auch sonst gesünder leben, lässt sich so nicht trennen. Die Vergleichswerte der Studie sind keine Ernährungsempfehlungen. Kinder und Menschen unter 25 sind nicht erfasst."
+   },
+   "en": {
+    "myth": "The biggest nutrition problem in the world is that we eat too much salt and unhealthy food.",
+    "title": "Global diet tally: most healthy life was lost to too little fruit, with too much salt coming second",
+    "summary": "When people talk about bad diets, many first think of too much salt, sugar and fast food. A research team from the USA has now calculated, for 204 countries, which eating habits cost adults aged 25 and over the most healthy life. It looked at 15 dietary factors such as fruit, vegetables, whole grains, nuts, salt and processed meat, and linked existing data on eating habits with data on illness and deaths. By this calculation, poor diet was tied to about 7.3 million deaths in 2023, almost 14 percent of all adult deaths. The biggest item was, surprisingly, too little fruit: fewer than one percent of adults ate the 345 grams a day at which risk is lowest. Too much salt came second and too little whole grain third.",
+    "why": "For everyday life this means it pays to ask not only what to leave out but also what to add. An extra portion of fruit, vegetables or whole grains a day is an easy start. Salt remains an issue, but it does not stand alone in first place.",
+    "caveat": "These are model calculations, not counted individual cases: the number of deaths ranges from 3.1 to 10.7 million in the estimate. For 38 of the 44 links between food and disease examined, the evidence is weak. It cannot be separated whether fruit itself protects or whether people who eat a lot of fruit also live healthier in other ways. The study's reference values are not dietary recommendations. Children and people under 25 are not covered."
+   },
+   "ru": {
+    "myth": "Главная проблема питания в мире в том, что мы едим слишком много соли и вредного.",
+    "title": "Мировой баланс питания: больше всего здоровых лет жизни отняла нехватка фруктов, и лишь на втором месте избыток соли",
+    "summary": "Когда речь о плохом питании, многие сразу думают о лишней соли, сахаре и фастфуде. Исследовательская группа из США теперь рассчитала для 204 стран, какие привычки в еде отнимают у взрослых от 25 лет больше всего здоровой жизни. Учитывались 15 факторов питания, среди них фрукты, овощи, цельное зерно, орехи, соль и переработанное мясо, а имеющиеся данные о питании сопоставлялись с данными о болезнях и смертях. По этому расчёту плохое питание в 2023 году было связано примерно с 7,3 миллиона смертей, почти 14 процентов всех смертей среди взрослых. Крупнейшей статьёй оказалась, к удивлению, нехватка фруктов: менее одного процента взрослых ели 345 граммов в день, при которых риск минимален. Второе место заняла избыточная соль, третье нехватка цельного зерна.",
+    "why": "Для повседневной жизни это значит: полезно спрашивать не только о том, от чего отказаться, но и о том, что добавить. Лишняя порция фруктов, овощей или цельнозерновых в день это простое начало. Соль остаётся проблемой, но не стоит одна на первом месте.",
+    "caveat": "Это модельные расчёты, а не подсчитанные отдельные случаи: число смертей в оценке колеблется от 3,1 до 10,7 миллиона. Для 38 из 44 рассмотренных связей между едой и болезнью доказательства слабые. Нельзя разделить, защищают ли сами фрукты или те, кто ест много фруктов, и вообще живут здоровее. Опорные значения исследования не являются рекомендациями по питанию. Дети и люди младше 25 лет не охвачены."
+   },
+   "date": "2026-12-25",
+   "category": "mythen"
+  },
+  {
+   "id": "2026-12-25-mythos-abnehmspritze-naehrstoffe",
+   "published": "2026-11-17",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Hausarztpraxis in England (kleine Pilotauswertung), veröffentlicht von BMJ Group",
+   "maturity": "study",
+   "evidence": "single",
+   "verdict": "open",
+   "source": {
+    "name": "BMJ Nutrition, Prevention & Health",
+    "url": "https://doi.org/10.1136/bmjnph-2026-001622"
+   },
+   "more": [
+    {
+     "name": "BMJ Group, Pressemitteilung vom 17.11.2026",
+     "url": "https://bmjgroup.com/appetite-suppressants-linked-to-inadequate-key-nutrient-intake-in-some-people/"
+    }
+   ],
+   "image": {
+    "src": "https://bmjgroup.com/wp-content/uploads/2025/09/GettyImages-2217097223-scaled.jpg",
+    "kind": "press",
+    "credit": "Bild: BMJ Group",
+    "link": "https://bmjgroup.com/appetite-suppressants-linked-to-inadequate-key-nutrient-intake-in-some-people/"
+   },
+   "de": {
+    "myth": "Wer mit der Abnehmspritze weniger isst, nimmt einfach nur ab, und dem Körper fehlt dabei nichts.",
+    "title": "Abnehmspritze: Bei 14 Patienten reichte das wenige Essen oft nicht für wichtige Nährstoffe, ein Hinweis, kein Beweis",
+    "summary": "Spritzen wie Wegovy oder Mounjaro dämpfen den Appetit, sodass man deutlich weniger isst. Weniger Essen heißt aber nicht automatisch, dass alles Nötige dabei ist. Forschende aus England haben deshalb 14 Patientinnen und Patienten aus einer Hausarztpraxis gebeten, zwei Tage lang genau aufzuschreiben, was sie essen und trinken, und das mit den empfohlenen Mengen verglichen. Im Schnitt aßen sie rund 1.230 Kilokalorien am Tag, das sind knapp 60 Prozent dessen, was sie nach Schätzung brauchten. Drei Personen kamen auf weniger als 800. Bei Eiweiß lag die Gruppe gut, im Schnitt bei 153 Prozent der Empfehlung. Dagegen lag mehr als drei Viertel unter zwei Dritteln des Richtwerts für Ballaststoffe und Vitamin D, etwa die Hälfte beim Eisen. Niemand schaffte die empfohlenen 400 Gramm Obst und Gemüse am Tag.",
+    "why": "Die Studie zeigt vor allem, dass man bei weniger Appetit gezielt auf nährstoffreiches Essen achten sollte, also auf Gemüse, Obst, Vollkorn und Hülsenfrüchte, auch wenn die Portionen klein sind. Wer die Spritze nutzt, sollte die Ernährung mit dem Arzt oder einer Ernährungsberatung besprechen und nicht nur auf die Waage schauen.",
+    "caveat": "Das ist ein kleiner Pilotversuch: nur 14 Personen aus einer einzigen Praxis in einer eher wohlhabenden Gegend, gemessen an nur zwei Tagen. Es gab keine Vergleichsgruppe ohne Spritze, deshalb lässt sich nicht sagen, dass das Medikament die Lücken verursacht. Die Autoren selbst sprechen von einer Anregung für größere Studien."
+   },
+   "en": {
+    "myth": "If you eat less on a weight-loss injection, you simply lose weight and the body is not missing anything.",
+    "title": "Weight-loss injections: in 14 patients the small amount eaten often fell short on key nutrients, a hint, not proof",
+    "summary": "Injections such as Wegovy or Mounjaro dampen appetite, so people eat much less. But eating less does not automatically mean getting everything the body needs. Researchers in England therefore asked 14 patients from one family practice to write down exactly what they ate and drank over two days, and compared it with recommended amounts. On average they ate about 1,230 kilocalories a day, just under 60 percent of what they were estimated to need. Three people managed less than 800. For protein the group did well, on average 153 percent of the recommendation. But more than three quarters were below two thirds of the guideline for fibre and vitamin D, and about half for iron. Nobody reached the recommended 400 grams of fruit and vegetables a day.",
+    "why": "The study mainly shows that when appetite is low, it pays to choose nutrient-rich food on purpose: vegetables, fruit, whole grains and beans, even in small portions. Anyone using the injection should talk to their doctor or a dietitian about eating, not just watch the scale.",
+    "caveat": "This is a small pilot: only 14 people from a single practice in a fairly well-off area, measured over just two days. There was no comparison group without the injection, so it cannot be said that the drug causes the gaps. The authors themselves call it a prompt for larger studies."
+   },
+   "ru": {
+    "myth": "Кто при уколах для похудения ест меньше, тот просто худеет, и организму ничего не недостаёт.",
+    "title": "Уколы для похудения: у 14 пациентов того малого, что они ели, часто не хватало важных веществ, это намёк, а не доказательство",
+    "summary": "Уколы вроде Wegovy или Mounjaro приглушают аппетит, и человек ест заметно меньше. Но меньше еды не значит, что в ней есть всё нужное. Поэтому исследователи из Англии попросили 14 пациентов из одной семейной практики два дня точно записывать, что они едят и пьют, и сравнили это с рекомендуемыми нормами. В среднем они ели около 1230 килокалорий в день, это чуть меньше 60 процентов от оценённой потребности. Трое съедали меньше 800. С белком у группы всё было хорошо, в среднем 153 процента от рекомендации. Зато более трёх четвертей были ниже двух третей нормы по клетчатке и витамину D, а около половины по железу. Рекомендуемые 400 граммов фруктов и овощей в день не набрал никто.",
+    "why": "Исследование прежде всего показывает: при сниженном аппетите стоит намеренно выбирать питательную еду, то есть овощи, фрукты, цельнозерновые и бобовые, пусть и небольшими порциями. Тому, кто делает такие уколы, стоит обсудить питание с врачом или диетологом, а не смотреть только на весы.",
+    "caveat": "Это небольшой пилот: всего 14 человек из одной практики в относительно благополучном районе, измерения лишь за два дня. Группы сравнения без уколов не было, поэтому нельзя утверждать, что пробелы вызывает препарат. Сами авторы называют работу поводом для более крупных исследований."
+   },
+   "date": "2026-12-25",
+   "category": "mythen"
+  },
+  {
+   "id": "2026-12-25-ki-richtige-diagnose-unsicherer-weg",
+   "date": "2026-12-25",
+   "published": "2026-11-17",
+   "category": "grenzen",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Krankenhaus-Kardiologiedaten und öffentliche Patientendatenbanken (Einrichtung im Vorabdruck nicht angegeben)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.22612"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Programme stellen oft die richtige Diagnose, kommen aber über riskante Zwischenschritte dorthin",
+    "summary": "Bei KI in der Medizin zählt meist nur, ob am Ende die richtige Diagnose herauskommt. Forschende fragten dagegen, ob der Weg dorthin sicher ist. Sie spielten 300 echte Krankenhausfälle Schritt für Schritt nach: Das KI-Programm bekam nur die Befunde, die zu diesem Zeitpunkt vorlagen, und musste entscheiden, welche Untersuchung, Behandlung oder Entlassung als Nächstes folgt. Jeden einzelnen Schritt bewertete ein Computerprogramm danach, ob er möglicherweise schadet, und Ärzte prüften eine Stichprobe nach. Bei den Fällen der Klinik, in denen am Ende eine akzeptable Diagnose stand, enthielt etwa jeder zweite Verlauf (55 von 100) mindestens einen Schritt mit mäßigem oder schwerem Schadenspotenzial, und bei knapp jedem vierten (25 von 100) einen klinisch nicht akzeptablen Schritt. Danach untersuchten sie, was passiert, wenn ein Mensch den ersten Fehler korrigiert. Eine ausführliche Korrektur behob etwa 74 von 100 ersten Fehlern, ein bloßes „Nein, das ist falsch“ nur etwa 25 von 100. Doch nach etwa 30 von 100 Korrekturen folgte ein neuer, möglicherweise unsicherer Schritt.",
+    "why": "Eine richtige Diagnose am Ende sagt noch nicht, ob die Behandlung unterwegs sicher war. Wer KI in der Klinik einsetzen will, sollte den ganzen Weg prüfen, nicht nur das Endergebnis. Auch die Rückmeldung durch Menschen macht nicht automatisch alles sicher.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Es waren nur 300 Fälle aus drei Quellen, und die Zahlen unterschieden sich zwischen den Quellen stark. Ob ein Schritt schädlich wäre, beurteilte vor allem ein Computerprogramm. Ärzte prüften nur eine Stichprobe. Welche Programme getestet wurden, steht in der Kurzfassung nicht. Es sind Nachspielungen am Computer, keine Behandlung echter Menschen."
+   },
+   "en": {
+    "title": "AI programs often reach the right diagnosis but take risky steps on the way",
+    "summary": "With AI in medicine, what usually counts is whether the right diagnosis comes out at the end. Researchers asked instead whether the path there is safe. They replayed 300 real hospital cases step by step: the AI program only received the findings available at that moment and had to decide which test, treatment or discharge should come next. A computer program then rated each single step for possible harm, and doctors checked a sample. Among the hospital cases that ended in an acceptable diagnosis, about every second course (55 of 100) contained at least one step with moderate or severe potential for harm, and nearly one in four (25 of 100) contained a clinically unacceptable step. The researchers then looked at what happens when a human corrects the first mistake. A detailed correction fixed about 74 of 100 first errors, while a bare \"no, that's wrong\" fixed only about 25 of 100. But after about 30 of 100 corrections, a new, possibly unsafe step followed.",
+    "why": "A correct diagnosis at the end does not show that the treatment along the way was safe. Anyone who wants to use AI in clinics should check the whole path, not just the end result. Human feedback does not automatically make everything safe either.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. There were only 300 cases from three sources, and the numbers differed a lot between sources. Whether a step would be harmful was judged mainly by a computer program; doctors checked only a sample. The short summary does not say which programs were tested. These are replays on a computer, not treatment of real people."
+   },
+   "ru": {
+    "title": "ИИ-программы часто ставят верный диагноз, но идут к нему через рискованные шаги",
+    "summary": "Когда речь о ИИ в медицине, обычно смотрят лишь на то, верен ли итоговый диагноз. Исследователи спросили иначе: безопасен ли путь к нему. Они шаг за шагом воспроизвели 300 реальных больничных случаев: ИИ получал только те результаты, что были известны на данный момент, и должен был решить, какое обследование, лечение или выписка последуют дальше. Каждый шаг компьютерная программа оценивала на возможный вред, а врачи проверяли выборку. Среди случаев клиники, где в итоге стоял приемлемый диагноз, примерно в каждом втором ходе (55 из 100) был хотя бы один шаг с умеренным или тяжёлым потенциалом вреда, а почти в каждом четвёртом (25 из 100) шаг, клинически недопустимый. Затем исследователи изучили, что будет, если человек исправит первую ошибку. Подробная поправка устраняла около 74 из 100 первых ошибок, а простое «нет, это неверно» только около 25 из 100. Но примерно после 30 из 100 поправок следовал новый, возможно опасный шаг.",
+    "why": "Верный диагноз в конце ещё не говорит, что лечение по пути было безопасным. Кто хочет применять ИИ в клиниках, должен проверять весь путь, а не только итог. И обратная связь от человека сама по себе не делает всё безопасным.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверяли. Случаев было всего 300 из трёх источников, и цифры в источниках сильно различались. Вредность шага оценивала в основном компьютерная программа, врачи проверили лишь выборку. Какие программы тестировали, в кратком изложении не сказано. Это воспроизведение на компьютере, а не лечение реальных людей."
+   },
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Hospital_bed.jpg/960px-Hospital_bed.jpg",
+    "kind": "photo",
+    "credit": "Foto: Tiia Monto, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Hospital_bed.jpg"
    }
   },
   {
