@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-25",
+ "category": "archaeologie",
+ "more": [],
+ "published": "2026-12-10",
+ "countries": [
+  "CN",
+  "JP"
+ ],
+ "institution": "China University of Geosciences (Wuhan), Tohoku-Universität",
+ "maturity": "study",
+ "source": {
+  "name": "Paleobiology",
+  "url": "https://doi.org/10.1017/pab.2026.10131"
+ },
+ "de": {
+  "title": "KI sammelt rund 270.000 Bilder winziger Meeresfossilien aus tausenden Fachartikeln ein",
+  "summary": "Radiolarien sind winzige Meerestierchen mit kunstvollen Kieselskeletten. Ihre Fossilien helfen Forschenden, das Klima und die Meere der Urzeit zu verstehen. Das Problem: Die Fotos und Zeichnungen dieser Fossilien stecken verstreut in tausenden Fachartikeln, und niemand hat sie je an einem Ort gesammelt. Ein Team aus China und Japan hat dafür ein automatisches Verfahren gebaut. Es wandelt 8.674 Fachartikel in Bilder um, lässt ein Bilderkennungsprogramm die Stellen finden, an denen Fossilien abgebildet sind, und ein zweites Programm sortiert falsche Treffer wieder aus. So entstand eine Sammlung von rund 270.000 Bildern aus der Zeit vom Kambrium (vor mehr als 500 Millionen Jahren) bis heute. Nach Angaben der Forschenden sind mehr als 95 Prozent der Bilder tatsächlich Radiolarien.",
+  "why": "Wenn solche Bildsammlungen erst einmal existieren, können Computerprogramme später lernen, winzige Fossilien selbst zu bestimmen. Das spart Fachleuten Stunden am Mikroskop und kann helfen, alte Meeresschichten schneller zu datieren.",
+  "caveat": "Die Bilder selbst dürfen wegen des Urheberrechts nicht frei veröffentlicht werden, öffentlich sind nur Programmcode und Modelle. Das Verfahren bekam nur 148 von Hand markierte Seiten als Lernbeispiele und kann bei schlechten alten Scans mehr Fehler machen. Die Bilder sind nur grob als Radiolarien gekennzeichnet, nicht nach Arten."
+ },
+ "en": {
+  "title": "AI gathers around 270,000 images of tiny marine fossils from thousands of scientific papers",
+  "summary": "Radiolarians are tiny sea creatures with intricate glass-like skeletons. Their fossils help researchers understand the climate and oceans of the distant past. The problem is that the photos and drawings of these fossils are scattered across thousands of papers and have never been gathered in one place. A team from China and Japan built an automatic process for this. It turns 8,674 papers into page images, lets an image-recognition program find where fossils are shown, and a second program removes wrong hits. The result is a collection of about 270,000 images from the Cambrian period (more than 500 million years ago) to the present. According to the researchers, more than 95 percent of the images really are radiolarians.",
+  "why": "Once such image collections exist, computer programs can learn to identify tiny fossils themselves. That saves experts hours at the microscope and could help date old ocean layers faster.",
+  "caveat": "Because of copyright the images themselves cannot be released freely; only the code and models are public. The process learned from just 148 pages marked by hand and may make more mistakes on poor old scans. The images are labelled only roughly as radiolarians, not by species."
+ },
+ "ru": {
+  "title": "ИИ собрал около 270 000 изображений крошечных морских ископаемых из тысяч научных статей",
+  "summary": "Радиолярии — крошечные морские существа с причудливыми кремнёвыми скелетами. Их окаменелости помогают понять климат и океаны далёкого прошлого. Проблема в том, что фотографии и рисунки этих окаменелостей разбросаны по тысячам статей и никогда не были собраны в одном месте. Группа из Китая и Японии создала для этого автоматический процесс. Он превращает 8674 статьи в изображения страниц, программа распознавания находит места, где показаны окаменелости, а вторая программа отсеивает ошибочные находки. Так получилась коллекция примерно из 270 000 изображений от кембрия (более 500 миллионов лет назад) до наших дней. По данным авторов, более 95 процентов изображений действительно показывают радиолярий.",
+  "why": "Когда такие коллекции существуют, компьютерные программы смогут сами учиться определять мельчайшие окаменелости. Это экономит специалистам часы у микроскопа и может помочь быстрее датировать древние морские слои.",
+  "caveat": "Из-за авторского права сами изображения нельзя выложить свободно, открыты только программный код и модели. Процесс обучался всего на 148 размеченных вручную страницах и может чаще ошибаться на плохих старых сканах. Изображения помечены лишь грубо как радиолярии, без деления на виды."
+ },
+ "image": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Radiolaria_%28Challenger%29_Plate_019.jpg/960px-Radiolaria_%28Challenger%29_Plate_019.jpg",
+  "kind": "photo",
+  "credit": "Abbildung: Ernst Haeckel, gemeinfrei, Wikimedia Commons (historische Radiolarien-Tafel, nicht aus der Studie)",
+  "link": "https://commons.wikimedia.org/wiki/File:Radiolaria_(Challenger)_Plate_019.jpg"
+ },
+ "id": "2026-12-25-radiolarien-bilder-sammlung"
+}

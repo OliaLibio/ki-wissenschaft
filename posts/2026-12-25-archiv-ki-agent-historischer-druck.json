@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-25",
+ "category": "archaeologie",
+ "more": [],
+ "published": "2026-11-20",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Einzelautor (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+  "url": "https://arxiv.org/abs/2612.11774"
+ },
+ "de": {
+  "title": "Alte gedruckte Seiten abtippen lassen: Wenn die KI ihre Arbeit selbst nachprüft, wird es meist nur teurer, nicht besser",
+  "summary": "Archive besitzen Berge alter gedruckter Seiten, etwa Amtsblätter oder Adressbücher von Städten. Sprachmodelle, also KI-Programme, die Text verstehen und erzeugen, können solche Seiten von Fotos abtippen. Normalerweise bekommt das Programm die Seite einmal und liefert das Ergebnis. Ein Forscher wollte wissen, ob es besser wird, wenn ein Programm unsichere Stellen heranzoomt und seine eigene Arbeit mit der Seite abgleicht, bevor es weitermacht. Er probierte das mit sechs Sprachmodellen an 120 gedruckten Seiten aus sechs Quellen. Nur in zwei von zwölf Vergleichen gab es einen sicheren Gewinn, und zwar dort, wo der Einmal-Durchlauf fast völlig versagt hatte. In den anderen zehn kostete das Nachprüfen etwa das Zwei- bis Neunfache, ohne klaren Vorteil. Wichtiger war, welches Modell man wählt.",
+  "why": "Wer alte Dokumente digitalisieren will, fährt meist besser mit einem guten Modell und einer von Hand geprüften Stichprobe als mit einem aufwendigen Ablauf. Der Zusatzaufwand lohnt sich vor allem, wenn ein Probelauf zeigt, dass Seiten komplett danebengehen.",
+  "caveat": "Es ist ein Vorabdruck eines Einzelautors, den andere Fachleute noch nicht geprüft haben. Getestet wurden nur 120 Seiten aus sechs Quellen, alle gedruckt, keine Handschriften. Die Modelle ändern sich schnell, die Ergebnisse gelten für den Zeitpunkt der Tests."
+ },
+ "en": {
+  "title": "Having old printed pages typed out: when the AI checks its own work, it mostly just gets more expensive, not better",
+  "summary": "Archives hold mountains of old printed pages, such as official gazettes or city address books. Language models, meaning AI programs that understand and generate text, can type up such pages from photos. Normally the program receives the page once and delivers the result. A researcher wanted to know whether it gets better if a program zooms in on uncertain spots and compares its own work with the page before moving on. He tried this with six language models on 120 printed pages from six sources. Only in two of twelve comparisons was there a reliable gain, and in those the one-pass run had failed almost completely. In the other ten, the checking cost about two to nine times as much with no clear benefit. Which model you choose mattered more.",
+  "why": "Anyone digitising old documents is usually better off with a good model and a hand-checked sample than with an elaborate workflow. The extra effort mainly pays off when a trial run shows that whole pages go wrong.",
+  "caveat": "This is a preprint by a single author that other experts have not yet reviewed. Only 120 pages from six sources were tested, all printed, no handwriting. The models change quickly, so the results hold for the time of testing."
+ },
+ "ru": {
+  "title": "Перепечатка старых печатных страниц: если ИИ проверяет свою работу сам, это чаще лишь дороже, но не лучше",
+  "summary": "В архивах хранятся горы старых печатных страниц, например официальных ведомостей или городских адресных книг. Языковые модели, то есть ИИ-программы, которые понимают и создают текст, могут перепечатывать такие страницы с фотографий. Обычно программа получает страницу один раз и выдаёт результат. Исследователь хотел узнать, станет ли лучше, если программа будет приближать неясные места и сверять свою работу со страницей, прежде чем идти дальше. Он проверил это на шести языковых моделях и 120 печатных страницах из шести источников. Надёжный выигрыш был лишь в двух из двенадцати сравнений, и там обычный однократный запуск почти полностью провалился. В остальных десяти проверка стоила примерно в два–девять раз дороже без явной пользы. Важнее оказался выбор самой модели.",
+  "why": "Тому, кто оцифровывает старые документы, обычно лучше взять хорошую модель и проверить выборку вручную, чем строить сложный процесс. Дополнительные усилия оправданы в основном тогда, когда пробный запуск показывает, что страницы целиком обрабатываются неверно.",
+  "caveat": "Это препринт одного автора, который другие специалисты ещё не проверили. Проверено лишь 120 страниц из шести источников, все печатные, без рукописей. Модели быстро меняются, поэтому результаты верны на момент испытаний."
+ },
+ "image": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Archimedes_Palimpsest.jpg",
+  "kind": "photo",
+  "credit": "Foto: Matthew Kon, gemeinfrei (USA), Wikimedia Commons (historische Handschrift, nicht aus der Studie)",
+  "link": "https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg"
+ },
+ "id": "2026-12-25-archiv-ki-agent-historischer-druck"
+}

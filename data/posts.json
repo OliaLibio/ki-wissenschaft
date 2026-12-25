@@ -1,7 +1,47 @@
 {
- "generated": "2026-12-25T05:23:51Z",
- "count": 331,
+ "generated": "2026-12-25T05:49:04Z",
+ "count": 334,
  "posts": [
+  {
+   "date": "2026-12-25",
+   "category": "archaeologie",
+   "more": [],
+   "published": "2026-07-29",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Forschende aus Europa (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2607.26743"
+   },
+   "de": {
+    "title": "KI erkennt bei Vogelknochen aus Ausgrabungen meist den Knochentyp, die Vogelfamilie aber nur halb so sicher",
+    "summary": "Bei Ausgrabungen finden sich oft Knochen von Vögeln, doch sie einer Art zuzuordnen ist mühsam und braucht seltene Fachleute. Ein Forschungsteam hat deshalb ein Computerprogramm trainiert, das Fotos von Knochen zusammen mit Messwerten wie Länge und Breite auswertet. Als Lernmaterial dienten mehr als 10.000 Bilder aus Museums- und Forschungssammlungen. Das Programm erkannte in 86 Prozent der Fälle, um welchen Knochen es sich handelt, etwa Oberarm oder Schienbein. Bei der Vogelfamilie lag es nur in gut jedem zweiten Fall mit seinem ersten Tipp richtig. Zählt man aber seine drei besten Tipps, stand in drei von vier Fällen die richtige Familie dabei.",
+    "why": "Solche Programme sollen Fachleuten nicht ersetzen, sondern ihnen Vorschläge machen. Wer weiß, welche Vögel Menschen früher gejagt oder gehalten haben, versteht besser, wie sie gelebt und sich ernährt haben.",
+    "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Autoren nennen die Arbeit selbst einen ersten Machbarkeitstest. Bei der Vogelfamilie ist die Trefferquote noch niedrig."
+   },
+   "en": {
+    "title": "AI mostly recognises which bone a bird bone from a dig is, but is only about half as sure of the bird family",
+    "summary": "Excavations often turn up bird bones, but assigning them to a species is laborious and needs rare specialists. A research team therefore trained a computer program that looks at photos of bones together with measurements such as length and width. It learned from more than 10,000 images from museum and research collections. The program correctly named the bone, for example upper arm or shin, in 86 percent of cases. For the bird family its first guess was right only in a little over half of the cases. But if its three best guesses were counted, the right family was among them in three out of four cases.",
+    "why": "Such programs are not meant to replace experts but to give them suggestions. Knowing which birds people once hunted or kept helps us understand how they lived and what they ate.",
+    "caveat": "This is a preprint that other experts have not yet reviewed. The authors themselves call it a first feasibility test. The hit rate for the bird family is still low."
+   },
+   "ru": {
+    "title": "ИИ в основном узнаёт, какая это кость, у птичьих костей из раскопок, но семейство птицы определяет лишь примерно в половине случаев",
+    "summary": "При раскопках часто находят птичьи кости, но определить вид трудно, и для этого нужны редкие специалисты. Поэтому группа исследователей обучила компьютерную программу, которая оценивает фотографии костей вместе с измерениями, например длиной и шириной. Для обучения использовали более 10 000 изображений из музейных и научных коллекций. Программа правильно определяла, что это за кость, например плечевая или голень, в 86 процентах случаев. С семейством птицы первая догадка оказывалась верной лишь чуть более чем в половине случаев. Но если учитывать три лучших варианта, нужное семейство входило в них в трёх случаях из четырёх.",
+    "why": "Такие программы призваны не заменять специалистов, а подсказывать им. Знание того, каких птиц люди раньше охотились или держали, помогает понять, как они жили и чем питались.",
+    "caveat": "Это препринт, который другие специалисты ещё не проверили. Сами авторы называют работу первым испытанием осуществимости. Точность определения семейства птицы пока невысока."
+   },
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Anatidae_%28Anseriformes%29_anatomy_-_columna_vertebralis%2C_wings.jpg/960px-Anatidae_%28Anseriformes%29_anatomy_-_columna_vertebralis%2C_wings.jpg",
+    "kind": "photo",
+    "credit": "Foto: MAKY.OREL, CC0, Wikimedia Commons (Skelett einer Ente, nicht aus der Studie)",
+    "link": "https://commons.wikimedia.org/wiki/File:Anatidae_(Anseriformes)_anatomy_-_columna_vertebralis,_wings.jpg"
+   },
+   "id": "2026-12-25-vogelknochen-ki-bestimmung"
+  },
   {
    "id": "2026-12-25-schmerz-chatbots-herkunft-geschlecht-schwankung",
    "date": "2026-12-25",
@@ -210,6 +250,47 @@
     "credit": "Abbildung 1 der Studie, Nature Medicine",
     "link": "https://www.nature.com/articles/s41591-026-04765-0"
    }
+  },
+  {
+   "date": "2026-12-25",
+   "category": "archaeologie",
+   "more": [],
+   "published": "2026-12-10",
+   "countries": [
+    "CN",
+    "JP"
+   ],
+   "institution": "China University of Geosciences (Wuhan), Tohoku-Universität",
+   "maturity": "study",
+   "source": {
+    "name": "Paleobiology",
+    "url": "https://doi.org/10.1017/pab.2026.10131"
+   },
+   "de": {
+    "title": "KI sammelt rund 270.000 Bilder winziger Meeresfossilien aus tausenden Fachartikeln ein",
+    "summary": "Radiolarien sind winzige Meerestierchen mit kunstvollen Kieselskeletten. Ihre Fossilien helfen Forschenden, das Klima und die Meere der Urzeit zu verstehen. Das Problem: Die Fotos und Zeichnungen dieser Fossilien stecken verstreut in tausenden Fachartikeln, und niemand hat sie je an einem Ort gesammelt. Ein Team aus China und Japan hat dafür ein automatisches Verfahren gebaut. Es wandelt 8.674 Fachartikel in Bilder um, lässt ein Bilderkennungsprogramm die Stellen finden, an denen Fossilien abgebildet sind, und ein zweites Programm sortiert falsche Treffer wieder aus. So entstand eine Sammlung von rund 270.000 Bildern aus der Zeit vom Kambrium (vor mehr als 500 Millionen Jahren) bis heute. Nach Angaben der Forschenden sind mehr als 95 Prozent der Bilder tatsächlich Radiolarien.",
+    "why": "Wenn solche Bildsammlungen erst einmal existieren, können Computerprogramme später lernen, winzige Fossilien selbst zu bestimmen. Das spart Fachleuten Stunden am Mikroskop und kann helfen, alte Meeresschichten schneller zu datieren.",
+    "caveat": "Die Bilder selbst dürfen wegen des Urheberrechts nicht frei veröffentlicht werden, öffentlich sind nur Programmcode und Modelle. Das Verfahren bekam nur 148 von Hand markierte Seiten als Lernbeispiele und kann bei schlechten alten Scans mehr Fehler machen. Die Bilder sind nur grob als Radiolarien gekennzeichnet, nicht nach Arten."
+   },
+   "en": {
+    "title": "AI gathers around 270,000 images of tiny marine fossils from thousands of scientific papers",
+    "summary": "Radiolarians are tiny sea creatures with intricate glass-like skeletons. Their fossils help researchers understand the climate and oceans of the distant past. The problem is that the photos and drawings of these fossils are scattered across thousands of papers and have never been gathered in one place. A team from China and Japan built an automatic process for this. It turns 8,674 papers into page images, lets an image-recognition program find where fossils are shown, and a second program removes wrong hits. The result is a collection of about 270,000 images from the Cambrian period (more than 500 million years ago) to the present. According to the researchers, more than 95 percent of the images really are radiolarians.",
+    "why": "Once such image collections exist, computer programs can learn to identify tiny fossils themselves. That saves experts hours at the microscope and could help date old ocean layers faster.",
+    "caveat": "Because of copyright the images themselves cannot be released freely; only the code and models are public. The process learned from just 148 pages marked by hand and may make more mistakes on poor old scans. The images are labelled only roughly as radiolarians, not by species."
+   },
+   "ru": {
+    "title": "ИИ собрал около 270 000 изображений крошечных морских ископаемых из тысяч научных статей",
+    "summary": "Радиолярии — крошечные морские существа с причудливыми кремнёвыми скелетами. Их окаменелости помогают понять климат и океаны далёкого прошлого. Проблема в том, что фотографии и рисунки этих окаменелостей разбросаны по тысячам статей и никогда не были собраны в одном месте. Группа из Китая и Японии создала для этого автоматический процесс. Он превращает 8674 статьи в изображения страниц, программа распознавания находит места, где показаны окаменелости, а вторая программа отсеивает ошибочные находки. Так получилась коллекция примерно из 270 000 изображений от кембрия (более 500 миллионов лет назад) до наших дней. По данным авторов, более 95 процентов изображений действительно показывают радиолярий.",
+    "why": "Когда такие коллекции существуют, компьютерные программы смогут сами учиться определять мельчайшие окаменелости. Это экономит специалистам часы у микроскопа и может помочь быстрее датировать древние морские слои.",
+    "caveat": "Из-за авторского права сами изображения нельзя выложить свободно, открыты только программный код и модели. Процесс обучался всего на 148 размеченных вручную страницах и может чаще ошибаться на плохих старых сканах. Изображения помечены лишь грубо как радиолярии, без деления на виды."
+   },
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Radiolaria_%28Challenger%29_Plate_019.jpg/960px-Radiolaria_%28Challenger%29_Plate_019.jpg",
+    "kind": "photo",
+    "credit": "Abbildung: Ernst Haeckel, gemeinfrei, Wikimedia Commons (historische Radiolarien-Tafel, nicht aus der Studie)",
+    "link": "https://commons.wikimedia.org/wiki/File:Radiolaria_(Challenger)_Plate_019.jpg"
+   },
+   "id": "2026-12-25-radiolarien-bilder-sammlung"
   },
   {
    "id": "2026-12-25-psychose-risiko-sprache-emotionen-ki",
@@ -792,6 +873,46 @@
     "credit": "Foto: Jacek Halicki, CC BY-SA 4.0, Wikimedia Commons",
     "link": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg"
    }
+  },
+  {
+   "date": "2026-12-25",
+   "category": "archaeologie",
+   "more": [],
+   "published": "2026-11-20",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Einzelautor (arXiv-Vorabdruck)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2612.11774"
+   },
+   "de": {
+    "title": "Alte gedruckte Seiten abtippen lassen: Wenn die KI ihre Arbeit selbst nachprüft, wird es meist nur teurer, nicht besser",
+    "summary": "Archive besitzen Berge alter gedruckter Seiten, etwa Amtsblätter oder Adressbücher von Städten. Sprachmodelle, also KI-Programme, die Text verstehen und erzeugen, können solche Seiten von Fotos abtippen. Normalerweise bekommt das Programm die Seite einmal und liefert das Ergebnis. Ein Forscher wollte wissen, ob es besser wird, wenn ein Programm unsichere Stellen heranzoomt und seine eigene Arbeit mit der Seite abgleicht, bevor es weitermacht. Er probierte das mit sechs Sprachmodellen an 120 gedruckten Seiten aus sechs Quellen. Nur in zwei von zwölf Vergleichen gab es einen sicheren Gewinn, und zwar dort, wo der Einmal-Durchlauf fast völlig versagt hatte. In den anderen zehn kostete das Nachprüfen etwa das Zwei- bis Neunfache, ohne klaren Vorteil. Wichtiger war, welches Modell man wählt.",
+    "why": "Wer alte Dokumente digitalisieren will, fährt meist besser mit einem guten Modell und einer von Hand geprüften Stichprobe als mit einem aufwendigen Ablauf. Der Zusatzaufwand lohnt sich vor allem, wenn ein Probelauf zeigt, dass Seiten komplett danebengehen.",
+    "caveat": "Es ist ein Vorabdruck eines Einzelautors, den andere Fachleute noch nicht geprüft haben. Getestet wurden nur 120 Seiten aus sechs Quellen, alle gedruckt, keine Handschriften. Die Modelle ändern sich schnell, die Ergebnisse gelten für den Zeitpunkt der Tests."
+   },
+   "en": {
+    "title": "Having old printed pages typed out: when the AI checks its own work, it mostly just gets more expensive, not better",
+    "summary": "Archives hold mountains of old printed pages, such as official gazettes or city address books. Language models, meaning AI programs that understand and generate text, can type up such pages from photos. Normally the program receives the page once and delivers the result. A researcher wanted to know whether it gets better if a program zooms in on uncertain spots and compares its own work with the page before moving on. He tried this with six language models on 120 printed pages from six sources. Only in two of twelve comparisons was there a reliable gain, and in those the one-pass run had failed almost completely. In the other ten, the checking cost about two to nine times as much with no clear benefit. Which model you choose mattered more.",
+    "why": "Anyone digitising old documents is usually better off with a good model and a hand-checked sample than with an elaborate workflow. The extra effort mainly pays off when a trial run shows that whole pages go wrong.",
+    "caveat": "This is a preprint by a single author that other experts have not yet reviewed. Only 120 pages from six sources were tested, all printed, no handwriting. The models change quickly, so the results hold for the time of testing."
+   },
+   "ru": {
+    "title": "Перепечатка старых печатных страниц: если ИИ проверяет свою работу сам, это чаще лишь дороже, но не лучше",
+    "summary": "В архивах хранятся горы старых печатных страниц, например официальных ведомостей или городских адресных книг. Языковые модели, то есть ИИ-программы, которые понимают и создают текст, могут перепечатывать такие страницы с фотографий. Обычно программа получает страницу один раз и выдаёт результат. Исследователь хотел узнать, станет ли лучше, если программа будет приближать неясные места и сверять свою работу со страницей, прежде чем идти дальше. Он проверил это на шести языковых моделях и 120 печатных страницах из шести источников. Надёжный выигрыш был лишь в двух из двенадцати сравнений, и там обычный однократный запуск почти полностью провалился. В остальных десяти проверка стоила примерно в два–девять раз дороже без явной пользы. Важнее оказался выбор самой модели.",
+    "why": "Тому, кто оцифровывает старые документы, обычно лучше взять хорошую модель и проверить выборку вручную, чем строить сложный процесс. Дополнительные усилия оправданы в основном тогда, когда пробный запуск показывает, что страницы целиком обрабатываются неверно.",
+    "caveat": "Это препринт одного автора, который другие специалисты ещё не проверили. Проверено лишь 120 страниц из шести источников, все печатные, без рукописей. Модели быстро меняются, поэтому результаты верны на момент испытаний."
+   },
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Archimedes_Palimpsest.jpg",
+    "kind": "photo",
+    "credit": "Foto: Matthew Kon, gemeinfrei (USA), Wikimedia Commons (historische Handschrift, nicht aus der Studie)",
+    "link": "https://commons.wikimedia.org/wiki/File:Archimedes_Palimpsest.jpg"
+   },
+   "id": "2026-12-25-archiv-ki-agent-historischer-druck"
   },
   {
    "published": "2026-12-18",

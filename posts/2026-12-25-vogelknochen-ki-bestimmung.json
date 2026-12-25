@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-25",
+ "category": "archaeologie",
+ "more": [],
+ "published": "2026-07-29",
+ "countries": [
+  "INT"
+ ],
+ "institution": "Forschende aus Europa (arXiv-Vorabdruck)",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+  "url": "https://arxiv.org/abs/2607.26743"
+ },
+ "de": {
+  "title": "KI erkennt bei Vogelknochen aus Ausgrabungen meist den Knochentyp, die Vogelfamilie aber nur halb so sicher",
+  "summary": "Bei Ausgrabungen finden sich oft Knochen von Vögeln, doch sie einer Art zuzuordnen ist mühsam und braucht seltene Fachleute. Ein Forschungsteam hat deshalb ein Computerprogramm trainiert, das Fotos von Knochen zusammen mit Messwerten wie Länge und Breite auswertet. Als Lernmaterial dienten mehr als 10.000 Bilder aus Museums- und Forschungssammlungen. Das Programm erkannte in 86 Prozent der Fälle, um welchen Knochen es sich handelt, etwa Oberarm oder Schienbein. Bei der Vogelfamilie lag es nur in gut jedem zweiten Fall mit seinem ersten Tipp richtig. Zählt man aber seine drei besten Tipps, stand in drei von vier Fällen die richtige Familie dabei.",
+  "why": "Solche Programme sollen Fachleuten nicht ersetzen, sondern ihnen Vorschläge machen. Wer weiß, welche Vögel Menschen früher gejagt oder gehalten haben, versteht besser, wie sie gelebt und sich ernährt haben.",
+  "caveat": "Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Autoren nennen die Arbeit selbst einen ersten Machbarkeitstest. Bei der Vogelfamilie ist die Trefferquote noch niedrig."
+ },
+ "en": {
+  "title": "AI mostly recognises which bone a bird bone from a dig is, but is only about half as sure of the bird family",
+  "summary": "Excavations often turn up bird bones, but assigning them to a species is laborious and needs rare specialists. A research team therefore trained a computer program that looks at photos of bones together with measurements such as length and width. It learned from more than 10,000 images from museum and research collections. The program correctly named the bone, for example upper arm or shin, in 86 percent of cases. For the bird family its first guess was right only in a little over half of the cases. But if its three best guesses were counted, the right family was among them in three out of four cases.",
+  "why": "Such programs are not meant to replace experts but to give them suggestions. Knowing which birds people once hunted or kept helps us understand how they lived and what they ate.",
+  "caveat": "This is a preprint that other experts have not yet reviewed. The authors themselves call it a first feasibility test. The hit rate for the bird family is still low."
+ },
+ "ru": {
+  "title": "ИИ в основном узнаёт, какая это кость, у птичьих костей из раскопок, но семейство птицы определяет лишь примерно в половине случаев",
+  "summary": "При раскопках часто находят птичьи кости, но определить вид трудно, и для этого нужны редкие специалисты. Поэтому группа исследователей обучила компьютерную программу, которая оценивает фотографии костей вместе с измерениями, например длиной и шириной. Для обучения использовали более 10 000 изображений из музейных и научных коллекций. Программа правильно определяла, что это за кость, например плечевая или голень, в 86 процентах случаев. С семейством птицы первая догадка оказывалась верной лишь чуть более чем в половине случаев. Но если учитывать три лучших варианта, нужное семейство входило в них в трёх случаях из четырёх.",
+  "why": "Такие программы призваны не заменять специалистов, а подсказывать им. Знание того, каких птиц люди раньше охотились или держали, помогает понять, как они жили и чем питались.",
+  "caveat": "Это препринт, который другие специалисты ещё не проверили. Сами авторы называют работу первым испытанием осуществимости. Точность определения семейства птицы пока невысока."
+ },
+ "image": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Anatidae_%28Anseriformes%29_anatomy_-_columna_vertebralis%2C_wings.jpg/960px-Anatidae_%28Anseriformes%29_anatomy_-_columna_vertebralis%2C_wings.jpg",
+  "kind": "photo",
+  "credit": "Foto: MAKY.OREL, CC0, Wikimedia Commons (Skelett einer Ente, nicht aus der Studie)",
+  "link": "https://commons.wikimedia.org/wiki/File:Anatidae_(Anseriformes)_anatomy_-_columna_vertebralis,_wings.jpg"
+ },
+ "id": "2026-12-25-vogelknochen-ki-bestimmung"
+}

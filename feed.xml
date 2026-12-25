@@ -6,6 +6,20 @@
   <description>Montag, Mittwoch, Freitag: Was KI heute in der Forschung erreicht. Gesundheit, Tiere, Mythen-Check, Klima, Archäologie, Grenzen.</description>
   <language>de</language>
   <item>
+   <title>KI erkennt bei Vogelknochen aus Ausgrabungen meist den Knochentyp, die Vogelfamilie aber nur halb so sicher</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-vogelknochen-ki-bestimmung</link>
+   <guid isPermaLink="false">2026-12-25-vogelknochen-ki-bestimmung</guid>
+   <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Bei Ausgrabungen finden sich oft Knochen von Vögeln, doch sie einer Art zuzuordnen ist mühsam und braucht seltene Fachleute. Ein Forschungsteam hat deshalb ein Computerprogramm trainiert, das Fotos von Knochen zusammen mit Messwerten wie Länge und Breite auswertet. Als Lernmaterial dienten mehr als 10.000 Bilder aus Museums- und Forschungssammlungen. Das Programm erkannte in 86 Prozent der Fälle, um welchen Knochen es sich handelt, etwa Oberarm oder Schienbein. Bei der Vogelfamilie lag es nur in gut jedem zweiten Fall mit seinem ersten Tipp richtig. Zählt man aber seine drei besten Tipps, stand in drei von vier Fällen die richtige Familie dabei.
+
+Warum das wichtig ist: Solche Programme sollen Fachleuten nicht ersetzen, sondern ihnen Vorschläge machen. Wer weiß, welche Vögel Menschen früher gejagt oder gehalten haben, versteht besser, wie sie gelebt und sich ernährt haben.
+
+Vorbehalt: Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Die Autoren nennen die Arbeit selbst einen ersten Machbarkeitstest. Bei der Vogelfamilie ist die Trefferquote noch niedrig.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2607.26743</description>
+  </item>
+  <item>
    <title>Chatbots behandeln Schmerzpatienten unterschiedlicher Herkunft gleich, doch zwischen den Programmen liegen Welten</title>
    <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-schmerz-chatbots-herkunft-geschlecht-schwankung</link>
    <guid isPermaLink="false">2026-12-25-schmerz-chatbots-herkunft-geschlecht-schwankung</guid>
@@ -74,6 +88,20 @@ Warum das wichtig ist: Wer jahrelang von Arzt zu Arzt geht, bevor eine seltene K
 Vorbehalt: Die Studie lief in chinesischen Krankenhäusern, ob es sich auf andere Länder und Krankheitsbilder übertragen lässt, ist offen. Die Vergleichsgruppe nutzte nur Internetsuche, nicht andere KI-Hilfen. Die für die Prüfung genutzten Daten sind nicht öffentlich. Die Zahlen stammen aus dem Vorabdruck der Studie und können in der veröffentlichten Fassung leicht abweichen.
 
 Quelle: Nature Medicine – https://www.nature.com/articles/s41591-026-04765-0</description>
+  </item>
+  <item>
+   <title>KI sammelt rund 270.000 Bilder winziger Meeresfossilien aus tausenden Fachartikeln ein</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-radiolarien-bilder-sammlung</link>
+   <guid isPermaLink="false">2026-12-25-radiolarien-bilder-sammlung</guid>
+   <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Radiolarien sind winzige Meerestierchen mit kunstvollen Kieselskeletten. Ihre Fossilien helfen Forschenden, das Klima und die Meere der Urzeit zu verstehen. Das Problem: Die Fotos und Zeichnungen dieser Fossilien stecken verstreut in tausenden Fachartikeln, und niemand hat sie je an einem Ort gesammelt. Ein Team aus China und Japan hat dafür ein automatisches Verfahren gebaut. Es wandelt 8.674 Fachartikel in Bilder um, lässt ein Bilderkennungsprogramm die Stellen finden, an denen Fossilien abgebildet sind, und ein zweites Programm sortiert falsche Treffer wieder aus. So entstand eine Sammlung von rund 270.000 Bildern aus der Zeit vom Kambrium (vor mehr als 500 Millionen Jahren) bis heute. Nach Angaben der Forschenden sind mehr als 95 Prozent der Bilder tatsächlich Radiolarien.
+
+Warum das wichtig ist: Wenn solche Bildsammlungen erst einmal existieren, können Computerprogramme später lernen, winzige Fossilien selbst zu bestimmen. Das spart Fachleuten Stunden am Mikroskop und kann helfen, alte Meeresschichten schneller zu datieren.
+
+Vorbehalt: Die Bilder selbst dürfen wegen des Urheberrechts nicht frei veröffentlicht werden, öffentlich sind nur Programmcode und Modelle. Das Verfahren bekam nur 148 von Hand markierte Seiten als Lernbeispiele und kann bei schlechten alten Scans mehr Fehler machen. Die Bilder sind nur grob als Radiolarien gekennzeichnet, nicht nach Arten.
+
+Quelle: Paleobiology – https://doi.org/10.1017/pab.2026.10131</description>
   </item>
   <item>
    <title>KI erkennt an den Gefühlen in der Sprache junger Menschen, wer ein erhöhtes Psychose-Risiko hat</title>
@@ -256,6 +284,20 @@ Warum das wichtig ist: Wenn du einen Chatbot zu deiner Gesundheit fragst und er 
 Vorbehalt: Der Widerspruch war vorgegeben und von Menschen geschrieben, echte Patienten reden anders. Außerdem wurden nur 30 Situationen in einzelnen Gesprächen geprüft. Wie oft das im Alltag passiert, sagt die Studie nicht. Bei den zehn später geprüften Chatbots bewertete eine KI die Antworten, die zuvor mit den Urteilen von Ärzten abgeglichen wurde.
 
 Quelle: Science – https://www.science.org/doi/10.1126/science.ael6556</description>
+  </item>
+  <item>
+   <title>Alte gedruckte Seiten abtippen lassen: Wenn die KI ihre Arbeit selbst nachprüft, wird es meist nur teurer, nicht besser</title>
+   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-25-archiv-ki-agent-historischer-druck</link>
+   <guid isPermaLink="false">2026-12-25-archiv-ki-agent-historischer-druck</guid>
+   <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+   <category>archaeologie</category>
+   <description>Archive besitzen Berge alter gedruckter Seiten, etwa Amtsblätter oder Adressbücher von Städten. Sprachmodelle, also KI-Programme, die Text verstehen und erzeugen, können solche Seiten von Fotos abtippen. Normalerweise bekommt das Programm die Seite einmal und liefert das Ergebnis. Ein Forscher wollte wissen, ob es besser wird, wenn ein Programm unsichere Stellen heranzoomt und seine eigene Arbeit mit der Seite abgleicht, bevor es weitermacht. Er probierte das mit sechs Sprachmodellen an 120 gedruckten Seiten aus sechs Quellen. Nur in zwei von zwölf Vergleichen gab es einen sicheren Gewinn, und zwar dort, wo der Einmal-Durchlauf fast völlig versagt hatte. In den anderen zehn kostete das Nachprüfen etwa das Zwei- bis Neunfache, ohne klaren Vorteil. Wichtiger war, welches Modell man wählt.
+
+Warum das wichtig ist: Wer alte Dokumente digitalisieren will, fährt meist besser mit einem guten Modell und einer von Hand geprüften Stichprobe als mit einem aufwendigen Ablauf. Der Zusatzaufwand lohnt sich vor allem, wenn ein Probelauf zeigt, dass Seiten komplett danebengehen.
+
+Vorbehalt: Es ist ein Vorabdruck eines Einzelautors, den andere Fachleute noch nicht geprüft haben. Getestet wurden nur 120 Seiten aus sechs Quellen, alle gedruckt, keine Handschriften. Die Modelle ändern sich schnell, die Ergebnisse gelten für den Zeitpunkt der Tests.
+
+Quelle: arXiv (Vorabdruck, noch nicht begutachtet) – https://arxiv.org/abs/2612.11774</description>
   </item>
   <item>
    <title>Wildunfälle verhindern mit KI-Kameras am Straßenrand: Im Test erkennen sie Tiere oft schlecht, und ob sie Unfälle verringern, ist noch nicht belegt</title>
@@ -802,48 +844,6 @@ Warum das wichtig ist: Wer sich fragt, ob mehr Sensoren automatisch bessere Natu
 Vorbehalt: Die meisten Belege für den Nutzen der Kombination stammen nicht aus Wildtierstudien, sondern aus allgemeinen Bild-und-Ton-Aufgaben wie dem Erkennen menschlicher Handlungen. Die Studien nutzen unterschiedliche Daten und Messverfahren. Ein besserer Erkennungswert beweist außerdem noch keinen Nutzen für den Artenschutz, und zusätzliche Geräte brauchen mehr Strom, Speicher und Wartung.
 
 Quelle: Frontiers in Ecology and Evolution – https://doi.org/10.3389/fevo.2026.1986373</description>
-  </item>
-  <item>
-   <title>Nach Waldbränden liegt im Frühjahr weniger Schnee: KI-Auswertung von Flugzeug-Laserdaten aus Kalifornien</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-schnee-verbrannte-waelder-lidar</link>
-   <guid isPermaLink="false">2026-12-18-schnee-verbrannte-waelder-lidar</guid>
-   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Schnee in den Bergen ist ein riesiger Wasserspeicher: Er schmilzt im Frühjahr und füllt Flüsse und Stauseen. Aber was passiert mit diesem Speicher, wenn der Wald darüber abgebrannt ist? Forschende aus den USA haben dafür Messungen aus Flugzeugen ausgewertet, die mit Laserstrahlen die Schneehöhe in der Sierra Nevada in Kalifornien erfasst hatten. Insgesamt flossen 114 solcher Messflüge in neun Einzugsgebieten ein. Ein Lernverfahren (ein Computerprogramm, das Muster in Daten findet) sollte für jeden Flug berechnen, wie viel Schnee an einer Stelle läge, wenn der Wald verbrannt wäre, und wie viel, wenn er unversehrt wäre. In der Schmelzzeit lag in verbrannten Wäldern bei 83 Prozent der Messflüge weniger Schnee als im Vergleichsfall. Besonders groß waren die Unterschiede oberhalb von etwa 2000 Metern und an Südhängen. In der Aufbauphase des Winters war der Schnee in verbrannten Wäldern dagegen bei gut der Hälfte der Flüge sogar etwas tiefer.
-
-Warum das wichtig ist: Wer in trockenen Regionen Wasser aus Schneeschmelze bezieht, kann daraus lernen: Waldbrände verändern nicht nur die Landschaft, sondern auch, wie schnell und wie viel Wasser im Frühjahr talwärts kommt.
-
-Vorbehalt: Das Verfahren rechnet mit Vergleichsfällen, die das Programm selbst schätzt; echte Zwillingsflächen gibt es nicht. Die Studie gilt für die Sierra Nevada und sagt nichts darüber, wie viel Wasser am Ende tatsächlich in Flüssen ankommt.
-
-Quelle: The Cryosphere – https://tc.copernicus.org/articles/20/3467/2026/</description>
-  </item>
-  <item>
-   <title>Maschinelles Lernen: Für einen Pflanzenschädling könnte sich das geeignete Klima bis 2100 mehr als verdoppeln</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-schaedling-zikade-klimawandel-lebensraum</link>
-   <guid isPermaLink="false">2026-12-18-schaedling-zikade-klimawandel-lebensraum</guid>
-   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-   <category>klima</category>
-   <description>Die Schwarze Zikade ist ein Insekt aus Asien, das an mehr als 60 Pflanzenarten saugt, darunter Zitrusfrüchte, Tee und Kaffee. Forschende aus Südkorea wollten wissen, wo auf der Welt es ihr in Zukunft warm und feucht genug werden könnte. Dafür fütterten sie drei Lernprogramme mit 437 weltweiten Fundorten der Art und mit Klimadaten und ließen sie berechnen, wo die Lebensbedingungen passen. Die drei Ergebnisse wurden zu einem gemeinsamen Bild verrechnet. Heute passt das Klima für die Art auf etwa 7,6 Prozent der betrachteten Landfläche. Bis zum Ende des Jahrhunderts könnten es bei mittleren Emissionen 12,3 und bei hohen Emissionen 18 Prozent sein.
-
-Warum das wichtig ist: Solche Karten helfen Behörden, früh zu entscheiden, wo sie Einfuhren kontrollieren und Felder beobachten sollten, bevor sich ein Schädling festsetzt.
-
-Vorbehalt: Dass das Klima passt, heißt nicht, dass die Art dort ankommt und überlebt. Die Modelle kennen weder Handelswege noch Wirtspflanzen. Mit 437 Fundorten ist die Datenbasis eher klein, und die drei Programme weichen deutlich voneinander ab.
-
-Quelle: Journal of Zoological Systematics and Evolutionary Research – https://doi.org/10.48130/jzser-0026-0003</description>
-  </item>
-  <item>
-   <title>Kamera-KI im Rinder- und Schafstall misst vor allem Verhalten, Schmerz bleibt außen vor</title>
-   <link>https://olialibio.github.io/ki-wissenschaft/#post/2026-12-18-rinder-schafe-kamera-tierwohl-uebersicht</link>
-   <guid isPermaLink="false">2026-12-18-rinder-schafe-kamera-tierwohl-uebersicht</guid>
-   <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-   <category>tiere</category>
-   <description>Auf Bauernhöfen ist es Pflicht, das Wohlergehen der Tiere zu prüfen, aber Menschen können nicht rund um die Uhr zuschauen. Kameras mit KI-Programmen sollen helfen. Ein Forschungsteam aus Bangladesch und Australien wollte wissen, wie gut die bisherigen Studien dazu wirklich sind. Es suchte in elf Datenbanken, fand über 3.000 Treffer und behielt am Ende 28 Studien zu Rindern, Schafen und Ziegen. Das Ergebnis: Fast alle Studien, nämlich 93 Prozent, erfassten nur Verhalten, etwa Liegen oder Fressen. Keine einzige hatte Schmerz oder Gefühle der Tiere als Hauptziel, obwohl es dafür erprobte Beurteilungsverfahren gibt. Rinder machten 71 Prozent der Studien aus, Schafe und Ziegen kamen kaum vor. Nur bei etwa jeder fünften Studie wurde das Programm an Daten von einem anderen Hof geprüft. Die Forschenden folgern: Die heutigen Systeme erkennen einzelne Verhaltensweisen, beurteilen aber nicht das Wohlergehen insgesamt.
-
-Warum das wichtig ist: Wenn Hersteller Kamerasysteme als Tierwohl-Kontrolle anpreisen, lohnt die Nachfrage, was genau gemessen wird. Ein System, das Liegezeiten zählt, weiß noch nicht, ob ein Tier Schmerzen hat.
-
-Vorbehalt: Der Überblick betrachtet nur Studien bis 2025 und nur Kamerasysteme bei Wiederkäuern. Dass Schmerz in diesen Studien fehlt, heißt nicht, dass es dazu mit anderen Methoden keine Forschung gibt. Wegen sehr unterschiedlicher Messwerte konnten die Studien nicht zahlenmäßig verglichen werden.
-
-Quelle: animal (Fachzeitschrift) via PubMed – https://pubmed.ncbi.nlm.nih.gov/43057179/</description>
   </item>
  </channel>
 </rss>
