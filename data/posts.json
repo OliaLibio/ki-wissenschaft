@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T05:19:48Z",
- "count": 328,
+ "generated": "2026-12-25T05:22:37Z",
+ "count": 331,
  "posts": [
   {
    "id": "2026-12-25-schmerz-chatbots-herkunft-geschlecht-schwankung",
@@ -82,6 +82,46 @@
    "date": "2026-12-25",
    "category": "tiere",
    "more": []
+  },
+  {
+   "id": "2026-12-25-reclaim-ki-agenten-ml-studien-nachbauen",
+   "date": "2026-12-25",
+   "published": "2026-09-23",
+   "category": "grenzen",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Einrichtung im Vorabdruck nicht angegeben (4 Autoren)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2609.28850"
+   },
+   "more": [],
+   "de": {
+    "title": "KI-Agenten sollen Ergebnisse aus KI-Fachartikeln nachbauen: Im besten Fall gelingt das bei 38 von 100, oft nur bei 15",
+    "summary": "Ob eine Forschungsarbeit stimmt, zeigt sich oft erst, wenn andere sie nachmachen und dasselbe herausbekommen. Forschende haben getestet, ob KI-Agenten, also Programme, die selbstständig Aufgaben am Computer erledigen, das können. Als Prüfstand dienten 100 Fachartikel einer großen KI-Konferenz. Jede Aufgabe hatte ein festes Zielergebnis und ein Rechenbudget. Es gab drei Schwierigkeitsstufen, je nachdem, was die Autoren veröffentlicht hatten: Bei der leichtesten lagen Programmcode, Daten und fertig trainiertes Modell vor, bei der mittleren fehlte das trainierte Modell, bei der schwersten fehlte der Programmcode ganz. Vier Agenten versuchten es. Der jeweils beste schaffte auf der leichten Stufe 38 von 100 Nachbauten, auf der mittleren 27 und auf der schwersten 15. Der häufigste Fehler: In 63 von 400 Läufen schrieb der Agent die Methode einfach hin, ohne sie mit den Zahlen im Artikel zu vergleichen.",
+    "why": "Wer hofft, dass KI bald allein prüft, ob Forschungsergebnisse stimmen, sollte das dämpfen. Schon beim vermeintlich einfachen Wiederholen mit Code und Daten scheitern die Programme bei mehr als jedem zweiten Versuch.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Es ging nur um KI-Artikel einer einzigen Konferenz. In der ersten Fassung lief jeder Agent nur einmal pro Artikel, und ein Sprachprogramm bewertete die Läufe. Die Forschenden haben Bewertungsfehler in einer späteren Fassung selbst korrigiert, wodurch die Zahl der gelungenen Nachbauten leicht sank. Die Zahlen können sich noch ändern."
+   },
+   "en": {
+    "title": "AI agents asked to reproduce results from AI papers: at best 38 in 100 succeed, often only 15",
+    "summary": "Whether a piece of research is right often shows only when others repeat it and get the same result. Researchers tested whether AI agents, meaning programs that carry out tasks on a computer on their own, can do this. The test bed was 100 papers from a major AI conference. Each task had a fixed target result and a computing budget. There were three difficulty levels, depending on what the authors had released: at the easiest, program code, data and the trained model were available; at the middle level the trained model was missing; at the hardest the code was missing altogether. Four agents tried. The best one at each level managed 38 in 100 reproductions on the easy level, 27 on the middle level and 15 on the hardest. The most common mistake: in 63 of 400 runs the agent simply wrote the method down without comparing it with the numbers in the paper.",
+    "why": "Anyone hoping that AI will soon check on its own whether research results hold up should temper that hope. Even in the supposedly easy case of repeating work with code and data, the programs fail in more than half of attempts.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. It covers only AI papers from a single conference. In the first version each agent ran only once per paper, and a language model graded the runs. The researchers themselves corrected grading errors in a later version, which slightly lowered the number of successful reproductions. The numbers may still change."
+   },
+   "ru": {
+    "title": "ИИ-агентам поручили воспроизвести результаты статей по ИИ: в лучшем случае получается у 38 из 100, часто лишь у 15",
+    "summary": "Верна ли научная работа, часто видно, только когда другие повторяют её и получают то же. Исследователи проверили, способны ли на это ИИ-агенты, то есть программы, самостоятельно выполняющие задачи на компьютере. Испытательным стендом стали 100 статей с крупной конференции по ИИ. У каждой задачи был заданный целевой результат и бюджет вычислений. Было три уровня сложности в зависимости от того, что опубликовали авторы: на самом лёгком были доступны программный код, данные и готовая обученная модель, на среднем не хватало обученной модели, на самом трудном вообще не было кода. Пробовали четыре агента. Лучший из них воспроизвёл 38 из 100 на лёгком уровне, 27 на среднем и 15 на самом трудном. Самая частая ошибка: в 63 из 400 запусков агент просто записывал метод, не сверив его с цифрами из статьи.",
+    "why": "Кто надеется, что ИИ скоро сам проверит, подтверждаются ли результаты исследований, должен умерить ожидания. Даже в якобы простом случае повтора с кодом и данными программы проваливаются больше чем в половине попыток.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверяли. Речь только о статьях по ИИ с одной конференции. В первой версии каждый агент запускался по одному разу на статью, а запуски оценивала языковая модель. Авторы сами исправили ошибки оценки в более поздней версии, из-за чего число удачных воспроизведений слегка снизилось. Цифры ещё могут измениться."
+   },
+   "image": {
+    "src": "https://arxiv.org/html/2609.28850v1/reclaim_overview.png",
+    "kind": "figure",
+    "credit": "Übersichtsabbildung der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2609.28850"
+   }
   },
   {
    "published": "2026-12-09",
@@ -218,6 +258,46 @@
     "kind": "press",
     "credit": "Bild: Asian Scientist Magazine",
     "link": "https://www.asianscientist.com/2026/12/health/a-new-ai-model-detects-early-warning-signs-of-psychosis-in-speech/"
+   }
+  },
+  {
+   "id": "2026-12-25-pathologie-ki-antwortet-ohne-bild",
+   "date": "2026-12-25",
+   "published": "2026-12-22",
+   "category": "grenzen",
+   "countries": [
+    "INT"
+   ],
+   "institution": "Einrichtung im Vorabdruck nicht angegeben (15 Autorinnen und Autoren)",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2612.36374"
+   },
+   "more": [],
+   "de": {
+    "title": "KI für Gewebeuntersuchungen antwortet oft richtig, auch wenn man ihr das Bild wegnimmt",
+    "summary": "In der Pathologie, also der Untersuchung von Gewebeproben unter dem Mikroskop, sollen KI-Programme Ärztinnen und Ärzten helfen. Sie bekommen ein Bild und eine Frage und wählen eine Antwort aus. Bisher zählte meist nur, wie oft die Antwort stimmt. Forschende wollten wissen, ob sich die Programme dabei wirklich auf das Bild stützen. Sie prüften 16 Programme mit 9.600 Aufgaben aus sechs Aufgabenarten. Dann veränderten sie die Aufgaben: Sie nahmen das Bild weg, fügten widersprechenden Text hinzu oder entfernten die richtige Antwortmöglichkeit. Ergebnis: Manche Programme lagen auch ohne Bild noch richtig, ließen sich von falschem Text beirren und reagierten uneinheitlich, wenn Bild oder richtige Antwort fehlten. Programme, die eigens für Pathologie gebaut wurden, schnitten dabei im Schnitt schlechter ab als allgemeine Programme. Zwei Programme mit ähnlicher Trefferquote hatten ganz verschiedene Schwächen.",
+    "why": "Eine hohe Trefferquote allein sagt noch nicht, dass ein Programm das Gewebe wirklich „ansieht“. Wenn es oft auch ohne Bild richtig rät, wäre es im Alltag der Klinik trügerisch. Für die Zulassung solcher Hilfen braucht es also zusätzliche Tests.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Mir liegt nur die Kurzfassung vor, genaue Zahlen je Programm und die Einrichtung der Forschenden nennt sie nicht. Es sind Testaufgaben am Computer, keine echten Patientinnen und Patienten. Die Forschenden sehen den Test als Vorstufe vor einer klinischen Prüfung, nicht als Ersatz."
+   },
+   "en": {
+    "title": "AI for tissue analysis often answers correctly even when you take the image away",
+    "summary": "In pathology, the examination of tissue samples under the microscope, AI programs are meant to help doctors. They get an image and a question and pick an answer. So far, what mostly counted was how often the answer is right. Researchers wanted to know whether the programs really rely on the image. They tested 16 programs on 9,600 tasks of six kinds. Then they changed the tasks: they removed the image, added conflicting text, or removed the correct answer option. Result: some programs were still right without the image, were thrown off by false text, and reacted inconsistently when the image or the correct answer was missing. Programs built specifically for pathology did worse on average than general-purpose programs. Two programs with similar hit rates had quite different weaknesses.",
+    "why": "A high hit rate alone does not show that a program truly \"looks at\" the tissue. If it often guesses right even without the image, that would be misleading in clinical routine. Approving such aids therefore needs additional tests.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. Only the short abstract was available to me; it gives no exact numbers per program and no institution. These are test tasks on a computer, not real patients. The researchers see the test as a step before clinical validation, not a replacement for it."
+   },
+   "ru": {
+    "title": "ИИ для анализа тканей часто отвечает верно, даже если убрать изображение",
+    "summary": "В патологии, то есть при исследовании образцов ткани под микроскопом, ИИ-программы должны помогать врачам. Им дают изображение и вопрос, и они выбирают ответ. До сих пор в основном считали, как часто ответ верен. Исследователи хотели узнать, опираются ли программы действительно на изображение. Они проверили 16 программ на 9 600 заданиях шести видов. Затем задания изменили: убрали изображение, добавили противоречащий текст или убрали правильный вариант ответа. Результат: некоторые программы отвечали верно и без изображения, поддавались на ложный текст и вели себя непоследовательно, когда не хватало изображения или правильного ответа. Программы, созданные специально для патологии, в среднем показали себя хуже универсальных. Две программы с похожей долей верных ответов имели совершенно разные слабости.",
+    "why": "Высокая доля верных ответов сама по себе не доказывает, что программа действительно «смотрит» на ткань. Если она часто угадывает и без изображения, в клинике это было бы обманчиво. Поэтому для допуска таких помощников нужны дополнительные тесты.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверяли. Мне была доступна только краткая аннотация: точных цифр по каждой программе и места работы исследователей в ней нет. Это тестовые задания на компьютере, а не реальные пациенты. Исследователи видят тест как шаг перед клинической проверкой, а не её замену."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Scientist_checks_cell_culture_flask_on_microscope.jpg/960px-Scientist_checks_cell_culture_flask_on_microscope.jpg",
+    "kind": "photo",
+    "credit": "Foto: Persaxon, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Scientist_checks_cell_culture_flask_on_microscope.jpg"
    }
   },
   {
@@ -498,7 +578,7 @@
     "caveat": "Это препринт, который независимые специалисты ещё не проверяли. Случаев было всего 300 из трёх источников, и цифры в источниках сильно различались. Вредность шага оценивала в основном компьютерная программа, врачи проверили лишь выборку. Какие программы тестировали, в кратком изложении не сказано. Это воспроизведение на компьютере, а не лечение реальных людей."
    },
    "image": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Hospital_bed.jpg/960px-Hospital_bed.jpg",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital_bed.jpg?width=960",
     "kind": "photo",
     "credit": "Foto: Tiia Monto, CC BY-SA 4.0, Wikimedia Commons",
     "link": "https://commons.wikimedia.org/wiki/File:Hospital_bed.jpg"
@@ -542,6 +622,46 @@
    "id": "2026-12-25-ki-emissionen-2040-szenarien",
    "date": "2026-12-25",
    "category": "klima"
+  },
+  {
+   "published": "2026-06-09",
+   "countries": [
+    "GB"
+   ],
+   "institution": "Liverpool John Moores University, Durham University u. a.",
+   "maturity": "preprint",
+   "source": {
+    "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+    "url": "https://arxiv.org/abs/2606.10940"
+   },
+   "de": {
+    "title": "Kostenlose Kamerafallen-KI für Großbritannien: Sie erkennt 28 häufige Säugetier- und Vogelarten, wurde aber nur an bekannten Standorten getestet",
+    "summary": "Wildkameras liefern in Naturschutzprojekten schnell zehntausende Fotos im Monat, und das Durchsehen von Hand wird zum Engpass. Gute Erkennungsprogramme gibt es, doch sie stecken oft hinter bezahlten Plattformen oder wurden mit Tieren anderer Weltgegenden trainiert, die nicht zur britischen Natur passen. Ein britisches Team hat deshalb ein Programm veröffentlicht, das kostenlos für nicht-kommerzielle Zwecke nutzbar ist. Es erkennt 28 häufige Säugetier- und Vogelarten der britischen Inseln sowie Menschen, Maßstabsstangen und Fahrzeuge. Gelernt hat es aus gut 48.000 von Hand markierten Tieren und Gegenständen auf Fotos, die über rund ein Jahrzehnt an vielen Orten gesammelt wurden. Auf Testbildern fand es mehr als 98 von 100 markierten Objekten richtig, und es verpasste nur etwa 2 von 1.000 Tieren, meist auf Nachtbildern, weit entfernten oder halb verdeckten Tieren. Es läuft auf einem normalen Computer und auch mit Live-Kamera, ausdrücklich für Fachleute ohne KI-Kenntnisse.",
+    "why": "Wenn solche Werkzeuge frei zugänglich sind, können auch kleine Naturschutzgruppen und Naturparks ihre Kamerabilder selbst auswerten, ohne ein teures Abo. Für Laien heißt das: Wer künftig Zahlen zu Dachs, Fuchs oder Reh in Großbritannien liest, stützt sich vielleicht auf solche Programme.",
+    "caveat": "Die sehr guten Werte stammen von Bildern, die von denselben Standorten und Kameras kommen wie die Trainingsbilder. Wie gut das Programm an ganz neuen Orten funktioniert, ist ungeklärt; gerade das ist bei Kamerafallen-KI oft das Problem. Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Das Foto oben zeigt einen Baummarder und ist nur ein Symbolbild."
+   },
+   "en": {
+    "title": "Free camera-trap AI for Great Britain: it recognises 28 common mammal and bird species, but was only tested at familiar sites",
+    "summary": "Wildlife cameras quickly produce tens of thousands of photos a month in conservation projects, and going through them by hand becomes a bottleneck. Good recognition programs exist, but they often sit behind paid platforms or were trained on animals from other parts of the world that do not match British wildlife. A British team has therefore released a program that is free for non-commercial use. It recognises 28 common mammal and bird species of the British Isles, plus people, scale poles and vehicles. It learned from more than 48,000 animals and objects marked by hand in photos collected at many places over about ten years. On test images it found more than 98 of every 100 marked objects correctly and missed only about 2 in 1,000 animals, mostly in night-time images, far-away animals or partly hidden ones. It runs on an ordinary computer and with a live camera, explicitly aimed at specialists without AI knowledge.",
+    "why": "When tools like this are freely available, small conservation groups and nature reserves can analyse their own camera images without an expensive subscription. For readers, it means that numbers about badgers, foxes or deer in Britain may soon rest on programs like this.",
+    "caveat": "The very good scores come from images taken at the same sites and with the same cameras as the training images. How well the program works at entirely new places is unknown, and that is often exactly the weak spot of camera-trap AI. This is a preprint that other experts have not yet reviewed. The photo above shows a pine marten and is only an illustration."
+   },
+   "ru": {
+    "title": "Бесплатный ИИ для фотоловушек в Великобритании: он узнаёт 28 распространённых видов млекопитающих и птиц, но проверялся только в знакомых местах",
+    "summary": "Фотоловушки в природоохранных проектах быстро дают десятки тысяч снимков в месяц, и просмотр вручную становится узким местом. Хорошие программы распознавания существуют, но они часто спрятаны за платными платформами или обучены на животных из других частей света, не похожих на британскую природу. Поэтому британская команда выпустила программу, бесплатную для некоммерческого использования. Она узнаёт 28 распространённых видов млекопитающих и птиц Британских островов, а также людей, мерные рейки и машины. Учиться ей пришлось на более чем 48 000 животных и предметов, отмеченных вручную на снимках, собранных во многих местах за около десяти лет. На тестовых снимках она правильно находила более 98 из каждых 100 отмеченных объектов и пропускала лишь около 2 животных из 1000, чаще всего на ночных снимках, у далёких или наполовину закрытых животных. Она работает на обычном компьютере и с камерой в реальном времени, прямо рассчитана на специалистов без знаний в области ИИ.",
+    "why": "Когда такие инструменты свободно доступны, небольшие природоохранные группы и заповедники могут сами разбирать свои снимки без дорогой подписки. Для читателя это значит, что цифры о барсуках, лисах и оленях в Великобритании могут всё чаще опираться на такие программы.",
+    "caveat": "Очень высокие показатели получены на снимках с тех же мест и камер, что и обучающие. Насколько хорошо программа работает в совсем новых местах, неизвестно, а это как раз частое слабое место ИИ для фотоловушек. Это препринт, который другие специалисты ещё не проверили. Фото выше изображает лесную куницу и служит лишь иллюстрацией."
+   },
+   "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/European_pine_marten_%28Martes_martes%29_Drenthe.jpg/960px-European_pine_marten_%28Martes_martes%29_Drenthe.jpg",
+    "kind": "photo",
+    "credit": "Foto: Charles J. Sharp, CC BY-SA 4.0, Wikimedia Commons (Symbolbild: Baummarder)",
+    "link": "https://commons.wikimedia.org/wiki/File:European_pine_marten_(Martes_martes)_Drenthe.jpg"
+   },
+   "id": "2026-12-25-kamerafallen-grossbritannien-offenes-modell",
+   "date": "2026-12-25",
+   "category": "tiere",
+   "more": []
   },
   {
    "published": "2026-11-19",

@@ -1,0 +1,42 @@
+{
+ "published": "2026-11-30",
+ "countries": [
+  "DE",
+  "NL",
+  "ES"
+ ],
+ "institution": "Universität Heidelberg",
+ "maturity": "review",
+ "source": {
+  "name": "Nature Medicine (Perspektive)",
+  "url": "https://www.nature.com/articles/s41591-026-04773-0"
+ },
+ "de": {
+  "title": "Krankheiten früher erkennen, indem man Tiere und Natur mit Sensoren und KI beobachtet: ein Vorschlag, noch kein erprobtes System",
+  "summary": "Viele Krankheiten, die Menschen treffen, kommen zuerst bei Tieren vor, etwa bei Vögeln, Wildtieren oder Nutztieren, oder werden von Mücken und Zecken übertragen. Oft fällt das erst auf, wenn schon Menschen krank sind. Forschende der Universität Heidelberg und Fachleute aus den Niederlanden und Spanien schlagen deshalb in einem Fachartikel vor, Menschen, Tiere und Umwelt gemeinsam zu überwachen. Gemeint sind etwa Mückenfallen mit Sensoren, die per KI erkennen, welche Mückenart gerade fliegt und wie viele es sind, sowie Mikrofone und Kamerafallen, die mit KI Tierbestände und Verhalten erfassen. Dazu kämen Drohnen, Bürger-Beobachtungen, Wasser- und Bodenproben mit Erbgutspuren und Satellitenbilder. Die KI würde aus all dem Hinweise zusammenrechnen, wo ein Ausbruch droht und wo Vorbeugung am meisten bringt. Als Beispiele nennen die Autoren Ebola in Zentralafrika, das West-Nil-Virus in den USA und das Rift-Valley-Fieber im Senegal, wo vorher Wildtiere, Vögel oder Nutztiere vermehrt starben.",
+  "why": "Der Gedanke dahinter: Wenn Vögel oder Wildtiere auffällig sterben oder Mücken plötzlich häufiger werden, ist das ein Frühwarnsignal, bevor Menschen erkranken. Wer Tiere und Natur schützt und beobachtet, schützt also auch die eigene Gesundheit.",
+  "caveat": "Das ist ein Meinungs- und Ideenartikel, kein Test. Ein solches System wurde noch nicht gebaut und geprüft; zuerst soll es an Mückenkrankheiten ausprobiert werden. Die Autoren nennen selbst offene Hürden: die Finanzierung, gemeinsame Regeln für Datenerfassung und Datenschutz und einen umweltfreundlichen Einsatz von KI."
+ },
+ "en": {
+  "title": "Spotting diseases earlier by watching animals and nature with sensors and AI: a proposal, not yet a tested system",
+  "summary": "Many diseases that hit people appear first in animals, such as birds, wildlife or farm animals, or are spread by mosquitoes and ticks. Often this is noticed only once people are already ill. Researchers at Heidelberg University, together with experts from the Netherlands and Spain, therefore propose in a journal article that people, animals and the environment be monitored together. They mean, for example, mosquito traps with sensors that use AI to tell which mosquito species is flying and how many there are, as well as microphones and camera traps that use AI to record animal numbers and behaviour. Drones, citizen observations, water and soil samples with traces of genetic material, and satellite images would add to this. The AI would combine all of it to show where an outbreak is looming and where prevention would help most. As examples the authors cite Ebola in Central Africa, West Nile virus in the United States and Rift Valley fever in Senegal, where wild animals, birds or livestock had died in unusual numbers beforehand.",
+  "why": "The idea behind it: when birds or wild animals die in unusual numbers, or mosquitoes suddenly become more common, that is an early warning before people fall ill. Protecting and watching animals and nature therefore also protects our own health.",
+  "caveat": "This is a perspective article of ideas, not a test. No such system has been built and checked yet; the plan is to try it first on mosquito-borne diseases. The authors themselves name open hurdles: funding, shared rules for collecting and protecting data, and a way to use AI that is kind to the environment."
+ },
+ "ru": {
+  "title": "Раньше замечать болезни, следя за животными и природой с помощью датчиков и ИИ: это предложение, а не проверенная система",
+  "summary": "Многие болезни, которыми заболевают люди, сначала появляются у животных: у птиц, диких или сельскохозяйственных животных, или передаются комарами и клещами. Часто это замечают, только когда уже заболели люди. Поэтому исследователи из Гейдельбергского университета вместе со специалистами из Нидерландов и Испании предлагают в научной статье следить за людьми, животными и окружающей средой вместе. Речь идёт, например, о ловушках для комаров с датчиками, где ИИ определяет вид летящего комара и их число, а также о микрофонах и фотоловушках, которые с помощью ИИ фиксируют численность и поведение животных. К этому добавились бы дроны, наблюдения жителей, пробы воды и почвы со следами генетического материала и спутниковые снимки. ИИ сводил бы всё вместе и показывал, где грозит вспышка и где профилактика даст больше всего. В качестве примеров авторы приводят Эболу в Центральной Африке, вирус Западного Нила в США и лихорадку Рифт-Валли в Сенегале, где перед этим необычно часто гибли дикие животные, птицы или скот.",
+  "why": "Идея в том, что необычная гибель птиц или диких животных либо внезапный рост числа комаров служит ранним сигналом до того, как заболеют люди. Значит, кто защищает и наблюдает за животными и природой, защищает и собственное здоровье.",
+  "caveat": "Это статья-перспектива с идеями, а не проверка. Такую систему ещё не построили и не испытали; сначала её хотят опробовать на болезнях, переносимых комарами. Сами авторы называют нерешённые трудности: финансирование, общие правила сбора и защиты данных и экологичное применение ИИ."
+ },
+ "image": {
+  "src": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04773-0/MediaObjects/41591_2026_4773_Fig1_HTML.png",
+  "kind": "figure",
+  "credit": "Abbildung 1 der Studie, Nature Medicine",
+  "link": "https://www.nature.com/articles/s41591-026-04773-0"
+ },
+ "id": "2026-12-25-one-health-sensoren-ki-fruehwarnung",
+ "date": "2026-12-25",
+ "category": "tiere",
+ "more": []
+}

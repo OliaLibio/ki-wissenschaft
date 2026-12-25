@@ -1,0 +1,40 @@
+{
+ "published": "2026-06-09",
+ "countries": [
+  "GB"
+ ],
+ "institution": "Liverpool John Moores University, Durham University u. a.",
+ "maturity": "preprint",
+ "source": {
+  "name": "arXiv (Vorabdruck, noch nicht begutachtet)",
+  "url": "https://arxiv.org/abs/2606.10940"
+ },
+ "de": {
+  "title": "Kostenlose Kamerafallen-KI für Großbritannien: Sie erkennt 28 häufige Säugetier- und Vogelarten, wurde aber nur an bekannten Standorten getestet",
+  "summary": "Wildkameras liefern in Naturschutzprojekten schnell zehntausende Fotos im Monat, und das Durchsehen von Hand wird zum Engpass. Gute Erkennungsprogramme gibt es, doch sie stecken oft hinter bezahlten Plattformen oder wurden mit Tieren anderer Weltgegenden trainiert, die nicht zur britischen Natur passen. Ein britisches Team hat deshalb ein Programm veröffentlicht, das kostenlos für nicht-kommerzielle Zwecke nutzbar ist. Es erkennt 28 häufige Säugetier- und Vogelarten der britischen Inseln sowie Menschen, Maßstabsstangen und Fahrzeuge. Gelernt hat es aus gut 48.000 von Hand markierten Tieren und Gegenständen auf Fotos, die über rund ein Jahrzehnt an vielen Orten gesammelt wurden. Auf Testbildern fand es mehr als 98 von 100 markierten Objekten richtig, und es verpasste nur etwa 2 von 1.000 Tieren, meist auf Nachtbildern, weit entfernten oder halb verdeckten Tieren. Es läuft auf einem normalen Computer und auch mit Live-Kamera, ausdrücklich für Fachleute ohne KI-Kenntnisse.",
+  "why": "Wenn solche Werkzeuge frei zugänglich sind, können auch kleine Naturschutzgruppen und Naturparks ihre Kamerabilder selbst auswerten, ohne ein teures Abo. Für Laien heißt das: Wer künftig Zahlen zu Dachs, Fuchs oder Reh in Großbritannien liest, stützt sich vielleicht auf solche Programme.",
+  "caveat": "Die sehr guten Werte stammen von Bildern, die von denselben Standorten und Kameras kommen wie die Trainingsbilder. Wie gut das Programm an ganz neuen Orten funktioniert, ist ungeklärt; gerade das ist bei Kamerafallen-KI oft das Problem. Es ist ein Vorabdruck, den andere Fachleute noch nicht geprüft haben. Das Foto oben zeigt einen Baummarder und ist nur ein Symbolbild."
+ },
+ "en": {
+  "title": "Free camera-trap AI for Great Britain: it recognises 28 common mammal and bird species, but was only tested at familiar sites",
+  "summary": "Wildlife cameras quickly produce tens of thousands of photos a month in conservation projects, and going through them by hand becomes a bottleneck. Good recognition programs exist, but they often sit behind paid platforms or were trained on animals from other parts of the world that do not match British wildlife. A British team has therefore released a program that is free for non-commercial use. It recognises 28 common mammal and bird species of the British Isles, plus people, scale poles and vehicles. It learned from more than 48,000 animals and objects marked by hand in photos collected at many places over about ten years. On test images it found more than 98 of every 100 marked objects correctly and missed only about 2 in 1,000 animals, mostly in night-time images, far-away animals or partly hidden ones. It runs on an ordinary computer and with a live camera, explicitly aimed at specialists without AI knowledge.",
+  "why": "When tools like this are freely available, small conservation groups and nature reserves can analyse their own camera images without an expensive subscription. For readers, it means that numbers about badgers, foxes or deer in Britain may soon rest on programs like this.",
+  "caveat": "The very good scores come from images taken at the same sites and with the same cameras as the training images. How well the program works at entirely new places is unknown, and that is often exactly the weak spot of camera-trap AI. This is a preprint that other experts have not yet reviewed. The photo above shows a pine marten and is only an illustration."
+ },
+ "ru": {
+  "title": "Бесплатный ИИ для фотоловушек в Великобритании: он узнаёт 28 распространённых видов млекопитающих и птиц, но проверялся только в знакомых местах",
+  "summary": "Фотоловушки в природоохранных проектах быстро дают десятки тысяч снимков в месяц, и просмотр вручную становится узким местом. Хорошие программы распознавания существуют, но они часто спрятаны за платными платформами или обучены на животных из других частей света, не похожих на британскую природу. Поэтому британская команда выпустила программу, бесплатную для некоммерческого использования. Она узнаёт 28 распространённых видов млекопитающих и птиц Британских островов, а также людей, мерные рейки и машины. Учиться ей пришлось на более чем 48 000 животных и предметов, отмеченных вручную на снимках, собранных во многих местах за около десяти лет. На тестовых снимках она правильно находила более 98 из каждых 100 отмеченных объектов и пропускала лишь около 2 животных из 1000, чаще всего на ночных снимках, у далёких или наполовину закрытых животных. Она работает на обычном компьютере и с камерой в реальном времени, прямо рассчитана на специалистов без знаний в области ИИ.",
+  "why": "Когда такие инструменты свободно доступны, небольшие природоохранные группы и заповедники могут сами разбирать свои снимки без дорогой подписки. Для читателя это значит, что цифры о барсуках, лисах и оленях в Великобритании могут всё чаще опираться на такие программы.",
+  "caveat": "Очень высокие показатели получены на снимках с тех же мест и камер, что и обучающие. Насколько хорошо программа работает в совсем новых местах, неизвестно, а это как раз частое слабое место ИИ для фотоловушек. Это препринт, который другие специалисты ещё не проверили. Фото выше изображает лесную куницу и служит лишь иллюстрацией."
+ },
+ "image": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/European_pine_marten_%28Martes_martes%29_Drenthe.jpg/960px-European_pine_marten_%28Martes_martes%29_Drenthe.jpg",
+  "kind": "photo",
+  "credit": "Foto: Charles J. Sharp, CC BY-SA 4.0, Wikimedia Commons (Symbolbild: Baummarder)",
+  "link": "https://commons.wikimedia.org/wiki/File:European_pine_marten_(Martes_martes)_Drenthe.jpg"
+ },
+ "id": "2026-12-25-kamerafallen-grossbritannien-offenes-modell",
+ "date": "2026-12-25",
+ "category": "tiere",
+ "more": []
+}

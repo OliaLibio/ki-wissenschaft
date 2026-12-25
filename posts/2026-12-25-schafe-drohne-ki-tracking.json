@@ -1,0 +1,41 @@
+{
+ "published": "2026-12-11",
+ "countries": [
+  "DE",
+  "GR"
+ ],
+ "institution": "Fraunhofer-Institut für Digitale Medientechnologie (IDMT)",
+ "maturity": "lab",
+ "source": {
+  "name": "Fraunhofer IDMT über Phys.org",
+  "url": "https://phys.org/news/2026-12-drones-livestock.html"
+ },
+ "de": {
+  "title": "Schafe aus der Drohne zählen und verfolgen: Die KI findet gut sichtbare Tiere, hat aber Mühe, wenn sie dicht gedrängt stehen",
+  "summary": "Wer eine große Schafherde auf weiten Weiden im Blick behalten will, braucht viel Zeit und Wege. Drohnen könnten helfen, aber jemand muss die Videos auswerten. Ein deutsches Forschungsinstitut hat im Rahmen eines EU-Projekts KI-Programme entwickelt, die auf Drohnenvideos einzelne Schafe finden und von Bild zu Bild begleiten. Dafür entstanden zwei Varianten: eine kleine, die direkt auf dem Bordrechner der Drohne laufen kann, und eine stärkere für Rechner am Boden. Mit der stärkeren lassen sich schärfere Bilder auswerten, was bei größerer Flughöhe half; eine schärfere Auflösung brachte laut den Forschenden mehr als ein komplizierteres Programm. Zum Üben gibt es einen frei verfügbaren Datensatz mit vier Drohnenvideos von einem Versuchshof in Griechenland, in denen jedes sichtbare Schaf in jedem Bild markiert ist, insgesamt rund 95.500 Markierungen. Zusätzlich bauten die Forschenden ein Mikrofonsystem mit acht Mikrofonen für die Drohne, das mit KI den Lärm der Propeller herausfiltern soll, damit man Tierlaute hört.",
+  "why": "Es zeigt, wie Tierhaltung und Naturschutz künftig weniger Wege und Handarbeit brauchen könnten: Eine Drohne überfliegt die Herde, und ein Programm meldet, wo ein Tier fehlt oder abseits steht. Für Laien heißt das vor allem: Das ist noch Forschung, keine Technik, die schon auf jeder Weide fliegt.",
+  "caveat": "Genaue Trefferquoten nennt die Mitteilung nicht. Gut sichtbare Schafe wurden zuverlässig verfolgt, aber die KI hat Probleme, wenn Tiere sich verdecken, dicht stehen oder aus großer Höhe winzig wirken. Das Mikrofonsystem wurde nur im Labor und am Computer getestet, noch nicht auf dem Feld. Es handelt sich um eine Mitteilung des Instituts, nicht um eine begutachtete Studie."
+ },
+ "en": {
+  "title": "Counting and following sheep from a drone: the AI finds clearly visible animals but struggles when they stand close together",
+  "summary": "Keeping an eye on a large flock of sheep across wide pastures takes a lot of time and walking. Drones could help, but someone has to go through the videos. A German research institute, working within an EU project, has built AI programs that find individual sheep in drone videos and follow them from frame to frame. There are two versions: a small one that can run directly on the drone's own computer and a stronger one for computers on the ground. The stronger one can handle sharper images, which helped at greater flying heights; according to the researchers, higher image resolution mattered more than a more complicated program. For practice there is a freely available dataset of four drone videos from a research farm in Greece, in which every visible sheep is marked in every frame, about 95,500 markings in total. The team also built a drone-mounted system of eight microphones that uses AI to filter out propeller noise so that animal sounds can be heard.",
+  "why": "It shows how livestock farming and conservation might need less walking and manual counting in future: a drone flies over the herd and a program reports which animal is missing or has wandered off. For most readers the main point is that this is still research, not technology already flying over every pasture.",
+  "caveat": "The announcement gives no exact hit rates. Clearly visible sheep were tracked reliably, but the AI struggles when animals hide each other, stand tightly packed or look tiny from high up. The microphone system has only been tested in the lab and on computer, not in the field. This is an institute announcement, not a peer-reviewed study."
+ },
+ "ru": {
+  "title": "Овец с дрона можно считать и отслеживать: ИИ хорошо находит заметных животных, но теряется, когда они стоят тесной группой",
+  "summary": "Чтобы присматривать за большим стадом овец на просторных пастбищах, нужно много времени и ходьбы. Помочь могли бы дроны, но кто-то должен просматривать видео. Немецкий исследовательский институт в рамках проекта ЕС создал программы ИИ, которые находят отдельных овец на видео с дрона и ведут их от кадра к кадру. Есть две версии: небольшая, которая может работать прямо на бортовом компьютере дрона, и более мощная для наземных компьютеров. Мощная версия справляется с более чёткими снимками, что помогало на большой высоте; по словам исследователей, высокое разрешение дало больше, чем более сложная программа. Для обучения есть свободно доступный набор из четырёх видео с дрона с опытной фермы в Греции: в нём каждая видимая овца отмечена в каждом кадре, всего около 95 500 отметок. Кроме того, команда создала систему из восьми микрофонов для дрона, где ИИ убирает шум винтов, чтобы были слышны голоса животных.",
+  "why": "Это показывает, как животноводство и охрана природы со временем могут обходиться меньшим количеством ходьбы и ручного подсчёта: дрон облетает стадо, а программа сообщает, какого животного не хватает или кто отошёл в сторону. Главное для читателя: это пока исследование, а не техника, которая уже летает над каждым пастбищем.",
+  "caveat": "В сообщении нет точных показателей попаданий. Хорошо видимых овец отслеживали надёжно, но ИИ трудно, когда животные закрывают друг друга, стоят вплотную или кажутся крошечными с большой высоты. Систему микрофонов проверяли только в лаборатории и на компьютере, не в поле. Это сообщение института, а не рецензируемое исследование."
+ },
+ "image": {
+  "src": "https://scx2.b-cdn.net/gfx/news/2026/aerial-images-of-sheep.jpg",
+  "kind": "press",
+  "credit": "Bild: Fraunhofer IDMT, über Phys.org",
+  "link": "https://phys.org/news/2026-12-drones-livestock.html"
+ },
+ "id": "2026-12-25-schafe-drohne-ki-tracking",
+ "date": "2026-12-25",
+ "category": "tiere",
+ "more": []
+}
