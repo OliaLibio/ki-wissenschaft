@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-25-schmerz-chatbots-herkunft-geschlecht-schwankung",
+  "date": "2026-12-25",
+  "published": "2026-11-11",
+  "category": "grenzen",
+  "countries": [
+    "INT"
+  ],
+  "institution": "Unabhängige Autoren (Einrichtung im Vorabdruck nicht angegeben)",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.14935"
+  },
+  "more": [],
+  "de": {
+    "title": "Chatbots behandeln Schmerzpatienten unterschiedlicher Herkunft gleich, doch zwischen den Programmen liegen Welten",
+    "summary": "Schon lange ist bekannt, dass Menschen aus Minderheiten bei Schmerzen im Schnitt weniger Behandlung bekommen als weiße Patienten. Nun fragt man sich: Machen KI-Chatbots das nach? Forschende prüften das mit erfundenen Schmerzfällen, in denen nur Herkunft und Geschlecht der Person wechselten, entweder direkt genannt oder über einen Vornamen angedeutet. Zuerst testeten sie vier frei verfügbare Programme, dann 17 Programme in 24 Einstellungen, darunter Modelle von OpenAI, Google, Meta, Anthropic, DeepSeek und Qwen. Insgesamt kamen etwa 58.000 Antworten zusammen. Ein Unterschied nach Herkunft oder Geschlecht ließ sich nicht belegen: Die eingeschätzte Schmerzstärke wich auf einer Skala von 0 bis 10 überall um höchstens einen Punkt ab. Auffällig war etwas anderes: Wie oft ein Programm eine hohe Dosis eines starken Schmerzmittels (Opioid) empfahl, schwankte je nach Programm und Einstellung zwischen 6 und 93 von 100 Antworten, für denselben Musterpatienten.",
+    "why": "Die gute Nachricht ist, dass in diesem Test keine Benachteiligung nach Herkunft oder Geschlecht gefunden wurde. Die Botschaft für Laien ist aber: Was ein Chatbot bei Schmerzmitteln rät, hängt stark davon ab, welches Programm man gerade nutzt. Das ist kein Maßstab für die richtige Dosis.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine Fachleute unabhängig geprüft haben. Es waren nur sechs erfundene Fälle und pro Gruppe nur zwei Vornamen. Beim starken Schmerzmittel hätte der erste Teil Unterschiede von etwa 20 Prozentpunkten nicht ausschließen können. „Nichts gefunden“ heißt also nicht „sicher gleich“. Zudem unterschieden sich Programm, Anbieter und Eingabeform gleichzeitig, und die Fragen waren kurze Einzelaufgaben, keine echten Gespräche."
+  },
+  "en": {
+    "title": "Chatbots treat pain patients of different backgrounds the same, but the programs differ enormously from one another",
+    "summary": "It has long been known that people from minority groups on average get less pain treatment than white patients. So the question is: do AI chatbots copy this? Researchers tested it with invented pain cases in which only the person's ethnic background and sex changed, either stated directly or hinted at by a first name. First they tested four freely available programs, then 17 programs in 24 settings, including models from OpenAI, Google, Meta, Anthropic, DeepSeek and Qwen. About 58,000 answers came together. No difference by background or sex could be shown: the estimated pain severity differed by at most one point on a scale of 0 to 10 everywhere. Something else stood out: how often a program recommended a high dose of a strong painkiller (an opioid) ranged from 6 to 93 out of 100 answers for the same model patient, depending on program and setting.",
+    "why": "The good news is that this test found no disadvantage by background or sex. For lay readers, though, the message is that what a chatbot suggests for painkillers depends heavily on which program you happen to use. That is no yardstick for the right dose.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. There were only six invented cases and only two first names per group. For the strong painkiller, the first part could not have ruled out differences of about 20 percentage points, so \"found nothing\" does not mean \"certainly equal\". Program, provider and input format also varied at the same time, and the questions were short single tasks, not real conversations."
+  },
+  "ru": {
+    "title": "Чат-боты одинаково относятся к пациентам с болью разного происхождения, но программы сильно различаются между собой",
+    "summary": "Давно известно, что люди из меньшинств в среднем получают при боли меньше лечения, чем белые пациенты. Возникает вопрос: повторяют ли это ИИ-чат-боты? Исследователи проверили это на выдуманных случаях боли, где менялись только происхождение и пол человека, названные прямо или намеченные через имя. Сначала они испытали четыре свободно доступные программы, затем 17 программ в 24 настройках, среди них модели OpenAI, Google, Meta, Anthropic, DeepSeek и Qwen. Всего набралось около 58 тысяч ответов. Различий по происхождению или полу доказать не удалось: оценка силы боли везде отличалась не более чем на один пункт по шкале от 0 до 10. Бросилось в глаза другое: как часто программа советовала высокую дозу сильного обезболивающего (опиоида), для одного и того же условного пациента колебалось от 6 до 93 ответов из 100 в зависимости от программы и настройки.",
+    "why": "Хорошая новость в том, что этот тест не выявил ущемления по происхождению или полу. Но для обычного читателя вывод такой: что чат-бот советует по обезболивающим, сильно зависит от того, какой программой вы пользуетесь. Это не ориентир для правильной дозы.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверяли. Было всего шесть выдуманных случаев и лишь по два имени на группу. По сильному обезболивающему первая часть не могла исключить различий примерно в 20 процентных пунктов, так что «ничего не нашли» не значит «точно одинаково». Кроме того, одновременно различались программа, поставщик и формат ввода, а вопросы были короткими отдельными заданиями, а не настоящими разговорами."
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stethoscope.jpg?width=960",
+    "kind": "photo",
+    "credit": "Foto: ICUnurses, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Stethoscope.jpg"
+  }
+}

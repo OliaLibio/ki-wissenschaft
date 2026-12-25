@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-25-ki-richtige-diagnose-unsicherer-weg",
+  "date": "2026-12-25",
+  "published": "2026-11-17",
+  "category": "grenzen",
+  "countries": [
+    "INT"
+  ],
+  "institution": "Krankenhaus-Kardiologiedaten und öffentliche Patientendatenbanken (Einrichtung im Vorabdruck nicht angegeben)",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2611.22612"
+  },
+  "more": [],
+  "de": {
+    "title": "KI-Programme stellen oft die richtige Diagnose, kommen aber über riskante Zwischenschritte dorthin",
+    "summary": "Bei KI in der Medizin zählt meist nur, ob am Ende die richtige Diagnose herauskommt. Forschende fragten dagegen, ob der Weg dorthin sicher ist. Sie spielten 300 echte Krankenhausfälle Schritt für Schritt nach: Das KI-Programm bekam nur die Befunde, die zu diesem Zeitpunkt vorlagen, und musste entscheiden, welche Untersuchung, Behandlung oder Entlassung als Nächstes folgt. Jeden einzelnen Schritt bewertete ein Computerprogramm danach, ob er möglicherweise schadet, und Ärzte prüften eine Stichprobe nach. Bei den Fällen der Klinik, in denen am Ende eine akzeptable Diagnose stand, enthielt etwa jeder zweite Verlauf (55 von 100) mindestens einen Schritt mit mäßigem oder schwerem Schadenspotenzial, und bei knapp jedem vierten (25 von 100) einen klinisch nicht akzeptablen Schritt. Danach untersuchten sie, was passiert, wenn ein Mensch den ersten Fehler korrigiert. Eine ausführliche Korrektur behob etwa 74 von 100 ersten Fehlern, ein bloßes „Nein, das ist falsch“ nur etwa 25 von 100. Doch nach etwa 30 von 100 Korrekturen folgte ein neuer, möglicherweise unsicherer Schritt.",
+    "why": "Eine richtige Diagnose am Ende sagt noch nicht, ob die Behandlung unterwegs sicher war. Wer KI in der Klinik einsetzen will, sollte den ganzen Weg prüfen, nicht nur das Endergebnis. Auch die Rückmeldung durch Menschen macht nicht automatisch alles sicher.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Es waren nur 300 Fälle aus drei Quellen, und die Zahlen unterschieden sich zwischen den Quellen stark. Ob ein Schritt schädlich wäre, beurteilte vor allem ein Computerprogramm. Ärzte prüften nur eine Stichprobe. Welche Programme getestet wurden, steht in der Kurzfassung nicht. Es sind Nachspielungen am Computer, keine Behandlung echter Menschen."
+  },
+  "en": {
+    "title": "AI programs often reach the right diagnosis but take risky steps on the way",
+    "summary": "With AI in medicine, what usually counts is whether the right diagnosis comes out at the end. Researchers asked instead whether the path there is safe. They replayed 300 real hospital cases step by step: the AI program only received the findings available at that moment and had to decide which test, treatment or discharge should come next. A computer program then rated each single step for possible harm, and doctors checked a sample. Among the hospital cases that ended in an acceptable diagnosis, about every second course (55 of 100) contained at least one step with moderate or severe potential for harm, and nearly one in four (25 of 100) contained a clinically unacceptable step. The researchers then looked at what happens when a human corrects the first mistake. A detailed correction fixed about 74 of 100 first errors, while a bare \"no, that's wrong\" fixed only about 25 of 100. But after about 30 of 100 corrections, a new, possibly unsafe step followed.",
+    "why": "A correct diagnosis at the end does not show that the treatment along the way was safe. Anyone who wants to use AI in clinics should check the whole path, not just the end result. Human feedback does not automatically make everything safe either.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. There were only 300 cases from three sources, and the numbers differed a lot between sources. Whether a step would be harmful was judged mainly by a computer program; doctors checked only a sample. The short summary does not say which programs were tested. These are replays on a computer, not treatment of real people."
+  },
+  "ru": {
+    "title": "ИИ-программы часто ставят верный диагноз, но идут к нему через рискованные шаги",
+    "summary": "Когда речь о ИИ в медицине, обычно смотрят лишь на то, верен ли итоговый диагноз. Исследователи спросили иначе: безопасен ли путь к нему. Они шаг за шагом воспроизвели 300 реальных больничных случаев: ИИ получал только те результаты, что были известны на данный момент, и должен был решить, какое обследование, лечение или выписка последуют дальше. Каждый шаг компьютерная программа оценивала на возможный вред, а врачи проверяли выборку. Среди случаев клиники, где в итоге стоял приемлемый диагноз, примерно в каждом втором ходе (55 из 100) был хотя бы один шаг с умеренным или тяжёлым потенциалом вреда, а почти в каждом четвёртом (25 из 100) шаг, клинически недопустимый. Затем исследователи изучили, что будет, если человек исправит первую ошибку. Подробная поправка устраняла около 74 из 100 первых ошибок, а простое «нет, это неверно» только около 25 из 100. Но примерно после 30 из 100 поправок следовал новый, возможно опасный шаг.",
+    "why": "Верный диагноз в конце ещё не говорит, что лечение по пути было безопасным. Кто хочет применять ИИ в клиниках, должен проверять весь путь, а не только итог. И обратная связь от человека сама по себе не делает всё безопасным.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверяли. Случаев было всего 300 из трёх источников, и цифры в источниках сильно различались. Вредность шага оценивала в основном компьютерная программа, врачи проверили лишь выборку. Какие программы тестировали, в кратком изложении не сказано. Это воспроизведение на компьютере, а не лечение реальных людей."
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital_bed.jpg?width=960",
+    "kind": "photo",
+    "credit": "Foto: Tiia Monto, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Hospital_bed.jpg"
+  }
+}

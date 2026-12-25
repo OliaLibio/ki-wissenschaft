@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-25-reclaim-ki-agenten-ml-studien-nachbauen",
+  "date": "2026-12-25",
+  "published": "2026-09-23",
+  "category": "grenzen",
+  "countries": [
+    "INT"
+  ],
+  "institution": "Einrichtung im Vorabdruck nicht angegeben (4 Autoren)",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2609.28850"
+  },
+  "more": [],
+  "de": {
+    "title": "KI-Agenten sollen Ergebnisse aus KI-Fachartikeln nachbauen: Im besten Fall gelingt das bei 38 von 100, oft nur bei 15",
+    "summary": "Ob eine Forschungsarbeit stimmt, zeigt sich oft erst, wenn andere sie nachmachen und dasselbe herausbekommen. Forschende haben getestet, ob KI-Agenten, also Programme, die selbstständig Aufgaben am Computer erledigen, das können. Als Prüfstand dienten 100 Fachartikel einer großen KI-Konferenz. Jede Aufgabe hatte ein festes Zielergebnis und ein Rechenbudget. Es gab drei Schwierigkeitsstufen, je nachdem, was die Autoren veröffentlicht hatten: Bei der leichtesten lagen Programmcode, Daten und fertig trainiertes Modell vor, bei der mittleren fehlte das trainierte Modell, bei der schwersten fehlte der Programmcode ganz. Vier Agenten versuchten es. Der jeweils beste schaffte auf der leichten Stufe 38 von 100 Nachbauten, auf der mittleren 27 und auf der schwersten 15. Der häufigste Fehler: In 63 von 400 Läufen schrieb der Agent die Methode einfach hin, ohne sie mit den Zahlen im Artikel zu vergleichen.",
+    "why": "Wer hofft, dass KI bald allein prüft, ob Forschungsergebnisse stimmen, sollte das dämpfen. Schon beim vermeintlich einfachen Wiederholen mit Code und Daten scheitern die Programme bei mehr als jedem zweiten Versuch.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Es ging nur um KI-Artikel einer einzigen Konferenz. In der ersten Fassung lief jeder Agent nur einmal pro Artikel, und ein Sprachprogramm bewertete die Läufe. Die Forschenden haben Bewertungsfehler in einer späteren Fassung selbst korrigiert, wodurch die Zahl der gelungenen Nachbauten leicht sank. Die Zahlen können sich noch ändern."
+  },
+  "en": {
+    "title": "AI agents asked to reproduce results from AI papers: at best 38 in 100 succeed, often only 15",
+    "summary": "Whether a piece of research is right often shows only when others repeat it and get the same result. Researchers tested whether AI agents, meaning programs that carry out tasks on a computer on their own, can do this. The test bed was 100 papers from a major AI conference. Each task had a fixed target result and a computing budget. There were three difficulty levels, depending on what the authors had released: at the easiest, program code, data and the trained model were available; at the middle level the trained model was missing; at the hardest the code was missing altogether. Four agents tried. The best one at each level managed 38 in 100 reproductions on the easy level, 27 on the middle level and 15 on the hardest. The most common mistake: in 63 of 400 runs the agent simply wrote the method down without comparing it with the numbers in the paper.",
+    "why": "Anyone hoping that AI will soon check on its own whether research results hold up should temper that hope. Even in the supposedly easy case of repeating work with code and data, the programs fail in more than half of attempts.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. It covers only AI papers from a single conference. In the first version each agent ran only once per paper, and a language model graded the runs. The researchers themselves corrected grading errors in a later version, which slightly lowered the number of successful reproductions. The numbers may still change."
+  },
+  "ru": {
+    "title": "ИИ-агентам поручили воспроизвести результаты статей по ИИ: в лучшем случае получается у 38 из 100, часто лишь у 15",
+    "summary": "Верна ли научная работа, часто видно, только когда другие повторяют её и получают то же. Исследователи проверили, способны ли на это ИИ-агенты, то есть программы, самостоятельно выполняющие задачи на компьютере. Испытательным стендом стали 100 статей с крупной конференции по ИИ. У каждой задачи был заданный целевой результат и бюджет вычислений. Было три уровня сложности в зависимости от того, что опубликовали авторы: на самом лёгком были доступны программный код, данные и готовая обученная модель, на среднем не хватало обученной модели, на самом трудном вообще не было кода. Пробовали четыре агента. Лучший из них воспроизвёл 38 из 100 на лёгком уровне, 27 на среднем и 15 на самом трудном. Самая частая ошибка: в 63 из 400 запусков агент просто записывал метод, не сверив его с цифрами из статьи.",
+    "why": "Кто надеется, что ИИ скоро сам проверит, подтверждаются ли результаты исследований, должен умерить ожидания. Даже в якобы простом случае повтора с кодом и данными программы проваливаются больше чем в половине попыток.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверяли. Речь только о статьях по ИИ с одной конференции. В первой версии каждый агент запускался по одному разу на статью, а запуски оценивала языковая модель. Авторы сами исправили ошибки оценки в более поздней версии, из-за чего число удачных воспроизведений слегка снизилось. Цифры ещё могут измениться."
+  },
+  "image": {
+    "src": "https://arxiv.org/html/2609.28850v1/reclaim_overview.png",
+    "kind": "figure",
+    "credit": "Übersichtsabbildung der Studie, arXiv",
+    "link": "https://arxiv.org/abs/2609.28850"
+  }
+}

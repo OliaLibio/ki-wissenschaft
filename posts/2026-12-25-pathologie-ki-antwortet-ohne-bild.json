@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-25-pathologie-ki-antwortet-ohne-bild",
+  "date": "2026-12-25",
+  "published": "2026-12-22",
+  "category": "grenzen",
+  "countries": [
+    "INT"
+  ],
+  "institution": "Einrichtung im Vorabdruck nicht angegeben (15 Autorinnen und Autoren)",
+  "maturity": "preprint",
+  "source": {
+    "name": "arXiv (Vorabdruck)",
+    "url": "https://arxiv.org/abs/2612.36374"
+  },
+  "more": [],
+  "de": {
+    "title": "KI für Gewebeuntersuchungen antwortet oft richtig, auch wenn man ihr das Bild wegnimmt",
+    "summary": "In der Pathologie, also der Untersuchung von Gewebeproben unter dem Mikroskop, sollen KI-Programme Ärztinnen und Ärzten helfen. Sie bekommen ein Bild und eine Frage und wählen eine Antwort aus. Bisher zählte meist nur, wie oft die Antwort stimmt. Forschende wollten wissen, ob sich die Programme dabei wirklich auf das Bild stützen. Sie prüften 16 Programme mit 9.600 Aufgaben aus sechs Aufgabenarten. Dann veränderten sie die Aufgaben: Sie nahmen das Bild weg, fügten widersprechenden Text hinzu oder entfernten die richtige Antwortmöglichkeit. Ergebnis: Manche Programme lagen auch ohne Bild noch richtig, ließen sich von falschem Text beirren und reagierten uneinheitlich, wenn Bild oder richtige Antwort fehlten. Programme, die eigens für Pathologie gebaut wurden, schnitten dabei im Schnitt schlechter ab als allgemeine Programme. Zwei Programme mit ähnlicher Trefferquote hatten ganz verschiedene Schwächen.",
+    "why": "Eine hohe Trefferquote allein sagt noch nicht, dass ein Programm das Gewebe wirklich „ansieht“. Wenn es oft auch ohne Bild richtig rät, wäre es im Alltag der Klinik trügerisch. Für die Zulassung solcher Hilfen braucht es also zusätzliche Tests.",
+    "caveat": "Das ist ein Vorabdruck, den noch keine unabhängigen Fachleute geprüft haben. Die Kurzfassung nennt weder genaue Zahlen je Programm noch die Einrichtung der Forschenden. Es sind Testaufgaben am Computer, keine echten Patientinnen und Patienten. Die Forschenden sehen den Test als Vorstufe vor einer klinischen Prüfung, nicht als Ersatz."
+  },
+  "en": {
+    "title": "AI for tissue analysis often answers correctly even when you take the image away",
+    "summary": "In pathology, the examination of tissue samples under the microscope, AI programs are meant to help doctors. They get an image and a question and pick an answer. So far, what mostly counted was how often the answer is right. Researchers wanted to know whether the programs really rely on the image. They tested 16 programs on 9,600 tasks of six kinds. Then they changed the tasks: they removed the image, added conflicting text, or removed the correct answer option. Result: some programs were still right without the image, were thrown off by false text, and reacted inconsistently when the image or the correct answer was missing. Programs built specifically for pathology did worse on average than general-purpose programs. Two programs with similar hit rates had quite different weaknesses.",
+    "why": "A high hit rate alone does not show that a program truly \"looks at\" the tissue. If it often guesses right even without the image, that would be misleading in clinical routine. Approving such aids therefore needs additional tests.",
+    "caveat": "This is a preprint that independent experts have not yet reviewed. The short abstract gives neither exact numbers per program nor the researchers' institution. These are test tasks on a computer, not real patients. The researchers see the test as a step before clinical validation, not a replacement for it."
+  },
+  "ru": {
+    "title": "ИИ для анализа тканей часто отвечает верно, даже если убрать изображение",
+    "summary": "В патологии, то есть при исследовании образцов ткани под микроскопом, ИИ-программы должны помогать врачам. Им дают изображение и вопрос, и они выбирают ответ. До сих пор в основном считали, как часто ответ верен. Исследователи хотели узнать, опираются ли программы действительно на изображение. Они проверили 16 программ на 9 600 заданиях шести видов. Затем задания изменили: убрали изображение, добавили противоречащий текст или убрали правильный вариант ответа. Результат: некоторые программы отвечали верно и без изображения, поддавались на ложный текст и вели себя непоследовательно, когда не хватало изображения или правильного ответа. Программы, созданные специально для патологии, в среднем показали себя хуже универсальных. Две программы с похожей долей верных ответов имели совершенно разные слабости.",
+    "why": "Высокая доля верных ответов сама по себе не доказывает, что программа действительно «смотрит» на ткань. Если она часто угадывает и без изображения, в клинике это было бы обманчиво. Поэтому для допуска таких помощников нужны дополнительные тесты.",
+    "caveat": "Это препринт, который независимые специалисты ещё не проверяли. В краткой аннотации нет ни точных цифр по каждой программе, ни места работы исследователей. Это тестовые задания на компьютере, а не реальные пациенты. Исследователи видят тест как шаг перед клинической проверкой, а не её замену."
+  },
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Scientist_checks_cell_culture_flask_on_microscope.jpg/960px-Scientist_checks_cell_culture_flask_on_microscope.jpg",
+    "kind": "photo",
+    "credit": "Foto: Persaxon, CC BY-SA 4.0, Wikimedia Commons",
+    "link": "https://commons.wikimedia.org/wiki/File:Scientist_checks_cell_culture_flask_on_microscope.jpg"
+  }
+}
